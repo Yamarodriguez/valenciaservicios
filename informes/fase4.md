@@ -77,4 +77,4 @@ Yama pidió «haz el seo y aeo de todo». Le hice 10 preguntas y contestó «sig
 - Teléfono y WhatsApp: no se ha llamado ni escrito al número.
 
 ## Estado
-Local, sin commit. Falta el visto bueno de Yama para hacer commit y push a main (publica en valenciaservicios.netlify.app, todavía con noindex).
+Main publicado: commit 43f4ac8 con el visto bueno de Yama («Sí, súbela», 02-12-2026). En valenciaservicios.netlify.app ya están /llms.txt, el robots nuevo, el teléfono en la cabecera, el bloque «Más páginas de…» y la og:image, y todo sigue con noindex.

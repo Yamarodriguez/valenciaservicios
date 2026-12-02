@@ -50,10 +50,10 @@ Fase 2 CERRADA (02-12-2026): publicada en netlify.app con noindex; comprobar-web
 y 24 fotos de Google, 504 del sitemap, 29 redirecciones, 404). Fase 3 CERRADA (02-12-2026): commit 6c501d2 en main, publicada en netlify.app (noindex); todo y todo:visual a 0. informes/fase3.md. Diseño B en public/diseno/base.css (colores del logo, letra Manrope),
 cabecera/pie/menú móvil nuevos, migas visibles; estilos-diseno.mjs quita el justificado y cambia la textura gris y los
 degradados por colores de la marca. todo:visual (scripts/visual.mjs) mira 11 páginas tipo a 1400, 1100 y 390 px.
-Fase 4 hecha en local (02-12-2026), SIN commit: informes/fase4.md. todo, todo:visual y `npm run auditar` a 0 (copia con el
+Fase 4 CERRADA (02-12-2026): commit 43f4ac8 en main, publicada en netlify.app (noindex): informes/fase4.md. todo, todo:visual y `npm run auditar` a 0 (copia con el
 interruptor encendido en dist-auditoria/: 0 sin título/descripción/canónica/og:image, 0 con varios H1, 0 sin enlaces que lleguen).
 Datos estructurados en Base.astro y [...slug].astro (FAQPage 46, BlogPosting 140); descripciones y og:image que faltan, de la propia
 página (src/lib/seo.ts); /llms.txt por grupos (src/lib/grupos.ts); robots como el vivo.
-Siguiente: visto bueno de Yama → commit y push a main. Después, Fase 5 (formulario), en sesión nueva.
+Siguiente: Fase 5 (formulario), en sesión nueva.
 Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), formulario, lista de redirecciones del plugin, captura DNS, logo,
 dirección del titular, mensaje de privacidad UE en AdSense.
