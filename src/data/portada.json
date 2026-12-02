@@ -276,7 +276,7 @@
  },
  "directorio": {
   "_origen": "Debajo de cada servicio, sus páginas con más clics de Google en 16 meses (Search Console); en reformas, piscinas y limpieza, que casi no tienen clics, las principales por su nombre. El total de páginas de cada servicio se cuenta al compilar (src/lib/grupos.ts).",
-  "titulo": "Todos los servicios por zonas: Valencia, Alicante, Murcia, Madrid…",
+  "titulo": "Todos los servicios por zonas en Valencia",
   "grupos": [
    {
     "grupo": "contenedores de escombros",
