@@ -101,7 +101,7 @@ Comprobaciones: `npm run todo` a 0, `npm run todo:visual` a 0 (un antetítulo co
 
 ## Después: título y descripción de Google de la portada (02-12-2026)
 
-Pedido de Yama: «Sí, mejóralo». **Estado:** local (sin commit ni publicar).
+Pedido de Yama: «Sí, mejóralo». **Estado:** main publicado (commit 9ba53ba, con el visto bueno de Yama: «Sí, súbelo»). Comprobado en valenciaservicios.netlify.app: título, descripción y og:title nuevos, y sigue con noindex.
 
 | | Antes (web vieja) | Ahora |
 |---|---|---|
