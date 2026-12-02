@@ -95,4 +95,4 @@ Análisis de las capturas a 1400, 1100 y 390 px, con medidas en el navegador:
 
 Comprobado: `npm run todo`, `npm run todo:visual` y `npm run auditar` a 0. Capturas: `capturas/antes-ahora-portada.png`, `capturas/ahora-santa-fe.png` y `capturas/ahora-portada-movil.png`.
 
-Estado: local, sin commit. Falta el visto bueno de Yama para subirlo.
+Estado: main publicado. Commit 319b0da con el visto bueno de Yama («Sí, súbelo», 02-12-2026). Comprobado en valenciaservicios.netlify.app: la caja y su estilo están, y todo sigue con noindex.

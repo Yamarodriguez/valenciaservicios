@@ -54,7 +54,7 @@ Fase 4 CERRADA (02-12-2026): commit 43f4ac8 en main, publicada en netlify.app (n
 interruptor encendido en dist-auditoria/: 0 sin título/descripción/canónica/og:image, 0 con varios H1, 0 sin enlaces que lleguen).
 Datos estructurados en Base.astro y [...slug].astro (FAQPage 46, BlogPosting 140); descripciones y og:image que faltan, de la propia
 página (src/lib/seo.ts); /llms.txt por grupos (src/lib/grupos.ts); robots como el vivo.
-Diseño encajonado + arreglos de huecos y tarjetas (informes/fase4.md, al final): en local, sin commit; espera el visto bueno de Yama.
+Diseño encajonado + arreglos de huecos y tarjetas (informes/fase4.md, al final): commit 319b0da, publicado en netlify.app (noindex).
 Siguiente: Fase 5 (formulario), en sesión nueva.
 Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), formulario, lista de redirecciones del plugin, captura DNS, logo,
 dirección del titular, mensaje de privacidad UE en AdSense.
