@@ -12,7 +12,7 @@ Verificación Google: meta zdP9y3TGjCzD-JXGiS8LiMLhERF7dDiIiGcl48r0n1A · Bing: 
 Formulario avisa a: el Hotmail de los 8 formularios de CF7 (confirmar)
 Titular [?] · teléfono 666 171 391 · WhatsApp/correo/horario [?]
 Servicios sí [?] / no [?] · Palabras prohibidas [?] · Con clics en 16 meses: 225 de 507 URL (2.521 clics)
-Repositorio [?] · Netlify [?] · DNS y correo en OVH
+Repositorio https://github.com/Yamarodriguez/valenciaservicios (público; rama main) · Netlify [?] · DNS y correo en OVH
 
 ## Origen
 origen/: 9 XML (extraer-xml.mjs los lee todos juntos; saca páginas Y entradas), search-console/ (16 meses), dns-antes.json.
@@ -39,5 +39,7 @@ comprobar-urls: 528 URL de Google existen o redirigen). Sin commit ni publicar. 
 - Fallos del original intactos: src/data/fallos-original.json (avisos del validador). base.css es provisional.
 - rollup va como @rollup/wasm-node: Windows bloquea el binario nativo.
 Vídeos comprimidos con el mismo nombre (Yama, 01-12-2026): public/img pasa de 1,2 GB a 498 MB y va a git; originales en origen/videos-originales/.
-Antes de publicar en netlify.app: GitHub + Netlify.
-Espera a Yama: GitHub y Netlify, formulario, lista de redirecciones del plugin, captura DNS, logo, /author/aire/.
+02-12-2026: primer commit en main (f495d70) y subido a GitHub; hook pre-push instalado (npm run todo).
+Fuera de git (solo local): referencia/, origen/, estilos-wordpress/, kit/, JSON derivados de la raíz.
+Falta para cerrar la Fase 2: conectar Netlify al repositorio y comprobar la copia en netlify.app (con noindex).
+Espera a Yama: Netlify, formulario, lista de redirecciones del plugin, captura DNS, logo, /author/aire/.
