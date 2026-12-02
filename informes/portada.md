@@ -2,7 +2,7 @@
 
 Pedido de Yama: «por favor analiza todos los servicios y haz una portada mucho más profesional y bonita tomando como referencia la de Leroy Merlin».
 
-**Estado:** local (sin commit ni publicar). Interruptor: `src/data/diseno.json` → `portada_nueva` (false = la portada de Elementor, como en vivo).
+**Estado:** main publicado (commit 7f6a5a1, con el visto bueno de Yama: «Sí, súbela»). En valenciaservicios.netlify.app, todavía con noindex; comprobado allí: la portada nueva, el H1, /buscar.json y portada.css. Interruptor: `src/data/diseno.json` → `portada_nueva` (false = la portada de Elementor, como en vivo).
 
 ## Análisis de los servicios
 

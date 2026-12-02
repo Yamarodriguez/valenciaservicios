@@ -56,8 +56,8 @@ interruptor encendido en dist-auditoria/: 0 sin título/descripción/canónica/o
 Datos estructurados en Base.astro y [...slug].astro (FAQPage 46, BlogPosting 140); descripciones y og:image que faltan, de la propia
 página (src/lib/seo.ts); /llms.txt por grupos (src/lib/grupos.ts); robots como el vivo.
 Diseño encajonado + arreglos de huecos y tarjetas (informes/fase4.md, al final): commit 319b0da, publicado en netlify.app (noindex).
-Portada nueva (02-12-2026, solo en local): buscador, servicios con foto, lo más pedido, todos los servicios; no se compara
-con la vieja (cambios-aprobados.json → paginas_rediseñadas). todo a 0. Falta el visto bueno de Yama para subirla.
+Portada nueva (02-12-2026): buscador, servicios con foto, lo más pedido, todos los servicios; no se compara con la vieja
+(cambios-aprobados.json → paginas_rediseñadas). Commit 7f6a5a1, publicada en netlify.app (noindex); todo, visual y auditar a 0.
 Siguiente: Fase 5 (formulario), en sesión nueva.
 Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), formulario, lista de redirecciones del plugin, captura DNS, logo,
 dirección del titular, mensaje de privacidad UE en AdSense.
