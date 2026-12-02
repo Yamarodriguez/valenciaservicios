@@ -48,7 +48,7 @@
  },
  "categorias": {
   "_origen": "Una tarjeta por servicio, a su página principal (la de Valencia). El nombre es el del menú o el título de esa página; la foto, una de esa misma página o de la portada en vivo, sin letras encima.",
-  "titulo": "Nuestros servicios en Valencia",
+  "titulo": "Reformas, electricistas, pintores e instaladores en Valencia",
   "texto": "Aquí encontrarás todos los servicios para hogares y empresas: desde proyectos y construcción hasta instalaciones y venta de equipos.",
   "items": [
    {
@@ -131,7 +131,7 @@
  },
  "destacados": {
   "_origen": "Las 4 páginas de servicio con más clics de Google en 16 meses (Search Console), sin contar Argentina. La primera, la más grande, es la que tiene foto de verdad (los contenedores solo tienen fotos de producto sobre blanco, que lucen mejor en la tarjeta ancha). El texto pequeño sale de la descripción de Google de cada página.",
-  "titulo": "Los servicios más solicitados en Valencia",
+  "titulo": "Contenedores de escombros, aire acondicionado y casas prefabricadas en Valencia",
   "items": [
    {
     "nombre": "Casas prefabricadas",
@@ -190,7 +190,7 @@
  },
  "diseno3d": {
   "_origen": "Bloque «Reformas Diseño 3D» de la portada en vivo, con las fotos de su carrusel.",
-  "titulo": "Proyectos de reformas en 3D",
+  "titulo": "Diseño 3D de reformas de baños, cocinas y viviendas",
   "texto": "Diseñamos en 3D para que sepas cómo van a quedar tus ideas. Diseños personalizados. Diseño y proyectos en 2D y 3D: render, infografía, desarrollo conceptual, delineante, interiorismo, montajes fotográficos y presentaciones.",
   "boton": {
    "texto": "Ver más proyectos",
@@ -218,7 +218,7 @@
  },
  "precios": {
   "_origen": "Las páginas de precios de la web (por su dirección), con su título.",
-  "titulo": "Precios de contenedores, boletín eléctrico, aire acondicionado y pintura",
+  "titulo": "Precios en Valencia: contenedores de escombros, boletín eléctrico, aire acondicionado y pintores",
   "items": [
    {
     "nombre": "Precio contenedor escombros Valencia",
@@ -257,7 +257,7 @@
  },
  "claves": {
   "_origen": "Desplegable «Claves para contratar un buen servicio y que tu reforma sea un éxito» de la portada en vivo.",
-  "titulo": "Claves para contratar una reforma con éxito",
+  "titulo": "Cómo elegir una empresa de reformas en Valencia",
   "pasos": [
    {
     "titulo": "Qué servicio quieres contratar",
@@ -280,7 +280,7 @@
   "grupos": [
    {
     "grupo": "contenedores de escombros",
-    "titulo": "Alquiler de contenedores de escombros",
+    "titulo": "Recogida y alquiler de contenedores de escombros",
     "url": "/contenedores-escombros-valencia/",
     "urls": [
      "/precio-contenedor-escombros-valencia/",
@@ -293,7 +293,7 @@
    },
    {
     "grupo": "casas prefabricadas y de contenedores",
-    "titulo": "Casas prefabricadas, de contenedores y contenedores marítimos",
+    "titulo": "Casas prefabricadas y de contenedores en Valencia",
     "url": "/casas-prefabricadas-valencia/",
     "urls": [
      "/casas-de-contenedores-valencia/",
@@ -306,7 +306,7 @@
    },
    {
     "grupo": "aire acondicionado e instalaciones",
-    "titulo": "Aire acondicionado: instalación, tienda y servicio técnico",
+    "titulo": "Instaladores de aire acondicionado en Valencia",
     "url": "/instalacion/aire-acondicionado-valencia/",
     "urls": [
      "/instalacion/aire-acondicionado-precios-valencia/",
@@ -319,7 +319,7 @@
    },
    {
     "grupo": "termos eléctricos",
-    "titulo": "Termos eléctricos: venta e instalación",
+    "titulo": "Termos eléctricos en Valencia: venta e instalación",
     "url": "/termo-electrico-valencia/",
     "urls": [
      "/termo-electrico-sueca/",
@@ -332,7 +332,7 @@
    },
    {
     "grupo": "electricistas y boletines",
-    "titulo": "Electricistas y boletines eléctricos",
+    "titulo": "Electricistas en Valencia y boletines eléctricos",
     "url": "/electricista-valencia/",
     "urls": [
      "/reformas-electricas/",
@@ -358,7 +358,7 @@
    },
    {
     "grupo": "reformas",
-    "titulo": "Reformas, fontanería y construcción",
+    "titulo": "Reformas de baños, pladur y escayola en Valencia",
     "url": "/reformas-valencia/",
     "urls": [
      "/reformas/de-bano-valencia/",
@@ -371,7 +371,7 @@
    },
    {
     "grupo": "piscinas",
-    "titulo": "Construcción de piscinas",
+    "titulo": "Construcción de piscinas en Valencia",
     "url": "/construccion-piscinas-valencia/",
     "urls": [
      "/tienda-piscinas-valencia/",
@@ -384,7 +384,7 @@
    },
    {
     "grupo": "limpieza",
-    "titulo": "Servicios de limpieza",
+    "titulo": "Servicios de limpieza en Valencia",
     "url": "/limpieza-valencia/",
     "urls": [
      "/limpieza/",
@@ -396,9 +396,7 @@
   "antetitulo": "Por pueblos y ciudades"
  },
  "argentina": {
-  "_origen": "Las 15 páginas de Argentina (src/data/paises.json), por clics de Google.",
-  "titulo": "Servicios en Argentina: Santa Fe, Rosario, Córdoba y Mendoza",
-  "texto": "Aire acondicionado, casas prefabricadas, contenedores de escombros, termos y pintores.",
+  "_origen": "Las 15 páginas de Argentina (src/data/paises.json), por clics de Google. Sin título para Google (Yama, 02-12-2026: «esto no»): solo el antetítulo pequeño y los enlaces, para que la portada hable de Valencia.",
   "urls": [
    "/instalacion/aire-acondicionado-santa-fe/",
    "/casas-prefabricadas-argentina/",
@@ -420,7 +418,7 @@
  },
  "presupuesto": {
   "_origen": "Bloque «¿Quieres un presupuesto?» de la portada en vivo.",
-  "titulo": "Pide presupuesto gratis y sin compromiso",
+  "titulo": "Presupuesto gratis y sin compromiso en Valencia",
   "texto": "Cuéntanos tu idea y recibe un presupuesto detallado.",
   "antetitulo": "¿Quieres un presupuesto?"
  },

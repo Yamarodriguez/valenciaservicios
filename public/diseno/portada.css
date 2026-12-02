@@ -142,7 +142,7 @@
 
 /* Argentina */
 .pn-argentina { padding-top: 0; }
-.pn-argentina .pn-cabeza { margin-bottom: 16px; }
+.pn-argentina .pn-cabeza, .pn-argentina > .pn-ante { margin-bottom: 14px; }
 .pn-etiquetas { display: flex; flex-wrap: wrap; gap: 10px; }
 .pn-etiquetas a { display: block; padding: 8px 15px; border: 1px solid var(--linea); border-radius: 99px; font-size: 14px; font-weight: 600; color: var(--tinta); text-decoration: none; }
 .pn-etiquetas a:hover { border-color: var(--acento); color: var(--acento); background: var(--claro); }

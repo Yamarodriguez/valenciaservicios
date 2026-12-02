@@ -125,3 +125,46 @@ Pedido de Yama («Sí», a cambiar las listas). **Estado:** main publicado (comm
 - **Limpieza.** Sale Ibiza.
 
 Las páginas de fuera siguen existiendo y en Google, enlazadas desde el bloque «Más páginas de…» de sus vecinas. El bloque «También en Argentina» se queda aparte, como estaba.
+
+## Después: H2 y H3 más centrados en Valencia, sin título de Argentina (02-12-2026)
+
+Pedido de Yama: «Servicios en Argentina: Santa Fe, Rosario, Córdoba y Mendoza: esto no, por favor pensar más H2 seoptimizados». **Estado:** local (sin commit ni publicar).
+
+Se han usado las búsquedas con «Valencia» que más veces enseñaron la web en Google (16 meses):
+- instaladores de aire acondicionado en Valencia (2.671);
+- pintor en Valencia (2.208);
+- escayolista Valencia (1.668);
+- reformas de baños Valencia (1.426);
+- recogida de escombros Valencia (1.408);
+- electricista Valencia (1.007);
+- casas prefabricadas Valencia (834).
+
+| Bloque | Antes | Ahora |
+|---|---|---|
+| Servicios | Nuestros servicios en Valencia | Reformas, electricistas, pintores e instaladores en Valencia |
+| Lo más pedido | Los servicios más solicitados en Valencia | Contenedores de escombros, aire acondicionado y casas prefabricadas en Valencia |
+| Por zonas | Todos los servicios por zonas en Valencia | (igual, ya aprobado) |
+| Nosotros | Empresa de reformas y servicios en Valencia con más de 20 años de experiencia | (igual) |
+| 3D | Proyectos de reformas en 3D | Diseño 3D de reformas de baños, cocinas y viviendas |
+| Precios | Precios de contenedores, boletín eléctrico, aire acondicionado y pintura | Precios en Valencia: contenedores de escombros, boletín eléctrico, aire acondicionado y pintores |
+| Consejos | Claves para contratar una reforma con éxito | Cómo elegir una empresa de reformas en Valencia |
+| Argentina | Servicios en Argentina: Santa Fe, Rosario, Córdoba y Mendoza | **sin título**: solo «También en Argentina» en pequeño y los enlaces |
+| Presupuesto | Pide presupuesto gratis y sin compromiso | Presupuesto gratis y sin compromiso en Valencia |
+
+H3 de las tarjetas por zonas, con lo que se busca:
+- Recogida y alquiler de contenedores de escombros
+- Casas prefabricadas y de contenedores en Valencia
+- Instaladores de aire acondicionado en Valencia
+- Termos eléctricos en Valencia: venta e instalación
+- Electricistas en Valencia y boletines eléctricos
+- Pintores en Valencia
+- Reformas de baños, pladur y escayola en Valencia
+- Construcción de piscinas en Valencia
+- Servicios de limpieza en Valencia
+
+El resto:
+- Un solo H1, ningún título repetido.
+- Ningún título de bloque habla de otro sitio que no sea Valencia.
+- Los enlaces de Argentina se quedan, porque esas 15 páginas traen 445 clics.
+
+Comprobaciones: `npm run todo`, `npm run todo:visual` y `npm run auditar` a 0.
