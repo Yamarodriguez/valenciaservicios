@@ -5,7 +5,7 @@ Cada informe dice el estado (local / commit / main publicado).
 ## Decisiones
 Diseño B (nuevo, «más profesional») decidido el 01-12-2026 y APROBADO el 02-12-2026 (sin referencias: «rediseño profesional»). El resto del formulario, más adelante.
 Interruptores del diseño en src/data/diseno.json: cabecera y pie en las 18 páginas «lienzo», migas visibles, listados sin autor,
-teléfono en la cabecera y bloque «Más páginas de…» (los dos de la Fase 4).
+teléfono en la cabecera y bloque «Más páginas de…» (los dos de la Fase 4), y encajonado (Yama, 02-12-2026: caja de 1280 px).
 Diseño B · DNS en OVH (se quedan, por defecto). Por recomendación (Yama: «sigue», 02-12-2026; se pueden cambiar, ver informes/fase4.md):
 Países: todo en la raíz (15 de Argentina en src/data/paises.json) · Títulos: los de ahora · Repetido: se deja · Sin clics: se quedan ·
 AEO: llms.txt + datos + robots, sin reescribir textos (eso, después del lanzamiento) · WhatsApp sin el 34 arreglado (cambios-aprobados.json)
@@ -54,6 +54,7 @@ Fase 4 CERRADA (02-12-2026): commit 43f4ac8 en main, publicada en netlify.app (n
 interruptor encendido en dist-auditoria/: 0 sin título/descripción/canónica/og:image, 0 con varios H1, 0 sin enlaces que lleguen).
 Datos estructurados en Base.astro y [...slug].astro (FAQPage 46, BlogPosting 140); descripciones y og:image que faltan, de la propia
 página (src/lib/seo.ts); /llms.txt por grupos (src/lib/grupos.ts); robots como el vivo.
+Diseño encajonado + arreglos de huecos y tarjetas (informes/fase4.md, al final): en local, sin commit; espera el visto bueno de Yama.
 Siguiente: Fase 5 (formulario), en sesión nueva.
 Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), formulario, lista de redirecciones del plugin, captura DNS, logo,
 dirección del titular, mensaje de privacidad UE en AdSense.

@@ -362,3 +362,39 @@ blockquote { margin: 1.4em 0; padding: 4px 0 4px 20px; border-left: 3px solid va
 .relacionadas li { margin: 0; max-width: 100%; }
 .relacionadas a { display: inline-block; max-width: 100%; padding: 8px 14px; border: 1px solid var(--linea); border-radius: 999px; color: var(--tinta); text-decoration: none; font-size: 14.5px; font-weight: 600; overflow-wrap: anywhere; transition: border-color .2s, color .2s; }
 .relacionadas a:hover { border-color: var(--acento); color: var(--acento); }
+
+/* ---------- Diseño encajonado (pedido por Yama el 02-12-2026; diseno.json → encajonado) ----------
+   La web va en una caja blanca centrada sobre fondo gris claro. Dentro, todas las secciones de
+   Elementor tienen el mismo margen lateral que la cabecera: sus fondos y fotos de fondo llenan la
+   caja de borde a borde y su contenido queda alineado con el logo y el menú. */
+body.encajonado { background: #e6eded; }
+body.encajonado .caja { background: var(--fondo); }
+@media (min-width: 1025px) {
+  body.encajonado { padding: 28px 24px 40px; }
+  body.encajonado .caja { max-width: 1280px; margin: 0 auto; border-radius: 14px; overflow: clip; box-shadow: 0 1px 3px rgba(20, 50, 58, .06), 0 20px 50px rgba(20, 50, 58, .13); }
+}
+body.encajonado .elementor > .elementor-section { padding-inline: calc(max(var(--margen), (100% - var(--ancho)) / 2) - 12px) !important; }
+body.encajonado .elementor > .elementor-section > .elementor-container { padding-inline: 0; }
+body.encajonado .elementor > .elementor-section.elementor-section-full_width > .elementor-container { max-width: none; }
+
+/* Huecos: los espaciadores de Elementor (hasta 155 px seguidos) se quedan en 32 px como mucho */
+.elementor-spacer-inner { height: min(var(--spacer-size, 50px), 32px); }
+
+/* Titulares en columnas estrechas (tarjetas de 7 u 8 por fila): más pequeños y partidos con guion, no a mitad de palabra */
+@media (min-width: 768px) {
+  :is(.elementor-col-10, .elementor-col-11, .elementor-col-12, .elementor-col-14, .elementor-col-16) :is(h2, h3, h4, .elementor-heading-title) { font-size: clamp(.95rem, .8rem + .35vw, 1.08rem); line-height: 1.3; }
+}
+h1, h2, h3, h4, h5, h6 { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: normal; }
+
+/* Carruseles de fotos: con 4 o menos caben en una fila sin barra (la fila de iconos de la portada
+   sacaba una barra gris por 58 px); con más, se desliza y la barra es fina y del color de la marca */
+.elementor-image-carousel { scrollbar-width: thin; scrollbar-color: var(--linea) transparent; }
+@media (min-width: 768px) {
+  .elementor-image-carousel:not(:has(.swiper-slide:nth-child(5))) { overflow-x: visible; padding-bottom: 0; }
+  .elementor-image-carousel:not(:has(.swiper-slide:nth-child(5))) .swiper-slide { flex: 1 1 0; min-width: 0; }
+}
+
+/* Secciones de Elementor que solo llevan espaciadores (sin texto, fotos ni botones): no se pintan.
+   Cada una sumaba unos 90 px de blanco, a veces dos o tres seguidas. Siguen en el HTML. */
+:where(.elementor > .elementor-section):not(:has(.elementor-widget:not(.elementor-widget-spacer))) { display: none; }
+/* (las que tienen foto de fondo sí se pintan, con sus espaciadores enteros: lo pone estilos-diseno.mjs en post-<id>.css) */

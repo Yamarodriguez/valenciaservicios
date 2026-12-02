@@ -93,8 +93,9 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
     {site.analytics.adsense && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.analytics.adsense}`} crossorigin="anonymous"></script>}
     <script type="application/ld+json" set:html={jsonld} />
   </head>
-  <body class={[ruta === '/' ? 'portada' : '', cabecera ? '' : 'sin-cabecera'].filter(Boolean).join(' ') || undefined}>
+  <body class={[ruta === '/' ? 'portada' : '', cabecera ? '' : 'sin-cabecera', (diseno as any).encajonado ? 'encajonado' : ''].filter(Boolean).join(' ') || undefined}>
     <a class="salto" href="#contenido">Ir al contenido</a>
+    <div class="caja">
     {cabecera && <Header menu={menu} ruta={ruta} />}
     <main id="contenido">
       {Astro.slots.has('titulo') && (
@@ -113,6 +114,7 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
     </main>
     <slot name="despues" />
     {pie && <Footer />}
+    </div>
     <script is:inline src="/diseno/web.js" defer></script>
   </body>
 </html>

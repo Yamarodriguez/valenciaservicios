@@ -136,9 +136,17 @@ for (const [f, css] of fuentes) {
   for (const [media, lista] of porMedia) salida += media ? `${media}{${lista.join('')}}` : lista.join('');
   for (const s of fondos) {
     conFondo++;
+    // Fotos de fondo cuya altura la dan espaciadores (franjas de foto sin texto): el tope de 32 px de los
+    // espaciadores y el «no pintar secciones solo con espaciadores» de base.css no se les aplican
+    const pag = (s.match(/\.elementor-\d+/) || [])[0];
+    const el = (s.match(/\.elementor-element-[0-9a-f]+/) || [])[0];
+    if (pag && el) salida += `${pag}>.elementor-section:has(${el}){display:block}${pag} ${el} .elementor-spacer-inner{height:min(var(--spacer-size,50px),160px)}`;
     // Solo si encima hay texto: entonces la foto se oscurece y el texto va en blanco
     const t = `${s}:has(.elementor-widget-heading,.elementor-widget-text-editor)`;
     salida += `${s}{position:relative;background-size:cover;background-position:center}${t}{color:#fff}${t}::before{content:"";position:absolute;inset:0;background:rgba(10,34,40,.66);z-index:0}${t}>*{position:relative;z-index:1}${t} :is(h1,h2,h3,h4,h5,h6,p,li,strong,b,em,span,a:not(.elementor-button)){color:#fff}`;
+    // Tarjetas (foto + titular) encima de la foto: su texto es blanco, así que la tarjeta no puede ser
+    // blanca (02-12-2026: «PROFESIONALES» de la portada salía con las tarjetas vacías). Va translúcida.
+    salida += `${t} .elementor-inner-section .elementor-column:has(.elementor-widget-image):has(.elementor-widget-heading)>.elementor-widget-wrap{background:rgba(255,255,255,.1)!important;border-color:rgba(255,255,255,.28)!important;box-shadow:none!important}${t} .elementor-inner-section .elementor-column:has(.elementor-widget-image):has(.elementor-widget-heading) :is(.elementor-widget-text-editor,.elementor-heading-title a){color:#fff}`;
   }
   for (const b of bandas) salida += `${b}{color:#fff}${b} :is(h1,h2,h3,h4,h5,h6,p,li,strong,b,em,span,a:not(.elementor-button)){color:#fff}`;
   despues += salida.length;

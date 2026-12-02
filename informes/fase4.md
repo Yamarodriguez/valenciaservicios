@@ -78,3 +78,21 @@ Yama pidió «haz el seo y aeo de todo». Le hice 10 preguntas y contestó «sig
 
 ## Estado
 Main publicado: commit 43f4ac8 con el visto bueno de Yama («Sí, súbela», 02-12-2026). En valenciaservicios.netlify.app ya están /llms.txt, el robots nuevo, el teléfono en la cabecera, el bloque «Más páginas de…» y la og:image, y todo sigue con noindex.
+
+## Después: diseño encajonado (02-12-2026, pedido por Yama: «se ve feo el diseño, lo quiero encajonado y analízalo bien»)
+Análisis de las capturas a 1400, 1100 y 390 px, con medidas en el navegador:
+1. **Anchos sin orden.** La cabecera medía 1224 px. Las secciones de Elementor, unas 1385 (hasta el borde), otras 1224 y otras 1160, así que cada bloque empezaba en un sitio distinto.
+   - **Ahora:** la web va en una caja blanca centrada de 1280 px como mucho, con sombra, sobre fondo gris claro.
+   - Todas las secciones tienen el mismo margen lateral que la cabecera; sus fondos y fotos llenan la caja.
+   - Interruptor: `diseno.json` → `encajonado`.
+2. **Huecos blancos de 100 a 280 px.**
+   - Los espaciadores de Elementor (hasta 155 px) se quedan en 32 px como mucho.
+   - Las secciones que solo llevan espaciadores (2.548 en toda la web) ya no se pintan; siguen en el HTML.
+   - Excepción: las 3 franjas de foto de las páginas de fotógrafo, cuya altura la dan los espaciadores, se quedan como estaban (`estilos-diseno.mjs`).
+3. **Tarjetas invisibles en «PROFESIONALES» (portada) y en cualquier tarjeta sobre foto.** Su texto es blanco y el diseño les ponía fondo blanco. Ahora son translúcidas (`estilos-diseno.mjs`).
+4. **Títulos partidos a mitad de palabra** en filas de 7 u 8 tarjetas («acondicionad / os»). Ahora tienen letra más pequeña en columnas estrechas y se parten con guion.
+5. **Barra de desplazamiento gris** bajo la fila de iconos de la portada (4 fotos que no cabían por 58 px). Con 4 o menos caben en la fila; con más, la barra es fina.
+
+Comprobado: `npm run todo`, `npm run todo:visual` y `npm run auditar` a 0. Capturas: `capturas/antes-ahora-portada.png`, `capturas/ahora-santa-fe.png` y `capturas/ahora-portada-movil.png`.
+
+Estado: local, sin commit. Falta el visto bueno de Yama para subirlo.
