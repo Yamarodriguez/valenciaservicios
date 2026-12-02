@@ -275,7 +275,7 @@
   "antetitulo": "Consejos"
  },
  "directorio": {
-  "_origen": "Debajo de cada servicio, sus páginas con más clics de Google en 16 meses (Search Console); en reformas, piscinas y limpieza, que casi no tienen clics, las principales por su nombre. El total de páginas de cada servicio se cuenta al compilar (src/lib/grupos.ts).",
+  "_origen": "Debajo de cada servicio, sus páginas con más clics de Google en 16 meses (Search Console), solo de la provincia de Valencia o sin lugar (Yama, 02-12-2026: «dejar solo Valencia»; se quitaron Madrid, Murcia, Barcelona, Tarragona, Baleares, Palma, Alicante e Ibiza). En reformas, piscinas y limpieza, que casi no tienen clics, las principales por su nombre. El total de páginas de cada servicio se cuenta al compilar (src/lib/grupos.ts).",
   "titulo": "Todos los servicios por zonas en Valencia",
   "grupos": [
    {
@@ -296,12 +296,12 @@
     "titulo": "Casas prefabricadas, de contenedores y contenedores marítimos",
     "url": "/casas-prefabricadas-valencia/",
     "urls": [
+     "/casas-de-contenedores-valencia/",
      "/contenedores-maritimos-valencia/",
-     "/contenedores-maritimos-murcia/",
-     "/casas-de-contenedores-madrid/",
-     "/casas-contenedores-barcelona/",
-     "/casas-de-contenedores-murcia/",
-     "/contenedores-maritimos-tarragona/"
+     "/contenedores-maritimos-segunda-mano/",
+     "/venta-contenedores-maritimos/",
+     "/catalogo-casas-prefabricadas/",
+     "/casas-de-contenedores/"
     ]
    },
    {
@@ -338,9 +338,9 @@
      "/reformas-electricas/",
      "/precio-boletin-electrico/",
      "/electricista/24-horas-valencia/",
-     "/cuadro-electrico/",
+     "/electricista/emergencia-valencia/",
      "/boletin-electrico-cullera/",
-     "/boletin-electrico-islas-baleares/"
+     "/boletin-electrico-sagunto-y-puerto-de-sagunto/"
     ]
    },
    {
@@ -350,10 +350,10 @@
     "urls": [
      "/pintores-baratos-en-valencia/",
      "/precio-pintar-metro-cuadrado/",
-     "/lacadores-de-muebles/",
-     "/pintor-palma-de-mallorca/",
-     "/pintores-en-alicante/",
-     "/pintores-en-ontinyent/"
+     "/pintor-algemesi/",
+     "/pintor-bunol/",
+     "/pintores-en-ontinyent/",
+     "/pintor-sagunto/"
     ]
    },
    {
@@ -389,8 +389,7 @@
     "urls": [
      "/limpieza/",
      "/servicio-de-limpieza-valencia/",
-     "/limpieza-sagunto/",
-     "/limpieza-ibiza/"
+     "/limpieza-sagunto/"
     ]
    }
   ],

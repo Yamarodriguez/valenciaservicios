@@ -114,3 +114,14 @@ Pedido de Yama: «Sí, mejóralo». **Estado:** main publicado (commit 9ba53ba, 
 - **Lo que no cambia:** las demás páginas siguen con su título de siempre (decisión de la Fase 4).
 
 Comprobaciones: `npm run todo` a 0 (SEO: 0 diferencias) y `npm run auditar` a 0 fallos.
+
+## Después: listas por zonas solo con Valencia (02-12-2026)
+
+Pedido de Yama («Sí», a cambiar las listas). En «Todos los servicios por zonas en Valencia» se quitan las páginas de otras ciudades y entran otras de la provincia de Valencia o sin lugar:
+
+- **Casas prefabricadas y contenedores marítimos.** Salen Murcia, Madrid, Barcelona y Tarragona. Entran casas de contenedores Valencia, contenedores marítimos de segunda mano, venta de contenedores marítimos, el catálogo de casas prefabricadas y casas de contenedores.
+- **Electricistas.** Sale Islas Baleares. Entran electricista de emergencia en Valencia y el boletín eléctrico de Sagunto.
+- **Pintores.** Salen Palma de Mallorca, Alicante y lacadores de muebles. Entran pintor en Algemesí, en Buñol y en Sagunto.
+- **Limpieza.** Sale Ibiza.
+
+Las páginas de fuera siguen existiendo y en Google, enlazadas desde el bloque «Más páginas de…» de sus vecinas. El bloque «También en Argentina» se queda aparte, como estaba.
