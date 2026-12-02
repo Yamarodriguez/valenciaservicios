@@ -9,6 +9,7 @@ import path from 'node:path';
 const ORIGEN = 'estilos-wordpress/uploads/elementor/css';
 const DESTINO = 'public/diseno';
 const VARS = /^--(display|flex-direction|container-widget-(width|height|flex-grow|align-self)|flex-wrap(-mobile)?|gap|row-gap|column-gap|width|content-width|flex-grow|flex-shrink|flex-basis|justify-content|justify-items|align-items|align-self|align-content|e-con-grid-template-(columns|rows)|grid-auto-flow|video-aspect-ratio|min-height|spacer-size)$/;
+const TEXTURA = /^background-image:\s*url\("?[^)]*sin-t[^)]*-5\.png/i;
 const PROPS = /^(width|max-width|display|grid-template-columns|text-align|background-(image|position|size|repeat))$/;
 
 // Trocea una hoja en reglas { media, sel, decl } (Elementor solo anida un nivel: @media)
@@ -55,6 +56,7 @@ for (const [f, css] of fuentes) {
   antes += css.length;
   const porMedia = new Map();
   const fondos = new Set();
+  const bandas = new Set();
   for (const { media, sel, decl } of reglas(css)) {
     if (!sel.includes('.elementor-element-')) continue;
     // La raya separadora: solo interesa hacia dónde va (izquierda, centro, derecha)
@@ -84,14 +86,40 @@ for (const [f, css] of fuentes) {
     const ok = decl.split(';').map((d) => d.trim()).filter((d) => {
       const p = d.slice(0, d.indexOf(':')).trim();
       return p && (VARS.test(p) || PROPS.test(p));
-    }).filter((d) => !/^background-image:\s*none/.test(d));
+    }).filter((d) => !/^background-image:\s*none/.test(d))
+      // Diseño B (Fase 3): el texto justificado deja huecos grandes entre palabras; va a la izquierda
+      .filter((d) => !/^text-align:\s*justify/.test(d));
     // Fuera de @media, lo que ya es el valor por defecto de un contenedor sobra
     const sobra = new Set(['--display:flex', '--flex-direction:column', '--container-widget-width:100%', '--container-widget-height:initial', '--container-widget-flex-grow:0', '--container-widget-align-self:initial', '--flex-wrap-mobile:wrap']);
-    const final = media ? ok : ok.filter((d) => !sobra.has(d.replace(/\s+/g, '')));
+    let final = media ? ok : ok.filter((d) => !sobra.has(d.replace(/\s+/g, '')));
     if (!final.length) continue;
+    // Diseño B (Fase 3): la textura de cemento gris (Diseño-sin-título-5.png, en 309 sitios) es solo
+    // decoración: se cambia por una banda del color oscuro de la marca, con el texto en blanco.
+    // Degradados del original (grises claros y uno azul y rosa): fondo claro o banda oscura de la marca
+    const degradado = final.find((d) => /^background-image:\s*linear-gradient/.test(d));
+    if (degradado && !final.some((d) => /url\(/.test(d))) {
+      const hex = degradado.match(/#[0-9a-f]{6}/i)?.[0] ?? '#ffffff';
+      const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+      const oscuro = 0.2126 * r + 0.7152 * g + 0.0722 * b < 110;
+      final = final.filter((d) => !/^background-(image|position|size|repeat)/.test(d)).concat(oscuro ? 'background-color:var(--tinta)' : 'background-color:var(--claro)');
+      if (oscuro) bandas.add(corto(sel.split(',')[0].trim().replace(/:not\(\.elementor-motion-effects-element-type-background\)/g, '')));
+      const lista = porMedia.get(media) ?? [];
+      lista.push(`${corto(sel)}{${final.join(';')}}`);
+      porMedia.set(media, lista);
+      continue;
+    }
+    if (final.some((d) => TEXTURA.test(d))) {
+      final = final.filter((d) => !/^background-(image|position|size|repeat)/.test(d)).concat('background-color:var(--tinta)');
+      bandas.add(corto(sel.split(',')[0].trim().replace(/:not\(\.elementor-motion-effects-element-type-background\)/g, '')));
+      const lista = porMedia.get(media) ?? [];
+      lista.push(`${corto(sel)}{${final.join(';')}}`);
+      porMedia.set(media, lista);
+      continue;
+    }
     // Contenedores con foto de fondo: se oscurecen y el texto va en blanco
-    if (ok.some((d) => d.startsWith('background-image')) && !/\.elementor-widget|img/.test(sel)) {
-      const base = sel.split(',')[0].trim().replace(/:not\(\.e-lazyloaded\)|\.e-lazyloaded/g, '');
+    // (Fase 3: también las columnas, cuya foto va en .elementor-widget-wrap)
+    if (ok.some((d) => d.startsWith('background-image')) && !/\.elementor-widget(?!-wrap)|img/.test(sel)) {
+      const base = sel.split(',')[0].trim().replace(/:not\(\.e-lazyloaded\)|\.e-lazyloaded|:not\(\.elementor-motion-effects-element-type-background\)/g, '');
       fondos.add(corto(base).replace(/\s*>\s*\.e-con-inner$/, ''));
     }
     const lista = porMedia.get(media) ?? [];
@@ -110,8 +138,9 @@ for (const [f, css] of fuentes) {
     conFondo++;
     // Solo si encima hay texto: entonces la foto se oscurece y el texto va en blanco
     const t = `${s}:has(.elementor-widget-heading,.elementor-widget-text-editor)`;
-    salida += `${s}{position:relative;background-size:cover;background-position:center}${t}{color:#fff}${t}::before{content:"";position:absolute;inset:0;background:rgba(14,16,18,.62);z-index:0}${t}>*{position:relative;z-index:1}${t} :is(h1,h2,h3,h4,h5,h6,p,li,a:not(.elementor-button)){color:#fff}`;
+    salida += `${s}{position:relative;background-size:cover;background-position:center}${t}{color:#fff}${t}::before{content:"";position:absolute;inset:0;background:rgba(10,34,40,.66);z-index:0}${t}>*{position:relative;z-index:1}${t} :is(h1,h2,h3,h4,h5,h6,p,li,strong,b,em,span,a:not(.elementor-button)){color:#fff}`;
   }
+  for (const b of bandas) salida += `${b}{color:#fff}${b} :is(h1,h2,h3,h4,h5,h6,p,li,strong,b,em,span,a:not(.elementor-button)){color:#fff}`;
   despues += salida.length;
   fs.writeFileSync(path.join(DESTINO, f), salida);
 }

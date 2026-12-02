@@ -1,13 +1,14 @@
 ---
-// Plantilla de todas las páginas (Fase 2, motor): cabecera con el menú de la página,
-// contenido y pie, como el tema OceanWP de la web viva. Las páginas que en vivo se
-// pintan sin cabecera o sin pie (plantilla «lienzo» de Elementor) salen igual.
-// Estilos: /diseno/base.css (provisional hasta el diseño nuevo de la Fase 3) +
+// Plantilla de todas las páginas: cabecera con el menú de la página, banda con las
+// migas y el título, contenido y pie. Diseño B (Fase 3): /diseno/base.css +
 // /diseno/post-<id>.css (solo la colocación de cada página, sacada de Elementor).
+// Las páginas que en vivo no tienen cabecera o pie (plantilla «lienzo» de Elementor)
+// los llevan si diseno.cabecera_en_todas está encendido (decisión 4).
 import fs from 'node:fs';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import site from '../data/site.json';
+import diseno from '../data/diseno.json';
 import type { Miga } from '../lib/migas';
 
 interface Props {
@@ -24,7 +25,10 @@ interface Props {
   cabecera?: boolean;
   pie?: boolean;
 }
-const { title, description = '', canonical, menu, idPagina, imagen, datos = [], migas = [], indexar = true, fechas, cabecera = true, pie = true } = Astro.props as Props;
+const { title, description = '', canonical, menu, idPagina, imagen, datos = [], migas = [], indexar = true, fechas, cabecera: cabeceraViva = true, pie: pieVivo = true } = Astro.props as Props;
+const cabecera = cabeceraViva || diseno.cabecera_en_todas;
+const pie = pieVivo || diseno.cabecera_en_todas;
+const rel = (u: string) => u.replace(/^https?:\/\/[^/]+/, '') || '/';
 const iso = (f?: string) => (f && /^\d{4}-\d\d-\d\d/.test(f) ? f.replace(' ', 'T') + 'Z' : undefined);
 const dominio = `https://${site.dominio}`;
 const ruta = canonical.replace(/^https?:\/\/[^/]+/, '') || '/';
@@ -69,6 +73,18 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
     <a class="salto" href="#contenido">Ir al contenido</a>
     {cabecera && <Header menu={menu} ruta={ruta} />}
     <main id="contenido">
+      {Astro.slots.has('titulo') && (
+        <div class={ruta === '/' ? 'pagina-cabecera solo-lectores' : 'pagina-cabecera'}>
+          <div class="contenedor">
+            {diseno.migas_visibles && migas.length > 1 && (
+              <nav class="migas" aria-label="Estás aquí">
+                <ol>{migas.map((m, i) => <li>{i < migas.length - 1 ? <a href={rel(m.url)}>{m.nombre}</a> : <span aria-current="page">{m.nombre}</span>}</li>)}</ol>
+              </nav>
+            )}
+            <slot name="titulo" />
+          </div>
+        </div>
+      )}
       <slot />
     </main>
     {pie && <Footer />}

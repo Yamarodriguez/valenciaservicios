@@ -3,7 +3,8 @@ Yama, no técnico: castellano de España, de tú, sin jerga. Lo hace Claude.
 Cada informe dice el estado (local / commit / main publicado).
 
 ## Decisiones
-Diseño B (nuevo, «más profesional») decidido el 01-12-2026; referencias y colores se piden en la Fase 3. El resto del formulario, más adelante.
+Diseño B (nuevo, «más profesional») decidido el 01-12-2026 y APROBADO el 02-12-2026 (sin referencias: «rediseño profesional»). El resto del formulario, más adelante.
+Interruptores del diseño en src/data/diseno.json: cabecera y pie en las 18 páginas «lienzo», migas visibles, listados sin autor.
 Diseño B · Países [España + Argentina, ?] · Títulos [?] · Repetido [?] · Sin clics [?] · DNS en OVH (se quedan, por defecto)
 
 ## Datos
@@ -34,13 +35,17 @@ comprobar-urls: 528 URL de Google existen o redirigen). Sin commit ni publicar. 
 - Elementor antiguo (sección › columna › widget): clases, recortes de foto y shortcodes salen de referencia/.
 - 6 URL (/instalacion/, /electricista/, /reformas/, /presupuesto/, /servicios-electricos/, /interruptores-electricos/)
   enseñan en vivo el listado de su categoría: se copia, con /page/N/ (scripts/bajar-archivos.mjs).
-- 18 páginas sin cabecera en vivo y 14 sin pie: se copian igual (decidir en la Fase 3).
+- 18 páginas sin cabecera en vivo y 14 sin pie: en la Fase 3 llevan las de la web (diseno.json).
 - 29 redirecciones en netlify.toml; las de enlaces internos, preguntadas a la web viva (redirecciones-desde-vivo.mjs).
-- Fallos del original intactos: src/data/fallos-original.json (avisos del validador). base.css es provisional.
+- Fallos del original intactos: src/data/fallos-original.json (avisos del validador).
 - rollup va como @rollup/wasm-node: Windows bloquea el binario nativo.
 Vídeos comprimidos con el mismo nombre (Yama, 01-12-2026): public/img pasa de 1,2 GB a 498 MB y va a git; originales en origen/videos-originales/.
 02-12-2026: primer commit en main (f495d70) y subido a GitHub; hook pre-push instalado (npm run todo).
 Fuera de git (solo local): referencia/, origen/, estilos-wordpress/, kit/, JSON derivados de la raíz.
 Fase 2 CERRADA (02-12-2026): publicada en netlify.app con noindex; comprobar-web contra netlify.app a 0 (456 páginas
-y 24 fotos de Google, 504 del sitemap, 29 redirecciones, 404). Siguiente: Fase 3 (diseño B), en sesión nueva.
-Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), formulario, lista de redirecciones del plugin, captura DNS, logo, /author/aire/.
+y 24 fotos de Google, 504 del sitemap, 29 redirecciones, 404). Fase 3 hecha en local (02-12-2026), todo y todo:visual a 0, sin commit: informes/fase3.md. Diseño B en public/diseno/base.css (colores del logo, letra Manrope),
+cabecera/pie/menú móvil nuevos, migas visibles; estilos-diseno.mjs quita el justificado y cambia la textura gris y los
+degradados por colores de la marca. todo:visual (scripts/visual.mjs) mira 11 páginas tipo a 1400, 1100 y 390 px.
+Siguiente: Fase 4 (SEO y datos), en sesión nueva.
+Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), formulario, lista de redirecciones del plugin, captura DNS, logo,
+teléfono 666 171 391 en la cabecera (sin contestar: no se pone).

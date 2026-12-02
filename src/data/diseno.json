@@ -1,0 +1,9 @@
+{
+ "_nota": "Diseño B (Fase 3), aprobado por Yama el 02-12-2026. Interruptores de las decisiones de diseño; si Yama cambia de idea, se cambia aquí y se vuelve a compilar. El autor sin enlace de los listados está en cambios-aprobados.json (quitar_enlaces).",
+ "lema": "Asesoramiento permanente · De lunes a domingo, 24 horas",
+ "_lema": "Sale del pie de la web viva («Asesoramiento Permanente» y «Horarios: De lunes a domingo las 24 Horas»).",
+ "cabecera_en_todas": true,
+ "_cabecera_en_todas": "Decisión 4: las 18 páginas sin cabecera en vivo (plantilla lienzo) llevan la cabecera y el pie de la web. false = como en vivo. Aprobado con el diseño (02-12-2026).",
+ "migas_visibles": true,
+ "_migas_visibles": "Decisión 5: «Inicio › apartado › página» encima del título. Aprobado con el diseño (02-12-2026)."
+}

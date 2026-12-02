@@ -1,14 +1,27 @@
 ---
 // Una lista del menú con todos sus niveles (el principal llega a 4: Nuestros Servicios ›
-// Aire acondicionado › Instalación › Equipos…).
-interface Props { items: any[]; ruta: string; sub?: boolean }
-const { items, ruta, sub = false } = Astro.props as Props;
+// Aire acondicionado › Instalación › Equipos…). Diseño B (Fase 3):
+// - escritorio: desplegables que se abren al pasar el ratón o con el teclado;
+// - móvil: cada apartado con submenú lleva un botón para abrirlo (plegado al principio).
+interface Props { items: any[]; ruta: string; movil?: boolean; nivel?: number }
+const { items, ruta, movil = false, nivel = 0 } = Astro.props as Props;
+const abajo = '<svg class="flecha" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3.5 5 7.5 9 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
+const lado = '<svg class="flecha" viewBox="0 0 10 10" aria-hidden="true"><path d="M3.5 1 7.5 5 3.5 9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
+const clase = (i: any) => [i.url === ruta ? 'actual' : '', /\/contacto\/$/.test(i.url) && nivel === 0 ? 'contacto' : ''].filter(Boolean).join(' ') || undefined;
+const hijos = (i: any) => Array.isArray(i.children) && i.children.length > 0;
 ---
-<ul class={sub ? 'sub' : undefined}>
+<ul class={nivel > 0 ? 'sub' : undefined}>
   {items.map((i: any) => (
-    <li class={i.url === ruta ? 'actual' : undefined}>
-      <a href={i.url}>{i.label}</a>
-      {i.children?.length > 0 && <Astro.self items={i.children} ruta={ruta} sub />}
+    <li class={clase(i)}>
+      {movil ? (
+        <div class="fila">
+          <a href={i.url} aria-current={i.url === ruta ? 'page' : undefined}>{i.label}</a>
+          {hijos(i) && <button class="abrir" type="button" aria-expanded="false" aria-label={`Abrir ${i.label}`}><Fragment set:html={abajo} /></button>}
+        </div>
+      ) : (
+        <a href={i.url} aria-current={i.url === ruta ? 'page' : undefined}>{i.label}{hijos(i) && <Fragment set:html={nivel === 0 ? abajo : lado} />}</a>
+      )}
+      {hijos(i) && <Astro.self items={i.children} ruta={ruta} movil={movil} nivel={nivel + 1} />}
     </li>
   ))}
 </ul>

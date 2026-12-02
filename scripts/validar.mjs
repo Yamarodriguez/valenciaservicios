@@ -70,7 +70,10 @@ for (const f of ficheros) {
   const debeIndexarse = site.indexar && !es404 && url !== '/gracias/' && !legales.has(url) && !sinIndexar.has(url);
   if (debeIndexarse && sinIndice) fallos.push(`${rel}: lleva noindex y debería indexarse`);
   if (!debeIndexarse && !sinIndice) fallos.push(`${rel}: debería llevar noindex`);
-  if (/dearquitectura|contenedores ?mar[ií]timos|casascontenedores/i.test(texto)) {
+  // Fase 3: la cabecera y el menú móvil son de esta web (menus.json tiene «Contenedores Marítimos»):
+  // el resto de otra web se busca fuera de ellos
+  const sinMenus = texto === '' ? '' : html.replace(/<header id="site-header"[\s\S]*?<\/header>|<nav id="menu-movil"[\s\S]*?<\/nav>\s*(?=<main)/g, '').replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ');
+  if (/dearquitectura|contenedores ?mar[ií]timos|casascontenedores/i.test(sinMenus)) {
     const ref = path.join('referencia', (url.replace(/^\/|\/$/g, '') || 'index').replace(/\//g, '__') + '.html');
     if (!(fs.existsSync(ref) && /dearquitectura|contenedores ?mar[ií]timos|casascontenedores/i.test(fs.readFileSync(ref, 'utf8')))) fallos.push(`${rel}: resto de otra web (contenedores) que no estaba en el original`);
   }

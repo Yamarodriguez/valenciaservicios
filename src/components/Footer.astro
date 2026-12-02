@@ -1,20 +1,26 @@
 ---
-// Pie del tema (OceanWP) igual que en la web viva: logo en blanco y negro, «Asesoramiento
-// Permanente», horario y los tres enlaces legales (src/data/menus.json → pie).
+// Pie del diseño B (Fase 3) con lo mismo que el pie de la web viva: logo en blanco,
+// «Asesoramiento Permanente», horario y los tres enlaces legales (src/data/menus.json → pie).
 // Sin la línea «Copyright - WordPress Theme by OceanWP»: la web ya no es WordPress.
 import site from '../data/site.json';
 import menus from '../data/menus.json';
 ---
 <footer id="footer" class="pie">
   <div class="contenedor pie-columnas">
-    <div><img src={site.logo_pie.src} width={site.logo_pie.w} height={site.logo_pie.h} alt="" loading="lazy" decoding="async" /></div>
+    <div class="pie-marca">
+      <img src={site.logo_pie.src} width={site.logo_pie.w} height={site.logo_pie.h} alt="" loading="lazy" decoding="async" />
+    </div>
     <div>
-      <p class="widget-title">Asesoramiento Permanente</p>
+      <p class="pie-titulo">Asesoramiento Permanente</p>
       <p>La satisfacción del cliente es nuestro mayor objetivo. <strong>Somos profesionales.</strong> Quedará satisfecho con la calidad y con el precio.<br /> Servicio de Atención Permanente.</p>
     </div>
-    <div><p class="widget-title">Horarios: De lunes a domingo las 24 Horas</p></div>
     <div>
-      <p class="widget-title">Legalidad</p>
+      <p class="pie-titulo">Horarios</p>
+      <p>De lunes a domingo las 24 Horas</p>
+      <p><a class="boton boton-claro" href="/contacto/">Contacto</a></p>
+    </div>
+    <div>
+      <p class="pie-titulo">Legalidad</p>
       <ul>{menus.pie.map((e: any) => <li><a href={e.url} rel="nofollow">{e.label}</a></li>)}</ul>
     </div>
   </div>

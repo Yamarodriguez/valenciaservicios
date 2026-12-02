@@ -21,6 +21,7 @@ const escapar = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 export const aplicarCambios = (html, slug) => {
   let h = html;
   for (const [de, a] of rotos) h = h.split(`valenciaservicios.com${de}"`).join(`valenciaservicios.com${a}"`);
+  for (const e of CAMBIOS.quitar_enlaces?.enlaces ?? []) h = h.replace(new RegExp(`<a\\b[^>]*href="(?:https?://[^/"]+)?${escapar(e)}"[^>]*>([\\s\\S]*?)</a>`, 'g'), '<span>$1</span>');
   for (const q of quitados.filter((x) => x.pagina === slug)) h = h.replace(new RegExp(`<h1>\\s*${escapar(q.empieza)}\\s*</h1>`, 'g'), '');
   return h;
 };

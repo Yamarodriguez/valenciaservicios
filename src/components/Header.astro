@@ -1,8 +1,10 @@
 ---
-// Cabecera del tema (OceanWP): logo y el menú que cada página tiene elegido en
-// WordPress (src/data/menus.json, sacado de la web viva). El diseño es de la Fase 3.
+// Cabecera del diseño B (Fase 3): fila con logo, lema y botón de contacto, y debajo
+// la barra del menú que cada página tiene elegido en WordPress (src/data/menus.json,
+// sacado de la web viva). En el móvil, botón «Menú» que abre el menú a pantalla completa.
 import menusData from '../data/menus.json';
 import site from '../data/site.json';
+import diseno from '../data/diseno.json';
 import MenuLista from './MenuLista.astro';
 
 interface Props { menu?: string; ruta: string }
@@ -11,8 +13,22 @@ const menus = menusData as Record<string, any[]>;
 const items = menus[menu || 'principal'] ?? menus.principal;
 ---
 <header id="site-header" class="cabecera">
-  <div class="contenedor">
-    <a href="/" class="logo" aria-label={`${site.nombre}, inicio`}><img src={site.logo.src} width={site.logo.w} height={site.logo.h} alt={site.logo.alt} fetchpriority="high" decoding="async" /></a>
-    <nav class="menu-principal" aria-label="Menú principal"><MenuLista items={items} ruta={ruta} /></nav>
+  <div class="cabecera-fila">
+    <div class="contenedor">
+      <a href="/" class="logo" aria-label={`${site.nombre}, inicio`}><img src={site.logo.src} width={site.logo.w} height={site.logo.h} alt={site.logo.alt} fetchpriority="high" decoding="async" /></a>
+      <p class="lema">{diseno.lema}</p>
+      <a class="boton boton-contacto" href="/contacto/">Contacto</a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu-movil">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>
+        <span>Menú</span>
+      </button>
+    </div>
   </div>
+  <nav class="menu-principal" aria-label="Menú principal">
+    <div class="contenedor"><MenuLista items={items} ruta={ruta} /></div>
+  </nav>
 </header>
+<nav id="menu-movil" class="menu-movil" aria-label="Menú móvil">
+  <MenuLista items={items} ruta={ruta} movil />
+  <a class="boton boton-contacto" href="/contacto/">Contacto</a>
+</nav>
