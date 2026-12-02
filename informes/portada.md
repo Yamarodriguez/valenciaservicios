@@ -117,7 +117,7 @@ Comprobaciones: `npm run todo` a 0 (SEO: 0 diferencias) y `npm run auditar` a 0 
 
 ## Después: listas por zonas solo con Valencia (02-12-2026)
 
-Pedido de Yama («Sí», a cambiar las listas). En «Todos los servicios por zonas en Valencia» se quitan las páginas de otras ciudades y entran otras de la provincia de Valencia o sin lugar:
+Pedido de Yama («Sí», a cambiar las listas). **Estado:** main publicado (commit 9407ab9; Yama: «Sí, súbelos»), comprobado en valenciaservicios.netlify.app. En «Todos los servicios por zonas en Valencia» se quitan las páginas de otras ciudades y entran otras de la provincia de Valencia o sin lugar:
 
 - **Casas prefabricadas y contenedores marítimos.** Salen Murcia, Madrid, Barcelona y Tarragona. Entran casas de contenedores Valencia, contenedores marítimos de segunda mano, venta de contenedores marítimos, el catálogo de casas prefabricadas y casas de contenedores.
 - **Electricistas.** Sale Islas Baleares. Entran electricista de emergencia en Valencia y el boletín eléctrico de Sagunto.
