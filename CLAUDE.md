@@ -60,6 +60,7 @@ Portada nueva (02-12-2026): buscador, servicios con foto, lo más pedido, todos 
 (cambios-aprobados.json → paginas_rediseñadas). Commit 7f6a5a1, publicada en netlify.app (noindex); todo, visual y auditar a 0.
 Títulos H1/H2/H3 de la portada para Google (Yama, 02-12-2026), con las búsquedas de Search Console: commit eb051ab, publicados en netlify.app (noindex). informes/portada.md.
 Título y descripción de Google de la portada nuevos (seo-aprobado.json, Yama 02-12-2026): commit 9ba53ba, publicados en netlify.app.
+Luego (Yama): listas por zonas solo de Valencia y H2/H3 con búsquedas de Valencia, sin título de Argentina: commit 8e3dafb, publicado.
 Siguiente: Fase 5 (formulario), en sesión nueva.
 Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), formulario, lista de redirecciones del plugin, captura DNS, logo,
 dirección del titular, mensaje de privacidad UE en AdSense.

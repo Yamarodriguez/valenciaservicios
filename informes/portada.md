@@ -128,7 +128,7 @@ Las páginas de fuera siguen existiendo y en Google, enlazadas desde el bloque �
 
 ## Después: H2 y H3 más centrados en Valencia, sin título de Argentina (02-12-2026)
 
-Pedido de Yama: «Servicios en Argentina: Santa Fe, Rosario, Córdoba y Mendoza: esto no, por favor pensar más H2 seoptimizados». **Estado:** local (sin commit ni publicar).
+Pedido de Yama: «Servicios en Argentina: Santa Fe, Rosario, Córdoba y Mendoza: esto no, por favor pensar más H2 seoptimizados». **Estado:** main publicado (commit 8e3dafb; Yama: «Sí, súbelos»), comprobado en valenciaservicios.netlify.app.
 
 Se han usado las búsquedas con «Valencia» que más veces enseñaron la web en Google (16 meses):
 - instaladores de aire acondicionado en Valencia (2.671);
