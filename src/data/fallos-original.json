@@ -1,0 +1,48 @@
+{
+ "_nota": "Fallos de la web original (Fase 0, informes/inventario.md). Ninguno se cambia sin el visto bueno de Yama (01-12-2026: ninguno aprobado); los comprobadores los conocen para no contarlos como fallos de la migración. Si Yama aprueba un cambio, se anota en cambios-aprobados.json.",
+ "paginas_con_error_500": {
+  "descripcion": "Páginas que dan error en la web viva. Ninguna (Fase 0).",
+  "paginas": []
+ },
+ "varios_h1": {
+  "descripcion": "Páginas con más de un H1 en el original. Ninguna.",
+  "paginas": {}
+ },
+ "fotos_que_no_existen": {
+  "descripcion": "Fotos que usa el contenido pero dan 404 ya en la web viva (informes/fallos-fotos.json). En la web nueva no se pinta un hueco roto.",
+  "fotos": [
+   "2020/02/cuadro-electrico.jpeg",
+   "2020/02/cuadro-electrico.jpg",
+   "2020/07/electricista-en-valencia.jpg",
+   "2020/07/en-alboraya.jpg",
+   "2020/11/pintor-Alboraya.jpg",
+   "2021/08/casa-prefabricadas-de-hormigon.jpg",
+   "2021/08/casas-prefabricadas-modular.jpg",
+   "2021/09/casas-prefabricada-Moderna.jpg",
+   "2021/09/casas-prefabricada-mediterraneas.jpg",
+   "2021/09/casas-prefabricadas-precios-scaled.jpg"
+  ]
+ },
+ "enlaces_a_paginas_que_no_existen": {
+  "descripcion": "Enlaces del contenido a páginas que dan 404 ya en la web viva (Fase 0, fallo 1). Se copian igual: en la web nueva también dan 404 hasta que Yama decida.",
+  "destinos": [
+   "/casas-de-contenedores-argentina/",
+   "/construccion-piscinas-Xàtiva-jativa/",
+   "/construccion-piscinas-chirivella/",
+   "/medidas-de-contenedor",
+   "/medidas-de-contenedor/",
+   "/presupuesto/de-pintura/"
+  ]
+ },
+ "enlaces_que_redirige_wordpress": {
+  "descripcion": "Enlaces que solo funcionan porque WordPress redirige o «adivina» (Fase 0, fallos 2 y 3: mayúsculas, sin barra, /electricista/urgente-valencia/…). Se copian igual y la web nueva hace la misma redirección (netlify.toml).",
+  "ver": "netlify.toml"
+ },
+ "paginas_automaticas_de_wordpress_sin_migrar": {
+  "descripcion": "Páginas que WordPress crea solo (listado del autor y de la subcategoría «reformas valencia»), enlazadas desde la línea de autor/categoría de los listados de /instalacion/, /electricista/… No las conoce Google (ni mapa ni Search Console) y no se migran. Pendiente de Yama: quitar esos enlaces en el diseño nuevo (Fase 3) o mandarlos a otra página.",
+  "paginas": [
+   "/author/aire/",
+   "/empresa/reformas-valencia/"
+  ]
+ }
+}

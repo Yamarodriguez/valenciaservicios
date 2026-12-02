@@ -1,0 +1,293 @@
+{
+ "slug": "servicio",
+ "slug_wp": "servicio",
+ "id": "6761",
+ "tipo": "page",
+ "title": "Servicio",
+ "url": "https://www.valenciaservicios.com/servicio/",
+ "meta_title_yoast": "%%title%% de reforma y construccion %%page%% %%sep%% %%sitename%% Diseño",
+ "meta_description": "Servicios de reforma y construccion, servicios para empresas y hogares, servicios electricos, servicio diseño y proyecto, servicios en valencia",
+ "palabra_clave": "Servicio",
+ "menu": "",
+ "logo": "",
+ "foto_destacada": "",
+ "fecha": "2020-07-10 01:07:34",
+ "modificada": "2020-07-10 01:30:14",
+ "fecha_gmt": "2020-07-09 23:07:34",
+ "modificada_gmt": "2020-07-09 23:30:14",
+ "h1_es_titulo": true,
+ "fondos": [],
+ "blocks": [
+  {
+   "type": "image",
+   "src": "/img/2020/07/instalacion.jpg",
+   "alt": "instalacion",
+   "size": "large",
+   "wpid": 6707,
+   "s": 0
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "SERVICIO TÉCNICO EN VALENCIA",
+   "s": 0
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Servicios técnico",
+   "s": 1
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Servicio técnico aire acondicionado VALENCIA",
+   "s": 2
+  },
+  {
+   "type": "image",
+   "src": "/img/2020/07/instalacion-aire-acondicionado-VALENCIA-1.jpg",
+   "alt": "instalacion-lamparas-valencia",
+   "size": "large",
+   "wpid": 6715,
+   "href": "/instalacion/aire-acondicionado-valencia/",
+   "s": 2
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Servicio tecnico ventilador VALENCIA",
+   "html": "Servicio tecnico ventilador<br>VALENCIA",
+   "s": 2
+  },
+  {
+   "type": "image",
+   "src": "/img/2020/07/INSTALACION-VENTILADOR.jpg",
+   "alt": "INSTALACION -VENTILADOR-VALENCIA",
+   "size": "large",
+   "wpid": 6712,
+   "s": 2
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Servicio tecnico de lamparas VALENCIA",
+   "html": "Servicio tecnico de lamparas <br>VALENCIA",
+   "s": 2
+  },
+  {
+   "type": "image",
+   "src": "/img/2020/07/instalacion-lamparas-valencia.jpg",
+   "alt": "instalacion-lamparas-valencia",
+   "size": "large",
+   "wpid": 6714,
+   "s": 2
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Servicio tecnico electricista VALENCIA",
+   "s": 2
+  },
+  {
+   "type": "image",
+   "src": "/img/2020/07/instalacion-electrica-VALENCIA.jpg",
+   "alt": "instalacion-electrica-VALENCIA",
+   "size": "large",
+   "wpid": 6746,
+   "href": "/instalacion/electrica-valencia/",
+   "s": 2
+  }
+ ],
+ "elementor": [
+  {
+   "t": "s",
+   "id": "14428cf",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-14428cf elementor-section-full_width elementor-section-height-default elementor-section-height-default",
+   "gap": "no",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "b5f86a1",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-b5f86a1",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "e36a497",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 0,
+       "clase": "elementor-element elementor-element-e36a497 elementor-widget elementor-widget-image"
+      },
+      {
+       "t": "w",
+       "id": "ed7bd69",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-ed7bd69 elementor-widget elementor-widget-spacer"
+      },
+      {
+       "t": "w",
+       "id": "9116499",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 1,
+       "clase": "elementor-element elementor-element-9116499 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "9e3a17c",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-9e3a17c elementor-widget elementor-widget-spacer"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-b5f86a1"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-14428cf elementor-section-stretched elementor-section-full_width elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "25636aa",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-25636aa elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "508a569",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-508a569",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "d702d74",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 2,
+       "clase": "elementor-element elementor-element-d702d74 elementor-widget elementor-widget-heading"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-508a569"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-25636aa elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "88eb8aa",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-88eb8aa elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "9674702",
+     "cls": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-9674702",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "a75b497",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 3,
+       "clase": "elementor-element elementor-element-a75b497 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "e0fa33a",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 4,
+       "clase": "elementor-element elementor-element-e0fa33a elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-9674702"
+    },
+    {
+     "t": "k",
+     "id": "9bfebfb",
+     "cls": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-9bfebfb",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "c897fd6",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 5,
+       "clase": "elementor-element elementor-element-c897fd6 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "24f228e",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 6,
+       "clase": "elementor-element elementor-element-24f228e elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-9bfebfb"
+    },
+    {
+     "t": "k",
+     "id": "7394053",
+     "cls": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-7394053",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "406fbc2",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 7,
+       "clase": "elementor-element elementor-element-406fbc2 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "66ed34a",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 8,
+       "clase": "elementor-element elementor-element-66ed34a elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-7394053"
+    },
+    {
+     "t": "k",
+     "id": "18c0e47",
+     "cls": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-18c0e47",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "ec3e692",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 9,
+       "clase": "elementor-element elementor-element-ec3e692 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "d329044",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 10,
+       "clase": "elementor-element elementor-element-d329044 elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-18c0e47"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-88eb8aa elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  }
+ ]
+}

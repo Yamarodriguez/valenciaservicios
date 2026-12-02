@@ -1,0 +1,27 @@
+{
+ "nombre": "Servicios valencia",
+ "dominio": "www.valenciaservicios.com",
+ "descripcion": "",
+ "_descripcion": "Pendiente (Fase 4): la de la portada en vivo es de Yoast; no se inventa una nueva.",
+ "logo": { "src": "/img/2020/06/LOGO-VALENCIA-SERVICIOS-1.png", "w": 626, "h": 152, "alt": "Servicios valencia" },
+ "logo_pie": { "src": "/img/2020/06/LOGO-VALENCIA-SERVICIOS-BYN-300x71.png", "w": 300, "h": 71 },
+ "correo": "",
+ "localidad": "",
+ "pais": "",
+ "telefono": "",
+ "_telefono": "666 171 391 se ve en la portada; se pondrá en los datos estructurados cuando Yama lo confirme (Fase 4).",
+ "whatsapp": "",
+ "horario": "",
+ "titular": { "nombre": "", "nif": "", "direccion": "", "_origen": "Pendiente de Yama (formulario, punto 7)" },
+ "analytics": {
+  "ga4": "",
+  "adsense": "",
+  "confirmados": { "ga4": "", "adsense": "ca-pub-7333712322602518" },
+  "_pendiente": "GA4 sin confirmar (hoy GTM-PRRF4KT + UA-146268786-1). Se activan en la Fase 7, antes de indexar."
+ },
+ "google_verificacion": "zdP9y3TGjCzD-JXGiS8LiMLhERF7dDiIiGcl48r0n1A",
+ "indexar": false,
+ "_indexar": "Interruptor de Google: apagado hasta la Fase 7 (todas las páginas llevan noindex).",
+ "bing": "",
+ "_bing": "No se ve ninguna verificación de Bing en la web viva."
+}

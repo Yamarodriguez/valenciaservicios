@@ -1,0 +1,108 @@
+---
+// Un widget de Elementor con el mismo marcado que pinta WordPress.
+// El contenido (texto, fotos, enlaces) sale del bloque «b»; si un widget no tiene
+// bloque (separadores, espaciadores, anclas) se pinta solo su caja.
+// Si el contenido lleva un shortcode (formularios emergentes, listas de Content Views,
+// textos legales de un plugin…) o es un formulario, se pinta lo que pinta la web viva
+// (b.vivo_html, sacado de referencia/ por scripts/extraer-xml.mjs).
+import Foto from '../Foto.astro';
+import { fotoDisponible } from '../../lib/fotos';
+import { htmlElementor, htmlTitular, htmlVivo, enlaceInterno } from '../../lib/elementor';
+
+interface Props { n: any; clase: string; b?: any; prioridad?: boolean }
+const { n, clase, b, prioridad = false } = Astro.props as Props;
+const enlace = b?.href ? enlaceInterno(b.href) : '';
+const actual = enlace && enlace === Astro.url.pathname ? 'page' : undefined;
+const Tag = n.tag && /^(h[1-6]|p|div|span)$/.test(n.tag) ? n.tag : 'div';
+const yt = (u = '') => u.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/)?.[1];
+const claseFoto = (x: any) => `attachment-${x.size || 'large'} size-${x.size || 'large'}${x.wpid ? ` wp-image-${x.wpid}` : ''}`;
+const idTab = (i: number) => `${n.id}${i + 1}`;
+const existe = (src: string) => !!fotoDisponible(src);
+const fotosGaleria = (b?.images ?? []).filter((g: any) => existe(g.src));
+// Formularios de Contact Form 7 copiados de la web viva: hasta la Fase 5 no envían a ningún sitio
+const vivo = b?.vivo_html !== undefined ? htmlVivo(b.vivo_html).replace(/(<form\b[^>]*?)\saction="[^"]*"/gi, '$1 action="" data-pendiente="fase-5"') : undefined;
+---
+<div class={clase} data-id={n.id} data-element_type="widget" data-widget_type={`${n.wt}.default`}>
+  <div class="elementor-widget-container">
+    {vivo !== undefined ? <Fragment set:html={vivo} /> : (
+      <>
+        {n.wt === 'heading' && b && (
+          enlace
+            ? <Tag class={`elementor-heading-title elementor-size-${n.size || 'default'}`}><a href={enlace} aria-current={actual} set:html={htmlTitular(b.html || b.text)} /></Tag>
+            : <Tag class={`elementor-heading-title elementor-size-${n.size || 'default'}`} set:html={htmlTitular(b.html || b.text)} />
+        )}
+        {n.wt === 'text-editor' && b && <Fragment set:html={htmlElementor(b.html)} />}
+        {n.wt === 'image' && b && existe(b.src) && (() => {
+          const foto = enlace
+            ? <a href={enlace} aria-current={actual}><Foto src={b.src} alt={b.alt} class={claseFoto(b)} sizes="(max-width: 1024px) 100vw, 1024px" prioridad={prioridad} /></a>
+            : <Foto src={b.src} alt={b.alt} class={claseFoto(b)} sizes="(max-width: 1024px) 100vw, 1024px" prioridad={prioridad} />;
+          return b.caption ? <figure class="wp-caption">{foto}<figcaption class="widget-image-caption wp-caption-text">{b.caption}</figcaption></figure> : foto;
+        })()}
+        {n.wt === 'button' && b && (
+          <div class="elementor-button-wrapper">
+            {enlace
+              ? <a class={`elementor-button elementor-button-link elementor-size-${b.size || 'sm'}`} href={enlace}><span class="elementor-button-content-wrapper"><span class="elementor-button-text">{b.text}</span></span></a>
+              : <a class={`elementor-button elementor-size-${b.size || 'sm'}`} role="button" aria-disabled="true"><span class="elementor-button-content-wrapper"><span class="elementor-button-text">{b.text}</span></span></a>}
+          </div>
+        )}
+        {n.wt === 'spacer' && <div class="elementor-spacer"><div class="elementor-spacer-inner"></div></div>}
+        {n.wt === 'divider' && <div class="elementor-divider"><span class="elementor-divider-separator"></span></div>}
+        {n.wt === 'menu-anchor' && <div class="elementor-menu-anchor" id={n.ancla || undefined}></div>}
+        {n.wt === 'toggle' && b && (
+          <div class="elementor-toggle">
+            {b.items.map((it: any, i: number) => (
+              <div class="elementor-toggle-item">
+                <Tag id={`elementor-tab-title-${idTab(i)}`} class="elementor-tab-title" data-tab={i + 1} role="button" aria-controls={`elementor-tab-content-${idTab(i)}`} aria-expanded="false" tabindex="0">
+                  <span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+                    <span class="elementor-toggle-icon-closed"><svg class="e-font-icon-svg e-fas-caret-right" viewBox="0 0 192 512" xmlns="http://www.w3.org/2000/svg"><path d="M0 384.662V127.338c0-17.818 21.543-26.741 34.142-14.142l128.662 128.662c7.81 7.81 7.81 20.474 0 28.284L34.142 398.804C21.543 411.404 0 402.48 0 384.662z"></path></svg></span>
+                    <span class="elementor-toggle-icon-opened"><svg class="elementor-toggle-icon-opened e-font-icon-svg e-fas-caret-up" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path d="M288.662 352H31.338c-17.818 0-26.741-21.543-14.142-34.142l128.662-128.662c7.81-7.81 20.474-7.81 28.284 0l128.662 128.662c12.6 12.599 3.676 34.142-14.142 34.142z"></path></svg></span>
+                  </span>
+                  <a class="elementor-toggle-title" tabindex="-1">{it.title}</a>
+                </Tag>
+                <div id={`elementor-tab-content-${idTab(i)}`} class="elementor-tab-content elementor-clearfix" data-tab={i + 1} role="region" aria-labelledby={`elementor-tab-title-${idTab(i)}`} set:html={htmlElementor(it.html)} />
+              </div>
+            ))}
+          </div>
+        )}
+        {n.wt === 'google_maps' && b && (
+          <div class="elementor-custom-embed">
+            <iframe loading="lazy" src={`https://maps.google.com/maps?q=${encodeURIComponent(b.address || '')}&t=m&z=10&output=embed&iwloc=near`} title={b.address} aria-label={b.address}></iframe>
+          </div>
+        )}
+        {n.wt === 'video' && b && b.proveedor === 'hosted' && b.url && (
+          <div class="e-hosted-video elementor-wrapper elementor-open-inline"><video class="elementor-video" src={b.url} controls preload="metadata" controlslist="nodownload"></video></div>
+        )}
+        {n.wt === 'video' && b && b.proveedor !== 'hosted' && yt(b.url) && (
+          <div class="elementor-wrapper elementor-open-inline">
+            <iframe class="elementor-video" loading="lazy" src={`https://www.youtube-nocookie.com/embed/${yt(b.url)}?controls=1&rel=0`} title="Vídeo" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+        )}
+        {n.wt === 'image-carousel' && b && (
+          <div class="elementor-image-carousel-wrapper" role="region" aria-roledescription="carousel" aria-label="Carrusel de imágenes">
+            <div class="elementor-image-carousel">
+              {b.images.filter((g: any) => existe(g.src)).map((g: any) => (
+                <div class="swiper-slide"><figure class="swiper-slide-inner"><Foto src={g.src} alt={g.alt} class="swiper-slide-image" sizes="(max-width: 700px) 50vw, 300px" /></figure></div>
+              ))}
+            </div>
+          </div>
+        )}
+        {n.wt === 'image-gallery' && b && (
+          <div class="elementor-image-gallery">
+            <div id={`gallery-${n.id}`} class={`gallery gallery-columns-${n.cols} gallery-size-${n.size}`}>
+              {fotosGaleria.map((g: any) => (
+                <figure class="gallery-item">
+                  <div class="gallery-icon landscape">
+                    {n.enlace === 'none'
+                      ? <Foto src={g.src} alt={g.alt} class={`attachment-${n.size} size-${n.size}`} sizes="(max-width: 700px) 50vw, 400px" />
+                      : <a data-elementor-open-lightbox="no" href={g.src}><Foto src={g.src} alt={g.alt} class={`attachment-${n.size} size-${n.size}`} sizes="(max-width: 700px) 50vw, 400px" /></a>}
+                  </div>
+                  {g.pie && <figcaption class="wp-caption-text gallery-caption">{g.pie}</figcaption>}
+                </figure>
+              ))}
+            </div>
+          </div>
+        )}
+      </>
+    )}
+  </div>
+</div>

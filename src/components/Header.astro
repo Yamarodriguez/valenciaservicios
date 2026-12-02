@@ -1,0 +1,18 @@
+---
+// Cabecera del tema (OceanWP): logo y el menú que cada página tiene elegido en
+// WordPress (src/data/menus.json, sacado de la web viva). El diseño es de la Fase 3.
+import menusData from '../data/menus.json';
+import site from '../data/site.json';
+import MenuLista from './MenuLista.astro';
+
+interface Props { menu?: string; ruta: string }
+const { menu, ruta } = Astro.props as Props;
+const menus = menusData as Record<string, any[]>;
+const items = menus[menu || 'principal'] ?? menus.principal;
+---
+<header id="site-header" class="cabecera">
+  <div class="contenedor">
+    <a href="/" class="logo" aria-label={`${site.nombre}, inicio`}><img src={site.logo.src} width={site.logo.w} height={site.logo.h} alt={site.logo.alt} fetchpriority="high" decoding="async" /></a>
+    <nav class="menu-principal" aria-label="Menú principal"><MenuLista items={items} ruta={ruta} /></nav>
+  </div>
+</header>

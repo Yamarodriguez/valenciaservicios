@@ -1,0 +1,62 @@
+{
+ "slug": "instalacion-aire-acondicionado__equipos",
+ "slug_wp": "equipos",
+ "id": "6415",
+ "tipo": "post",
+ "title": "EQUIPOS",
+ "url": "https://www.valenciaservicios.com/instalacion-aire-acondicionado/equipos/",
+ "categorias": [
+  {
+   "slug": "instalacion-aire-acondicionado",
+   "nombre": "instalacion aire acondicionado"
+  }
+ ],
+ "meta_title_yoast": "",
+ "meta_description": "",
+ "palabra_clave": "",
+ "menu": "",
+ "logo": "",
+ "foto_destacada": "",
+ "fecha": "2020-06-28 21:59:07",
+ "modificada": "2020-06-28 22:05:32",
+ "fecha_gmt": "2020-06-28 19:59:07",
+ "modificada_gmt": "2020-06-28 20:05:32",
+ "h1_es_titulo": true,
+ "fondos": [],
+ "blocks": [
+  {
+   "type": "text",
+   "text": "[amazon bestseller=\"aire acondicionado\" items=\"8\" gred= \"4\" order=\"asc\"]",
+   "html": "<p>[amazon bestseller=\"aire acondicionado\" items=\"8\" gred= \"4\" order=\"asc\"]</p>",
+   "s": 0,
+   "vivo_html": "<p>[amazon bestseller=»aire acondicionado» items=»8&#8243; gred= «4» order=»asc»]</p>"
+  }
+ ],
+ "elementor": [
+  {
+   "t": "s",
+   "id": "4437c22",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-4437c22 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "7ab9fc2",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-7ab9fc2",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "69e068a",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 0,
+       "clase": "elementor-element elementor-element-69e068a elementor-widget elementor-widget-text-editor"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-7ab9fc2"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-4437c22 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  }
+ ]
+}

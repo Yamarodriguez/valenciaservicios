@@ -1,0 +1,14 @@
+---
+// Una lista del menú con todos sus niveles (el principal llega a 4: Nuestros Servicios ›
+// Aire acondicionado › Instalación › Equipos…).
+interface Props { items: any[]; ruta: string; sub?: boolean }
+const { items, ruta, sub = false } = Astro.props as Props;
+---
+<ul class={sub ? 'sub' : undefined}>
+  {items.map((i: any) => (
+    <li class={i.url === ruta ? 'actual' : undefined}>
+      <a href={i.url}>{i.label}</a>
+      {i.children?.length > 0 && <Astro.self items={i.children} ruta={ruta} sub />}
+    </li>
+  ))}
+</ul>

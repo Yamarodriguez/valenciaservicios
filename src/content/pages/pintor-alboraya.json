@@ -1,0 +1,2204 @@
+{
+ "slug": "pintor-alboraya",
+ "slug_wp": "pintor-alboraya",
+ "id": "8559",
+ "tipo": "page",
+ "title": "Pintor Alboraya",
+ "url": "https://www.valenciaservicios.com/pintor-alboraya/",
+ "meta_title_yoast": "Pintor Alboraya %%sep%% Tu Pintor en Alboraya %%sep%% servicios de pintores",
+ "meta_description": "Pintor Alboraya. Pintamos Tu Apartamento, Pintamos tu Casa u Oficina Según tus Gustos. Precio pintor Alboraya. Pintores profesionales",
+ "palabra_clave": "Pintor Alboraya",
+ "menu": "menu-435",
+ "logo": "/img/2021/08/Pintor.png",
+ "foto_destacada": "/img/2021/08/pintor-alboraya.jpg",
+ "fecha": "2020-11-01 15:11:51",
+ "modificada": "2021-08-31 00:22:11",
+ "fecha_gmt": "2020-11-01 14:11:51",
+ "modificada_gmt": "2021-08-30 22:22:11",
+ "h1_es_titulo": true,
+ "fondos": [
+  "/img/2020/04/Diseño-sin-título-45.png"
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "src": "/img/2021/08/pintor-alboraya.jpg",
+   "alt": "pintor-alboraya",
+   "size": "large",
+   "wpid": 18051,
+   "s": 0
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "PINTORES ALBORAYA, TU PINTOR DE CONFIANZA",
+   "s": 2
+  },
+  {
+   "type": "text",
+   "text": "Si estas buscando un pintor en Alboraya, en nuestra empresa lo vas a encontrar. Realizamos cualquier tipo de trabajo de pintura, enfocados en brindar el mejor servicio y con las ultimas tendencias de alta gama. En pintor Alboraya te ofrecemos garantías de trabajos de pintura Además, nuestros presupuestos de pintura reflejan precios muy competitivos, asequibles, manteniendo la calidad y excelente acabado en nuestros trabajos. Contamos con un equipo multidisciplinario para realizar cualquier tipo de refacciones (Arquitectos, Electricistas, Fontanero, Restauradores, instaladores de aire acondicionado).",
+   "html": "<p>Si estas buscando un <strong>pintor en Alboraya</strong>, en nuestra empresa lo vas a encontrar.   Realizamos cualquier tipo de trabajo de pintura, enfocados en brindar el mejor servicio y con las ultimas tendencias de alta gama. <strong>En pintor Alboraya te ofrecemos garantías de trabajos de  pintura</strong></p><p>Además, nuestros <strong>presupuestos de pintura</strong> reflejan precios muy competitivos, asequibles,  manteniendo la calidad y excelente acabado en nuestros trabajos.</p><p> Contamos con un equipo multidisciplinario para realizar cualquier tipo de refacciones (Arquitectos, Electricistas, Fontanero, Restauradores, instaladores de aire acondicionado).</p>",
+   "s": 3
+  },
+  {
+   "type": "button",
+   "text": "LLAMAR ASESOR",
+   "size": "sm",
+   "href": "tel: 666171391",
+   "s": 3
+  },
+  {
+   "type": "button",
+   "text": "CONTACTAR WHATSAPP",
+   "size": "sm",
+   "href": "https://wa.me/666171391?text=Consultenos!",
+   "s": 3
+  },
+  {
+   "type": "heading",
+   "tag": "p",
+   "text": "Asesórate al",
+   "s": 3
+  },
+  {
+   "type": "text",
+   "text": "666171391",
+   "html": "<p>666171391</p>",
+   "s": 3
+  },
+  {
+   "type": "heading",
+   "tag": "h3",
+   "text": "Pintores de casas",
+   "href": "/pintores-casas-valencia/",
+   "s": 4
+  },
+  {
+   "type": "image",
+   "src": "/img/2020/10/pintura-de-casas.jpg",
+   "alt": "pintura-de-casas",
+   "size": "large",
+   "wpid": 8039,
+   "href": "/pintores-casas-valencia/",
+   "s": 4
+  },
+  {
+   "type": "heading",
+   "tag": "h3",
+   "text": "Quitar gotelé",
+   "href": "/alisar-gotele-valencia/",
+   "s": 4
+  },
+  {
+   "type": "image",
+   "src": "/img/2020/10/quitar-gotele-1.jpg",
+   "alt": "quitar-gotele",
+   "size": "large",
+   "wpid": 8040,
+   "href": "/alisar-gotele-valencia/",
+   "s": 4
+  },
+  {
+   "type": "heading",
+   "tag": "h3",
+   "text": "Pintura exterior",
+   "href": "/pintura-exteriores/",
+   "s": 4
+  },
+  {
+   "type": "image",
+   "src": "/img/2020/10/pintura-de-exterior.jpg",
+   "alt": "pintura-de-exterior",
+   "size": "large",
+   "wpid": 8042,
+   "href": "/pintura-exteriores/",
+   "s": 4
+  },
+  {
+   "type": "heading",
+   "tag": "h3",
+   "text": "Pintar paredes y techos",
+   "href": "/pintar-paredes/",
+   "s": 4
+  },
+  {
+   "type": "image",
+   "src": "/img/2021/08/pintar-paredes-y-techos-1024x1024.png",
+   "alt": "pintar-paredes-y-techos",
+   "size": "large",
+   "wpid": 17824,
+   "href": "/pintar-paredes/",
+   "s": 4,
+   "src_original": "/img/2021/08/pintar-paredes-y-techos.png"
+  },
+  {
+   "type": "heading",
+   "tag": "h3",
+   "text": "Pintar fachada",
+   "href": "/pintores-fachadas/",
+   "s": 4
+  },
+  {
+   "type": "image",
+   "src": "/img/2020/10/pintar-fachadas.jpg",
+   "alt": "pintar-fachadas",
+   "size": "large",
+   "wpid": 8071,
+   "href": "/pintores-fachadas/",
+   "s": 4
+  },
+  {
+   "type": "heading",
+   "tag": "h3",
+   "text": "Pintores de pisos completo",
+   "href": "/pintores-de-pisos/",
+   "s": 4
+  },
+  {
+   "type": "image",
+   "src": "/img/2021/08/pintor-de-pisos.jpg",
+   "alt": "",
+   "size": "large",
+   "wpid": 17836,
+   "href": "/pintores-de-pisos/",
+   "s": 4
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Impermeabilizaciones",
+   "href": "/impermeabilizaciones/",
+   "s": 6
+  },
+  {
+   "type": "image",
+   "src": "/img/2020/10/IMPERMIABILIZACIONES-PINTOR.jpg",
+   "alt": "IMPERMIABILIZACIONES-PINTOR",
+   "size": "large",
+   "wpid": 8070,
+   "href": "/impermeabilizaciones/",
+   "s": 6
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Pintura decorativa",
+   "href": "/pintura-decorativa/",
+   "s": 6
+  },
+  {
+   "type": "image",
+   "src": "/img/2021/08/pintura-decorativa-1024x1024.jpg",
+   "alt": "pintura-decorativa",
+   "size": "large",
+   "wpid": 18839,
+   "href": "/pintura-decorativa/",
+   "s": 6,
+   "src_original": "/img/2021/08/pintura-decorativa.jpg"
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Papel pintado",
+   "href": "/papel-pintado/",
+   "s": 6
+  },
+  {
+   "type": "image",
+   "src": "/img/2021/08/papel-pintados-2.jpg",
+   "alt": "",
+   "size": "large",
+   "wpid": 17872,
+   "href": "/papel-pintado/",
+   "s": 6
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Estuco Veneciano",
+   "href": "/estuco-veneciano-valencia/",
+   "s": 6
+  },
+  {
+   "type": "image",
+   "src": "/img/2021/08/estuco-veneciano-1024x1024.png",
+   "alt": "",
+   "size": "large",
+   "wpid": 18489,
+   "href": "/estuco-veneciano-valencia/",
+   "s": 6,
+   "src_original": "/img/2021/08/estuco-veneciano.png"
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Lacado de puertas",
+   "href": "/lacadores-de-puertas/",
+   "s": 6
+  },
+  {
+   "type": "image",
+   "src": "/img/2021/08/lacadores-puertas.jpg",
+   "alt": "Lacadores-puertas",
+   "size": "large",
+   "wpid": 17993,
+   "href": "/lacadores-de-puertas/",
+   "s": 6
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Pintor de muebles",
+   "href": "/lacadores-de-muebles/",
+   "s": 6
+  },
+  {
+   "type": "image",
+   "src": "/img/2021/08/pintor-de-muebles-1024x1024.png",
+   "alt": "pintor-de-muebles",
+   "size": "large",
+   "wpid": 17686,
+   "href": "/lacadores-de-muebles/",
+   "s": 6,
+   "src_original": "/img/2021/08/pintor-de-muebles.png"
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Pintura antihumedad",
+   "href": "/pintura-antihumedad/",
+   "s": 8
+  },
+  {
+   "type": "image",
+   "src": "/img/2021/08/pintura-antihumedad-1024x1024.png",
+   "alt": "pintura-antihumedad",
+   "size": "large",
+   "wpid": 17951,
+   "href": "/pintura-antihumedad/",
+   "s": 8,
+   "src_original": "/img/2021/08/pintura-antihumedad.png"
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Escayolista",
+   "href": "/escayolistas-valencia/",
+   "s": 8
+  },
+  {
+   "type": "image",
+   "src": "/img/2021/08/escayolista-1024x1024.jpg",
+   "alt": "escayolista",
+   "size": "large",
+   "wpid": 18836,
+   "href": "/escayolistas-valencia/",
+   "s": 8,
+   "src_original": "/img/2021/08/escayolista.jpg"
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Pladur",
+   "href": "/pladur-valencia/",
+   "s": 8
+  },
+  {
+   "type": "image",
+   "src": "/img/2021/08/Pladur-1024x1024.jpg",
+   "alt": "Pladur",
+   "size": "large",
+   "wpid": 18838,
+   "href": "/pladur-valencia/",
+   "s": 8,
+   "src_original": "/img/2021/08/Pladur.jpg"
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Pintor de coches",
+   "html": "Pintor de coches<br>",
+   "href": "/pintar-coches/",
+   "s": 8
+  },
+  {
+   "type": "image",
+   "src": "/img/2021/08/Pintor-de-coches-1024x1024.png",
+   "alt": "",
+   "size": "large",
+   "wpid": 17684,
+   "href": "/pintar-coches/",
+   "s": 8,
+   "src_original": "/img/2021/08/Pintor-de-coches.png"
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Pintor precio m2",
+   "s": 10
+  },
+  {
+   "type": "text",
+   "text": "El precio de pintor por metro cuadrado va de los 4,50 € a los 8 o 9 € dependiendo de diferentes factores, como: Materiales a utilizar, estado de la pared, colores de pintura, etc... entérate de mas ingresando aqui!!",
+   "html": "<p>El <strong>precio de pintor por metro cuadrado va de los 4,50 € a los 8 o 9 €</strong>  dependiendo de diferentes factores, como: Materiales a utilizar, estado de la pared, colores de pintura, etc... entérate de mas ingresando aqui!!</p>",
+   "s": 10
+  },
+  {
+   "type": "image",
+   "src": "/img/2021/08/pintor-precio-m2-1024x1024.png",
+   "alt": "pintor-precio-m2",
+   "size": "large",
+   "wpid": 17690,
+   "href": "/precio-pintar-metro-cuadrado/",
+   "s": 10,
+   "src_original": "/img/2021/08/pintor-precio-m2.png"
+  },
+  {
+   "type": "button",
+   "text": "Pintor precios",
+   "size": "sm",
+   "href": "/precio-pintar-metro-cuadrado/",
+   "s": 10
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Tienda de pinturas alboraya",
+   "s": 10
+  },
+  {
+   "type": "text",
+   "text": "Conoce nuestra tienda de pinturas, aquí encontraras rodillos, pinceles, pinturas, cobertores para pintar, brochas y mas..",
+   "html": "<p>Conoce nuestra tienda de pinturas, aquí encontraras rodillos, pinceles, pinturas, cobertores para pintar, brochas y mas.. </p>",
+   "s": 10
+  },
+  {
+   "type": "image",
+   "src": "/img/2021/08/tienda-de-pinturas-1024x1024.png",
+   "alt": "tienda-de-pinturas",
+   "size": "large",
+   "wpid": 17692,
+   "href": "/tienda-de-pinturas/",
+   "s": 10,
+   "src_original": "/img/2021/08/tienda-de-pinturas.png"
+  },
+  {
+   "type": "button",
+   "text": "Tienda de Pintura",
+   "size": "sm",
+   "href": "/tienda-de-pinturas/",
+   "s": 10
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "PRESUPUESTO PINTORES EN ALBORAYA",
+   "s": 12
+  },
+  {
+   "type": "text",
+   "text": "Cuéntanos tu idea y recibe un presupuesto de pintura detallado gratis y sin compromiso PRESUPUESTOS DE PINTAR PISOS PRESUPUESTOS DE PINTAR LOCALES PRESUPUESTOS DE PINTAR COMUNIDADES PRESUPUESTOS DE PINTAR FACHADAS",
+   "html": "<p style=\"text-align: left;\">Cuéntanos tu idea y recibe un presupuesto de pintura  detallado gratis y sin compromiso</p><ul><li><p><strong>PRESUPUESTOS DE PINTAR PISOS</strong></p></li><li><p><strong>PRESUPUESTOS DE PINTAR LOCALES</strong></p></li><li><p><strong>PRESUPUESTOS DE PINTAR COMUNIDADES</strong></p></li><li><p><strong>PRESUPUESTOS DE PINTAR FACHADAS</strong></p></li></ul>",
+   "s": 12
+  },
+  {
+   "type": "button",
+   "text": "Presupuestos Pintura",
+   "size": "sm",
+   "href": "/presupuesto/de-pintura/",
+   "s": 12
+  },
+  {
+   "type": "heading",
+   "tag": "h3",
+   "text": "Diseño 3D de tu casa ya pintada",
+   "s": 14
+  },
+  {
+   "type": "text",
+   "text": "Diseñamos tus ideas de pintura en 3D. Materializar tu idea te ayudara a tener una visión completa de lo que seria el proyecto final antes de realizarla. Con ello, logramos cumplir con las expectativas del cliente, trabajando desde el principio con nuestros profesionales del diseño.",
+   "html": "<p style=\"text-align: center;\">Diseñamos tus ideas de pintura en 3D.<br />Materializar tu idea te ayudara a tener una visión completa de lo que seria el proyecto final antes de realizarla. Con ello,  logramos cumplir con las expectativas del cliente, trabajando desde el principio con nuestros profesionales del diseño.</p><p> </p>",
+   "s": 14
+  },
+  {
+   "type": "video",
+   "proveedor": "hosted",
+   "url": "/img/2020/10/pintores.mp4",
+   "s": 14
+  },
+  {
+   "type": "carousel",
+   "images": [
+    {
+     "src": "/img/2020/10/render-local-comercial-proyecto.jpeg",
+     "alt": "render-local-comercial-proyecto",
+     "wpid": 8021
+    },
+    {
+     "src": "/img/2020/10/DISENO-PINTURA-LOCAL-CONMERCIAL.jpeg",
+     "alt": "DISEÑO-PINTURA-LOCAL-CONMERCIAL",
+     "wpid": 8022
+    },
+    {
+     "src": "/img/2020/10/PINTURA-HABITACION-3D.jpeg",
+     "alt": "PINTURA-HABITACION-3D",
+     "wpid": 8023
+    },
+    {
+     "src": "/img/2020/10/pintor-salon-comedor-3d.jpeg",
+     "alt": "pintor-salon-comedor-3d",
+     "wpid": 8024
+    },
+    {
+     "src": "/img/2020/10/DORMITORIO.jpg",
+     "alt": "DORMITORIO",
+     "wpid": 8025
+    },
+    {
+     "src": "/img/2020/10/diseno-cocina-living.jpg",
+     "alt": "diseño-cocina-living",
+     "wpid": 8026
+    },
+    {
+     "src": "/img/2020/10/Render-diseno-de-piso-para-reforma-0.jpg",
+     "alt": "Render-diseño-de-piso-para-reforma-0",
+     "wpid": 8027
+    },
+    {
+     "src": "/img/2020/10/Render-diseno-de-piso-para-reforma-6.jpg",
+     "alt": "Render-diseño-de-piso-para-reforma-6",
+     "wpid": 8028
+    }
+   ],
+   "s": 14
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Pintura a Domicilio alboraya",
+   "s": 16
+  },
+  {
+   "type": "image",
+   "src": "/img/2020/10/pintores-en-valencia.jpg",
+   "alt": "pintores-en-valencia",
+   "size": "medium_large",
+   "wpid": 8016,
+   "s": 16
+  },
+  {
+   "type": "text",
+   "text": "Nuestros pintores a domicilio en valencia le ayudarán a seleccionar la decoración más adecuada para expresar su estilo y gustos personales.",
+   "html": "<p>Nuestros pintores a domicilio en valencia le ayudarán a seleccionar la decoración más adecuada para expresar su estilo y gustos personales.</p>",
+   "s": 16
+  },
+  {
+   "type": "text",
+   "text": "Desplazamiento y visita gratis Presupuesto sin compromiso Servicio brillante y de calidad Mejor precios garantizado Ahorre hasta un 40% en sus proyectos",
+   "html": "<ul><li style=\"text-align: left;\">Desplazamiento y visita gratis</li><li style=\"text-align: left;\">Presupuesto sin compromiso</li><li style=\"text-align: left;\">Servicio brillante y de calidad</li><li style=\"text-align: left;\">Mejor precios garantizado</li><li style=\"text-align: left;\">Ahorre hasta un 40% en sus proyectos</li></ul>",
+   "s": 16
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Fotos de pinturas en ALBORAYA",
+   "s": 18
+  },
+  {
+   "type": "text",
+   "text": "Imágenes y fotos de pinturas para tus ideas! Nos adecuamos a tus necesidades y expectativas, contando con los mejores profesionales en los que podrás depositar toda tu confianza",
+   "html": "<p>Imágenes y fotos de pinturas para tus ideas! Nos adecuamos a tus necesidades y expectativas, contando con los mejores profesionales en los que podrás depositar toda tu confianza</p>",
+   "s": 18
+  },
+  {
+   "type": "image",
+   "src": "/img/2020/10/FOTOS-DE-PINTURAS.jpg",
+   "alt": "FOTOS-DE-PINTURAS",
+   "size": "large",
+   "wpid": 8036,
+   "s": 18
+  },
+  {
+   "type": "button",
+   "text": "VER FOTOS DE PINTURA",
+   "size": "sm",
+   "href": "/fotos-pintura/",
+   "s": 18
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "SERVICIO DE PINTORES EN ALBORAYA",
+   "s": 19
+  },
+  {
+   "type": "text",
+   "text": "Si está pensando en realizar un trabajo de pintura y contratar una empresa de pintores profesional, Contáctenos asesoramiento sin compromiso nosotros quitamos gotelé, pintamos habitación, casas completas tanto por fuera como por dentro. OFRECEMOS GARANTÍA DE TRABAJO DE PINTURA PROFESIONAL",
+   "html": "<p style=\"text-align: center;\">Si está pensando en  realizar un trabajo de pintura y contratar una empresa de pintores profesional, Contáctenos asesoramiento sin compromiso nosotros quitamos gotelé, pintamos habitación, casas completas tanto por fuera como por dentro.</p><p style=\"text-align: center;\">OFRECEMOS GARANTÍA DE TRABAJO DE PINTURA PROFESIONAL</p>",
+   "s": 19
+  },
+  {
+   "type": "heading",
+   "tag": "h3",
+   "text": "Pintor para Particulares ALBORAYA",
+   "s": 20
+  },
+  {
+   "type": "image",
+   "src": "/img/2020/10/pintor-para-particulares.jpg",
+   "alt": "pintor-para-particulares",
+   "size": "full",
+   "wpid": 8065,
+   "s": 20
+  },
+  {
+   "type": "text",
+   "text": "Realizamos cualquier tipo de trabajo de pintura servicio eficiente con el mejor precio del mercado y la máxima calidad",
+   "html": "<p>Realizamos cualquier tipo de trabajo de pintura servicio eficiente con el mejor precio del mercado y la máxima calidad</p>",
+   "s": 20
+  },
+  {
+   "type": "heading",
+   "tag": "h3",
+   "text": "Pintor para las Empresas ALBORAYA",
+   "s": 20
+  },
+  {
+   "type": "image",
+   "src": "/img/2020/10/pintor-para-empresas.jpg",
+   "alt": "pintor-para-empresas",
+   "size": "large",
+   "wpid": 8066,
+   "s": 20
+  },
+  {
+   "type": "text",
+   "text": "Trabajos de pintura en tiendas, locales de todos los sectores, centros comerciales",
+   "html": "<p>Trabajos de pintura en tiendas, locales de todos los sectores, centros comerciales</p>",
+   "s": 20
+  },
+  {
+   "type": "heading",
+   "tag": "h3",
+   "text": "Pintor para Comunidades ALBORAYA",
+   "s": 20
+  },
+  {
+   "type": "image",
+   "src": "/img/2020/10/pinotr-comunidades-de-vecinos.jpg",
+   "alt": "pintor-comunidades",
+   "size": "large",
+   "wpid": 8067,
+   "s": 20
+  },
+  {
+   "type": "text",
+   "text": "Realizamos proyecto en comunidades de vecinos. Pintura y remodelaciones Contactenos",
+   "html": "<p><span style=\"color: #383535;\">Realizamos proyecto en comunidades de vecinos. Pintura y remodelaciones Contactenos</span></p>",
+   "s": 20
+  },
+  {
+   "type": "heading",
+   "tag": "h3",
+   "text": "Remodelaciones, reformas y proyectos ALBORAYA",
+   "s": 20
+  },
+  {
+   "type": "image",
+   "src": "/img/2020/10/remodelaciones-remoformas-proyectos.jpg",
+   "alt": "remodelaciones-reformas-proyectos",
+   "size": "large",
+   "wpid": 8068,
+   "s": 20
+  },
+  {
+   "type": "text",
+   "text": "Desarrollamos proyectos de pintura completos, parciales y de obra nueva en viviendas, chalets y todo tipo de inmuebles de particulares.",
+   "html": "<p>Desarrollamos proyectos de pintura completos, parciales y de obra nueva en viviendas, chalets y todo tipo de inmuebles de particulares.</p>",
+   "s": 20
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "APRENDE COMO PINTAR PAREDES",
+   "s": 21
+  },
+  {
+   "type": "text",
+   "text": "Si no quieres pagar por una empresa de pintores, aquí te dejamos un tutorial para que aprendas como pintar tu casa. Aprenderás a usar la brocha, rodillo, pistola y espátula y las mejores técnicas para pintar paredes de interior y dejar un acabo perfecto para tu casa moderna! OFRECEMOS GARANTÍA DE TRABAJO DE PINTURA PROFESIONAL",
+   "html": "<p style=\"text-align: center;\">Si no quieres pagar por una empresa de pintores, aquí te dejamos un tutorial para que aprendas como pintar tu casa.</p><p>Aprenderás a usar la brocha, rodillo, pistola y espátula y las mejores técnicas para pintar paredes de interior y  dejar un acabo perfecto para tu casa moderna!</p><div> </div><p style=\"text-align: center;\">OFRECEMOS GARANTÍA DE TRABAJO DE PINTURA PROFESIONAL</p>",
+   "s": 21
+  },
+  {
+   "type": "video",
+   "proveedor": "youtube",
+   "url": "https://www.youtube.com/watch?v=Am3f4XSWnFg",
+   "s": 21
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Empresa de Pintura Alboraya",
+   "s": 23
+  },
+  {
+   "type": "text",
+   "text": "Si necesitas un trabajo de pintura no dudes en contactar con nosotros, empresa de pintores en toda la comunidad de valenciana",
+   "html": "<p style=\"text-align: center;\">Si necesitas un trabajo de pintura no dudes en contactar con nosotros, empresa de pintores en toda la comunidad de valenciana</p>",
+   "s": 23
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Donde trabajamos en pintor ALBORAYA",
+   "s": 23
+  },
+  {
+   "type": "map",
+   "address": "alboraya",
+   "s": 23
+  }
+ ],
+ "elementor": [
+  {
+   "t": "s",
+   "id": "97c2106",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-97c2106 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "no",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "e8b6abe",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-e8b6abe",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "234b50b",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 0,
+       "clase": "elementor-element elementor-element-234b50b elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-e8b6abe"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-97c2106 elementor-section-stretched elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "400a7ed",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-400a7ed elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "faa1be5",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-faa1be5",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "05b4cd7",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-05b4cd7 elementor-widget elementor-widget-spacer"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-faa1be5"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-400a7ed elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "8e1bcc6",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-8e1bcc6 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "9894ee5",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-9894ee5",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "1777711",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 1,
+       "clase": "elementor-element elementor-element-1777711 elementor-widget elementor-widget-heading"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-9894ee5"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-8e1bcc6 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "d0e4655",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-d0e4655 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "a084b1a",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-a084b1a",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "625b982",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 2,
+       "clase": "elementor-element elementor-element-625b982 elementor-widget elementor-widget-text-editor"
+      },
+      {
+       "t": "s",
+       "id": "492b851",
+       "cls": "elementor-section elementor-inner-section elementor-element elementor-element-492b851 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+       "gap": "default",
+       "hijos": [
+        {
+         "t": "k",
+         "id": "98c0e76",
+         "cls": "elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-98c0e76",
+         "hijos": [
+          {
+           "t": "w",
+           "id": "9c499c9",
+           "wt": "button",
+           "cls": "elementor-align-center elementor-widget elementor-widget-button",
+           "b": 3,
+           "clase": "elementor-element elementor-element-9c499c9 elementor-align-center elementor-widget elementor-widget-button"
+          }
+         ],
+         "clase": "elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-98c0e76"
+        },
+        {
+         "t": "k",
+         "id": "10d7542",
+         "cls": "elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-10d7542",
+         "hijos": [
+          {
+           "t": "w",
+           "id": "648c61d",
+           "wt": "button",
+           "cls": "elementor-align-center elementor-widget elementor-widget-button",
+           "b": 4,
+           "clase": "elementor-element elementor-element-648c61d elementor-align-center elementor-widget elementor-widget-button"
+          }
+         ],
+         "clase": "elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-10d7542"
+        }
+       ],
+       "clase": "elementor-section elementor-inner-section elementor-element elementor-element-492b851 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+      },
+      {
+       "t": "w",
+       "id": "4724b26",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "p",
+       "size": "default",
+       "b": 5,
+       "clase": "elementor-element elementor-element-4724b26 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "131e5a6",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 6,
+       "clase": "elementor-element elementor-element-131e5a6 elementor-widget elementor-widget-text-editor"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-a084b1a"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-d0e4655 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "927c68d",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-927c68d elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "395dd53",
+     "cls": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-395dd53",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "b6cb543",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h3",
+       "size": "default",
+       "b": 7,
+       "clase": "elementor-element elementor-element-b6cb543 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "3b3b316",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 8,
+       "clase": "elementor-element elementor-element-3b3b316 elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-395dd53"
+    },
+    {
+     "t": "k",
+     "id": "2572e75",
+     "cls": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-2572e75",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "e7e3b3f",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h3",
+       "size": "default",
+       "b": 9,
+       "clase": "elementor-element elementor-element-e7e3b3f elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "7ba1997",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 10,
+       "clase": "elementor-element elementor-element-7ba1997 elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-2572e75"
+    },
+    {
+     "t": "k",
+     "id": "aa117e6",
+     "cls": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-aa117e6",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "786ded5",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h3",
+       "size": "default",
+       "b": 11,
+       "clase": "elementor-element elementor-element-786ded5 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "d151780",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 12,
+       "clase": "elementor-element elementor-element-d151780 elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-aa117e6"
+    },
+    {
+     "t": "k",
+     "id": "7f5031a",
+     "cls": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-7f5031a",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "700087b",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h3",
+       "size": "default",
+       "b": 13,
+       "clase": "elementor-element elementor-element-700087b elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "9bfea12",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 14,
+       "clase": "elementor-element elementor-element-9bfea12 elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-7f5031a"
+    },
+    {
+     "t": "k",
+     "id": "0c0eddc",
+     "cls": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-0c0eddc",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "762735c",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h3",
+       "size": "default",
+       "b": 15,
+       "clase": "elementor-element elementor-element-762735c elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "2fbe7ea",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 16,
+       "clase": "elementor-element elementor-element-2fbe7ea elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-0c0eddc"
+    },
+    {
+     "t": "k",
+     "id": "27626af",
+     "cls": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-27626af",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "e0aa77d",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h3",
+       "size": "default",
+       "b": 17,
+       "clase": "elementor-element elementor-element-e0aa77d elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "ba4026f",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 18,
+       "clase": "elementor-element elementor-element-ba4026f elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-27626af"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-927c68d elementor-section-stretched elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "3f8f1e6",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-3f8f1e6 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "0ceec99",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0ceec99",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "e4a2118",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-e4a2118 elementor-widget elementor-widget-spacer"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0ceec99"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-3f8f1e6 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "de1cbf8",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-de1cbf8 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "1e3337c",
+     "cls": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-1e3337c",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "009d618",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 19,
+       "clase": "elementor-element elementor-element-009d618 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "84e1f93",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 20,
+       "clase": "elementor-element elementor-element-84e1f93 elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-1e3337c"
+    },
+    {
+     "t": "k",
+     "id": "e957e6d",
+     "cls": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-e957e6d",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "5a284a6",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 21,
+       "clase": "elementor-element elementor-element-5a284a6 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "90e3a44",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 22,
+       "clase": "elementor-element elementor-element-90e3a44 elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-e957e6d"
+    },
+    {
+     "t": "k",
+     "id": "18a897a",
+     "cls": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-18a897a",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "d4d598b",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 23,
+       "clase": "elementor-element elementor-element-d4d598b elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "d9a42c2",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 24,
+       "clase": "elementor-element elementor-element-d9a42c2 elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-18a897a"
+    },
+    {
+     "t": "k",
+     "id": "64721ad",
+     "cls": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-64721ad",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "9f6bc44",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 25,
+       "clase": "elementor-element elementor-element-9f6bc44 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "eff6502",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 26,
+       "clase": "elementor-element elementor-element-eff6502 elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-64721ad"
+    },
+    {
+     "t": "k",
+     "id": "e2847f2",
+     "cls": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-e2847f2",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "c60271d",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 27,
+       "clase": "elementor-element elementor-element-c60271d elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "3284817",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 28,
+       "clase": "elementor-element elementor-element-3284817 elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-e2847f2"
+    },
+    {
+     "t": "k",
+     "id": "e27af82",
+     "cls": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-e27af82",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "0a5d33b",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 29,
+       "clase": "elementor-element elementor-element-0a5d33b elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "1e3c2be",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 30,
+       "clase": "elementor-element elementor-element-1e3c2be elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-e27af82"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-de1cbf8 elementor-section-stretched elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "404018d",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-404018d elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "65209e2",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-65209e2",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "7d840ab",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-7d840ab elementor-widget elementor-widget-spacer"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-65209e2"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-404018d elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "c70200f",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-c70200f elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "e889f97",
+     "cls": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-e889f97",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "1c43b66",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 31,
+       "clase": "elementor-element elementor-element-1c43b66 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "ab9a90b",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 32,
+       "clase": "elementor-element elementor-element-ab9a90b elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-e889f97"
+    },
+    {
+     "t": "k",
+     "id": "32c8150",
+     "cls": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-32c8150",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "8588c23",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 33,
+       "clase": "elementor-element elementor-element-8588c23 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "05025b6",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 34,
+       "clase": "elementor-element elementor-element-05025b6 elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-32c8150"
+    },
+    {
+     "t": "k",
+     "id": "e69308c",
+     "cls": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-e69308c",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "7263132",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 35,
+       "clase": "elementor-element elementor-element-7263132 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "5821319",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 36,
+       "clase": "elementor-element elementor-element-5821319 elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-e69308c"
+    },
+    {
+     "t": "k",
+     "id": "eb86e38",
+     "cls": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-eb86e38",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "1df15f5",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 37,
+       "clase": "elementor-element elementor-element-1df15f5 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "d5ab144",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 38,
+       "clase": "elementor-element elementor-element-d5ab144 elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-eb86e38"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-c70200f elementor-section-stretched elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "ba0f044",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-ba0f044 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "16e44c1",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-16e44c1",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "fa2a4ea",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-fa2a4ea elementor-widget elementor-widget-spacer"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-16e44c1"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-ba0f044 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "bd478d9",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-bd478d9 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "471d56e",
+     "cls": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-471d56e",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "93a326d",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 39,
+       "clase": "elementor-element elementor-element-93a326d elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "de8dbc1",
+       "wt": "divider",
+       "cls": "elementor-widget-divider--view-line elementor-widget elementor-widget-divider",
+       "clase": "elementor-element elementor-element-de8dbc1 elementor-widget-divider--view-line elementor-widget elementor-widget-divider"
+      },
+      {
+       "t": "w",
+       "id": "36dc74f",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 40,
+       "clase": "elementor-element elementor-element-36dc74f elementor-widget elementor-widget-text-editor"
+      }
+     ],
+     "clase": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-471d56e"
+    },
+    {
+     "t": "k",
+     "id": "7fcead2",
+     "cls": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-7fcead2",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "4ab1220",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 41,
+       "clase": "elementor-element elementor-element-4ab1220 elementor-widget elementor-widget-image"
+      },
+      {
+       "t": "w",
+       "id": "2404de2",
+       "wt": "button",
+       "cls": "elementor-align-center elementor-widget elementor-widget-button",
+       "b": 42,
+       "clase": "elementor-element elementor-element-2404de2 elementor-align-center elementor-widget elementor-widget-button"
+      }
+     ],
+     "clase": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-7fcead2"
+    },
+    {
+     "t": "k",
+     "id": "8a7899c",
+     "cls": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-8a7899c",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "3a46272",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 43,
+       "clase": "elementor-element elementor-element-3a46272 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "0b187b7",
+       "wt": "divider",
+       "cls": "elementor-widget-divider--view-line elementor-widget elementor-widget-divider",
+       "clase": "elementor-element elementor-element-0b187b7 elementor-widget-divider--view-line elementor-widget elementor-widget-divider"
+      },
+      {
+       "t": "w",
+       "id": "a895dd3",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 44,
+       "clase": "elementor-element elementor-element-a895dd3 elementor-widget elementor-widget-text-editor"
+      }
+     ],
+     "clase": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-8a7899c"
+    },
+    {
+     "t": "k",
+     "id": "a7a6220",
+     "cls": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-a7a6220",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "207a125",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 45,
+       "clase": "elementor-element elementor-element-207a125 elementor-widget elementor-widget-image"
+      },
+      {
+       "t": "w",
+       "id": "dc2a62b",
+       "wt": "button",
+       "cls": "elementor-align-center elementor-widget elementor-widget-button",
+       "b": 46,
+       "clase": "elementor-element elementor-element-dc2a62b elementor-align-center elementor-widget elementor-widget-button"
+      }
+     ],
+     "clase": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-a7a6220"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-bd478d9 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "21c6bc2",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-21c6bc2 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "7d22abb",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-7d22abb",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "9c8cbb8",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-9c8cbb8 elementor-widget elementor-widget-spacer"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-7d22abb"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-21c6bc2 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "eb5105f",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-eb5105f elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "992ab3f",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-992ab3f",
+     "hijos": [
+      {
+       "t": "s",
+       "id": "1cf02ed",
+       "cls": "elementor-section elementor-inner-section elementor-element elementor-element-1cf02ed elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+       "gap": "default",
+       "hijos": [
+        {
+         "t": "k",
+         "id": "bc62c27",
+         "cls": "elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-bc62c27",
+         "hijos": [
+          {
+           "t": "w",
+           "id": "d99e6af",
+           "wt": "heading",
+           "cls": "elementor-widget elementor-widget-heading",
+           "tag": "h2",
+           "size": "default",
+           "b": 47,
+           "clase": "elementor-element elementor-element-d99e6af elementor-widget elementor-widget-heading"
+          },
+          {
+           "t": "w",
+           "id": "03f00ec",
+           "wt": "text-editor",
+           "cls": "elementor-widget elementor-widget-text-editor",
+           "b": 48,
+           "clase": "elementor-element elementor-element-03f00ec elementor-widget elementor-widget-text-editor"
+          }
+         ],
+         "clase": "elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-bc62c27"
+        },
+        {
+         "t": "k",
+         "id": "d2e2c81",
+         "cls": "elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-d2e2c81",
+         "hijos": [
+          {
+           "t": "w",
+           "id": "b34c7ac",
+           "wt": "spacer",
+           "cls": "elementor-widget elementor-widget-spacer",
+           "clase": "elementor-element elementor-element-b34c7ac elementor-widget elementor-widget-spacer"
+          },
+          {
+           "t": "w",
+           "id": "c263934",
+           "wt": "spacer",
+           "cls": "elementor-widget elementor-widget-spacer",
+           "clase": "elementor-element elementor-element-c263934 elementor-widget elementor-widget-spacer"
+          },
+          {
+           "t": "w",
+           "id": "bb7d6f9",
+           "wt": "button",
+           "cls": "elementor-align-center elementor-widget elementor-widget-button",
+           "b": 49,
+           "clase": "elementor-element elementor-element-bb7d6f9 elementor-align-center elementor-widget elementor-widget-button"
+          }
+         ],
+         "clase": "elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-d2e2c81"
+        }
+       ],
+       "clase": "elementor-section elementor-inner-section elementor-element elementor-element-1cf02ed elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-992ab3f"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-eb5105f elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "1f55d43",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-1f55d43 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "fb819de",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-fb819de",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "78ca173",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-78ca173 elementor-widget elementor-widget-spacer"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-fb819de"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-1f55d43 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "afdd93f",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-afdd93f elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "e27a7b8",
+     "cls": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-e27a7b8",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "21e484d",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h3",
+       "size": "default",
+       "b": 50,
+       "clase": "elementor-element elementor-element-21e484d elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "d4bc1e2",
+       "wt": "divider",
+       "cls": "elementor-widget-divider--view-line elementor-widget elementor-widget-divider",
+       "clase": "elementor-element elementor-element-d4bc1e2 elementor-widget-divider--view-line elementor-widget elementor-widget-divider"
+      },
+      {
+       "t": "w",
+       "id": "aa6572b",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 51,
+       "clase": "elementor-element elementor-element-aa6572b elementor-widget elementor-widget-text-editor"
+      }
+     ],
+     "clase": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-e27a7b8"
+    },
+    {
+     "t": "k",
+     "id": "49349a6",
+     "cls": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-49349a6",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "20014b8",
+       "wt": "video",
+       "cls": "elementor-widget elementor-widget-video",
+       "b": 52,
+       "clase": "elementor-element elementor-element-20014b8 elementor-widget elementor-widget-video"
+      },
+      {
+       "t": "w",
+       "id": "b7aa49b",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-b7aa49b elementor-widget elementor-widget-spacer"
+      },
+      {
+       "t": "w",
+       "id": "821a8e2",
+       "wt": "image-carousel",
+       "cls": "elementor-widget elementor-widget-image-carousel",
+       "b": 53,
+       "clase": "elementor-element elementor-element-821a8e2 elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel"
+      }
+     ],
+     "clase": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-49349a6"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-afdd93f elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "5cf8cd2",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-5cf8cd2 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "1826fd1",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1826fd1",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "4c961a1",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-4c961a1 elementor-widget elementor-widget-spacer"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1826fd1"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-5cf8cd2 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "1014fe5",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-1014fe5 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "2f63fcf",
+     "cls": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-2f63fcf",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "40287af",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 54,
+       "clase": "elementor-element elementor-element-40287af elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "c922094",
+       "wt": "divider",
+       "cls": "elementor-widget-divider--view-line elementor-widget elementor-widget-divider",
+       "clase": "elementor-element elementor-element-c922094 elementor-widget-divider--view-line elementor-widget elementor-widget-divider"
+      },
+      {
+       "t": "w",
+       "id": "b5ace87",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 55,
+       "clase": "elementor-element elementor-element-b5ace87 elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-2f63fcf"
+    },
+    {
+     "t": "k",
+     "id": "645b323",
+     "cls": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-645b323",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "ebe70c7",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-ebe70c7 elementor-widget elementor-widget-spacer"
+      },
+      {
+       "t": "w",
+       "id": "69b3a3c",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 56,
+       "clase": "elementor-element elementor-element-69b3a3c elementor-widget elementor-widget-text-editor"
+      },
+      {
+       "t": "w",
+       "id": "a7875c4",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 57,
+       "clase": "elementor-element elementor-element-a7875c4 elementor-widget elementor-widget-text-editor"
+      }
+     ],
+     "clase": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-645b323"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-1014fe5 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "a1c9a6f",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-a1c9a6f elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "1b99729",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1b99729",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "a1d4843",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-a1d4843 elementor-widget elementor-widget-spacer"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1b99729"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-a1c9a6f elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "589678b",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-589678b elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "0bceabe",
+     "cls": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-0bceabe",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "6e7e4c7",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 58,
+       "clase": "elementor-element elementor-element-6e7e4c7 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "f6d8272",
+       "wt": "divider",
+       "cls": "elementor-widget-divider--view-line elementor-widget elementor-widget-divider",
+       "clase": "elementor-element elementor-element-f6d8272 elementor-widget-divider--view-line elementor-widget elementor-widget-divider"
+      },
+      {
+       "t": "w",
+       "id": "4854eba",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 59,
+       "clase": "elementor-element elementor-element-4854eba elementor-widget elementor-widget-text-editor"
+      }
+     ],
+     "clase": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-0bceabe"
+    },
+    {
+     "t": "k",
+     "id": "f7ecc49",
+     "cls": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-f7ecc49",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "2a10c72",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 60,
+       "clase": "elementor-element elementor-element-2a10c72 elementor-widget elementor-widget-image"
+      },
+      {
+       "t": "w",
+       "id": "f1bd865",
+       "wt": "button",
+       "cls": "elementor-align-center elementor-widget elementor-widget-button",
+       "b": 61,
+       "clase": "elementor-element elementor-element-f1bd865 elementor-align-center elementor-widget elementor-widget-button"
+      }
+     ],
+     "clase": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-f7ecc49"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-589678b elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "def824f",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-def824f elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "0c32156",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0c32156",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "3f34be8",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-3f34be8 elementor-widget elementor-widget-spacer"
+      },
+      {
+       "t": "w",
+       "id": "b7ffa6c",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 62,
+       "clase": "elementor-element elementor-element-b7ffa6c elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "72268ad",
+       "wt": "divider",
+       "cls": "elementor-widget-divider--view-line elementor-widget elementor-widget-divider",
+       "clase": "elementor-element elementor-element-72268ad elementor-widget-divider--view-line elementor-widget elementor-widget-divider"
+      },
+      {
+       "t": "w",
+       "id": "239f713",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 63,
+       "clase": "elementor-element elementor-element-239f713 elementor-widget elementor-widget-text-editor"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0c32156"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-def824f elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "d6ecb55",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-d6ecb55 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "dec3253",
+     "cls": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-dec3253",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "c88cab8",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h3",
+       "size": "default",
+       "b": 64,
+       "clase": "elementor-element elementor-element-c88cab8 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "2865a45",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 65,
+       "clase": "elementor-element elementor-element-2865a45 elementor-widget elementor-widget-image"
+      },
+      {
+       "t": "w",
+       "id": "40fc4ff",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 66,
+       "clase": "elementor-element elementor-element-40fc4ff elementor-widget elementor-widget-text-editor"
+      }
+     ],
+     "clase": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-dec3253"
+    },
+    {
+     "t": "k",
+     "id": "9ebb0b5",
+     "cls": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-9ebb0b5",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "c4ca843",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h3",
+       "size": "default",
+       "b": 67,
+       "clase": "elementor-element elementor-element-c4ca843 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "ee00816",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 68,
+       "clase": "elementor-element elementor-element-ee00816 elementor-widget elementor-widget-image"
+      },
+      {
+       "t": "w",
+       "id": "1ad40b5",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 69,
+       "clase": "elementor-element elementor-element-1ad40b5 elementor-widget elementor-widget-text-editor"
+      }
+     ],
+     "clase": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-9ebb0b5"
+    },
+    {
+     "t": "k",
+     "id": "d6d4604",
+     "cls": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-d6d4604",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "04bed19",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h3",
+       "size": "default",
+       "b": 70,
+       "clase": "elementor-element elementor-element-04bed19 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "cabcf63",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 71,
+       "clase": "elementor-element elementor-element-cabcf63 elementor-widget elementor-widget-image"
+      },
+      {
+       "t": "w",
+       "id": "c6dc87b",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 72,
+       "clase": "elementor-element elementor-element-c6dc87b elementor-widget elementor-widget-text-editor"
+      }
+     ],
+     "clase": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-d6d4604"
+    },
+    {
+     "t": "k",
+     "id": "845ab5b",
+     "cls": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-845ab5b",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "292cb29",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h3",
+       "size": "default",
+       "b": 73,
+       "clase": "elementor-element elementor-element-292cb29 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "6be9a38",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 74,
+       "clase": "elementor-element elementor-element-6be9a38 elementor-widget elementor-widget-image"
+      },
+      {
+       "t": "w",
+       "id": "2024559",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 75,
+       "clase": "elementor-element elementor-element-2024559 elementor-widget elementor-widget-text-editor"
+      }
+     ],
+     "clase": "elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-845ab5b"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-d6ecb55 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "7c77e6e",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-7c77e6e elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "104088f",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-104088f",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "90aaa7f",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-90aaa7f elementor-widget elementor-widget-spacer"
+      },
+      {
+       "t": "w",
+       "id": "7df3fbf",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 76,
+       "clase": "elementor-element elementor-element-7df3fbf elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "b80612a",
+       "wt": "divider",
+       "cls": "elementor-widget-divider--view-line elementor-widget elementor-widget-divider",
+       "clase": "elementor-element elementor-element-b80612a elementor-widget-divider--view-line elementor-widget elementor-widget-divider"
+      },
+      {
+       "t": "w",
+       "id": "f812847",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 77,
+       "clase": "elementor-element elementor-element-f812847 elementor-widget elementor-widget-text-editor"
+      },
+      {
+       "t": "w",
+       "id": "222428c",
+       "wt": "video",
+       "cls": "elementor-widget elementor-widget-video",
+       "b": 78,
+       "clase": "elementor-element elementor-element-222428c elementor-widget elementor-widget-video"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-104088f"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-7c77e6e elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "e347fd7",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-e347fd7 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "ccf8f57",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-ccf8f57",
+     "hijos": [],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-ccf8f57"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-e347fd7 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "36b6d69",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-36b6d69 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "c60f315",
+     "cls": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-c60f315",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "540e101",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 79,
+       "clase": "elementor-element elementor-element-540e101 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "af85ca7",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 80,
+       "clase": "elementor-element elementor-element-af85ca7 elementor-widget elementor-widget-text-editor"
+      }
+     ],
+     "clase": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-c60f315"
+    },
+    {
+     "t": "k",
+     "id": "77d0db9",
+     "cls": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-77d0db9",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "1e89176",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 81,
+       "clase": "elementor-element elementor-element-1e89176 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "81aeffd",
+       "wt": "google_maps",
+       "cls": "elementor-widget elementor-widget-google_maps",
+       "b": 82,
+       "clase": "elementor-element elementor-element-81aeffd elementor-widget elementor-widget-google_maps"
+      }
+     ],
+     "clase": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-77d0db9"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-36b6d69 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "8f1638e",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-8f1638e elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "6594638",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-6594638",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "72ea0f3",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-72ea0f3 elementor-widget elementor-widget-spacer"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-6594638"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-8f1638e elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  }
+ ]
+}

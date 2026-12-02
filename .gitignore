@@ -1,0 +1,22 @@
+node_modules/
+/dist/
+.astro/
+*.log
+referencia/
+informes/*.json
+capturas/
+.claude/
+origen/
+kit/
+marca/
+borradores/
+informes/vivo/
+
+# Derivados de los XML (los rehace npm run generar; los usan los comprobadores en local)
+/estructura-viva.json
+/contenido-vivo.json
+/legales-vivos.json
+
+# Solo en local: estilos bajados de WordPress (los usa npm run generar) y registros de descarga
+estilos-wordpress/
+informes/log-*.txt

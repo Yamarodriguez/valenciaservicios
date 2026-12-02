@@ -1,0 +1,77 @@
+---
+// Plantilla de todas las páginas (Fase 2, motor): cabecera con el menú de la página,
+// contenido y pie, como el tema OceanWP de la web viva. Las páginas que en vivo se
+// pintan sin cabecera o sin pie (plantilla «lienzo» de Elementor) salen igual.
+// Estilos: /diseno/base.css (provisional hasta el diseño nuevo de la Fase 3) +
+// /diseno/post-<id>.css (solo la colocación de cada página, sacada de Elementor).
+import fs from 'node:fs';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import site from '../data/site.json';
+import type { Miga } from '../lib/migas';
+
+interface Props {
+  title: string;
+  description?: string;
+  canonical: string;
+  menu?: string;
+  idPagina?: string; // id de WordPress: elige el post-<id>.css de Elementor
+  imagen?: string;
+  datos?: Record<string, unknown>[];
+  migas?: Miga[];
+  indexar?: boolean;
+  fechas?: { publicada?: string; modificada?: string };
+  cabecera?: boolean;
+  pie?: boolean;
+}
+const { title, description = '', canonical, menu, idPagina, imagen, datos = [], migas = [], indexar = true, fechas, cabecera = true, pie = true } = Astro.props as Props;
+const iso = (f?: string) => (f && /^\d{4}-\d\d-\d\d/.test(f) ? f.replace(' ', 'T') + 'Z' : undefined);
+const dominio = `https://${site.dominio}`;
+const ruta = canonical.replace(/^https?:\/\/[^/]+/, '') || '/';
+const imagenAbsoluta = imagen ? (imagen.startsWith('http') ? imagen : `${dominio}${imagen}`) : '';
+const noindex = !indexar || !site.indexar;
+const colocacion = idPagina && fs.existsSync(`public/diseno/post-${idPagina}.css`) ? `/diseno/post-${idPagina}.css` : '';
+
+const grafo: Record<string, unknown>[] = [
+  { '@type': 'Organization', '@id': `${dominio}/#empresa`, name: site.nombre, url: `${dominio}/`, logo: { '@type': 'ImageObject', url: `${dominio}${site.logo.src}`, width: site.logo.w, height: site.logo.h } },
+  { '@type': 'WebSite', '@id': `${dominio}/#web`, url: `${dominio}/`, name: site.nombre, inLanguage: 'es', publisher: { '@id': `${dominio}/#empresa` } },
+  { '@type': 'WebPage', '@id': `${canonical}#pagina`, url: canonical, name: title, ...(description ? { description } : {}), isPartOf: { '@id': `${dominio}/#web` }, inLanguage: 'es', ...(iso(fechas?.publicada) ? { datePublished: iso(fechas?.publicada) } : {}), ...(iso(fechas?.modificada) ? { dateModified: iso(fechas?.modificada) } : {}), ...(migas.length > 1 ? { breadcrumb: { '@id': `${canonical}#migas` } } : {}) },
+  ...(migas.length > 1 ? [{ '@type': 'BreadcrumbList', '@id': `${canonical}#migas`, itemListElement: migas.map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: m.nombre, item: m.url })) }] : []),
+  ...datos,
+];
+const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': grafo });
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    {ruta === '/' && site.google_verificacion && <meta name="google-site-verification" content={site.google_verificacion} />}
+    {site.bing && <meta name="msvalidate.01" content={site.bing} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content={site.nombre} />
+    <meta property="og:title" content={title} />
+    {description && <meta property="og:description" content={description} />}
+    <meta property="og:url" content={canonical} />
+    {imagenAbsoluta && <meta property="og:image" content={imagenAbsoluta} />}
+    <link rel="stylesheet" href="/diseno/base.css" />
+    {colocacion && <link rel="stylesheet" href={colocacion} />}
+    {site.analytics.ga4 && <script async src={`https://www.googletagmanager.com/gtag/js?id=${site.analytics.ga4}`}></script>}
+    {site.analytics.adsense && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.analytics.adsense}`} crossorigin="anonymous"></script>}
+    <script type="application/ld+json" set:html={jsonld} />
+  </head>
+  <body class={[ruta === '/' ? 'portada' : '', cabecera ? '' : 'sin-cabecera'].filter(Boolean).join(' ') || undefined}>
+    <a class="salto" href="#contenido">Ir al contenido</a>
+    {cabecera && <Header menu={menu} ruta={ruta} />}
+    <main id="contenido">
+      <slot />
+    </main>
+    {pie && <Footer />}
+    <script is:inline src="/diseno/web.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,57 @@
+// Cambios del original aprobados por Yama (src/data/fallos-original.json).
+// Los comprobadores los aplican al original antes de comparar, para que un
+// cambio pedido no cuente como fallo. De momento no hay ninguno aprobado.
+import fs from 'node:fs';
+
+export const fallos = JSON.parse(fs.readFileSync('src/data/fallos-original.json', 'utf8'));
+
+// HTML del original con los cambios ya aplicados.
+// Las fotos que ya no existen en el servidor no se pintan en la nueva (ver fotos_que_no_existen).
+const fotosRotas = new Set((fallos.fotos_que_no_existen?.fotos ?? []).map((f) => f.split('/').pop()));
+const nombre = (src) => decodeURI(src.split('?')[0].split('/').pop()).replace(/-\d+x\d+(?=\.\w+$)/, '');
+export const aplicarErratas = (html) => html.replace(/<img\b[^>]*>/gi, (m) => (fotosRotas.has(nombre((m.match(/\ssrc="([^"]+)"/i) || [])[1] || '')) ? '' : m));
+
+// Cambios aprobados por Yama (src/data/cambios-aprobados.json), aplicados al original
+// para comparar: los botones rotos llevan a su nueva página y los textos quitados
+// (código pegado por error) desaparecen también del original.
+const CAMBIOS = JSON.parse(fs.readFileSync('src/data/cambios-aprobados.json', 'utf8'));
+const rotos = Object.entries(CAMBIOS.enlaces_rotos?.cambios ?? {});
+const quitados = CAMBIOS.quitar_textos?.bloques ?? [];
+const escapar = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+export const aplicarCambios = (html, slug) => {
+  let h = html;
+  for (const [de, a] of rotos) h = h.split(`valenciaservicios.com${de}"`).join(`valenciaservicios.com${a}"`);
+  for (const q of quitados.filter((x) => x.pagina === slug)) h = h.replace(new RegExp(`<h1>\\s*${escapar(q.empieza)}\\s*</h1>`, 'g'), '');
+  return h;
+};
+
+// Páginas que en el original tienen más de un H1 y se dejan así hasta que Yama decida.
+export const variosH1Permitidos = new Set(Object.keys(fallos.varios_h1?.paginas ?? {}));
+
+// Páginas que dan error en la web viva: no hay HTML con el que comparar.
+export const sinReferencia = new Set(fallos.paginas_con_error_500?.paginas ?? []);
+
+// Zona de contenido de una página de la web viva (valenciaservicios, Fase 2): sin cabecera,
+// menú, pie ni plantillas repetidas.
+// - Elementor: el bloque data-elementor-type="wp-post|wp-page" de la propia página;
+// - sin Elementor: <article class="single-page-article">;
+// - listado de categoría: las entradas y el enlace a la página siguiente.
+// Si no se reconoce ninguna, la página entera.
+const interior = (html, desde) => {
+  const re = /<(\/?)(div|section|article)\b[^>]*>/g; re.lastIndex = desde; let d = 1, m;
+  while ((m = re.exec(html))) { if (m[0].endsWith('/>')) continue; d += m[1] ? -1 : 1; if (d === 0) return html.slice(desde, m.index); }
+  return html.slice(desde);
+};
+export function zonaOriginal(html) {
+  const el = html.match(/<div data-elementor-type="wp-(?:post|page)" data-elementor-id="\d+"[^>]*>/);
+  if (el) return el[0] + interior(html, el.index + el[0].length) + '</div>';
+  const art = html.match(/<article class="single-page-article[^"]*">/);
+  if (art) return art[0] + interior(html, art.index + art[0].length) + '</article>';
+  const ent = html.match(/<div id="blog-entries"[^>]*>/);
+  if (ent) return ent[0] + interior(html, ent.index + ent[0].length) + '</div>' + (html.match(/<div class="infinite-scroll-nav clr">[\s\S]*?<\/div><\/div>/)?.[0] ?? '');
+  const vacia = html.match(/<div class="page-content">[\s\S]*?<\/div><!-- \.page-content -->/);
+  if (vacia) return vacia[0];
+  return html;
+}
+// En la web nueva: el <main id="contenido">
+export const zonaNueva = (html) => html.match(/<main id="contenido">[\s\S]*?<\/main>/)?.[0] || html;

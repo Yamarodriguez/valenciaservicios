@@ -1,0 +1,410 @@
+{
+ "slug": "reformas-valencia__presupuesto",
+ "slug_wp": "presupuesto",
+ "id": "7106",
+ "tipo": "page",
+ "title": "PRESUPUESTO",
+ "url": "https://www.valenciaservicios.com/reformas-valencia/presupuesto/",
+ "meta_title_yoast": "reformas valencia presupuesto %%sep%% %%sitename%% Pide tu presupuesto",
+ "meta_description": "reformas valencia presupuesto, realizamos tu presupuesto sin costo, te asesoramos en lo que necesites. Profesionales, reformas presupuestos",
+ "palabra_clave": "Presupuestos",
+ "menu": "",
+ "logo": "/img/2020/04/Captura-de-pantalla-2020-04-02-a-las-1.55.39.png",
+ "foto_destacada": "/img/2020/07/reformas-valencia-presupuesto.jpg",
+ "fecha": "2020-07-21 21:58:13",
+ "modificada": "2020-07-21 22:05:07",
+ "fecha_gmt": "2020-07-21 19:58:13",
+ "modificada_gmt": "2020-07-21 20:05:07",
+ "h1_es_titulo": true,
+ "fondos": [
+  "/img/2020/04/Diseño-sin-título-5.png"
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "¿Presupuestos de reformas en valencia?",
+   "s": 1
+  },
+  {
+   "type": "heading",
+   "tag": "h3",
+   "text": "Presupuesto",
+   "s": 1
+  },
+  {
+   "type": "text",
+   "text": "¿Quieres realizar una reforma en valencia, ? ¿Quieres realizar una reforma en el hogar y hacer modificaciones en las instalaciones? Pide precio y presupuesto online. Tendrás tu presupuesto en un minuto. Sin costo ni compromiso Puedes enviar tu foto o video por Whatsapp o puede llamarnos o escribiendo en el formulario de contacto del problema a resolver y te devolvemos soluciones y un presupuesto Gratis Reforma valencia presupueso: Presupuesto de baño, presupuesto de cocinas, presupuesto de reformas integrales, presupuesto completos.",
+   "html": "<p>¿Quieres realizar una reforma en valencia, ? ¿Quieres realizar una reforma en el hogar y hacer modificaciones en las instalaciones?</p><p>Pide precio y presupuesto online. Tendrás tu presupuesto en un minuto. Sin costo ni compromiso </p><p>Puedes enviar tu foto o video por Whatsapp o puede llamarnos o escribiendo en el formulario de contacto del problema a resolver y te devolvemos soluciones y un presupuesto Gratis</p><p>Reforma valencia presupueso: Presupuesto de baño, presupuesto de cocinas, presupuesto de reformas integrales, presupuesto completos.</p>",
+   "s": 1
+  },
+  {
+   "type": "image",
+   "src": "/img/2020/07/reformas-valencia-presupuesto.jpg",
+   "alt": "reformas-valencia-presupuesto",
+   "size": "large",
+   "wpid": 7107,
+   "s": 1
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Solicita Presupuesto de reforma en valencia",
+   "s": 3
+  },
+  {
+   "type": "text",
+   "text": "Cuéntanos tu idea y recibe un presupuesto detallado gratis y sin compromiso",
+   "html": "<p style=\"text-align: left;\">Cuéntanos tu idea y recibe un presupuesto detallado gratis y sin compromiso</p>",
+   "s": 3
+  },
+  {
+   "type": "heading",
+   "tag": "p",
+   "text": "[popup_anything id=\"5448\"]",
+   "s": 3,
+   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "¿Quieres un presupuesto?",
+   "s": 4
+  },
+  {
+   "type": "text",
+   "text": "Cuéntanos tu idea y recibe un presupuesto detallado gratis y sin compromiso",
+   "html": "<p style=\"text-align: center;\">Cuéntanos tu idea y recibe un presupuesto detallado gratis y sin compromiso</p>",
+   "s": 4
+  },
+  {
+   "type": "text",
+   "text": "Pide tu presupuesto",
+   "html": "<p style=\"text-align: center;\"><strong>Pide tu presupuesto</strong></p>",
+   "s": 4
+  },
+  {
+   "type": "heading",
+   "tag": "p",
+   "text": "[popup_anything id=\"5448\"]",
+   "s": 4,
+   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+  },
+  {
+   "type": "button",
+   "text": "Por WhatsApp",
+   "size": "sm",
+   "href": "whatsapp://send/?phone=34666171391&text",
+   "s": 4
+  },
+  {
+   "type": "heading",
+   "tag": "h2",
+   "text": "Donde estamos presupuesto valencia",
+   "s": 5
+  },
+  {
+   "type": "map",
+   "address": "valencia españa",
+   "s": 5
+  }
+ ],
+ "elementor": [
+  {
+   "t": "s",
+   "id": "3d4b241",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-3d4b241 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "e175476",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-e175476",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "e0926a7",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-e0926a7 elementor-widget elementor-widget-spacer"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-e175476"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-3d4b241 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "fb58391",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-fb58391 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "89af7a5",
+     "cls": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-89af7a5",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "b94256b",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 0,
+       "clase": "elementor-element elementor-element-b94256b elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "1439cb8",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h3",
+       "size": "default",
+       "b": 1,
+       "clase": "elementor-element elementor-element-1439cb8 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "0439440",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 2,
+       "clase": "elementor-element elementor-element-0439440 elementor-widget elementor-widget-text-editor"
+      }
+     ],
+     "clase": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-89af7a5"
+    },
+    {
+     "t": "k",
+     "id": "0f1528f",
+     "cls": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-0f1528f",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "c65c407",
+       "wt": "image",
+       "cls": "elementor-widget elementor-widget-image",
+       "b": 3,
+       "clase": "elementor-element elementor-element-c65c407 elementor-widget elementor-widget-image"
+      }
+     ],
+     "clase": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-0f1528f"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-fb58391 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "366751d",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-366751d elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "bcbd0e7",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-bcbd0e7",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "649d8fd",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-649d8fd elementor-widget elementor-widget-spacer"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-bcbd0e7"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-366751d elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "1d2b65f",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-1d2b65f elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "a167772",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-a167772",
+     "hijos": [
+      {
+       "t": "s",
+       "id": "9f98e84",
+       "cls": "elementor-section elementor-inner-section elementor-element elementor-element-9f98e84 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+       "gap": "default",
+       "hijos": [
+        {
+         "t": "k",
+         "id": "c3852df",
+         "cls": "elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-c3852df",
+         "hijos": [
+          {
+           "t": "w",
+           "id": "8339e7b",
+           "wt": "heading",
+           "cls": "elementor-widget elementor-widget-heading",
+           "tag": "h2",
+           "size": "default",
+           "b": 4,
+           "clase": "elementor-element elementor-element-8339e7b elementor-widget elementor-widget-heading"
+          },
+          {
+           "t": "w",
+           "id": "999839b",
+           "wt": "text-editor",
+           "cls": "elementor-widget elementor-widget-text-editor",
+           "b": 5,
+           "clase": "elementor-element elementor-element-999839b elementor-widget elementor-widget-text-editor"
+          }
+         ],
+         "clase": "elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-c3852df"
+        },
+        {
+         "t": "k",
+         "id": "b7a4555",
+         "cls": "elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-b7a4555",
+         "hijos": [
+          {
+           "t": "w",
+           "id": "30f8d23",
+           "wt": "spacer",
+           "cls": "elementor-widget elementor-widget-spacer",
+           "clase": "elementor-element elementor-element-30f8d23 elementor-widget elementor-widget-spacer"
+          },
+          {
+           "t": "w",
+           "id": "9ee7403",
+           "wt": "heading",
+           "cls": "elementor-widget-mobile__width-initial elementor-widget elementor-widget-heading",
+           "tag": "p",
+           "size": "default",
+           "b": 6,
+           "clase": "elementor-element elementor-element-9ee7403 elementor-widget-mobile__width-initial elementor-widget elementor-widget-heading"
+          }
+         ],
+         "clase": "elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-b7a4555"
+        }
+       ],
+       "clase": "elementor-section elementor-inner-section elementor-element elementor-element-9f98e84 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-a167772"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-1d2b65f elementor-hidden-phone elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "8facdee",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-8facdee elementor-hidden-desktop elementor-hidden-tablet elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "48102d4",
+     "cls": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-48102d4",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "e451684",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-e451684 elementor-widget elementor-widget-spacer"
+      },
+      {
+       "t": "w",
+       "id": "764dcfb",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 7,
+       "clase": "elementor-element elementor-element-764dcfb elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "5eaacb9",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 8,
+       "clase": "elementor-element elementor-element-5eaacb9 elementor-widget elementor-widget-text-editor"
+      },
+      {
+       "t": "w",
+       "id": "7382a2b",
+       "wt": "text-editor",
+       "cls": "elementor-widget elementor-widget-text-editor",
+       "b": 9,
+       "clase": "elementor-element elementor-element-7382a2b elementor-widget elementor-widget-text-editor"
+      },
+      {
+       "t": "w",
+       "id": "f99955a",
+       "wt": "heading",
+       "cls": "elementor-widget-mobile__width-initial elementor-widget elementor-widget-heading",
+       "tag": "p",
+       "size": "default",
+       "b": 10,
+       "clase": "elementor-element elementor-element-f99955a elementor-widget-mobile__width-initial elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "3c8bcb6",
+       "wt": "button",
+       "cls": "elementor-align-center elementor-widget elementor-widget-button",
+       "b": 11,
+       "clase": "elementor-element elementor-element-3c8bcb6 elementor-mobile-align-center elementor-align-center elementor-widget elementor-widget-button"
+      },
+      {
+       "t": "w",
+       "id": "b69706e",
+       "wt": "spacer",
+       "cls": "elementor-widget elementor-widget-spacer",
+       "clase": "elementor-element elementor-element-b69706e elementor-widget elementor-widget-spacer"
+      }
+     ],
+     "clase": "elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-48102d4"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-8facdee elementor-section-stretched elementor-hidden-desktop elementor-hidden-tablet elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  },
+  {
+   "t": "s",
+   "id": "5173587",
+   "cls": "elementor-section elementor-top-section elementor-element elementor-element-5173587 elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+   "gap": "default",
+   "hijos": [
+    {
+     "t": "k",
+     "id": "7de9493",
+     "cls": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-7de9493",
+     "hijos": [
+      {
+       "t": "w",
+       "id": "9d765b6",
+       "wt": "heading",
+       "cls": "elementor-widget elementor-widget-heading",
+       "tag": "h2",
+       "size": "default",
+       "b": 12,
+       "clase": "elementor-element elementor-element-9d765b6 elementor-widget elementor-widget-heading"
+      },
+      {
+       "t": "w",
+       "id": "0deb926",
+       "wt": "google_maps",
+       "cls": "elementor-widget elementor-widget-google_maps",
+       "b": 13,
+       "clase": "elementor-element elementor-element-0deb926 elementor-widget elementor-widget-google_maps"
+      }
+     ],
+     "clase": "elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-7de9493"
+    }
+   ],
+   "clase": "elementor-section elementor-top-section elementor-element elementor-element-5173587 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+  }
+ ]
+}

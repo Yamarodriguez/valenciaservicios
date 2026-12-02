@@ -1,0 +1,35 @@
+---
+// Un elemento del árbol de Elementor con el mismo marcado que la web viva:
+// sección (t 's') > columna (t 'k') > widget (t 'w'), o contenedor (t 'c').
+// Las clases salen de la web viva (n.clase, ver scripts/extraer-xml.mjs); si no
+// hay copia viva, de los ajustes de Elementor. Así la colocación de cada página
+// (public/diseno/post-<id>.css) se aplica igual.
+import Widget from './Widget.astro';
+
+interface Props { n: any; blocks: any[]; primeraFoto?: number; pagina?: string }
+const { n, blocks, primeraFoto, pagina = '' } = Astro.props as Props;
+const clase = n.clase || (n.t === 's' || n.t === 'k' ? n.cls : `elementor-element elementor-element-${n.id} ${n.cls}`);
+const hijos = n.hijos ?? [];
+const caja = n.t === 'c' && /\be-con-boxed\b/.test(clase);
+---
+{n.t === 's' ? (
+  <section class={clase} data-id={n.id} data-element_type="section">
+    <div class={`elementor-container elementor-column-gap-${n.gap || 'default'}`}>
+      {hijos.map((h: any) => <Astro.self n={h} blocks={blocks} primeraFoto={primeraFoto} pagina={pagina} />)}
+    </div>
+  </section>
+) : n.t === 'k' ? (
+  <div class={clase} data-id={n.id} data-element_type="column">
+    <div class={`elementor-widget-wrap${hijos.length ? ' elementor-element-populated' : ''}`}>
+      {hijos.map((h: any) => <Astro.self n={h} blocks={blocks} primeraFoto={primeraFoto} pagina={pagina} />)}
+    </div>
+  </div>
+) : n.t === 'c' ? (
+  <div class={clase} data-id={n.id} data-element_type="container">
+    {caja
+      ? <div class="e-con-inner">{hijos.map((h: any) => <Astro.self n={h} blocks={blocks} primeraFoto={primeraFoto} pagina={pagina} />)}</div>
+      : hijos.map((h: any) => <Astro.self n={h} blocks={blocks} primeraFoto={primeraFoto} pagina={pagina} />)}
+  </div>
+) : (
+  <Widget n={n} clase={clase} b={n.b !== undefined ? blocks[n.b] : undefined} prioridad={n.b !== undefined && n.b === primeraFoto} />
+)}

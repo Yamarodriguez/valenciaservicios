@@ -1,0 +1,53 @@
+---
+// Todas las páginas (también la portada) salen de src/content/pages/*.json, con
+// la misma URL que en WordPress y el mismo contenido:
+// - las de Elementor: el árbol de secciones, columnas y widgets con sus clases;
+// - las 8 sin Elementor (legales, fontanero…): el texto que pinta la web viva;
+// - las 6 que en vivo enseñan el listado de una categoría (/instalacion/…) y sus
+//   páginas siguientes (/instalacion/page/2/…): ese listado.
+// Las 3 que la web viva redirige (pintor-elche…) no se publican: van con 301 en netlify.toml.
+import Base from '../layouts/Base.astro';
+import Nodo from '../components/elementor/Nodo.astro';
+import { seoDe } from '../lib/seo';
+import { migasDe } from '../lib/migas';
+import { sinIndexar } from '../lib/indexar';
+import { htmlVivo, htmlElementor } from '../lib/elementor';
+
+export async function getStaticPaths() {
+  const { paginas } = await import('../lib/paginas');
+  return paginas.filter((p: any) => !p.redirige_a).map((data: any) => {
+    const ruta = new URL(data.url).pathname.replace(/^\/|\/$/g, '');
+    return { params: { slug: ruta || undefined }, props: { data } };
+  });
+}
+
+const { data } = Astro.props as { data: any };
+const seo = seoDe(data.slug);
+const nombre = String(data.title || '').replace(/<[^>]+>/g, '');
+const primeraFoto = data.blocks.findIndex((b: any) => b.type === 'image' && !b.no_vivo);
+const tipoElementor = data.tipo === 'post' ? 'wp-post' : 'wp-page';
+---
+<Base
+  title={seo.titulo || data.title}
+  description={seo.descripcion}
+  canonical={data.url}
+  menu={data.menu}
+  idPagina={data.archivo || data.sin_elementor ? undefined : data.id}
+  imagen={seo.imagen}
+  migas={migasDe(data.url, nombre, data.menu)}
+  fechas={{ publicada: data.fecha_gmt, modificada: data.modificada_gmt }}
+  indexar={!seo.noindex && !sinIndexar.has(data.slug)}
+  cabecera={data.cabecera !== false}
+  pie={data.pie !== false}
+>
+  {data.h1_es_titulo && <h1 class="h1-titulo contenedor">{nombre}</h1>}
+  {data.archivo ? (
+    <div class="archivo contenedor" set:html={htmlVivo(data.archivo_html)} />
+  ) : data.sin_elementor ? (
+    <article class="entry contenedor" set:html={data.html_vivo !== undefined ? htmlVivo(data.html_vivo) : htmlElementor(data.html)} />
+  ) : (
+    <div data-elementor-type={tipoElementor} data-elementor-id={data.id} class={`elementor elementor-${data.id}`}>
+      {data.elementor.map((n: any) => <Nodo n={n} blocks={data.blocks} primeraFoto={primeraFoto} pagina={data.slug} />)}
+    </div>
+  )}
+</Base>

@@ -1,0 +1,43 @@
+# valenciaservicios.com — migración de WordPress a Astro
+Yama, no técnico: castellano de España, de tú, sin jerga. Lo hace Claude.
+Cada informe dice el estado (local / commit / main publicado).
+
+## Decisiones
+Diseño B (nuevo, «más profesional») decidido el 01-12-2026; referencias y colores se piden en la Fase 3. El resto del formulario, más adelante.
+Diseño B · Países [España + Argentina, ?] · Títulos [?] · Repetido [?] · Sin clics [?] · DNS en OVH (se quedan, por defecto)
+
+## Datos
+GA4 [? hoy GTM-PRRF4KT + UA-146268786-1] · AdSense ca-pub-7333712322602518 (ads.txt ya lo tiene) · mensaje de privacidad UE [?]
+Verificación Google: meta zdP9y3TGjCzD-JXGiS8LiMLhERF7dDiIiGcl48r0n1A · Bing: no se ve
+Formulario avisa a: el Hotmail de los 8 formularios de CF7 (confirmar)
+Titular [?] · teléfono 666 171 391 · WhatsApp/correo/horario [?]
+Servicios sí [?] / no [?] · Palabras prohibidas [?] · Con clics en 16 meses: 225 de 507 URL (2.521 clics)
+Repositorio [?] · Netlify [?] · DNS y correo en OVH
+
+## Origen
+origen/: 9 XML (extraer-xml.mjs los lee todos juntos; saca páginas Y entradas), search-console/ (16 meses), dns-antes.json.
+367 páginas + 140 entradas. La entrada de-piscina-valencia vive en /reformas/de-piscina-valencia/ (el XML dice otra): usar la viva.
+WordPress tiene redirecciones propias (pintor-elche → pintores-en-elche…) y acepta mayúsculas/sin barra: falta la lista del plugin.
+Dominio con www en todo (site.json, astro.config). La web viva no tiene Open Graph (el kit añade el básico).
+
+## Reglas
+Método: skill migrar-wordpress (reglas.md siempre; de fases.md solo la fase que toque).
+Original intocable salvo petición; cambios en src/data/cambios-aprobados.json.
+Nada inventado: solo fuentes abiertas. Todo a 0 antes de subir.
+Agentes: no escriben en el proyecto. Una sola sesión por carpeta.
+
+## Estado
+Fase 0 hecha (01-12-2026): informes/inventario.md. Interruptor de Google: apagado.
+Fase 1 hecha (01-12-2026), solo en local: informes/fase1.md. 504 HTML en referencia/, fotos en public/img/, estilos-wordpress/.
+Fase 2 hecha en local (01-12-2026): informes/fase2.md. `npm run generar` y `npm run todo` a 0 (8 pasos, con
+comprobar-urls: 528 URL de Google existen o redirigen). Sin commit ni publicar. Lo esencial:
+- Elementor antiguo (sección › columna › widget): clases, recortes de foto y shortcodes salen de referencia/.
+- 6 URL (/instalacion/, /electricista/, /reformas/, /presupuesto/, /servicios-electricos/, /interruptores-electricos/)
+  enseñan en vivo el listado de su categoría: se copia, con /page/N/ (scripts/bajar-archivos.mjs).
+- 18 páginas sin cabecera en vivo y 14 sin pie: se copian igual (decidir en la Fase 3).
+- 29 redirecciones en netlify.toml; las de enlaces internos, preguntadas a la web viva (redirecciones-desde-vivo.mjs).
+- Fallos del original intactos: src/data/fallos-original.json (avisos del validador). base.css es provisional.
+- rollup va como @rollup/wasm-node: Windows bloquea el binario nativo.
+Vídeos comprimidos con el mismo nombre (Yama, 01-12-2026): public/img pasa de 1,2 GB a 498 MB y va a git; originales en origen/videos-originales/.
+Antes de publicar en netlify.app: GitHub + Netlify.
+Espera a Yama: GitHub y Netlify, formulario, lista de redirecciones del plugin, captura DNS, logo, /author/aire/.

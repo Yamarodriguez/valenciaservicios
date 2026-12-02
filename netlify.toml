@@ -1,0 +1,159 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# --- Caché: estilos y fotos no cambian de nombre al cambiar de contenido ---
+[[headers]]
+  for = "/diseno/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+# --- La copia en netlify.app redirige al dominio para que Google no la vea como duplicada.
+# APAGADA hasta la Fase 7 (se enciende con el dominio ya publicado; poner el nombre del sitio).
+# [[redirects]]
+#   from = "https://NOMBRE-DEL-SITIO.netlify.app/*"
+#   to = "https://www.valenciaservicios.com/:splat"
+#   status = 301
+#   force = true
+
+# --- Direcciones de la web antigua en WordPress ---
+# Las fotos tenían la ruta /wp-content/uploads/AAAA/MM/foto.jpg y ahora están en /img/AAAA/MM/.
+# Conserva el posicionamiento en Google Imágenes y los enlaces de otras webs.
+[[redirects]]
+  from = "/wp-content/uploads/*"
+  to = "/img/:splat"
+  status = 301
+
+# Mapas del sitio de Yoast que Google ya conoce -> el mapa nuevo.
+[[redirects]]
+  from = "/sitemap_index.xml"
+  to = "/sitemap.xml"
+  status = 301
+[[redirects]]
+  from = "/page-sitemap.xml"
+  to = "/sitemap.xml"
+  status = 301
+[[redirects]]
+  from = "/post-sitemap.xml"
+  to = "/sitemap.xml"
+  status = 301
+[[redirects]]
+  from = "/elementskit_content-sitemap.xml"
+  to = "/sitemap.xml"
+  status = 301
+[[redirects]]
+  from = "/oceanwp_library-sitemap.xml"
+  to = "/sitemap.xml"
+  status = 301
+
+# Feed de WordPress -> portada.
+[[redirects]]
+  from = "/feed/*"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/comments/feed/*"
+  to = "/"
+  status = 301
+
+# Categorías: WordPress ya mandaba /category/instalacion/ a /instalacion/.
+[[redirects]]
+  from = "/category/*"
+  to = "/:splat"
+  status = 301
+
+# --- Redirecciones que ya hacía la web viva (informes/redirecciones-vivas.json y las
+# comprobadas en vivo el 01-12-2026, informes/redirecciones-comprobadas.json) ---
+# Páginas publicadas en WordPress que la web viva ya mandaba a otra:
+[[redirects]]
+  from = "/pintor-elche/"
+  to = "/pintores-en-elche/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pintor-gandia/"
+  to = "/pintores-en-gandia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pintor-paterna/"
+  to = "/pintores-en-paterna/"
+  status = 301
+  force = true
+
+# --- Enlaces del contenido que solo funcionaban porque WordPress redirige (generado) ---
+[[redirects]]
+  from = "/construccion-piscinas-Aldaia-aldaya/"
+  to = "/construccion-piscinas-aldaia-aldaya/"
+  status = 301
+[[redirects]]
+  from = "/construccion-piscinas-Mislata/"
+  to = "/construccion-piscinas-mislata/"
+  status = 301
+[[redirects]]
+  from = "/construccion-piscinas-Ontinyent/"
+  to = "/construccion-piscinas-ontinyent/"
+  status = 301
+[[redirects]]
+  from = "/electricista-valencia/emergencia-valencia/"
+  to = "/electricista/emergencia-valencia/"
+  status = 301
+[[redirects]]
+  from = "/electricista-valencia/precio-electricista-valencia/"
+  to = "/precio-electricista-valencia/"
+  status = 301
+[[redirects]]
+  from = "/electricista/urgente-valencia/"
+  to = "/electricista-valencia/"
+  status = 301
+[[redirects]]
+  from = "/electricista/valencia"
+  to = "/electricista/picassent/"
+  status = 301
+[[redirects]]
+  from = "/electricista/VALENCIA/"
+  to = "/electricista/picassent/"
+  status = 301
+[[redirects]]
+  from = "/empresa/reformas/de-bano-tavernes-blanques/"
+  to = "/reformas/de-bano-tavernes-blanques/"
+  status = 301
+[[redirects]]
+  from = "/empresa/reformas/valencia/"
+  to = "/electricista/picassent/"
+  status = 301
+[[redirects]]
+  from = "/instalacion/aire-acondicionado-ALCASSER"
+  to = "/instalacion/aire-acondicionado-alcasser/"
+  status = 301
+[[redirects]]
+  from = "/instalacion/aire-acondicionado-ALGINET"
+  to = "/instalacion/aire-acondicionado-alginet/"
+  status = 301
+[[redirects]]
+  from = "/instalacion/aire-acondicionado-ALZIRA/"
+  to = "/instalacion/aire-acondicionado-alzira/"
+  status = 301
+[[redirects]]
+  from = "/instalacion/aire-acondicionado-IBIZA/"
+  to = "/instalacion/aire-acondicionado-ibiza/"
+  status = 301
+[[redirects]]
+  from = "/instalacion/aire-acondicionado-JATIVA-XATIVA"
+  to = "/instalacion/aire-acondicionado-xativa/"
+  status = 301
+[[redirects]]
+  from = "/instalacion/aire-acondicionado-PATERNA/"
+  to = "/instalacion/aire-acondicionado-paterna/"
+  status = 301
+[[redirects]]
+  from = "/instalacion/aire-acondicionado-SAGUNTO/"
+  to = "/instalacion/aire-acondicionado-sagunto/"
+  status = 301

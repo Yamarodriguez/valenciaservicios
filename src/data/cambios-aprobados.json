@@ -1,0 +1,8 @@
+{
+ "_nota": "Cambios del original aprobados por Yama. De momento, ninguno (01-12-2026): la web nueva copia el original tal cual, fallos incluidos. Los aplica scripts/extraer-xml.mjs al contenido y scripts/erratas.mjs al original antes de comparar.",
+ "enlaces_rotos": { "descripcion": "Enlaces a páginas que no existen → otra página. Ninguno aprobado.", "cambios": {} },
+ "botones_sin_destino": { "descripcion": "Botones sin enlace → destino. Ninguno aprobado.", "por_texto": {} },
+ "quitar_textos": { "descripcion": "Textos que se quitan. Ninguno aprobado.", "bloques": [] },
+ "tarjetas_sin_enlace": { "descripcion": "Tarjetas sin enlace → destino. Ninguna aprobada.", "por_titulo": {} },
+ "paginas_sin_indexar": { "descripcion": "Páginas fuera de Google (noindex). Ninguna aprobada (formulario, punto 15).", "paginas": [] }
+}
