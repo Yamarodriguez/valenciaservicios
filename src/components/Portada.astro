@@ -47,7 +47,8 @@ const flecha = 'M5 12h14M13 6l6 6-6 6';
   <section class="pn-hero">
     <div class="pn-hero-texto">
       <p class="pn-aviso"><span></span>{P.hero.aviso}</p>
-      <h1>{P.hero.titulo}{' '}<span>{P.hero.subtitulo}</span></h1>
+      <h1>{P.hero.titulo}</h1>
+      <p class="pn-sub">{P.hero.subtitulo}</p>
       <p class="pn-entrada">{P.hero.texto}</p>
       <form class="pn-buscador" role="search" hidden data-buscador>
         <label for="pn-buscar" class="solo-lectores">Busca un servicio o tu pueblo</label>
@@ -77,7 +78,7 @@ const flecha = 'M5 12h14M13 6l6 6-6 6';
 
   <section class="pn-bloque">
     <div class="pn-cabeza">
-      <h2>{P.categorias.titulo}</h2>
+      <p class="pn-ante">{P.categorias.antetitulo}</p><h2>{P.categorias.titulo}</h2>
       <p>{P.categorias.texto}</p>
     </div>
     <ul class="pn-categorias">
@@ -88,13 +89,13 @@ const flecha = 'M5 12h14M13 6l6 6-6 6';
   </section>
 
   <section class="pn-bloque pn-bloque-claro">
-    <div class="pn-cabeza"><h2>{P.destacados.titulo}</h2></div>
+    <div class="pn-cabeza"><p class="pn-ante">{P.destacados.antetitulo}</p><h2>{P.destacados.titulo}</h2></div>
     <ul class="pn-destacados">
       {P.destacados.items.map((d, i) => (
         <li class={i === 0 ? 'pn-grande' : undefined}>
           <a href={d.url}>
             <Foto src={d.foto} alt="" sizes={i === 0 ? '(max-width: 900px) 95vw, 600px' : '(max-width: 900px) 95vw, 300px'} />
-            <span class="pn-destacado-texto"><strong>{d.nombre}</strong><span>{d.texto}</span><span class="pn-ver">Ver <svg viewBox="0 0 24 24" aria-hidden="true"><path d={flecha}/></svg></span></span>
+            <div class="pn-destacado-texto"><h3>{d.nombre}</h3><span>{d.texto}</span><span class="pn-ver">Ver <svg viewBox="0 0 24 24" aria-hidden="true"><path d={flecha}/></svg></span></div>
           </a>
         </li>
       ))}
@@ -102,14 +103,14 @@ const flecha = 'M5 12h14M13 6l6 6-6 6';
   </section>
 
   <section class="pn-bloque">
-    <div class="pn-cabeza"><h2>{P.directorio.titulo}</h2></div>
+    <div class="pn-cabeza"><p class="pn-ante">{P.directorio.antetitulo}</p><h2>{P.directorio.titulo}</h2></div>
     <div class="pn-directorio">
       {P.directorio.grupos.map((g) => (
         <div class="pn-grupo">
           <h3><a href={g.url}>{g.titulo}</a></h3>
           <p class="pn-cuenta">{totalDe(g.grupo)} páginas</p>
           <ul>{g.urls.map((u) => <li><a href={u}>{nombreDe(u)}</a></li>)}</ul>
-          <a class="pn-mas" href={g.url}>Ver {g.titulo.toLowerCase()} <svg viewBox="0 0 24 24" aria-hidden="true"><path d={flecha}/></svg></a>
+          <a class="pn-mas" href={g.url}>Ver {g.titulo.charAt(0).toLowerCase() + g.titulo.slice(1)} <svg viewBox="0 0 24 24" aria-hidden="true"><path d={flecha}/></svg></a>
         </div>
       ))}
     </div>
@@ -118,7 +119,7 @@ const flecha = 'M5 12h14M13 6l6 6-6 6';
   <section class="pn-nosotros">
     <div class="pn-nosotros-foto"><Foto src={P.nosotros.foto.src} alt={P.nosotros.foto.alt} sizes="(max-width: 900px) 95vw, 560px" /></div>
     <div class="pn-nosotros-texto">
-      <h2>{P.nosotros.titulo}</h2>
+      <p class="pn-ante">{P.nosotros.antetitulo}</p><h2>{P.nosotros.titulo}</h2>
       <p>{P.nosotros.texto}</p>
       <ul class="pn-valores">
         {P.nosotros.valores.map((v) => <li><strong>{v.titulo}</strong>{v.texto}</li>)}
@@ -128,7 +129,7 @@ const flecha = 'M5 12h14M13 6l6 6-6 6';
 
   <section class="pn-bloque pn-3d">
     <div class="pn-cabeza pn-cabeza-fila">
-      <div><h2>{P.diseno3d.titulo}</h2><p>{P.diseno3d.texto}</p></div>
+      <div><p class="pn-ante">{P.diseno3d.antetitulo}</p><h2>{P.diseno3d.titulo}</h2><p>{P.diseno3d.texto}</p></div>
       <a class="boton" href={P.diseno3d.boton.url}>{P.diseno3d.boton.texto}</a>
     </div>
     <ul class="pn-galeria">
@@ -138,23 +139,23 @@ const flecha = 'M5 12h14M13 6l6 6-6 6';
 
   <section class="pn-bloque pn-dos">
     <div class="pn-precios">
-      <h2>{P.precios.titulo}</h2>
+      <p class="pn-ante">{P.precios.antetitulo}</p><h2>{P.precios.titulo}</h2>
       <ul>{P.precios.items.map((p) => <li><a href={p.url}><span>{p.nombre}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d={flecha}/></svg></a></li>)}</ul>
     </div>
     <div class="pn-claves">
-      <h2>{P.claves.titulo}</h2>
-      <ol>{P.claves.pasos.map((c) => <li><strong>{c.titulo}</strong><p>{c.texto}</p></li>)}</ol>
+      <p class="pn-ante">{P.claves.antetitulo}</p><h2>{P.claves.titulo}</h2>
+      <ol>{P.claves.pasos.map((c) => <li><h3>{c.titulo}</h3><p>{c.texto}</p></li>)}</ol>
     </div>
   </section>
 
   <section class="pn-bloque pn-argentina">
-    <div class="pn-cabeza"><h2>{P.argentina.titulo}</h2><p>{P.argentina.texto}</p></div>
+    <div class="pn-cabeza"><p class="pn-ante">{P.argentina.antetitulo}</p><h2>{P.argentina.titulo}</h2><p>{P.argentina.texto}</p></div>
     <ul class="pn-etiquetas">{P.argentina.urls.map((u) => <li><a href={u}>{nombreDe(u)}</a></li>)}</ul>
   </section>
 
   <section class="pn-presupuesto">
     <div>
-      <h2>{P.presupuesto.titulo}</h2>
+      <p class="pn-ante">{P.presupuesto.antetitulo}</p><h2>{P.presupuesto.titulo}</h2>
       <p>{P.presupuesto.texto}</p>
     </div>
     <div class="pn-botones">

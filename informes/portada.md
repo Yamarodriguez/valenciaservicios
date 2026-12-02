@@ -65,3 +65,36 @@ Fotos: todas de la propia web (`public/img`), elegidas sin letras encima.
 - `npm run auditar`: 0 fallos (515 páginas indexables con el interruptor encendido; títulos, descripciones, canónicas, og:image, un H1, enlaces que llegan).
 - Buscador probado en la copia compilada: «termo gandia» + Intro → /termo-electrico-gandia/.
 - Capturas: `capturas/portada-nueva-ordenador.png` y `capturas/portada-nueva-movil.png`.
+
+## Después: títulos (H1, H2, H3) pensados para Google (02-12-2026)
+
+Pedido de Yama: «el h1 es valencia servicios y los h2 tienen servicios en valencia servicios etc etc, analizarlos y hacerlos seoptimizados».
+
+**Estado:** local (sin commit ni publicar).
+
+Se han usado las búsquedas de Search Console (`origen/search-console/consultas.csv`, 16 meses). Las que más clics traen son estas, y entre paréntesis las veces que se enseñó la web:
+- alquiler/precio de contenedor de escombros (24 + 13 + 8 clics);
+- instalación de aire acondicionado (16 clics; 3.261 veces);
+- casas prefabricadas y casas de contenedores;
+- electricista 24 horas;
+- pintor en Valencia (2.208 veces);
+- la marca: «valencia servicios» sale la 1.ª, pero «servicios valencia» sale la 9.ª.
+
+Los títulos de antes eran solo de adorno («¿Qué necesitas?», «Lo más pedido»…). Ahora cada título dice el servicio y el sitio, y el nombre corto queda encima como antetítulo pequeño (no es un título para Google). Solo dicen lo que ya dice la web.
+
+| Antes | Ahora |
+|---|---|
+| H1 Valencia servicios / Los servicios para tu hogar | H1 **Servicios para el hogar y empresas en Valencia** (la marca va encima: «Valencia Servicios · Más de 20 años en el sector») |
+| H2 ¿Qué necesitas? | H2 Nuestros servicios en Valencia |
+| H2 Lo más pedido | H2 Los servicios más solicitados en Valencia, con 4 H3 (casas prefabricadas, precio de contenedor de escombros en Valencia, instalación de aire acondicionado, boletín eléctrico desde 140 €) |
+| H2 Todos los servicios, por zonas | H2 Todos los servicios por zonas: Valencia, Alicante, Murcia, Madrid… (H3: alquiler de contenedores de escombros; casas prefabricadas, de contenedores y contenedores marítimos; aire acondicionado: instalación, tienda y servicio técnico; termos eléctricos: venta e instalación; electricistas y boletines eléctricos; pintores en Valencia; reformas, fontanería y construcción; construcción de piscinas; servicios de limpieza) |
+| H2 Apasionados del hogar | H2 Empresa de reformas y servicios en Valencia con más de 20 años de experiencia |
+| H2 Diseñamos en 3D para que sepas… | H2 Proyectos de reformas en 3D (la frase pasa al texto) |
+| H2 Precios y guías | H2 Precios de contenedores, boletín eléctrico, aire acondicionado y pintura |
+| H2 Claves para contratar un buen servicio… | H2 Claves para contratar una reforma con éxito (con sus 3 pasos como H3) |
+| H2 También en Argentina | H2 Servicios en Argentina: Santa Fe, Rosario, Córdoba y Mendoza |
+| H2 ¿Quieres un presupuesto? | H2 Pide presupuesto gratis y sin compromiso |
+
+Un solo H1, ningún título repetido. El título de la pestaña y de Google (`<title>`: «VALENCIA SERVICIOS - Los servicios para tu hogar - Servicios valencia») sigue siendo el de ahora, como se decidió en la Fase 4.
+
+Comprobaciones: `npm run todo` a 0, `npm run todo:visual` a 0 (un antetítulo con poco contraste, ya arreglado) y `npm run auditar` a 0.

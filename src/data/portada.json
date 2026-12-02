@@ -1,10 +1,10 @@
 {
  "_nota": "Portada nueva (pedida por Yama el 02-12-2026: «analiza todos los servicios y haz una portada mucho más profesional y bonita tomando como referencia la de Leroy Merlin»). Se enciende con diseno.json → portada_nueva. Todos los textos salen de la portada en vivo (referencia/index.html) o del título de la página enlazada; las fotos, de la propia web (public/img). Solo se han puesto las tildes que faltaban. Los servicios y su orden, del análisis de Search Console (16 meses): informes/portada.md.",
  "hero": {
-  "_origen": "H1 = título de la portada en vivo; subtítulo = el título de Google (Yoast) «Los servicios para tu hogar»; texto = primer párrafo de la portada en vivo; aviso = el titular «Servicio para el Hogar y Empresas» de la portada en vivo.",
-  "aviso": "Servicio para el hogar y empresas",
-  "titulo": "Valencia servicios",
-  "subtitulo": "Los servicios para tu hogar",
+  "_origen": "H1 nuevo para Google (ver _titulos). Aviso: la marca y los «más de 20 años en el sector» de la portada en vivo. Subtítulo: los servicios con más clics de Google y el «presupuesto gratis y sin compromiso» de la portada en vivo. Texto: primer párrafo de la portada en vivo.",
+  "aviso": "Valencia Servicios · Más de 20 años en el sector",
+  "titulo": "Servicios para el hogar y empresas en Valencia",
+  "subtitulo": "Reformas, electricistas, aire acondicionado, contenedores de escombros y casas prefabricadas, con presupuesto gratis y sin compromiso.",
   "texto": "Nos dedicamos al diseño de proyectos, reformas integrales y menores de viviendas y locales comerciales. Además contamos con un equipo de urgencias para el hogar las 24 horas.",
   "fotos": [
    {
@@ -48,7 +48,7 @@
  },
  "categorias": {
   "_origen": "Una tarjeta por servicio, a su página principal (la de Valencia). El nombre es el del menú o el título de esa página; la foto, una de esa misma página o de la portada en vivo, sin letras encima.",
-  "titulo": "¿Qué necesitas?",
+  "titulo": "Nuestros servicios en Valencia",
   "texto": "Aquí encontrarás todos los servicios para hogares y empresas: desde proyectos y construcción hasta instalaciones y venta de equipos.",
   "items": [
    {
@@ -126,11 +126,12 @@
     "url": "/proyectos/",
     "foto": "/img/2020/12/Proyectos-1024x576.jpg"
    }
-  ]
+  ],
+  "antetitulo": "¿Qué necesitas?"
  },
  "destacados": {
   "_origen": "Las 4 páginas de servicio con más clics de Google en 16 meses (Search Console), sin contar Argentina. La primera, la más grande, es la que tiene foto de verdad (los contenedores solo tienen fotos de producto sobre blanco, que lucen mejor en la tarjeta ancha). El texto pequeño sale de la descripción de Google de cada página.",
-  "titulo": "Lo más pedido",
+  "titulo": "Los servicios más solicitados en Valencia",
   "items": [
    {
     "nombre": "Casas prefabricadas",
@@ -156,11 +157,12 @@
     "url": "/boletin-electrico-valencia/",
     "foto": "/img/2020/12/electricista-4-1024x576.jpg"
    }
-  ]
+  ],
+  "antetitulo": "Lo más pedido"
  },
  "nosotros": {
   "_origen": "Textos de la portada en vivo: «Apasionados del hogar», el párrafo de los 20 años y los 4 recuadros (Materiales y colores, Diseño y funcionalidad, Confianza y compromiso, Trato personalizado).",
-  "titulo": "Apasionados del hogar",
+  "titulo": "Empresa de reformas y servicios en Valencia con más de 20 años de experiencia",
   "texto": "Valencia servicios te ofrece un grupo de expertos de más de 20 años en el sector, donde integramos distintas profesiones en una sola empresa, permitiéndonos responder a las demandas de los clientes y sus necesidades, comprometiéndonos con nuestros proyectos y ofreciendo calidad a buen precio.",
   "foto": {
    "src": "/img/2020/12/arquitecto-1024x576.jpg",
@@ -183,12 +185,13 @@
     "titulo": "Trato personalizado",
     "texto": "Asesoramiento continuo respondiendo necesidades"
    }
-  ]
+  ],
+  "antetitulo": "Apasionados del hogar"
  },
  "diseno3d": {
   "_origen": "Bloque «Reformas Diseño 3D» de la portada en vivo, con las fotos de su carrusel.",
-  "titulo": "Diseñamos en 3D para que sepas cómo van a quedar tus ideas",
-  "texto": "Diseños personalizados. Diseño y proyectos en 2D y 3D: render, infografía, desarrollo conceptual, delineante, interiorismo, montajes fotográficos y presentaciones.",
+  "titulo": "Proyectos de reformas en 3D",
+  "texto": "Diseñamos en 3D para que sepas cómo van a quedar tus ideas. Diseños personalizados. Diseño y proyectos en 2D y 3D: render, infografía, desarrollo conceptual, delineante, interiorismo, montajes fotográficos y presentaciones.",
   "boton": {
    "texto": "Ver más proyectos",
    "url": "/proyectos/"
@@ -210,11 +213,12 @@
     "src": "/img/2020/07/DORMI-2-768x432.jpg",
     "alt": "Dormitorio en 3D"
    }
-  ]
+  ],
+  "antetitulo": "Diseño 3D"
  },
  "precios": {
   "_origen": "Las páginas de precios de la web (por su dirección), con su título.",
-  "titulo": "Precios y guías",
+  "titulo": "Precios de contenedores, boletín eléctrico, aire acondicionado y pintura",
   "items": [
    {
     "nombre": "Precio contenedor escombros Valencia",
@@ -248,11 +252,12 @@
     "nombre": "Medidas de contenedores marítimos",
     "url": "/medidas-contenedores-maritimos/"
    }
-  ]
+  ],
+  "antetitulo": "Precios y guías"
  },
  "claves": {
   "_origen": "Desplegable «Claves para contratar un buen servicio y que tu reforma sea un éxito» de la portada en vivo.",
-  "titulo": "Claves para contratar un buen servicio y que tu reforma sea un éxito",
+  "titulo": "Claves para contratar una reforma con éxito",
   "pasos": [
    {
     "titulo": "Qué servicio quieres contratar",
@@ -266,15 +271,16 @@
     "titulo": "Contrata profesionales",
     "texto": "Es muy importante que el profesional cuente con una licencia que garantice su profesionalidad. Contrata siempre a un profesional autorizado."
    }
-  ]
+  ],
+  "antetitulo": "Consejos"
  },
  "directorio": {
   "_origen": "Debajo de cada servicio, sus páginas con más clics de Google en 16 meses (Search Console); en reformas, piscinas y limpieza, que casi no tienen clics, las principales por su nombre. El total de páginas de cada servicio se cuenta al compilar (src/lib/grupos.ts).",
-  "titulo": "Todos los servicios, por zonas",
+  "titulo": "Todos los servicios por zonas: Valencia, Alicante, Murcia, Madrid…",
   "grupos": [
    {
     "grupo": "contenedores de escombros",
-    "titulo": "Contenedores de escombros",
+    "titulo": "Alquiler de contenedores de escombros",
     "url": "/contenedores-escombros-valencia/",
     "urls": [
      "/precio-contenedor-escombros-valencia/",
@@ -287,7 +293,7 @@
    },
    {
     "grupo": "casas prefabricadas y de contenedores",
-    "titulo": "Casas prefabricadas y contenedores marítimos",
+    "titulo": "Casas prefabricadas, de contenedores y contenedores marítimos",
     "url": "/casas-prefabricadas-valencia/",
     "urls": [
      "/contenedores-maritimos-valencia/",
@@ -300,7 +306,7 @@
    },
    {
     "grupo": "aire acondicionado e instalaciones",
-    "titulo": "Aire acondicionado e instalaciones",
+    "titulo": "Aire acondicionado: instalación, tienda y servicio técnico",
     "url": "/instalacion/aire-acondicionado-valencia/",
     "urls": [
      "/instalacion/aire-acondicionado-precios-valencia/",
@@ -313,7 +319,7 @@
    },
    {
     "grupo": "termos eléctricos",
-    "titulo": "Termos eléctricos",
+    "titulo": "Termos eléctricos: venta e instalación",
     "url": "/termo-electrico-valencia/",
     "urls": [
      "/termo-electrico-sueca/",
@@ -339,7 +345,7 @@
    },
    {
     "grupo": "pintores",
-    "titulo": "Pintores",
+    "titulo": "Pintores en Valencia",
     "url": "/pintor-valencia/",
     "urls": [
      "/pintores-baratos-en-valencia/",
@@ -365,7 +371,7 @@
    },
    {
     "grupo": "piscinas",
-    "titulo": "Piscinas",
+    "titulo": "Construcción de piscinas",
     "url": "/construccion-piscinas-valencia/",
     "urls": [
      "/tienda-piscinas-valencia/",
@@ -378,7 +384,7 @@
    },
    {
     "grupo": "limpieza",
-    "titulo": "Limpieza",
+    "titulo": "Servicios de limpieza",
     "url": "/limpieza-valencia/",
     "urls": [
      "/limpieza/",
@@ -387,12 +393,13 @@
      "/limpieza-ibiza/"
     ]
    }
-  ]
+  ],
+  "antetitulo": "Por pueblos y ciudades"
  },
  "argentina": {
   "_origen": "Las 15 páginas de Argentina (src/data/paises.json), por clics de Google.",
-  "titulo": "También en Argentina",
-  "texto": "Santa Fe, Rosario, Córdoba, Mendoza…",
+  "titulo": "Servicios en Argentina: Santa Fe, Rosario, Córdoba y Mendoza",
+  "texto": "Aire acondicionado, casas prefabricadas, contenedores de escombros, termos y pintores.",
   "urls": [
    "/instalacion/aire-acondicionado-santa-fe/",
    "/casas-prefabricadas-argentina/",
@@ -409,11 +416,14 @@
    "/termo-electrico-santa-fe/",
    "/fotografo-santa-fe/",
    "/pintor-santa-fe/"
-  ]
+  ],
+  "antetitulo": "También en Argentina"
  },
  "presupuesto": {
   "_origen": "Bloque «¿Quieres un presupuesto?» de la portada en vivo.",
-  "titulo": "¿Quieres un presupuesto?",
-  "texto": "Cuéntanos tu idea y recibe un presupuesto detallado gratis y sin compromiso."
- }
+  "titulo": "Pide presupuesto gratis y sin compromiso",
+  "texto": "Cuéntanos tu idea y recibe un presupuesto detallado.",
+  "antetitulo": "¿Quieres un presupuesto?"
+ },
+ "_titulos": "Títulos (H1, H2 y H3) reescritos para Google a petición de Yama (02-12-2026: «analizarlos y hacerlos seoptimizados»), con las búsquedas que más traen de Search Console (origen/search-console/consultas.csv): contenedores de escombros, instalación de aire acondicionado, casas prefabricadas, electricista, pintor, «servicios valencia». Solo dicen lo que ya dice la web. El nombre corto de antes queda como antetítulo pequeño encima."
 }
