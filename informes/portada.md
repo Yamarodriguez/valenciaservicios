@@ -70,7 +70,7 @@ Fotos: todas de la propia web (`public/img`), elegidas sin letras encima.
 
 Pedido de Yama: «el h1 es valencia servicios y los h2 tienen servicios en valencia servicios etc etc, analizarlos y hacerlos seoptimizados».
 
-**Estado:** local (sin commit ni publicar).
+**Estado:** main publicado (commit eb051ab, con el visto bueno de Yama: «Sí, súbelos»). Comprobado en valenciaservicios.netlify.app: el H1 y los 9 H2 nuevos, y sigue con noindex.
 
 Se han usado las búsquedas de Search Console (`origen/search-console/consultas.csv`, 16 meses). Las que más clics traen son estas, y entre paréntesis las veces que se enseñó la web:
 - alquiler/precio de contenedor de escombros (24 + 13 + 8 clics);

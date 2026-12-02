@@ -58,7 +58,7 @@ página (src/lib/seo.ts); /llms.txt por grupos (src/lib/grupos.ts); robots como 
 Diseño encajonado + arreglos de huecos y tarjetas (informes/fase4.md, al final): commit 319b0da, publicado en netlify.app (noindex).
 Portada nueva (02-12-2026): buscador, servicios con foto, lo más pedido, todos los servicios; no se compara con la vieja
 (cambios-aprobados.json → paginas_rediseñadas). Commit 7f6a5a1, publicada en netlify.app (noindex); todo, visual y auditar a 0.
-Títulos H1/H2/H3 de la portada para Google (Yama, 02-12-2026), con las búsquedas de Search Console: solo en local, informes/portada.md.
+Títulos H1/H2/H3 de la portada para Google (Yama, 02-12-2026), con las búsquedas de Search Console: commit eb051ab, publicados en netlify.app (noindex). informes/portada.md.
 Siguiente: Fase 5 (formulario), en sesión nueva.
 Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), formulario, lista de redirecciones del plugin, captura DNS, logo,
 dirección del titular, mensaje de privacidad UE en AdSense.
