@@ -1,1 +1,10 @@
-{ "_nota": "Títulos y descripciones nuevos aprobados por Yama. Ninguno (formulario, punto 13, pendiente).", "paginas": {} }
+{
+ "_nota": "Títulos y descripciones nuevos aprobados por Yama. Mandan sobre los de la web vieja (src/lib/seo.ts) y comparar-seo los da por buenos.",
+ "paginas": {
+  "index": {
+   "_aprobado": "Yama, 02-12-2026: «Sí, mejóralo» (el título de Google y de la pestaña de la portada). Antes: «VALENCIA SERVICIOS - Los servicios para tu hogar - Servicios valencia» y «Valencia servicios, servicios para el hogar: reformas integrales, construccion, baños, cocinas, diseño 3d, piscinas, instalaciones, limpieza». Hecho con las búsquedas de Search Console: «servicios valencia» (9.ª posición) y los servicios con más clics. Solo dice lo que ya dice la web (presupuesto gratis, 24 horas).",
+   "titulo": "Servicios para el hogar en Valencia | Valencia Servicios",
+   "descripcion": "Reformas, electricistas, aire acondicionado, termos, contenedores de escombros y casas prefabricadas en Valencia. Presupuesto gratis y atención 24 horas."
+  }
+ }
+}

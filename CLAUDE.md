@@ -8,7 +8,7 @@ Interruptores del diseño en src/data/diseno.json: cabecera y pie en las 18 pág
 teléfono en la cabecera y bloque «Más páginas de…» (los dos de la Fase 4), encajonado (Yama, 02-12-2026: caja de 1280 px)
 y portada_nueva (Yama, 02-12-2026: «como la de Leroy Merlin»; textos en src/data/portada.json, informes/portada.md).
 Diseño B · DNS en OVH (se quedan, por defecto). Por recomendación (Yama: «sigue», 02-12-2026; se pueden cambiar, ver informes/fase4.md):
-Países: todo en la raíz (15 de Argentina en src/data/paises.json) · Títulos: los de ahora · Repetido: se deja · Sin clics: se quedan ·
+Países: todo en la raíz (15 de Argentina en src/data/paises.json) · Títulos: los de ahora (salvo la portada: seo-aprobado.json, Yama 02-12-2026) · Repetido: se deja · Sin clics: se quedan ·
 AEO: llms.txt + datos + robots, sin reescribir textos (eso, después del lanzamiento) · WhatsApp sin el 34 arreglado (cambios-aprobados.json)
 
 ## Datos
@@ -59,6 +59,7 @@ Diseño encajonado + arreglos de huecos y tarjetas (informes/fase4.md, al final)
 Portada nueva (02-12-2026): buscador, servicios con foto, lo más pedido, todos los servicios; no se compara con la vieja
 (cambios-aprobados.json → paginas_rediseñadas). Commit 7f6a5a1, publicada en netlify.app (noindex); todo, visual y auditar a 0.
 Títulos H1/H2/H3 de la portada para Google (Yama, 02-12-2026), con las búsquedas de Search Console: commit eb051ab, publicados en netlify.app (noindex). informes/portada.md.
+Título y descripción de Google de la portada nuevos (seo-aprobado.json, Yama 02-12-2026): solo en local.
 Siguiente: Fase 5 (formulario), en sesión nueva.
 Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), formulario, lista de redirecciones del plugin, captura DNS, logo,
 dirección del titular, mensaje de privacidad UE en AdSense.

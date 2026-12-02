@@ -98,3 +98,19 @@ Los títulos de antes eran solo de adorno («¿Qué necesitas?», «Lo más pedi
 Un solo H1, ningún título repetido. El título de la pestaña y de Google (`<title>`: «VALENCIA SERVICIOS - Los servicios para tu hogar - Servicios valencia») sigue siendo el de ahora, como se decidió en la Fase 4.
 
 Comprobaciones: `npm run todo` a 0, `npm run todo:visual` a 0 (un antetítulo con poco contraste, ya arreglado) y `npm run auditar` a 0.
+
+## Después: título y descripción de Google de la portada (02-12-2026)
+
+Pedido de Yama: «Sí, mejóralo». **Estado:** local (sin commit ni publicar).
+
+| | Antes (web vieja) | Ahora |
+|---|---|---|
+| Título (Google y pestaña) | VALENCIA SERVICIOS - Los servicios para tu hogar - Servicios valencia | **Servicios para el hogar en Valencia \| Valencia Servicios** (56 letras) |
+| Descripción | Valencia servicios, servicios para el hogar: reformas integrales, construccion, baños, cocinas, diseño 3d, piscinas, instalaciones, limpieza | **Reformas, electricistas, aire acondicionado, termos, contenedores de escombros y casas prefabricadas en Valencia. Presupuesto gratis y atención 24 horas.** (153 letras) |
+
+- **El título:** empieza por lo que se busca («servicios … Valencia», hoy en la 9.ª posición) y acaba con la marca, que ya sale la 1.ª. Cabe entero en Google, que corta hacia las 60 letras.
+- **La descripción:** nombra los servicios que más clics traen. Solo dice lo que ya dice la web (presupuesto gratis, atención 24 horas).
+- **Dónde está:** en `src/data/seo-aprobado.json` (el sitio previsto para los títulos aprobados). También cambian el og:title y el og:description, que es lo que se ve al compartir la portada por WhatsApp o en redes.
+- **Lo que no cambia:** las demás páginas siguen con su título de siempre (decisión de la Fase 4).
+
+Comprobaciones: `npm run todo` a 0 (SEO: 0 diferencias) y `npm run auditar` a 0 fallos.
