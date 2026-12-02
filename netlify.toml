@@ -18,7 +18,7 @@
 # --- La copia en netlify.app redirige al dominio para que Google no la vea como duplicada.
 # APAGADA hasta la Fase 7 (se enciende con el dominio ya publicado; poner el nombre del sitio).
 # [[redirects]]
-#   from = "https://NOMBRE-DEL-SITIO.netlify.app/*"
+#   from = "https://valenciaservicios.netlify.app/*"
 #   to = "https://www.valenciaservicios.com/:splat"
 #   status = 301
 #   force = true

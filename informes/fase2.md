@@ -1,6 +1,9 @@
 # Fase 2 — Motor (01-12-2026)
 
-Estado: **local** (sin commit, sin publicar). `npm run generar` y `npm run todo` dan 0.
+Estado: **main publicado en netlify.app** (https://valenciaservicios.netlify.app, con `noindex`), 02-12-2026.
+`npm run generar` y `npm run todo` dan 0. `npm run comprobar:web -- https://valenciaservicios.netlify.app`
+da 0 fallos: 456 páginas y 24 fotos de Search Console, 504 URL del sitemap, las 29 redirecciones (301),
+robots.txt sin mapa y una página inexistente da 404. Repositorio: https://github.com/Yamarodriguez/valenciaservicios.
 
 ## Resultado
 | Comprobación (`npm run todo`) | Resultado |
