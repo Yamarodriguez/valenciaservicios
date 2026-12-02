@@ -1,0 +1,419 @@
+{
+ "_nota": "Portada nueva (pedida por Yama el 02-12-2026: «analiza todos los servicios y haz una portada mucho más profesional y bonita tomando como referencia la de Leroy Merlin»). Se enciende con diseno.json → portada_nueva. Todos los textos salen de la portada en vivo (referencia/index.html) o del título de la página enlazada; las fotos, de la propia web (public/img). Solo se han puesto las tildes que faltaban. Los servicios y su orden, del análisis de Search Console (16 meses): informes/portada.md.",
+ "hero": {
+  "_origen": "H1 = título de la portada en vivo; subtítulo = el título de Google (Yoast) «Los servicios para tu hogar»; texto = primer párrafo de la portada en vivo; aviso = el titular «Servicio para el Hogar y Empresas» de la portada en vivo.",
+  "aviso": "Servicio para el hogar y empresas",
+  "titulo": "Valencia servicios",
+  "subtitulo": "Los servicios para tu hogar",
+  "texto": "Nos dedicamos al diseño de proyectos, reformas integrales y menores de viviendas y locales comerciales. Además contamos con un equipo de urgencias para el hogar las 24 horas.",
+  "fotos": [
+   {
+    "src": "/img/2020/12/reformas-1-1024x576.jpg",
+    "alt": "Cocina reformada"
+   },
+   {
+    "src": "/img/2021/02/casas-contenedores-en-valencia.jpg",
+    "alt": "Casa de contenedores"
+   },
+   {
+    "src": "/img/2020/10/foto-piscina-azul.jpg",
+    "alt": "Piscina"
+   }
+  ]
+ },
+ "ventajas": {
+  "_origen": "Las 4 fotos con texto del carrusel de la portada en vivo (visita-y-presupuesto-gratis, doce-meses-de-garantia, financiacion-a-tu-medida, metodo-llave-en-mano), pasadas a texto.",
+  "items": [
+   {
+    "icono": "coche",
+    "titulo": "Visitas y presupuestos gratis",
+    "texto": "Profesionales al alcance de tus manos"
+   },
+   {
+    "icono": "garantia",
+    "titulo": "12 meses de garantía",
+    "texto": "Trabajos asegurados y garantizados"
+   },
+   {
+    "icono": "hucha",
+    "titulo": "Financiación adaptada a tu medida",
+    "texto": "Diferentes facilidades de pago, 0 % de interés"
+   },
+   {
+    "icono": "llave",
+    "titulo": "Método «llave en mano»",
+    "texto": "Nos encargamos del proyecto de obra, diseño, recursos, personal y licencias"
+   }
+  ]
+ },
+ "categorias": {
+  "_origen": "Una tarjeta por servicio, a su página principal (la de Valencia). El nombre es el del menú o el título de esa página; la foto, una de esa misma página o de la portada en vivo, sin letras encima.",
+  "titulo": "¿Qué necesitas?",
+  "texto": "Aquí encontrarás todos los servicios para hogares y empresas: desde proyectos y construcción hasta instalaciones y venta de equipos.",
+  "items": [
+   {
+    "nombre": "Reformas",
+    "url": "/reformas-valencia/",
+    "foto": "/img/2020/07/baño.jpg"
+   },
+   {
+    "nombre": "Construcción",
+    "url": "/construccion-valencia/",
+    "foto": "/img/2020/12/Construccion-1024x576.jpg"
+   },
+   {
+    "nombre": "Electricista",
+    "url": "/electricista-valencia/",
+    "foto": "/img/2020/12/electricista-4-1024x576.jpg"
+   },
+   {
+    "nombre": "Boletín eléctrico",
+    "url": "/boletin-electrico-valencia/",
+    "foto": "/img/2020/12/instalaciones.jpg"
+   },
+   {
+    "nombre": "Aire acondicionado",
+    "url": "/instalacion/aire-acondicionado-valencia/",
+    "foto": "/img/2020/07/instalador-aire-acondicionado.jpg"
+   },
+   {
+    "nombre": "Termo eléctrico",
+    "url": "/termo-electrico-valencia/",
+    "foto": "/img/2020/11/instalador-termo-electrico-valencia.jpg"
+   },
+   {
+    "nombre": "Placas solares",
+    "url": "/placas-solares-valencia/",
+    "foto": "/img/2020/12/Placas-solares-1-1024x576.jpg"
+   },
+   {
+    "nombre": "Fontanero",
+    "url": "/fontanero-en-valencia/",
+    "foto": "/img/2020/12/fontanero-1024x576.jpg"
+   },
+   {
+    "nombre": "Pintores",
+    "url": "/pintor-valencia/",
+    "foto": "/img/2020/12/pintor-1024x576.jpg"
+   },
+   {
+    "nombre": "Piscinas",
+    "url": "/construccion-piscinas-valencia/",
+    "foto": "/img/2020/10/foto-piscina-azul.jpg"
+   },
+   {
+    "nombre": "Contenedores de escombros",
+    "url": "/contenedores-escombros-valencia/",
+    "foto": "/img/2021/01/alquiler-de-contenedores-escombros.jpg"
+   },
+   {
+    "nombre": "Casas prefabricadas",
+    "url": "/casas-prefabricadas-valencia/",
+    "foto": "/img/2021/01/casas-prefabricadas-en-valencia.jpg"
+   },
+   {
+    "nombre": "Casas de contenedores",
+    "url": "/casas-de-contenedores-valencia/",
+    "foto": "/img/2021/02/casas-contenedores-en-valencia.jpg"
+   },
+   {
+    "nombre": "Limpieza",
+    "url": "/limpieza-valencia/",
+    "foto": "/img/2020/08/servicios-de-limpieza-valencia.jpg"
+   },
+   {
+    "nombre": "Proyectos y diseño 3D",
+    "url": "/proyectos/",
+    "foto": "/img/2020/12/Proyectos-1024x576.jpg"
+   }
+  ]
+ },
+ "destacados": {
+  "_origen": "Las 4 páginas de servicio con más clics de Google en 16 meses (Search Console), sin contar Argentina. La primera, la más grande, es la que tiene foto de verdad (los contenedores solo tienen fotos de producto sobre blanco, que lucen mejor en la tarjeta ancha). El texto pequeño sale de la descripción de Google de cada página.",
+  "titulo": "Lo más pedido",
+  "items": [
+   {
+    "nombre": "Casas prefabricadas",
+    "texto": "De hormigón, de madera y modulares",
+    "url": "/casas-prefabricadas-valencia/",
+    "foto": "/img/2021/01/casas-prefabricadas-en-valencia.jpg"
+   },
+   {
+    "nombre": "Precio de contenedor de escombros en Valencia",
+    "texto": "Alquiler de contenedores de escombro en Valencia",
+    "url": "/precio-contenedor-escombros-valencia/",
+    "foto": "/img/2021/01/alquiler-contenedores-escombros.jpg"
+   },
+   {
+    "nombre": "Instalación de aire acondicionado",
+    "texto": "Presupuesto sin costo",
+    "url": "/instalacion/aire-acondicionado-valencia/",
+    "foto": "/img/2020/07/instalador-aire-acondicionado.jpg"
+   },
+   {
+    "nombre": "Boletín eléctrico desde 140 €",
+    "texto": "Certificado de instalación eléctrica (CIE)",
+    "url": "/boletin-electrico-valencia/",
+    "foto": "/img/2020/12/electricista-4-1024x576.jpg"
+   }
+  ]
+ },
+ "nosotros": {
+  "_origen": "Textos de la portada en vivo: «Apasionados del hogar», el párrafo de los 20 años y los 4 recuadros (Materiales y colores, Diseño y funcionalidad, Confianza y compromiso, Trato personalizado).",
+  "titulo": "Apasionados del hogar",
+  "texto": "Valencia servicios te ofrece un grupo de expertos de más de 20 años en el sector, donde integramos distintas profesiones en una sola empresa, permitiéndonos responder a las demandas de los clientes y sus necesidades, comprometiéndonos con nuestros proyectos y ofreciendo calidad a buen precio.",
+  "foto": {
+   "src": "/img/2020/12/arquitecto-1024x576.jpg",
+   "alt": "Casa moderna diseñada por arquitectos"
+  },
+  "valores": [
+   {
+    "titulo": "Materiales y colores",
+    "texto": "Pensados para perdurar"
+   },
+   {
+    "titulo": "Diseño y funcionalidad",
+    "texto": "Calidad, belleza y elegancia en los acabados"
+   },
+   {
+    "titulo": "Confianza y compromiso",
+    "texto": "Seriedad con nuestros clientes"
+   },
+   {
+    "titulo": "Trato personalizado",
+    "texto": "Asesoramiento continuo respondiendo necesidades"
+   }
+  ]
+ },
+ "diseno3d": {
+  "_origen": "Bloque «Reformas Diseño 3D» de la portada en vivo, con las fotos de su carrusel.",
+  "titulo": "Diseñamos en 3D para que sepas cómo van a quedar tus ideas",
+  "texto": "Diseños personalizados. Diseño y proyectos en 2D y 3D: render, infografía, desarrollo conceptual, delineante, interiorismo, montajes fotográficos y presentaciones.",
+  "boton": {
+   "texto": "Ver más proyectos",
+   "url": "/proyectos/"
+  },
+  "fotos": [
+   {
+    "src": "/img/2020/07/COCINA-768x432.jpg",
+    "alt": "Cocina en 3D"
+   },
+   {
+    "src": "/img/2020/07/SALON-4-768x432.jpg",
+    "alt": "Salón en 3D"
+   },
+   {
+    "src": "/img/2020/07/BAÑO-768x432.jpg",
+    "alt": "Baño en 3D"
+   },
+   {
+    "src": "/img/2020/07/DORMI-2-768x432.jpg",
+    "alt": "Dormitorio en 3D"
+   }
+  ]
+ },
+ "precios": {
+  "_origen": "Las páginas de precios de la web (por su dirección), con su título.",
+  "titulo": "Precios y guías",
+  "items": [
+   {
+    "nombre": "Precio contenedor escombros Valencia",
+    "url": "/precio-contenedor-escombros-valencia/"
+   },
+   {
+    "nombre": "Medidas de contenedores de escombros",
+    "url": "/medidas-de-contenedores-escombros/"
+   },
+   {
+    "nombre": "Precio boletín eléctrico",
+    "url": "/precio-boletin-electrico/"
+   },
+   {
+    "nombre": "Precio electricista Valencia",
+    "url": "/precio-electricista-valencia/"
+   },
+   {
+    "nombre": "Aire acondicionado: precios en Valencia",
+    "url": "/instalacion/aire-acondicionado-precios-valencia/"
+   },
+   {
+    "nombre": "Precio pintar metro cuadrado",
+    "url": "/precio-pintar-metro-cuadrado/"
+   },
+   {
+    "nombre": "Precios de contenedores marítimos",
+    "url": "/precios-contenedores-maritimos/"
+   },
+   {
+    "nombre": "Medidas de contenedores marítimos",
+    "url": "/medidas-contenedores-maritimos/"
+   }
+  ]
+ },
+ "claves": {
+  "_origen": "Desplegable «Claves para contratar un buen servicio y que tu reforma sea un éxito» de la portada en vivo.",
+  "titulo": "Claves para contratar un buen servicio y que tu reforma sea un éxito",
+  "pasos": [
+   {
+    "titulo": "Qué servicio quieres contratar",
+    "texto": "Ten un presupuesto donde se refleje claramente lo que estás contratando. Pacta el precio con antelación para evitar sorpresas. Asegúrate de que los materiales sean de calidad y con garantía del fabricante."
+   },
+   {
+    "titulo": "Pide diferentes presupuestos",
+    "texto": "Compara varios presupuestos. Cada profesional fija sus tarifas, y pueden variar de uno a otro por el mismo trabajo."
+   },
+   {
+    "titulo": "Contrata profesionales",
+    "texto": "Es muy importante que el profesional cuente con una licencia que garantice su profesionalidad. Contrata siempre a un profesional autorizado."
+   }
+  ]
+ },
+ "directorio": {
+  "_origen": "Debajo de cada servicio, sus páginas con más clics de Google en 16 meses (Search Console); en reformas, piscinas y limpieza, que casi no tienen clics, las principales por su nombre. El total de páginas de cada servicio se cuenta al compilar (src/lib/grupos.ts).",
+  "titulo": "Todos los servicios, por zonas",
+  "grupos": [
+   {
+    "grupo": "contenedores de escombros",
+    "titulo": "Contenedores de escombros",
+    "url": "/contenedores-escombros-valencia/",
+    "urls": [
+     "/precio-contenedor-escombros-valencia/",
+     "/contenedores-escombros-pucol/",
+     "/contenedores-escombros-alzira/",
+     "/contenedores-escombros-sagunto/",
+     "/contenedores-escombros-torrent/",
+     "/contenedores-escombros-lliria/"
+    ]
+   },
+   {
+    "grupo": "casas prefabricadas y de contenedores",
+    "titulo": "Casas prefabricadas y contenedores marítimos",
+    "url": "/casas-prefabricadas-valencia/",
+    "urls": [
+     "/contenedores-maritimos-valencia/",
+     "/contenedores-maritimos-murcia/",
+     "/casas-de-contenedores-madrid/",
+     "/casas-contenedores-barcelona/",
+     "/casas-de-contenedores-murcia/",
+     "/contenedores-maritimos-tarragona/"
+    ]
+   },
+   {
+    "grupo": "aire acondicionado e instalaciones",
+    "titulo": "Aire acondicionado e instalaciones",
+    "url": "/instalacion/aire-acondicionado-valencia/",
+    "urls": [
+     "/instalacion/aire-acondicionado-precios-valencia/",
+     "/instalacion/aire-acondicionado-alginet/",
+     "/instalacion/aire-acondicionado-split-valencia/",
+     "/instalacion/cortinas-de-aire-valencia/",
+     "/aire-acondicionado-en-valencia/",
+     "/instalacion/electrica-valencia/"
+    ]
+   },
+   {
+    "grupo": "termos eléctricos",
+    "titulo": "Termos eléctricos",
+    "url": "/termo-electrico-valencia/",
+    "urls": [
+     "/termo-electrico-sueca/",
+     "/termo-electrico-torrente/",
+     "/termo-electrico-puerto-de-sagunto/",
+     "/termo-electrico-cullera/",
+     "/termo-electrico-oliva/",
+     "/termo-electrico-mislata/"
+    ]
+   },
+   {
+    "grupo": "electricistas y boletines",
+    "titulo": "Electricistas y boletines eléctricos",
+    "url": "/electricista-valencia/",
+    "urls": [
+     "/reformas-electricas/",
+     "/precio-boletin-electrico/",
+     "/electricista/24-horas-valencia/",
+     "/cuadro-electrico/",
+     "/boletin-electrico-cullera/",
+     "/boletin-electrico-islas-baleares/"
+    ]
+   },
+   {
+    "grupo": "pintores",
+    "titulo": "Pintores",
+    "url": "/pintor-valencia/",
+    "urls": [
+     "/pintores-baratos-en-valencia/",
+     "/precio-pintar-metro-cuadrado/",
+     "/lacadores-de-muebles/",
+     "/pintor-palma-de-mallorca/",
+     "/pintores-en-alicante/",
+     "/pintores-en-ontinyent/"
+    ]
+   },
+   {
+    "grupo": "reformas",
+    "titulo": "Reformas, fontanería y construcción",
+    "url": "/reformas-valencia/",
+    "urls": [
+     "/reformas/de-bano-valencia/",
+     "/reformas/integrales-valencia/",
+     "/reformas/de-piso-valencia/",
+     "/pladur-valencia/",
+     "/escayolistas-valencia/",
+     "/impermeabilizaciones/"
+    ]
+   },
+   {
+    "grupo": "piscinas",
+    "titulo": "Piscinas",
+    "url": "/construccion-piscinas-valencia/",
+    "urls": [
+     "/tienda-piscinas-valencia/",
+     "/reformas/de-piscina-valencia/",
+     "/construccion-piscinas-sagunto-y-puerto-de-sagunto/",
+     "/construccion-piscinas-gandia/",
+     "/construccion-piscinas-paterna/",
+     "/construccion-piscinas-torrente/"
+    ]
+   },
+   {
+    "grupo": "limpieza",
+    "titulo": "Limpieza",
+    "url": "/limpieza-valencia/",
+    "urls": [
+     "/limpieza/",
+     "/servicio-de-limpieza-valencia/",
+     "/limpieza-sagunto/",
+     "/limpieza-ibiza/"
+    ]
+   }
+  ]
+ },
+ "argentina": {
+  "_origen": "Las 15 páginas de Argentina (src/data/paises.json), por clics de Google.",
+  "titulo": "También en Argentina",
+  "texto": "Santa Fe, Rosario, Córdoba, Mendoza…",
+  "urls": [
+   "/instalacion/aire-acondicionado-santa-fe/",
+   "/casas-prefabricadas-argentina/",
+   "/casas-prefabricadas-mendoza/",
+   "/casas-prefabricadas-rosario/",
+   "/contenedores-escombros-santa-fe/",
+   "/contenedores-obra-santa-fe/",
+   "/casas-prefabricadas-cordoba/",
+   "/instalacion/aire-acondicionado-rosario/",
+   "/casas-contenedores-argentina/",
+   "/casas-prefabricadas-santa-fe/",
+   "/instalacion/aire-acondicionado-santo-tome/",
+   "/instalacion/aire-acondicionado-san-nicolas-de-los-arroyos/",
+   "/termo-electrico-santa-fe/",
+   "/fotografo-santa-fe/",
+   "/pintor-santa-fe/"
+  ]
+ },
+ "presupuesto": {
+  "_origen": "Bloque «¿Quieres un presupuesto?» de la portada en vivo.",
+  "titulo": "¿Quieres un presupuesto?",
+  "texto": "Cuéntanos tu idea y recibe un presupuesto detallado gratis y sin compromiso."
+ }
+}

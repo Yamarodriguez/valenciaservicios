@@ -1,0 +1,167 @@
+---
+// Portada nueva (pedida por Yama el 02-12-2026, con la de Leroy Merlin como referencia de
+// estructura): buscador, ventajas, servicios con foto, lo más pedido, todos los servicios
+// por zonas, quiénes somos, diseño 3D, precios, consejos, Argentina y presupuesto.
+// Se enciende con diseno.json → portada_nueva. Textos y fotos en src/data/portada.json (cada
+// bloque dice de dónde sale). Estilos en public/diseno/portada.css. Si un enlace no lleva a
+// una página publicada, la compilación se para (así nunca hay enlaces rotos).
+import Foto from './Foto.astro';
+import P from '../data/portada.json';
+import site from '../data/site.json';
+import { paginas } from '../lib/paginas';
+import { sinIndexar } from '../lib/indexar';
+import { GRUPOS, grupoDe } from '../lib/grupos';
+import { nombreDe as nombre } from '../lib/nombre';
+
+const ruta = (p: any) => new URL(p.url).pathname;
+const publicadas = new Map(paginas.filter((p: any) => !p.redirige_a).map((p: any) => [ruta(p), p]));
+const pagina = (u: string) => {
+  const p = publicadas.get(u);
+  if (!p) throw new Error(`Portada (src/data/portada.json): ${u} no es una página publicada`);
+  return p;
+};
+const nombreDe = (u: string) => nombre(pagina(u));
+for (const c of [...P.categorias.items, ...P.destacados.items, ...P.precios.items]) pagina(c.url);
+P.diseno3d.boton && pagina(P.diseno3d.boton.url);
+
+const enGoogle = (p: any) => !p.redirige_a && p.tipo !== 'archivo' && !sinIndexar.has(p.slug);
+const totalDe = (corto: string) => {
+  const g = GRUPOS.findIndex((x) => x.corto === corto);
+  if (g < 0) throw new Error(`Portada: grupo «${corto}» no está en src/lib/grupos.ts`);
+  return paginas.filter((p: any) => enGoogle(p) && grupoDe(p.slug) === g).length;
+};
+const totalServicios = paginas.filter((p: any) => enGoogle(p) && grupoDe(p.slug) >= 0).length;
+const tel = site.telefono.replace(/\s+/g, '');
+const telVer = site.telefono.replace(/^\+34\s*/, '');
+const whatsapp = `https://wa.me/${site.whatsapp}`;
+
+const iconos: Record<string, string> = {
+  coche: 'M5 17h14M6 17v2M18 17v2M4 13l2-5a2 2 0 0 1 2-1.3h8A2 2 0 0 1 18 8l2 5v4H4zM7.5 14h.01M16.5 14h.01',
+  garantia: 'M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6zM8.5 12l2.5 2.5 4.5-5',
+  hucha: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15 8.6a4 4 0 1 0 0 6.8M7.5 11h5.5M7.5 13.5h5.5',
+  llave: 'M8 11a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM10.9 12.1 20 3M16.5 6.5l2.5 2.5M14 9l2 2',
+};
+const flecha = 'M5 12h14M13 6l6 6-6 6';
+---
+<div class="portada-nueva">
+  <section class="pn-hero">
+    <div class="pn-hero-texto">
+      <p class="pn-aviso"><span></span>{P.hero.aviso}</p>
+      <h1>{P.hero.titulo}{' '}<span>{P.hero.subtitulo}</span></h1>
+      <p class="pn-entrada">{P.hero.texto}</p>
+      <form class="pn-buscador" role="search" hidden data-buscador>
+        <label for="pn-buscar" class="solo-lectores">Busca un servicio o tu pueblo</label>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="pn-buscar" type="search" role="combobox" aria-expanded="false" autocomplete="off" placeholder={`Busca entre ${totalServicios} servicios: «termo Gandía», «pintor»…`} aria-controls="pn-resultados" aria-autocomplete="list" />
+        <ul id="pn-resultados" class="pn-resultados" role="listbox" hidden></ul>
+      </form>
+      <div class="pn-botones">
+        <a class="boton boton-contacto" href="/contacto/">Pide tu presupuesto</a>
+        <a class="boton boton-telefono" href={`tel:${tel}`}><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.6 2.5 8.4 6c.2.5.1 1-.3 1.4L6.9 8.6a11 11 0 0 0 4.5 4.5l1.2-1.2c.4-.4.9-.5 1.4-.3l3.5 1.8c.5.2.7.8.6 1.3l-.5 2.2c-.1.5-.6.9-1.1.9C9.6 17.6 2.4 10.4 2.2 3.1c0-.5.4-1 .9-1.1l2.2-.5c.5-.1 1.1.1 1.3.6z" fill="currentColor"/></svg>{telVer}</a>
+        <a class="pn-whatsapp" href={whatsapp}>o escríbenos por WhatsApp</a>
+      </div>
+    </div>
+    <div class="pn-hero-fotos">
+      {P.hero.fotos.map((f, i) => <Foto src={f.src} alt={f.alt} prioridad={i === 0} sizes={i === 0 ? '(max-width: 900px) 95vw, 560px' : '(max-width: 900px) 48vw, 280px'} />)}
+    </div>
+  </section>
+
+  <ul class="pn-ventajas">
+    {P.ventajas.items.map((v) => (
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={iconos[v.icono]} /></svg>
+        <p><strong>{v.titulo}</strong>{v.texto}</p>
+      </li>
+    ))}
+  </ul>
+
+  <section class="pn-bloque">
+    <div class="pn-cabeza">
+      <h2>{P.categorias.titulo}</h2>
+      <p>{P.categorias.texto}</p>
+    </div>
+    <ul class="pn-categorias">
+      {P.categorias.items.map((c) => (
+        <li><a href={c.url}><Foto src={c.foto} alt="" sizes="(max-width: 600px) 45vw, 220px" /><span>{c.nombre}</span></a></li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="pn-bloque pn-bloque-claro">
+    <div class="pn-cabeza"><h2>{P.destacados.titulo}</h2></div>
+    <ul class="pn-destacados">
+      {P.destacados.items.map((d, i) => (
+        <li class={i === 0 ? 'pn-grande' : undefined}>
+          <a href={d.url}>
+            <Foto src={d.foto} alt="" sizes={i === 0 ? '(max-width: 900px) 95vw, 600px' : '(max-width: 900px) 95vw, 300px'} />
+            <span class="pn-destacado-texto"><strong>{d.nombre}</strong><span>{d.texto}</span><span class="pn-ver">Ver <svg viewBox="0 0 24 24" aria-hidden="true"><path d={flecha}/></svg></span></span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="pn-bloque">
+    <div class="pn-cabeza"><h2>{P.directorio.titulo}</h2></div>
+    <div class="pn-directorio">
+      {P.directorio.grupos.map((g) => (
+        <div class="pn-grupo">
+          <h3><a href={g.url}>{g.titulo}</a></h3>
+          <p class="pn-cuenta">{totalDe(g.grupo)} páginas</p>
+          <ul>{g.urls.map((u) => <li><a href={u}>{nombreDe(u)}</a></li>)}</ul>
+          <a class="pn-mas" href={g.url}>Ver {g.titulo.toLowerCase()} <svg viewBox="0 0 24 24" aria-hidden="true"><path d={flecha}/></svg></a>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="pn-nosotros">
+    <div class="pn-nosotros-foto"><Foto src={P.nosotros.foto.src} alt={P.nosotros.foto.alt} sizes="(max-width: 900px) 95vw, 560px" /></div>
+    <div class="pn-nosotros-texto">
+      <h2>{P.nosotros.titulo}</h2>
+      <p>{P.nosotros.texto}</p>
+      <ul class="pn-valores">
+        {P.nosotros.valores.map((v) => <li><strong>{v.titulo}</strong>{v.texto}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="pn-bloque pn-3d">
+    <div class="pn-cabeza pn-cabeza-fila">
+      <div><h2>{P.diseno3d.titulo}</h2><p>{P.diseno3d.texto}</p></div>
+      <a class="boton" href={P.diseno3d.boton.url}>{P.diseno3d.boton.texto}</a>
+    </div>
+    <ul class="pn-galeria">
+      {P.diseno3d.fotos.map((f) => <li><Foto src={f.src} alt={f.alt} sizes="(max-width: 600px) 80vw, 290px" /></li>)}
+    </ul>
+  </section>
+
+  <section class="pn-bloque pn-dos">
+    <div class="pn-precios">
+      <h2>{P.precios.titulo}</h2>
+      <ul>{P.precios.items.map((p) => <li><a href={p.url}><span>{p.nombre}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d={flecha}/></svg></a></li>)}</ul>
+    </div>
+    <div class="pn-claves">
+      <h2>{P.claves.titulo}</h2>
+      <ol>{P.claves.pasos.map((c) => <li><strong>{c.titulo}</strong><p>{c.texto}</p></li>)}</ol>
+    </div>
+  </section>
+
+  <section class="pn-bloque pn-argentina">
+    <div class="pn-cabeza"><h2>{P.argentina.titulo}</h2><p>{P.argentina.texto}</p></div>
+    <ul class="pn-etiquetas">{P.argentina.urls.map((u) => <li><a href={u}>{nombreDe(u)}</a></li>)}</ul>
+  </section>
+
+  <section class="pn-presupuesto">
+    <div>
+      <h2>{P.presupuesto.titulo}</h2>
+      <p>{P.presupuesto.texto}</p>
+    </div>
+    <div class="pn-botones">
+      <a class="boton boton-claro" href="/contacto/">Pide tu presupuesto</a>
+      <a class="boton pn-boton-borde" href={whatsapp}>Por WhatsApp</a>
+      <a class="boton pn-boton-borde" href={`tel:${tel}`}>Llamar al {telVer}</a>
+    </div>
+  </section>
+</div>
+<script is:inline src="/diseno/portada.js" defer></script>

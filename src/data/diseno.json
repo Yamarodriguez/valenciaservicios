@@ -10,6 +10,8 @@
  "_telefono_cabecera": "Fase 4, pregunta 2: el teléfono de site.json en la cabecera (en el móvil, botón para llamar). Por recomendación: Yama dijo «sigue» el 02-12-2026 sin contestar. false = sin teléfono, como en la Fase 3.",
  "relacionadas": true,
  "_relacionadas": "Fase 4: bloque «Más páginas de…» debajo del contenido, con 6 enlaces a páginas del mismo servicio (src/components/Relacionadas.astro). Sin él, 208 páginas no recibían ningún enlace (tampoco en la web vieja). No cambia ningún texto. Por recomendación (Yama dijo «sigue» el 02-12-2026). false = sin el bloque.",
+ "portada_nueva": true,
+ "_portada_nueva": "Pedida por Yama el 02-12-2026 («analiza todos los servicios y haz una portada mucho más profesional y bonita tomando como referencia la de Leroy Merlin»): src/components/Portada.astro con los textos de src/data/portada.json (sacados de la portada en vivo) y public/diseno/portada.css. Mismo título, descripción y dirección para Google. false = la portada de Elementor, como en vivo.",
  "encajonado": true,
  "_encajonado": "Pedido por Yama el 02-12-2026 («lo quiero encajonado»): la web en una caja blanca centrada (1280 px como mucho) sobre fondo gris claro, con todas las secciones alineadas con la cabecera, y los espaciadores de Elementor con tope de 32 px. false = a todo el ancho, como en la Fase 3."
 }

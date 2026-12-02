@@ -3,7 +3,7 @@
 // estructurados válidos, noindex donde toca y sin restos del kit.
 import fs from 'node:fs';
 import path from 'node:path';
-import { variosH1Permitidos } from './erratas.mjs';
+import { variosH1Permitidos, rediseñadas } from './erratas.mjs';
 
 const site = JSON.parse(fs.readFileSync('src/data/site.json', 'utf8'));
 const DOMINIO = `https://${site.dominio}`;
@@ -73,7 +73,9 @@ for (const f of ficheros) {
   // Fase 3: la cabecera y el menú móvil son de esta web (y, desde la Fase 4, el bloque «Más páginas de…», con los nombres de sus páginas) (menus.json tiene «Contenedores Marítimos»):
   // el resto de otra web se busca fuera de ellos
   const sinMenus = texto === '' ? '' : html.replace(/<header id="site-header"[\s\S]*?<\/header>|<nav id="menu-movil"[\s\S]*?<\/nav>\s*(?=<main)|<nav class="relacionadas"[\s\S]*?<\/nav>/g, '').replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ');
-  if (/dearquitectura|contenedores ?mar[ií]timos|casascontenedores/i.test(sinMenus)) {
+  // Las páginas rehechas a petición de Yama (la portada nueva) enlazan a las páginas de esta web
+  // con su nombre («Contenedores Marítimos Valencia»): no son restos de otra web.
+  if (!rediseñadas.has(url.replace(/^\/|\/$/g, '')) && /dearquitectura|contenedores ?mar[ií]timos|casascontenedores/i.test(sinMenus)) {
     const ref = path.join('referencia', (url.replace(/^\/|\/$/g, '') || 'index').replace(/\//g, '__') + '.html');
     if (!(fs.existsSync(ref) && /dearquitectura|contenedores ?mar[ií]timos|casascontenedores/i.test(fs.readFileSync(ref, 'utf8')))) fallos.push(`${rel}: resto de otra web (contenedores) que no estaba en el original`);
   }

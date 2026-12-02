@@ -4,7 +4,8 @@
 // (Desde el rediseño del 16-11-2026 ya no se comparan las clases del <body> de OceanWP.)
 import fs from 'node:fs';
 import path from 'node:path';
-import { sinReferencia, zonaOriginal, zonaNueva } from './erratas.mjs';
+import { sinReferencia, zonaOriginal, zonaNueva, rediseñadas } from './erratas.mjs';
+let rehechas = 0;
 
 // Secciones, columnas, contenedores y widgets (todo lo que lleva data-id de Elementor),
 // con sus clases sin repetir y ordenadas
@@ -14,6 +15,7 @@ const viva = JSON.parse(fs.readFileSync('estructura-viva.json', 'utf8'));
 const dif = []; let comparadas = 0, elementosOk = 0;
 for (const p of Object.values(viva)) {
   const ruta = new URL(p.url).pathname.replace(/^\/|\/$/g, '');
+  if (rediseñadas.has(ruta)) { rehechas++; continue; } // rehecha a petición de Yama (cambios-aprobados.json → paginas_rediseñadas)
   const ref = path.join('referencia', (ruta || 'index').replace(/\//g, '__') + '.html');
   const nueva = path.join('dist', ruta, 'index.html');
   if (!fs.existsSync(ref)) { if (!sinReferencia.has(ruta)) dif.push(`${p.url}: falta referencia`); continue; }
@@ -33,6 +35,6 @@ for (const p of Object.values(viva)) {
 }
 fs.mkdirSync('informes', { recursive: true });
 fs.writeFileSync('informes/maquetacion.json', JSON.stringify({ comparadas, elementosOk, diferencias: dif }, null, 1));
-console.log(`Maquetación: ${comparadas} páginas, ${elementosOk} elementos iguales, ${dif.length} diferencias`);
+console.log(`Maquetación: ${comparadas} páginas, ${elementosOk} elementos iguales, ${dif.length} diferencias${rehechas ? ` (${rehechas} rehecha a petición de Yama, sin comparar)` : ''}`);
 dif.slice(0, 12).forEach((x) => console.log('  ' + x));
 process.exit(dif.length ? 1 : 0);

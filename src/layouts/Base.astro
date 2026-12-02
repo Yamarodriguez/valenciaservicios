@@ -28,8 +28,9 @@ interface Props {
   pie?: boolean;
   articulo?: boolean; // entradas del blog: og:type article
   pais?: string; // 'AR' en las páginas de Argentina (src/data/paises.json)
+  estilos?: string; // hoja de estilos propia (la portada nueva: /diseno/portada.css)
 }
-const { title, description = '', canonical, menu, idPagina, imagen = site.logo.src, datos = [], migas = [], indexar = true, fechas, cabecera: cabeceraViva = true, pie: pieVivo = true, articulo = false, pais } = Astro.props as Props;
+const { title, description = '', canonical, menu, idPagina, imagen = site.logo.src, datos = [], migas = [], indexar = true, fechas, cabecera: cabeceraViva = true, pie: pieVivo = true, articulo = false, pais, estilos } = Astro.props as Props;
 const cabecera = cabeceraViva || diseno.cabecera_en_todas;
 const pie = pieVivo || diseno.cabecera_en_todas;
 const rel = (u: string) => u.replace(/^https?:\/\/[^/]+/, '') || '/';
@@ -89,6 +90,7 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="/diseno/base.css" />
     {colocacion && <link rel="stylesheet" href={colocacion} />}
+    {estilos && <link rel="stylesheet" href={estilos} />}
     {site.analytics.ga4 && <script async src={`https://www.googletagmanager.com/gtag/js?id=${site.analytics.ga4}`}></script>}
     {site.analytics.adsense && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.analytics.adsense}`} crossorigin="anonymous"></script>}
     <script type="application/ld+json" set:html={jsonld} />

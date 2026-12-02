@@ -28,6 +28,12 @@
    "https://wa.me/666171391": "https://wa.me/34666171391"
   }
  },
+ "paginas_rediseñadas": {
+  "descripcion": "Páginas rehechas con contenido nuevo. Los comprobadores (encabezados, contenido, maquetación) no comparan su contenido con la web viva mientras su interruptor de diseno.json esté encendido; el título, la descripción, la dirección y los datos para Google siguen comprobándose igual.",
+  "paginas": [
+   { "ruta": "", "interruptor": "portada_nueva", "aprobado": "Yama, 02-12-2026: «por favor analiza todos los servicios y haz una portada mucho más profesional y bonita tomando como referencia la de Leroy Merlin». Textos y fotos de la propia web (src/data/portada.json)." }
+  ]
+ },
  "paginas_sin_indexar": {
   "descripcion": "Páginas fuera de Google (noindex). Ninguna aprobada (formulario, punto 15).",
   "paginas": []

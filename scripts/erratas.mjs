@@ -33,6 +33,12 @@ export const variosH1Permitidos = new Set(Object.keys(fallos.varios_h1?.paginas 
 // Páginas que dan error en la web viva: no hay HTML con el que comparar.
 export const sinReferencia = new Set(fallos.paginas_con_error_500?.paginas ?? []);
 
+// Páginas rehechas a petición de Yama (cambios-aprobados.json → paginas_rediseñadas), con su
+// interruptor de diseno.json encendido: su contenido ya no se compara con la web viva (sí su
+// título, descripción, dirección y datos para Google). Rutas sin barras: '' es la portada.
+const DISENO = JSON.parse(fs.readFileSync('src/data/diseno.json', 'utf8'));
+export const rediseñadas = new Set((CAMBIOS.paginas_rediseñadas?.paginas ?? []).filter((p) => DISENO[p.interruptor]).map((p) => p.ruta));
+
 // Zona de contenido de una página de la web viva (valenciaservicios, Fase 2): sin cabecera,
 // menú, pie ni plantillas repetidas.
 // - Elementor: el bloque data-elementor-type="wp-post|wp-page" de la propia página;

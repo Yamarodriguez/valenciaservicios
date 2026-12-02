@@ -3,6 +3,8 @@
 // Elementor, el H1 es el título de la página.
 import fs from 'node:fs';
 import path from 'node:path';
+import { rediseñadas } from './erratas.mjs';
+let rehechas = 0;
 
 const viva = JSON.parse(fs.readFileSync('estructura-viva.json', 'utf8'));
 const limpia = (s) =>
@@ -13,6 +15,7 @@ const diferencias = [];
 let comparadas = 0;
 for (const p of Object.values(viva)) {
   const ruta = new URL(p.url).pathname.replace(/^\/|\/$/g, '');
+  if (rediseñadas.has(ruta)) { rehechas++; continue; } // rehecha a petición de Yama (cambios-aprobados.json → paginas_rediseñadas)
   const f = path.join('dist', ruta, 'index.html');
   if (!fs.existsSync(f)) { diferencias.push(`${p.url}: no existe en dist`); continue; }
   const html = fs.readFileSync(f, 'utf8');
@@ -29,6 +32,6 @@ for (const p of Object.values(viva)) {
 }
 fs.mkdirSync('informes', { recursive: true });
 fs.writeFileSync('informes/encabezados.json', JSON.stringify({ comparadas, diferencias }, null, 1));
-console.log(`Encabezados: ${comparadas} páginas comparadas, ${diferencias.length} diferencias`);
+console.log(`Encabezados: ${comparadas} páginas comparadas, ${diferencias.length} diferencias${rehechas ? ` (${rehechas} rehecha a petición de Yama, sin comparar)` : ''}`);
 diferencias.slice(0, 15).forEach((x) => console.log('  ' + x));
 process.exit(diferencias.length ? 1 : 0);
