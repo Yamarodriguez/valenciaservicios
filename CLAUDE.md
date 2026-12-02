@@ -43,7 +43,7 @@ Vídeos comprimidos con el mismo nombre (Yama, 01-12-2026): public/img pasa de 1
 02-12-2026: primer commit en main (f495d70) y subido a GitHub; hook pre-push instalado (npm run todo).
 Fuera de git (solo local): referencia/, origen/, estilos-wordpress/, kit/, JSON derivados de la raíz.
 Fase 2 CERRADA (02-12-2026): publicada en netlify.app con noindex; comprobar-web contra netlify.app a 0 (456 páginas
-y 24 fotos de Google, 504 del sitemap, 29 redirecciones, 404). Fase 3 hecha en local (02-12-2026), todo y todo:visual a 0, sin commit: informes/fase3.md. Diseño B en public/diseno/base.css (colores del logo, letra Manrope),
+y 24 fotos de Google, 504 del sitemap, 29 redirecciones, 404). Fase 3 CERRADA (02-12-2026): commit 6c501d2 en main, publicada en netlify.app (noindex); todo y todo:visual a 0. informes/fase3.md. Diseño B en public/diseno/base.css (colores del logo, letra Manrope),
 cabecera/pie/menú móvil nuevos, migas visibles; estilos-diseno.mjs quita el justificado y cambia la textura gris y los
 degradados por colores de la marca. todo:visual (scripts/visual.mjs) mira 11 páginas tipo a 1400, 1100 y 390 px.
 Siguiente: Fase 4 (SEO y datos), en sesión nueva.

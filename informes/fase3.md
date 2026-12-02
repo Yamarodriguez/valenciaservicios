@@ -48,4 +48,5 @@ Sin contestar: teléfono 666 171 391 en la cabecera (no se pone sin confirmar).
   - palabras largas que se salían en columnas estrechas del móvil: se parten (`overflow-wrap`).
 
 ## Estado
-Local, sin commit ni publicar (02-12-2026). Falta el visto bueno de Yama para el commit y la subida a main.
+Main publicado (02-12-2026): commit 6c501d2 subido con el visto bueno de Yama («Sí, súbelo»); el hook pasó
+`npm run todo` a 0. valenciaservicios.netlify.app sirve el diseño nuevo, con noindex, a los 90 s.
