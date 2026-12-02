@@ -13,6 +13,11 @@ import { migasDe } from '../lib/migas';
 import { sinIndexar } from '../lib/indexar';
 import { htmlVivo, htmlElementor } from '../lib/elementor';
 import cambios from '../data/cambios-aprobados.json';
+import paises from '../data/paises.json';
+import site from '../data/site.json';
+import { faqDe, faqJsonLd } from '../lib/faq';
+import diseno from '../data/diseno.json';
+import Relacionadas from '../components/Relacionadas.astro';
 // Enlaces quitados con el visto bueno de Yama (cambios-aprobados.json → quitar_enlaces): /author/aire/ en los listados
 const escapar = (t: string) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const sinAutor = (h: string) => (cambios.quitar_enlaces?.enlaces ?? []).reduce((acc: string, e: string) => acc.replace(new RegExp(`<a\\b[^>]*href="(?:https?://[^/"]+)?${escapar(e)}"[^>]*>([\\s\\S]*?)</a>`, 'g'), '<span>$1</span>'), h);
@@ -26,8 +31,25 @@ export async function getStaticPaths() {
 }
 
 const { data } = Astro.props as { data: any };
-const seo = seoDe(data.slug);
+const seo = seoDe(data.slug, data);
 const nombre = String(data.title || '').replace(/<[^>]+>/g, '');
+// Fase 4: datos para Google y los buscadores con IA, sacados de lo que ya enseña la página
+// - preguntas frecuentes (FAQPage) de sus desplegables con pregunta;
+// - las entradas del blog, como artículo (BlogPosting) con sus fechas y su foto;
+// - las de Argentina (src/data/paises.json), con su país.
+const D = `https://${site.dominio}`;
+const iso = (f?: string) => (f && /^\d{4}-\d\d-\d\d/.test(f) ? f.replace(' ', 'T') + 'Z' : undefined);
+const esEntrada = data.tipo === 'post';
+const articulo = esEntrada ? [{
+  '@type': 'BlogPosting', '@id': `${data.url}#articulo`, headline: nombre.length > 110 ? nombre.slice(0, 109).replace(/\s+\S*$/, '') + '…' : nombre,
+  ...(seo.descripcion ? { description: seo.descripcion } : {}),
+  image: `${D}${encodeURI(seo.imagen)}`, mainEntityOfPage: { '@id': `${data.url}#pagina` }, inLanguage: 'es',
+  ...(iso(data.fecha_gmt) ? { datePublished: iso(data.fecha_gmt) } : {}), ...(iso(data.modificada_gmt) ? { dateModified: iso(data.modificada_gmt) } : {}),
+  author: { '@id': `${D}/#empresa` }, publisher: { '@id': `${D}/#empresa` },
+  ...(data.categorias?.length ? { articleSection: data.categorias.map((c: any) => c.nombre) } : {}),
+}] : [];
+const datos = [...articulo, ...faqJsonLd(faqDe(data.blocks), data.url)];
+const pais = paises.argentina.includes(data.slug) ? 'AR' : undefined;
 const primeraFoto = data.blocks.findIndex((b: any) => b.type === 'image' && !b.no_vivo);
 const tipoElementor = data.tipo === 'post' ? 'wp-post' : 'wp-page';
 ---
@@ -43,6 +65,9 @@ const tipoElementor = data.tipo === 'post' ? 'wp-post' : 'wp-page';
   indexar={!seo.noindex && !sinIndexar.has(data.slug)}
   cabecera={data.cabecera !== false}
   pie={data.pie !== false}
+  articulo={esEntrada}
+  pais={pais}
+  datos={datos}
 >
   {data.h1_es_titulo ? <h1 slot="titulo" class="h1-titulo">{nombre}</h1> : <Fragment slot="titulo" />}
   {data.archivo ? (
@@ -54,4 +79,5 @@ const tipoElementor = data.tipo === 'post' ? 'wp-post' : 'wp-page';
       {data.elementor.map((n: any) => <Nodo n={n} blocks={data.blocks} primeraFoto={primeraFoto} pagina={data.slug} />)}
     </div>
   )}
+  {(diseno as any).relacionadas && <Relacionadas slot="despues" slug={data.slug} />}
 </Base>

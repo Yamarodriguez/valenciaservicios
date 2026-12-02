@@ -410,8 +410,10 @@
    "type": "button",
    "text": "Por WhatsApp",
    "size": "sm",
-   "href": "https://wa.me/666171391?text=",
-   "s": 20
+   "href": "https://wa.me/34666171391?text=",
+   "s": 20,
+   "href_original": "https://wa.me/666171391?text=",
+   "cambio": "enlace_externo"
   },
   {
    "type": "heading",

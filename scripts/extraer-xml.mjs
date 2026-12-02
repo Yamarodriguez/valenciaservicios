@@ -78,10 +78,14 @@ const aplicarCambios = (slug, lista) => {
   const porTexto = CAMBIOS.botones_sin_destino?.por_texto ?? {};
   const quitar = (CAMBIOS.quitar_textos?.bloques ?? []).filter((q) => q.pagina === slug);
   // Solo el enlace exacto (con la comilla de cierre): «/arquitectos» no debe cambiar «/arquitectos-famosos/»
-  const enHtml = (h = '') => Object.entries(rotos).reduce((t, [de, a]) => t.split(`valenciaservicios.com${de}"`).join(`valenciaservicios.com${a}"`), h);
+  // Enlaces a otras webs (WhatsApp sin el 34): se cambia el principio de la dirección
+  const externos = Object.entries(CAMBIOS.enlaces_externos?.cambios ?? {});
+  const enHtml = (h = '') => externos.reduce((t, [de, a]) => t.split(`"${de}`).join(`"${a}`), Object.entries(rotos).reduce((t, [de, a]) => t.split(`valenciaservicios.com${de}"`).join(`valenciaservicios.com${a}"`), h));
   return lista.map((b0) => {
     const b = structuredClone(b0);
     if (b.href && rotos[b.href]) { b.href_original = b.href; b.href = rotos[b.href]; b.cambio = 'enlace_roto'; }
+    const ext = b.href && externos.find(([de]) => b.href === de || b.href.startsWith(`${de}?`) || b.href.startsWith(`${de}/`));
+    if (ext) { b.href_original = b.href; b.href = ext[1] + b.href.slice(ext[0].length); b.cambio = 'enlace_externo'; }
     if (b.type === 'button' && !b.href && porTexto[b.text]) { b.href = porTexto[b.text]; b.cambio = 'boton_sin_destino'; }
     if (b.html) b.html = enHtml(b.html);
     if (b.items) b.items.forEach((it) => { it.html = enHtml(it.html); });

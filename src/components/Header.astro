@@ -11,12 +11,20 @@ interface Props { menu?: string; ruta: string }
 const { menu, ruta } = Astro.props as Props;
 const menus = menusData as Record<string, any[]>;
 const items = menus[menu || 'principal'] ?? menus.principal;
+// Teléfono (Fase 4, diseno.json → telefono_cabecera): «+34 666 171 391» se enseña sin el prefijo
+const telefono = (diseno as any).telefono_cabecera && site.telefono ? { tel: site.telefono.replace(/\s+/g, ''), ver: site.telefono.replace(/^\+34\s*/, '') } : null;
 ---
 <header id="site-header" class="cabecera">
   <div class="cabecera-fila">
     <div class="contenedor">
       <a href="/" class="logo" aria-label={`${site.nombre}, inicio`}><img src={site.logo.src} width={site.logo.w} height={site.logo.h} alt={site.logo.alt} fetchpriority="high" decoding="async" /></a>
       <p class="lema">{diseno.lema}</p>
+      {telefono && (
+        <a class="boton boton-telefono" href={`tel:${telefono.tel}`} aria-label={`Llamar al ${telefono.ver}`}>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.6 2.5 8.4 6c.2.5.1 1-.3 1.4L6.9 8.6a11 11 0 0 0 4.5 4.5l1.2-1.2c.4-.4.9-.5 1.4-.3l3.5 1.8c.5.2.7.8.6 1.3l-.5 2.2c-.1.5-.6.9-1.1.9C9.6 17.6 2.4 10.4 2.2 3.1c0-.5.4-1 .9-1.1l2.2-.5c.5-.1 1.1.1 1.3.6z" fill="currentColor"/></svg>
+          <span>{telefono.ver}</span>
+        </a>
+      )}
       <a class="boton boton-contacto" href="/contacto/">Contacto</a>
       <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu-movil">
         <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>
@@ -30,5 +38,6 @@ const items = menus[menu || 'principal'] ?? menus.principal;
 </header>
 <nav id="menu-movil" class="menu-movil" aria-label="Menú móvil">
   <MenuLista items={items} ruta={ruta} movil />
+  {telefono && <a class="boton boton-telefono" href={`tel:${telefono.tel}`}>Llamar al {telefono.ver}</a>}
   <a class="boton boton-contacto" href="/contacto/">Contacto</a>
 </nav>

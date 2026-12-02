@@ -1,0 +1,20 @@
+{
+ "_nota": "Países (formulario, punto 12): todo sigue en la raíz, con las mismas direcciones (recomendación A; Yama dijo «sigue» el 02-12-2026). Estas páginas hablan de Argentina en su propio texto: en los datos de Google llevan «Argentina» como lugar (contentLocation) y og:locale es_AR. Las demás, España.",
+ "argentina": [
+  "casas-contenedores-argentina",
+  "casas-prefabricadas-argentina",
+  "casas-prefabricadas-cordoba",
+  "casas-prefabricadas-mendoza",
+  "casas-prefabricadas-rosario",
+  "casas-prefabricadas-santa-fe",
+  "contenedores-escombros-santa-fe",
+  "contenedores-obra-santa-fe",
+  "fotografo-santa-fe",
+  "instalacion__aire-acondicionado-rosario",
+  "instalacion__aire-acondicionado-san-nicolas-de-los-arroyos",
+  "instalacion__aire-acondicionado-santa-fe",
+  "instalacion__aire-acondicionado-santo-tome",
+  "pintor-santa-fe",
+  "termo-electrico-santa-fe"
+ ]
+}

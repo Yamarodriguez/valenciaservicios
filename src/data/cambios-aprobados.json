@@ -1,9 +1,35 @@
 {
  "_nota": "Cambios del original aprobados por Yama (el primero, quitar_enlaces, el 02-12-2026); lo demás copia el original tal cual, fallos incluidos. Los aplica scripts/extraer-xml.mjs al contenido y scripts/erratas.mjs al original antes de comparar.",
- "enlaces_rotos": { "descripcion": "Enlaces a páginas que no existen → otra página. Ninguno aprobado.", "cambios": {} },
- "botones_sin_destino": { "descripcion": "Botones sin enlace → destino. Ninguno aprobado.", "por_texto": {} },
- "quitar_textos": { "descripcion": "Textos que se quitan. Ninguno aprobado.", "bloques": [] },
- "tarjetas_sin_enlace": { "descripcion": "Tarjetas sin enlace → destino. Ninguna aprobada.", "por_titulo": {} },
- "quitar_enlaces": { "descripcion": "Enlaces que se quitan (el texto queda sin enlace). /author/aire/: página de WordPress que no se migra; aprobado por Yama al aprobar el diseño (02-12-2026, punto 7). Lo aplican [...slug].astro a los listados y scripts/erratas.mjs al original.", "enlaces": ["/author/aire/"] },
- "paginas_sin_indexar": { "descripcion": "Páginas fuera de Google (noindex). Ninguna aprobada (formulario, punto 15).", "paginas": [] }
+ "enlaces_rotos": {
+  "descripcion": "Enlaces a páginas que no existen → otra página. Ninguno aprobado.",
+  "cambios": {}
+ },
+ "botones_sin_destino": {
+  "descripcion": "Botones sin enlace → destino. Ninguno aprobado.",
+  "por_texto": {}
+ },
+ "quitar_textos": {
+  "descripcion": "Textos que se quitan. Ninguno aprobado.",
+  "bloques": []
+ },
+ "tarjetas_sin_enlace": {
+  "descripcion": "Tarjetas sin enlace → destino. Ninguna aprobada.",
+  "por_titulo": {}
+ },
+ "quitar_enlaces": {
+  "descripcion": "Enlaces que se quitan (el texto queda sin enlace). /author/aire/: página de WordPress que no se migra; aprobado por Yama al aprobar el diseño (02-12-2026, punto 7). Lo aplican [...slug].astro a los listados y scripts/erratas.mjs al original.",
+  "enlaces": [
+   "/author/aire/"
+  ]
+ },
+ "enlaces_externos": {
+  "descripcion": "Enlaces a otras webs que se cambian (el principio de la dirección). WhatsApp sin el 34 de España no abre el chat: 119 botones de wa.me/666171391 pasan a wa.me/34666171391, como los otros 43 de la web. Por recomendación (Fase 4, pregunta 3; Yama dijo «sigue» el 02-12-2026). Lo aplican scripts/extraer-xml.mjs al contenido y scripts/erratas.mjs al original.",
+  "cambios": {
+   "https://wa.me/666171391": "https://wa.me/34666171391"
+  }
+ },
+ "paginas_sin_indexar": {
+  "descripcion": "Páginas fuera de Google (noindex). Ninguna aprobada (formulario, punto 15).",
+  "paginas": []
+ }
 }

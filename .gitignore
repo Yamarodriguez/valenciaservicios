@@ -20,3 +20,6 @@ informes/vivo/
 # Solo en local: estilos bajados de WordPress (los usa npm run generar) y registros de descarga
 estilos-wordpress/
 informes/log-*.txt
+
+# Copia de la auditoria de la Fase 4 (interruptor de Google encendido): nunca se sube
+/dist-auditoria/

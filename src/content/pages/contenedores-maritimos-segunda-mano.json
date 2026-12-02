@@ -57,8 +57,10 @@
    "type": "button",
    "text": "WHATSAPP",
    "size": "sm",
-   "href": "https://wa.me/666171391?text=",
-   "s": 1
+   "href": "https://wa.me/34666171391?text=",
+   "s": 1,
+   "href_original": "https://wa.me/666171391?text=",
+   "cambio": "enlace_externo"
   },
   {
    "type": "button",

@@ -5,5 +5,9 @@
  "cabecera_en_todas": true,
  "_cabecera_en_todas": "Decisión 4: las 18 páginas sin cabecera en vivo (plantilla lienzo) llevan la cabecera y el pie de la web. false = como en vivo. Aprobado con el diseño (02-12-2026).",
  "migas_visibles": true,
- "_migas_visibles": "Decisión 5: «Inicio › apartado › página» encima del título. Aprobado con el diseño (02-12-2026)."
+ "_migas_visibles": "Decisión 5: «Inicio › apartado › página» encima del título. Aprobado con el diseño (02-12-2026).",
+ "telefono_cabecera": true,
+ "_telefono_cabecera": "Fase 4, pregunta 2: el teléfono de site.json en la cabecera (en el móvil, botón para llamar). Por recomendación: Yama dijo «sigue» el 02-12-2026 sin contestar. false = sin teléfono, como en la Fase 3.",
+ "relacionadas": true,
+ "_relacionadas": "Fase 4: bloque «Más páginas de…» debajo del contenido, con 6 enlaces a páginas del mismo servicio (src/components/Relacionadas.astro). Sin él, 208 páginas no recibían ningún enlace (tampoco en la web vieja). No cambia ningún texto. Por recomendación (Yama dijo «sigue» el 02-12-2026). false = sin el bloque."
 }

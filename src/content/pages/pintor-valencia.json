@@ -71,8 +71,10 @@
    "type": "button",
    "text": "CONTACTAR WHATSAPP",
    "size": "sm",
-   "href": "https://wa.me/666171391?text=Consultenos!",
-   "s": 3
+   "href": "https://wa.me/34666171391?text=Consultenos!",
+   "s": 3,
+   "href_original": "https://wa.me/666171391?text=Consultenos!",
+   "cambio": "enlace_externo"
   },
   {
    "type": "heading",

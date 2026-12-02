@@ -10,6 +10,8 @@ import Footer from '../components/Footer.astro';
 import site from '../data/site.json';
 import diseno from '../data/diseno.json';
 import type { Miga } from '../lib/migas';
+import { medidasDe } from '../lib/seo';
+import { indexarSitio } from '../lib/indexar';
 
 interface Props {
   title: string;
@@ -24,22 +26,39 @@ interface Props {
   fechas?: { publicada?: string; modificada?: string };
   cabecera?: boolean;
   pie?: boolean;
+  articulo?: boolean; // entradas del blog: og:type article
+  pais?: string; // 'AR' en las páginas de Argentina (src/data/paises.json)
 }
-const { title, description = '', canonical, menu, idPagina, imagen, datos = [], migas = [], indexar = true, fechas, cabecera: cabeceraViva = true, pie: pieVivo = true } = Astro.props as Props;
+const { title, description = '', canonical, menu, idPagina, imagen = site.logo.src, datos = [], migas = [], indexar = true, fechas, cabecera: cabeceraViva = true, pie: pieVivo = true, articulo = false, pais } = Astro.props as Props;
 const cabecera = cabeceraViva || diseno.cabecera_en_todas;
 const pie = pieVivo || diseno.cabecera_en_todas;
 const rel = (u: string) => u.replace(/^https?:\/\/[^/]+/, '') || '/';
 const iso = (f?: string) => (f && /^\d{4}-\d\d-\d\d/.test(f) ? f.replace(' ', 'T') + 'Z' : undefined);
 const dominio = `https://${site.dominio}`;
 const ruta = canonical.replace(/^https?:\/\/[^/]+/, '') || '/';
-const imagenAbsoluta = imagen ? (imagen.startsWith('http') ? imagen : `${dominio}${imagen}`) : '';
-const noindex = !indexar || !site.indexar;
+const imagenAbsoluta = imagen ? (imagen.startsWith('http') ? imagen : `${dominio}${encodeURI(imagen)}`) : '';
+const medidas = imagen ? medidasDe(imagen) : undefined;
+const noindex = !indexar || !indexarSitio;
 const colocacion = idPagina && fs.existsSync(`public/diseno/post-${idPagina}.css`) ? `/diseno/post-${idPagina}.css` : '';
 
+// Empresa (Fase 4): solo datos que se ven en la web viva (site.json dice de dónde sale cada uno).
+// Sin dirección: la de las legales no cuadra. La zona de trabajo va en areaServed.
+const horas = /^Mo-Su 00:00-23:59$/.test(site.horario) ? { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '00:00', closes: '23:59' } : undefined;
+const empresa: Record<string, unknown> = {
+  '@type': 'Organization', '@id': `${dominio}/#empresa`, name: site.nombre, url: `${dominio}/`,
+  logo: { '@type': 'ImageObject', '@id': `${dominio}/#logo`, url: `${dominio}${site.logo.src}`, width: site.logo.w, height: site.logo.h },
+  image: { '@id': `${dominio}/#logo` },
+  ...(site.descripcion ? { description: site.descripcion } : {}),
+  ...(site.telefono ? { telephone: site.telefono } : {}),
+  ...(site.correo ? { email: site.correo } : {}),
+  ...(site.zonas?.length ? { areaServed: site.zonas.map((z: string) => (z === 'Argentina' || z === 'España' ? { '@type': 'Country', name: z } : { '@type': 'AdministrativeArea', name: z })) } : {}),
+  ...(site.telefono ? { contactPoint: { '@type': 'ContactPoint', telephone: site.telefono, ...(site.correo ? { email: site.correo } : {}), contactType: 'customer service', availableLanguage: 'es', ...(horas ? { hoursAvailable: horas } : {}) } } : {}),
+  ...(site.redes?.length ? { sameAs: site.redes } : {}),
+};
 const grafo: Record<string, unknown>[] = [
-  { '@type': 'Organization', '@id': `${dominio}/#empresa`, name: site.nombre, url: `${dominio}/`, logo: { '@type': 'ImageObject', url: `${dominio}${site.logo.src}`, width: site.logo.w, height: site.logo.h } },
-  { '@type': 'WebSite', '@id': `${dominio}/#web`, url: `${dominio}/`, name: site.nombre, inLanguage: 'es', publisher: { '@id': `${dominio}/#empresa` } },
-  { '@type': 'WebPage', '@id': `${canonical}#pagina`, url: canonical, name: title, ...(description ? { description } : {}), isPartOf: { '@id': `${dominio}/#web` }, inLanguage: 'es', ...(iso(fechas?.publicada) ? { datePublished: iso(fechas?.publicada) } : {}), ...(iso(fechas?.modificada) ? { dateModified: iso(fechas?.modificada) } : {}), ...(migas.length > 1 ? { breadcrumb: { '@id': `${canonical}#migas` } } : {}) },
+  empresa,
+  { '@type': 'WebSite', '@id': `${dominio}/#web`, url: `${dominio}/`, name: site.nombre, ...(site.descripcion ? { description: site.descripcion } : {}), inLanguage: 'es', publisher: { '@id': `${dominio}/#empresa` } },
+  { '@type': 'WebPage', '@id': `${canonical}#pagina`, url: canonical, name: title, ...(description ? { description } : {}), isPartOf: { '@id': `${dominio}/#web` }, inLanguage: 'es', ...(imagenAbsoluta ? { primaryImageOfPage: { '@type': 'ImageObject', url: imagenAbsoluta, ...(medidas ? { width: medidas.w, height: medidas.h } : {}) } } : {}), ...(pais === 'AR' ? { contentLocation: { '@type': 'Country', name: 'Argentina' } } : {}), ...(iso(fechas?.publicada) ? { datePublished: iso(fechas?.publicada) } : {}), ...(iso(fechas?.modificada) ? { dateModified: iso(fechas?.modificada) } : {}), ...(migas.length > 1 ? { breadcrumb: { '@id': `${canonical}#migas` } } : {}) },
   ...(migas.length > 1 ? [{ '@type': 'BreadcrumbList', '@id': `${canonical}#migas`, itemListElement: migas.map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: m.nombre, item: m.url })) }] : []),
   ...datos,
 ];
@@ -56,13 +75,18 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
     {noindex && <meta name="robots" content="noindex, follow" />}
     {ruta === '/' && site.google_verificacion && <meta name="google-site-verification" content={site.google_verificacion} />}
     {site.bing && <meta name="msvalidate.01" content={site.bing} />}
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="es_ES" />
+    <meta property="og:type" content={articulo ? 'article' : 'website'} />
+    <meta property="og:locale" content={pais === 'AR' ? 'es_AR' : 'es_ES'} />
     <meta property="og:site_name" content={site.nombre} />
     <meta property="og:title" content={title} />
     {description && <meta property="og:description" content={description} />}
     <meta property="og:url" content={canonical} />
     {imagenAbsoluta && <meta property="og:image" content={imagenAbsoluta} />}
+    {imagenAbsoluta && medidas && <meta property="og:image:width" content={String(medidas.w)} />}
+    {imagenAbsoluta && medidas && <meta property="og:image:height" content={String(medidas.h)} />}
+    {articulo && iso(fechas?.publicada) && <meta property="article:published_time" content={iso(fechas?.publicada)} />}
+    {articulo && iso(fechas?.modificada) && <meta property="article:modified_time" content={iso(fechas?.modificada)} />}
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="/diseno/base.css" />
     {colocacion && <link rel="stylesheet" href={colocacion} />}
     {site.analytics.ga4 && <script async src={`https://www.googletagmanager.com/gtag/js?id=${site.analytics.ga4}`}></script>}
@@ -87,6 +111,7 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
       )}
       <slot />
     </main>
+    <slot name="despues" />
     {pie && <Footer />}
     <script is:inline src="/diseno/web.js" defer></script>
   </body>

@@ -20,7 +20,8 @@
     "estilos": "node scripts/bajar-estilos.mjs && node scripts/estilos-diseno.mjs",
     "comprobar:web": "node scripts/comprobar-web.mjs",
     "bajar:archivos": "node scripts/bajar-archivos.mjs",
-    "comprobar:urls": "node scripts/comprobar-urls.mjs"
+    "comprobar:urls": "node scripts/comprobar-urls.mjs",
+    "auditar": "node scripts/auditar-seo.mjs"
   },
   "dependencies": {
     "astro": "4.16.7"

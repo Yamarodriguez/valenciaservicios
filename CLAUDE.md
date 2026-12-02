@@ -4,14 +4,18 @@ Cada informe dice el estado (local / commit / main publicado).
 
 ## Decisiones
 Diseño B (nuevo, «más profesional») decidido el 01-12-2026 y APROBADO el 02-12-2026 (sin referencias: «rediseño profesional»). El resto del formulario, más adelante.
-Interruptores del diseño en src/data/diseno.json: cabecera y pie en las 18 páginas «lienzo», migas visibles, listados sin autor.
-Diseño B · Países [España + Argentina, ?] · Títulos [?] · Repetido [?] · Sin clics [?] · DNS en OVH (se quedan, por defecto)
+Interruptores del diseño en src/data/diseno.json: cabecera y pie en las 18 páginas «lienzo», migas visibles, listados sin autor,
+teléfono en la cabecera y bloque «Más páginas de…» (los dos de la Fase 4).
+Diseño B · DNS en OVH (se quedan, por defecto). Por recomendación (Yama: «sigue», 02-12-2026; se pueden cambiar, ver informes/fase4.md):
+Países: todo en la raíz (15 de Argentina en src/data/paises.json) · Títulos: los de ahora · Repetido: se deja · Sin clics: se quedan ·
+AEO: llms.txt + datos + robots, sin reescribir textos (eso, después del lanzamiento) · WhatsApp sin el 34 arreglado (cambios-aprobados.json)
 
 ## Datos
-GA4 [? hoy GTM-PRRF4KT + UA-146268786-1] · AdSense ca-pub-7333712322602518 (ads.txt ya lo tiene) · mensaje de privacidad UE [?]
-Verificación Google: meta zdP9y3TGjCzD-JXGiS8LiMLhERF7dDiIiGcl48r0n1A · Bing: no se ve
+GA4 [? hoy GTM-PRRF4KT + UA-146268786-1] · AdSense ca-pub-7333712322602518 (ads.txt ya lo tiene) · mensaje de privacidad UE: lo activa Yama en AdSense
+Verificación Google: meta zdP9y3TGjCzD-JXGiS8LiMLhERF7dDiIiGcl48r0n1A · Bing: no tenía (en la Fase 7, importar de Search Console)
 Formulario avisa a: el Hotmail de los 8 formularios de CF7 (confirmar)
-Titular [?] · teléfono 666 171 391 · WhatsApp/correo/horario [?]
+Titular: el de las legales vivas, que se publican tal cual (la dirección no cuadra: Finestrat con CP 46004, pendiente de Yama)
+Teléfono +34 666 171 391 · WhatsApp el mismo · correo administracion@valenciaservicios.com · 24 h (site.json, con su fuente)
 Servicios sí [?] / no [?] · Palabras prohibidas [?] · Con clics en 16 meses: 225 de 507 URL (2.521 clics)
 Repositorio https://github.com/Yamarodriguez/valenciaservicios (público; rama main) · Netlify https://valenciaservicios.netlify.app (se publica solo al subir a main) · DNS y correo en OVH
 
@@ -46,6 +50,10 @@ Fase 2 CERRADA (02-12-2026): publicada en netlify.app con noindex; comprobar-web
 y 24 fotos de Google, 504 del sitemap, 29 redirecciones, 404). Fase 3 CERRADA (02-12-2026): commit 6c501d2 en main, publicada en netlify.app (noindex); todo y todo:visual a 0. informes/fase3.md. Diseño B en public/diseno/base.css (colores del logo, letra Manrope),
 cabecera/pie/menú móvil nuevos, migas visibles; estilos-diseno.mjs quita el justificado y cambia la textura gris y los
 degradados por colores de la marca. todo:visual (scripts/visual.mjs) mira 11 páginas tipo a 1400, 1100 y 390 px.
-Siguiente: Fase 4 (SEO y datos), en sesión nueva.
+Fase 4 hecha en local (02-12-2026), SIN commit: informes/fase4.md. todo, todo:visual y `npm run auditar` a 0 (copia con el
+interruptor encendido en dist-auditoria/: 0 sin título/descripción/canónica/og:image, 0 con varios H1, 0 sin enlaces que lleguen).
+Datos estructurados en Base.astro y [...slug].astro (FAQPage 46, BlogPosting 140); descripciones y og:image que faltan, de la propia
+página (src/lib/seo.ts); /llms.txt por grupos (src/lib/grupos.ts); robots como el vivo.
+Siguiente: visto bueno de Yama → commit y push a main. Después, Fase 5 (formulario), en sesión nueva.
 Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), formulario, lista de redirecciones del plugin, captura DNS, logo,
-teléfono 666 171 391 en la cabecera (sin contestar: no se pone).
+dirección del titular, mensaje de privacidad UE en AdSense.

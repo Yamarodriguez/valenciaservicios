@@ -19,6 +19,7 @@ const aprobado = JSON.parse(fs.readFileSync('src/data/seo-aprobado.json', 'utf8'
 const paginas = fs.readdirSync('src/content/pages').map((f) => JSON.parse(fs.readFileSync(path.join('src/content/pages', f), 'utf8'))).filter((p) => !p.redirige_a);
 const dif = [];
 let comparadas = 0;
+let rellenadas = 0;
 for (const p of paginas) {
   const ruta = new URL(p.url).pathname.replace(/^\/|\/$/g, '');
   const nueva = path.join('dist', ruta, 'index.html');
@@ -28,8 +29,11 @@ for (const p of paginas) {
   comparadas++;
   const b = fs.readFileSync(nueva, 'utf8');
   if (s.titulo !== titulo(b)) dif.push(`${p.url}: título «${titulo(b)}» (original «${s.titulo}»)`);
-  if ((s.descripcion || '') !== descripcion(b)) dif.push(`${p.url}: descripción distinta`);
-  for (const t of ['og:title', 'og:url', 'og:type']) if (!b.includes(`property="${t}"`)) dif.push(`${p.url}: falta ${t}`);
+  // Fase 4: donde el original no tenía descripción, la web nueva la saca del texto de la
+  // página (src/lib/seo.ts). Ahí solo se exige que haya una; donde sí la tenía, la misma.
+  if (!s.descripcion) { if (descripcion(b)) rellenadas++; else dif.push(`${p.url}: sin descripción`); }
+  else if (s.descripcion !== descripcion(b)) dif.push(`${p.url}: descripción distinta`);
+  for (const t of ['og:title', 'og:url', 'og:type', 'og:image']) if (!b.includes(`property="${t}"`)) dif.push(`${p.url}: falta ${t}`);
 }
 const sinIndexar = new Set(JSON.parse(fs.readFileSync('src/data/cambios-aprobados.json', 'utf8')).paginas_sin_indexar?.paginas ?? []);
 const mapa = fs.readFileSync('dist/sitemap.xml', 'utf8');
@@ -40,7 +44,7 @@ for (const p of paginas) {
   if (!debe && enMapa.has(p.url)) dif.push(`${p.url}: está en sitemap.xml y lleva noindex`);
 }
 fs.mkdirSync('informes', { recursive: true });
-fs.writeFileSync('informes/seo.json', JSON.stringify({ comparadas, enMapa: enMapa.size, diferencias: dif }, null, 1));
-console.log(`SEO: ${comparadas} páginas comparadas, ${enMapa.size} en el mapa, ${dif.length} diferencias`);
+fs.writeFileSync('informes/seo.json', JSON.stringify({ comparadas, rellenadas, enMapa: enMapa.size, diferencias: dif }, null, 1));
+console.log(`SEO: ${comparadas} páginas comparadas (${rellenadas} descripciones sacadas del texto), ${enMapa.size} en el mapa, ${dif.length} diferencias`);
 dif.slice(0, 12).forEach((x) => console.log('  ' + x));
 process.exit(dif.length ? 1 : 0);
