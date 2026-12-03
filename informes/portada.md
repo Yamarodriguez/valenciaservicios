@@ -177,3 +177,12 @@ Pedido por Yama: «el h1 de la home es valencia servicios y lo que quieras y el 
 - Segundo H2: «Servicios Valencia: contenedores de escombros, aire acondicionado y casas prefabricadas» (antes «Contenedores de escombros, aire acondicionado y casas prefabricadas en Valencia»).
 
 Estado: **publicado** en netlify.app (commit 9602571 en main, noindex).
+
+## H2 «Servicios en Valencia» (03-12-2026)
+
+Pedido por Yama: «el segundo h2 Reformas, electricistas, pintores e instaladores en Valencia sacarlo y poner servicios en valencia».
+
+- El H2 de las tarjetas de servicios pasa a «Servicios en Valencia» (antes «Reformas, electricistas, pintores e instaladores en Valencia»).
+- El de «lo más pedido» vuelve a «Contenedores de escombros, aire acondicionado y casas prefabricadas en Valencia»: el «Servicios Valencia» del cambio anterior era para este otro H2, y así no se repite.
+
+Estado: en local.

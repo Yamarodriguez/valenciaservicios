@@ -49,7 +49,8 @@
  },
  "categorias": {
   "_origen": "Una tarjeta por servicio, a su página principal (la de Valencia). El nombre es el del menú o el título de esa página; la foto, una de esa misma página o de la portada en vivo, sin letras encima.",
-  "titulo": "Reformas, electricistas, pintores e instaladores en Valencia",
+  "titulo": "Servicios en Valencia",
+  "_titulo": "Yama, 03-12-2026: «el segundo h2 Reformas, electricistas, pintores e instaladores en Valencia sacarlo y poner servicios en valencia». Antes: «Reformas, electricistas, pintores e instaladores en Valencia».",
   "texto": "Aquí encontrarás todos los servicios para hogares y empresas: desde proyectos y construcción hasta instalaciones y venta de equipos.",
   "items": [
    {
@@ -132,8 +133,8 @@
  },
  "destacados": {
   "_origen": "Las 4 páginas de servicio con más clics de Google en 16 meses (Search Console), sin contar Argentina. La primera, la más grande, es la que tiene foto de verdad (los contenedores solo tienen fotos de producto sobre blanco, que lucen mejor en la tarjeta ancha). El texto pequeño sale de la descripción de Google de cada página.",
-  "titulo": "Servicios Valencia: contenedores de escombros, aire acondicionado y casas prefabricadas",
-  "_titulo": "Yama, 03-12-2026: «el h2 segundo servicios valencia» (es el segundo H2 de la portada). Antes: «Contenedores de escombros, aire acondicionado y casas prefabricadas en Valencia».",
+  "titulo": "Contenedores de escombros, aire acondicionado y casas prefabricadas en Valencia",
+  "_titulo": "Vuelve al de antes: el «Servicios Valencia» que pidió Yama el 03-12-2026 era para el H2 de encima (ver categorias._titulo).",
   "items": [
    {
     "nombre": "Casas prefabricadas",
