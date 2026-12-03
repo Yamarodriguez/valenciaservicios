@@ -20,6 +20,7 @@ import diseno from '../data/diseno.json';
 import Relacionadas from '../components/Relacionadas.astro';
 import Portada from '../components/Portada.astro';
 import Termo from '../components/Termo.astro';
+import portada from '../data/portada.json';
 import { termoDe, faqTermoJsonLd } from '../lib/termos';
 // Enlaces quitados con el visto bueno de Yama (cambios-aprobados.json → quitar_enlaces): /author/aire/ en los listados
 const escapar = (t: string) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -53,13 +54,17 @@ const articulo = esEntrada ? [{
 }] : [];
 // Páginas de termo rehechas (Yama, 03-12-2026; diseno.json → termos_nuevos): sus preguntas frecuentes
 const termo = termoDe(data.slug);
-const datos = [...articulo, ...(termo ? faqTermoJsonLd(data.slug, data.url) : faqJsonLd(faqDe(data.blocks), data.url))];
+// Portada nueva (pedida por Yama el 02-12-2026; diseno.json → portada_nueva): sustituye el contenido
+// de Elementor de la portada. Mismo título, descripción, canónica y datos para Google, más sus
+// preguntas frecuentes (Yama, 03-12-2026; src/data/portada.json → preguntas).
+const portadaNueva = data.slug === 'index' && (diseno as any).portada_nueva;
+const faq = termo ? faqTermoJsonLd(data.slug, data.url)
+  : portadaNueva ? faqJsonLd(portada.preguntas.items, data.url)
+  : faqJsonLd(faqDe(data.blocks), data.url);
+const datos = [...articulo, ...faq];
 const pais = paises.argentina.includes(data.slug) ? 'AR' : undefined;
 const primeraFoto = data.blocks.findIndex((b: any) => b.type === 'image' && !b.no_vivo);
 const tipoElementor = data.tipo === 'post' ? 'wp-post' : 'wp-page';
-// Portada nueva (pedida por Yama el 02-12-2026; diseno.json → portada_nueva): sustituye el contenido
-// de Elementor de la portada. Mismo título, descripción, canónica y datos para Google.
-const portadaNueva = data.slug === 'index' && (diseno as any).portada_nueva;
 const rehecha = portadaNueva || !!termo;
 ---
 <Base

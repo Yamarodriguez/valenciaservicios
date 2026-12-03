@@ -186,3 +186,24 @@ Pedido por Yama: «el segundo h2 Reformas, electricistas, pintores e instaladore
 - El de «lo más pedido» vuelve a «Contenedores de escombros, aire acondicionado y casas prefabricadas en Valencia»: el «Servicios Valencia» del cambio anterior era para este otro H2, y así no se repite.
 
 Estado: **publicado** en netlify.app (commit 4336667 en main, noindex).
+
+Corrección (03-12-2026): Yama no pidió cambiar el H2 de «lo más pedido». Vuelve a «Servicios Valencia: contenedores de escombros, aire acondicionado y casas prefabricadas», como estaba publicado en el commit 9602571. Estado: en local.
+
+## Sin Argentina, preguntas frecuentes y H2 para Google (03-12-2026)
+
+Pedido por Yama: «esto de argentina quitarlo de la home, pensar en preguntas frecuentes seoptimizadas para valencia servicios y otros h2 seoptimizados».
+
+- **Fuera el bloque «También en Argentina»** de la portada. Las 15 páginas siguen publicadas y enlazadas entre ellas (bloque «Más páginas de…»).
+- **Preguntas frecuentes sobre Valencia Servicios** (nuevo H2, también para Google como FAQPage), con respuestas sacadas de la propia portada: qué servicios, presupuesto y visita gratis, urgencias 24 horas, 12 meses de garantía, pago a plazos al 0 %, «llave en mano», diseño 3D antes de empezar y más de 20 años de experiencia.
+- **H2 nuevos**, con búsquedas de Search Console (los tuyos, el H1, «Servicios en Valencia» y «Servicios Valencia: …», no se tocan):
+
+| Antes | Ahora | Búsqueda |
+|---|---|---|
+| Empresa de reformas y servicios en Valencia con más de 20 años de experiencia | Empresa de reformas integrales en Valencia con más de 20 años de experiencia | «reformas integrales valencia» (613) |
+| Diseño 3D de reformas de baños, cocinas y viviendas | Reformas de baños y cocinas en Valencia con diseño 3D | «empresas de reformas de baños en valencia» (565) |
+| Precios en Valencia: contenedores de escombros, boletín eléctrico, aire acondicionado y pintores | Precios en Valencia: contenedor de escombros, electricista, boletín eléctrico, aire acondicionado y pintor | «precio contenedor escombros» (4.117), «precio hora electricista valencia» (465), «precio boletín eléctrico» (435) |
+| Presupuesto gratis y sin compromiso en Valencia | Presupuesto gratis en Valencia y urgencias 24 horas | «electricista 24 horas» (1.176), «electricista de urgencias» (604) |
+
+Se quedan igual «Todos los servicios por zonas en Valencia» y «Cómo elegir una empresa de reformas en Valencia».
+
+Estado: en local.

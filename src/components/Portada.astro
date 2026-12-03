@@ -1,7 +1,8 @@
 ---
 // Portada nueva (pedida por Yama el 02-12-2026, con la de Leroy Merlin como referencia de
 // estructura): buscador, ventajas, servicios con foto, lo más pedido, todos los servicios
-// por zonas, quiénes somos, diseño 3D, precios, consejos, Argentina y presupuesto.
+// por zonas, quiénes somos, diseño 3D, precios, consejos, preguntas frecuentes y presupuesto
+// (Argentina, fuera de la portada: Yama, 03-12-2026).
 // Se enciende con diseno.json → portada_nueva. Textos y fotos en src/data/portada.json (cada
 // bloque dice de dónde sale). Estilos en public/diseno/portada.css. Si un enlace no lleva a
 // una página publicada, la compilación se para (así nunca hay enlaces rotos).
@@ -148,9 +149,16 @@ const flecha = 'M5 12h14M13 6l6 6-6 6';
     </div>
   </section>
 
-  <section class="pn-bloque pn-argentina">
-    <p class="pn-ante">{P.argentina.antetitulo}</p>
-    <ul class="pn-etiquetas">{P.argentina.urls.map((u) => <li><a href={u}>{nombreDe(u)}</a></li>)}</ul>
+  <section class="pn-bloque pn-bloque-claro pn-faq" id="preguntas">
+    <div class="pn-cabeza"><p class="pn-ante">{P.preguntas.antetitulo}</p><h2>{P.preguntas.titulo}</h2></div>
+    <div class="pn-preguntas">
+      {P.preguntas.items.map((f, i) => (
+        <details open={i === 0}>
+          <summary><h3>{f.pregunta}</h3></summary>
+          <p>{f.respuesta}</p>
+        </details>
+      ))}
+    </div>
   </section>
 
   <section class="pn-presupuesto">

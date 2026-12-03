@@ -141,8 +141,15 @@
 .pn-claves p { margin: 0; font-size: 14.5px; line-height: 1.55; }
 
 /* Argentina */
-.pn-argentina { padding-top: 0; }
-.pn-argentina .pn-cabeza, .pn-argentina > .pn-ante { margin-bottom: 14px; }
+/* Preguntas frecuentes (Yama, 03-12-2026; sustituye al bloque de Argentina) */
+.pn-preguntas { display: grid; gap: 10px; max-width: 60em; }
+.pn-preguntas details { border: 1px solid var(--linea); border-radius: var(--radio); background: #fff; }
+.pn-preguntas summary { cursor: pointer; padding: 16px 20px; list-style: none; display: flex; justify-content: space-between; gap: 16px; align-items: center; }
+.pn-preguntas summary::-webkit-details-marker { display: none; }
+.pn-preguntas summary::after { content: "+"; flex: none; font-size: 1.5rem; line-height: 1; color: var(--acento); }
+.pn-preguntas details[open] summary::after { content: "–"; }
+.pn-preguntas summary h3 { font-size: 1.02rem; }
+.pn-preguntas details p { margin: 0; padding: 0 20px 18px; }
 .pn-etiquetas { display: flex; flex-wrap: wrap; gap: 10px; }
 .pn-etiquetas a { display: block; padding: 8px 15px; border: 1px solid var(--linea); border-radius: 99px; font-size: 14px; font-weight: 600; color: var(--tinta); text-decoration: none; }
 .pn-etiquetas a:hover { border-color: var(--acento); color: var(--acento); background: var(--claro); }

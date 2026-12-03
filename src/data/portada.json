@@ -133,8 +133,8 @@
  },
  "destacados": {
   "_origen": "Las 4 páginas de servicio con más clics de Google en 16 meses (Search Console), sin contar Argentina. La primera, la más grande, es la que tiene foto de verdad (los contenedores solo tienen fotos de producto sobre blanco, que lucen mejor en la tarjeta ancha). El texto pequeño sale de la descripción de Google de cada página.",
-  "titulo": "Contenedores de escombros, aire acondicionado y casas prefabricadas en Valencia",
-  "_titulo": "Vuelve al de antes: el «Servicios Valencia» que pidió Yama el 03-12-2026 era para el H2 de encima (ver categorias._titulo).",
+  "titulo": "Servicios Valencia: contenedores de escombros, aire acondicionado y casas prefabricadas",
+  "_titulo": "Yama, 03-12-2026: «el h2 segundo servicios valencia». Se quedó así (Yama no pidió cambiarlo al pedir «Servicios en Valencia» en el H2 de encima). Antes: «Contenedores de escombros, aire acondicionado y casas prefabricadas en Valencia».",
   "items": [
    {
     "nombre": "Casas prefabricadas",
@@ -165,7 +165,7 @@
  },
  "nosotros": {
   "_origen": "Textos de la portada en vivo: «Apasionados del hogar», el párrafo de los 20 años y los 4 recuadros (Materiales y colores, Diseño y funcionalidad, Confianza y compromiso, Trato personalizado).",
-  "titulo": "Empresa de reformas y servicios en Valencia con más de 20 años de experiencia",
+  "titulo": "Empresa de reformas integrales en Valencia con más de 20 años de experiencia",
   "texto": "Valencia servicios te ofrece un grupo de expertos de más de 20 años en el sector, donde integramos distintas profesiones en una sola empresa, permitiéndonos responder a las demandas de los clientes y sus necesidades, comprometiéndonos con nuestros proyectos y ofreciendo calidad a buen precio.",
   "foto": {
    "src": "/img/2020/12/arquitecto-1024x576.jpg",
@@ -189,11 +189,12 @@
     "texto": "Asesoramiento continuo respondiendo necesidades"
    }
   ],
-  "antetitulo": "Apasionados del hogar"
+  "antetitulo": "Apasionados del hogar",
+  "_titulo": "Yama, 03-12-2026: «pensar otros h2 seoptimizados». Antes: «Empresa de reformas y servicios en Valencia con más de 20 años de experiencia». Búsqueda «reformas integrales valencia» (613 veces en Search Console)."
  },
  "diseno3d": {
   "_origen": "Bloque «Reformas Diseño 3D» de la portada en vivo, con las fotos de su carrusel.",
-  "titulo": "Diseño 3D de reformas de baños, cocinas y viviendas",
+  "titulo": "Reformas de baños y cocinas en Valencia con diseño 3D",
   "texto": "Diseñamos en 3D para que sepas cómo van a quedar tus ideas. Diseños personalizados. Diseño y proyectos en 2D y 3D: render, infografía, desarrollo conceptual, delineante, interiorismo, montajes fotográficos y presentaciones.",
   "boton": {
    "texto": "Ver más proyectos",
@@ -217,11 +218,12 @@
     "alt": "Dormitorio en 3D"
    }
   ],
-  "antetitulo": "Diseño 3D"
+  "antetitulo": "Diseño 3D",
+  "_titulo": "Yama, 03-12-2026: «pensar otros h2 seoptimizados». Antes: «Diseño 3D de reformas de baños, cocinas y viviendas». Búsqueda «empresas de reformas de baños en valencia» (565)."
  },
  "precios": {
   "_origen": "Las páginas de precios de la web (por su dirección), con su título.",
-  "titulo": "Precios en Valencia: contenedores de escombros, boletín eléctrico, aire acondicionado y pintores",
+  "titulo": "Precios en Valencia: contenedor de escombros, electricista, boletín eléctrico, aire acondicionado y pintor",
   "items": [
    {
     "nombre": "Precio contenedor escombros Valencia",
@@ -256,7 +258,8 @@
     "url": "/medidas-contenedores-maritimos/"
    }
   ],
-  "antetitulo": "Precios y guías"
+  "antetitulo": "Precios y guías",
+  "_titulo": "Yama, 03-12-2026: «pensar otros h2 seoptimizados». Antes: «Precios en Valencia: contenedores de escombros, boletín eléctrico, aire acondicionado y pintores». Búsquedas «precio contenedor escombros» (4.117), «precio hora electricista valencia» (465), «precio de aire acondicionado con instalacion valencia» (437), «precio boletín eléctrico» (435); son las páginas de la lista."
  },
  "claves": {
   "_origen": "Desplegable «Claves para contratar un buen servicio y que tu reforma sea un éxito» de la portada en vivo.",
@@ -398,32 +401,51 @@
   ],
   "antetitulo": "Por pueblos y ciudades"
  },
- "argentina": {
-  "_origen": "Las 15 páginas de Argentina (src/data/paises.json), por clics de Google. Sin título para Google (Yama, 02-12-2026: «esto no»): solo el antetítulo pequeño y los enlaces, para que la portada hable de Valencia.",
-  "urls": [
-   "/instalacion/aire-acondicionado-santa-fe/",
-   "/casas-prefabricadas-argentina/",
-   "/casas-prefabricadas-mendoza/",
-   "/casas-prefabricadas-rosario/",
-   "/contenedores-escombros-santa-fe/",
-   "/contenedores-obra-santa-fe/",
-   "/casas-prefabricadas-cordoba/",
-   "/instalacion/aire-acondicionado-rosario/",
-   "/casas-contenedores-argentina/",
-   "/casas-prefabricadas-santa-fe/",
-   "/instalacion/aire-acondicionado-santo-tome/",
-   "/instalacion/aire-acondicionado-san-nicolas-de-los-arroyos/",
-   "/termo-electrico-santa-fe/",
-   "/fotografo-santa-fe/",
-   "/pintor-santa-fe/"
-  ],
-  "antetitulo": "También en Argentina"
+ "preguntas": {
+  "_origen": "Pedido por Yama el 03-12-2026 («pensar en preguntas frecuentes seoptimizadas para valencia servicios»). Las respuestas solo dicen lo que ya dice la portada en vivo (ventajas, quiénes somos, diseño 3D, urgencias 24 horas) y el teléfono de site.json. También van para Google (FAQPage).",
+  "antetitulo": "Preguntas frecuentes",
+  "titulo": "Preguntas frecuentes sobre Valencia Servicios",
+  "items": [
+   {
+    "pregunta": "¿Qué servicios ofrece Valencia Servicios?",
+    "respuesta": "Reformas integrales y menores de viviendas y locales comerciales, electricistas y boletines eléctricos, instalación de aire acondicionado, termos eléctricos, pintores, contenedores de escombros, casas prefabricadas, piscinas, limpieza y diseño 3D. Integramos distintas profesiones en una sola empresa."
+   },
+   {
+    "pregunta": "¿El presupuesto y la visita son gratis?",
+    "respuesta": "Sí. La visita y el presupuesto son gratis y sin compromiso: cuéntanos tu idea y te damos un presupuesto detallado."
+   },
+   {
+    "pregunta": "¿Tenéis servicio de urgencias 24 horas en Valencia?",
+    "respuesta": "Sí. Contamos con un equipo de urgencias para el hogar las 24 horas, de lunes a domingo. Llámanos al 666 171 391 o escríbenos por WhatsApp."
+   },
+   {
+    "pregunta": "¿Qué garantía tienen los trabajos?",
+    "respuesta": "Todos los trabajos tienen 12 meses de garantía: trabajos asegurados y garantizados."
+   },
+   {
+    "pregunta": "¿Puedo pagar la reforma a plazos?",
+    "respuesta": "Sí. Tenemos financiación adaptada a tu medida, con diferentes facilidades de pago al 0 % de interés."
+   },
+   {
+    "pregunta": "¿Qué es una reforma «llave en mano»?",
+    "respuesta": "Que nos encargamos de todo: el proyecto de obra, el diseño, los recursos, el personal y las licencias."
+   },
+   {
+    "pregunta": "¿Puedo ver cómo quedará mi reforma antes de empezar?",
+    "respuesta": "Sí. Diseñamos en 3D para que sepas cómo van a quedar tus ideas: render, infografía, interiorismo y montajes fotográficos de baños, cocinas y viviendas."
+   },
+   {
+    "pregunta": "¿Cuánta experiencia tiene Valencia Servicios?",
+    "respuesta": "Más de 20 años en el sector, con un grupo de expertos de distintas profesiones que se compromete con cada proyecto y ofrece calidad a buen precio."
+   }
+  ]
  },
  "presupuesto": {
   "_origen": "Bloque «¿Quieres un presupuesto?» de la portada en vivo.",
-  "titulo": "Presupuesto gratis y sin compromiso en Valencia",
+  "titulo": "Presupuesto gratis en Valencia y urgencias 24 horas",
   "texto": "Cuéntanos tu idea y recibe un presupuesto detallado.",
-  "antetitulo": "¿Quieres un presupuesto?"
+  "antetitulo": "¿Quieres un presupuesto?",
+  "_titulo": "Yama, 03-12-2026: «pensar otros h2 seoptimizados». Antes: «Presupuesto gratis y sin compromiso en Valencia». Búsquedas «electricista 24 horas» (1.176) y «electricista de urgencias» (604); las urgencias 24 h son de la portada en vivo."
  },
  "_titulos": "Títulos (H1, H2 y H3) reescritos para Google a petición de Yama (02-12-2026: «analizarlos y hacerlos seoptimizados»), con las búsquedas que más traen de Search Console (origen/search-console/consultas.csv): contenedores de escombros, instalación de aire acondicionado, casas prefabricadas, electricista, pintor, «servicios valencia». Solo dicen lo que ya dice la web. El nombre corto de antes queda como antetítulo pequeño encima."
 }
