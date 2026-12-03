@@ -185,4 +185,4 @@ Pedido por Yama: «el segundo h2 Reformas, electricistas, pintores e instaladore
 - El H2 de las tarjetas de servicios pasa a «Servicios en Valencia» (antes «Reformas, electricistas, pintores e instaladores en Valencia»).
 - El de «lo más pedido» vuelve a «Contenedores de escombros, aire acondicionado y casas prefabricadas en Valencia»: el «Servicios Valencia» del cambio anterior era para este otro H2, y así no se repite.
 
-Estado: en local.
+Estado: **publicado** en netlify.app (commit 4336667 en main, noindex).
