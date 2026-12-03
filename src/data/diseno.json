@@ -13,5 +13,7 @@
  "portada_nueva": true,
  "_portada_nueva": "Pedida por Yama el 02-12-2026 («analiza todos los servicios y haz una portada mucho más profesional y bonita tomando como referencia la de Leroy Merlin»): src/components/Portada.astro con los textos de src/data/portada.json (sacados de la portada en vivo) y public/diseno/portada.css. Mismo título, descripción y dirección para Google. false = la portada de Elementor, como en vivo.",
  "encajonado": true,
- "_encajonado": "Pedido por Yama el 02-12-2026 («lo quiero encajonado»): la web en una caja blanca centrada (1280 px como mucho) sobre fondo gris claro, con todas las secciones alineadas con la cabecera, y los espaciadores de Elementor con tope de 32 px. false = a todo el ancho, como en la Fase 3."
+ "_encajonado": "Pedido por Yama el 02-12-2026 («lo quiero encajonado»): la web en una caja blanca centrada (1280 px como mucho) sobre fondo gris claro, con todas las secciones alineadas con la cabecera, y los espaciadores de Elementor con tope de 32 px. false = a todo el ancho, como en la Fase 3.",
+ "termos_nuevos": true,
+ "_termos_nuevos": "Pedido por Yama el 03-12-2026 («Sí, hazlas», grupo A de informes/termo.md): 10 páginas de termo eléctrico (Castellón, La Ribera, Sueca y 3 de Valencia) con src/components/Termo.astro y los datos de src/data/termos.json. Mismas direcciones. false = las páginas de Elementor, como en vivo."
 }

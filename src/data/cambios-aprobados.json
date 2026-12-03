@@ -31,7 +31,61 @@
  "paginas_rediseñadas": {
   "descripcion": "Páginas rehechas con contenido nuevo. Los comprobadores (encabezados, contenido, maquetación) no comparan su contenido con la web viva mientras su interruptor de diseno.json esté encendido; el título, la descripción, la dirección y los datos para Google siguen comprobándose igual.",
   "paginas": [
-   { "ruta": "", "interruptor": "portada_nueva", "aprobado": "Yama, 02-12-2026: «por favor analiza todos los servicios y haz una portada mucho más profesional y bonita tomando como referencia la de Leroy Merlin». Textos y fotos de la propia web (src/data/portada.json)." }
+   {
+    "ruta": "",
+    "interruptor": "portada_nueva",
+    "aprobado": "Yama, 02-12-2026: «por favor analiza todos los servicios y haz una portada mucho más profesional y bonita tomando como referencia la de Leroy Merlin». Textos y fotos de la propia web (src/data/portada.json)."
+   },
+   {
+    "ruta": "termo-electrico-castellon-de-la-plana",
+    "interruptor": "termos_nuevos",
+    "aprobado": "Yama, 03-12-2026: «Sí, hazlas» (informes/termo.md, grupo A: títulos claros, precios, qué incluye, preguntas frecuentes, pueblos cercanos; fuera las marcas de aire acondicionado y las erratas). Textos de la propia web (src/data/termos.json)."
+   },
+   {
+    "ruta": "termo-electrico-alzira",
+    "interruptor": "termos_nuevos",
+    "aprobado": "Yama, 03-12-2026: «Sí, hazlas» (informes/termo.md, grupo A: títulos claros, precios, qué incluye, preguntas frecuentes, pueblos cercanos; fuera las marcas de aire acondicionado y las erratas). Textos de la propia web (src/data/termos.json)."
+   },
+   {
+    "ruta": "termo-electrico-algemesi",
+    "interruptor": "termos_nuevos",
+    "aprobado": "Yama, 03-12-2026: «Sí, hazlas» (informes/termo.md, grupo A: títulos claros, precios, qué incluye, preguntas frecuentes, pueblos cercanos; fuera las marcas de aire acondicionado y las erratas). Textos de la propia web (src/data/termos.json)."
+   },
+   {
+    "ruta": "termo-electrico-carcaixent",
+    "interruptor": "termos_nuevos",
+    "aprobado": "Yama, 03-12-2026: «Sí, hazlas» (informes/termo.md, grupo A: títulos claros, precios, qué incluye, preguntas frecuentes, pueblos cercanos; fuera las marcas de aire acondicionado y las erratas). Textos de la propia web (src/data/termos.json)."
+   },
+   {
+    "ruta": "termo-electrico-carlet",
+    "interruptor": "termos_nuevos",
+    "aprobado": "Yama, 03-12-2026: «Sí, hazlas» (informes/termo.md, grupo A: títulos claros, precios, qué incluye, preguntas frecuentes, pueblos cercanos; fuera las marcas de aire acondicionado y las erratas). Textos de la propia web (src/data/termos.json)."
+   },
+   {
+    "ruta": "termo-electrico-la-alcudia",
+    "interruptor": "termos_nuevos",
+    "aprobado": "Yama, 03-12-2026: «Sí, hazlas» (informes/termo.md, grupo A: títulos claros, precios, qué incluye, preguntas frecuentes, pueblos cercanos; fuera las marcas de aire acondicionado y las erratas). Textos de la propia web (src/data/termos.json)."
+   },
+   {
+    "ruta": "termo-electrico-sueca",
+    "interruptor": "termos_nuevos",
+    "aprobado": "Yama, 03-12-2026: «Sí, hazlas» (informes/termo.md, grupo A: títulos claros, precios, qué incluye, preguntas frecuentes, pueblos cercanos; fuera las marcas de aire acondicionado y las erratas). Textos de la propia web (src/data/termos.json)."
+   },
+   {
+    "ruta": "termo-electrico-valencia",
+    "interruptor": "termos_nuevos",
+    "aprobado": "Yama, 03-12-2026: «Sí, hazlas» (informes/termo.md, grupo A: títulos claros, precios, qué incluye, preguntas frecuentes, pueblos cercanos; fuera las marcas de aire acondicionado y las erratas). Textos de la propia web (src/data/termos.json)."
+   },
+   {
+    "ruta": "instalacion/termo-electrico-en-valencia",
+    "interruptor": "termos_nuevos",
+    "aprobado": "Yama, 03-12-2026: «Sí, hazlas» (informes/termo.md, grupo A: títulos claros, precios, qué incluye, preguntas frecuentes, pueblos cercanos; fuera las marcas de aire acondicionado y las erratas). Textos de la propia web (src/data/termos.json)."
+   },
+   {
+    "ruta": "tienda/termo-electrico-valencia",
+    "interruptor": "termos_nuevos",
+    "aprobado": "Yama, 03-12-2026: «Sí, hazlas» (informes/termo.md, grupo A: títulos claros, precios, qué incluye, preguntas frecuentes, pueblos cercanos; fuera las marcas de aire acondicionado y las erratas). Textos de la propia web (src/data/termos.json)."
+   }
   ]
  },
  "paginas_sin_indexar": {

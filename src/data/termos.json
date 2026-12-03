@@ -1,0 +1,232 @@
+{
+ "_nota": "Páginas de termo eléctrico rehechas para Google (Yama, 03-12-2026: «Sí, hazlas», grupo A de informes/termo.md). Las pinta src/components/Termo.astro con diseno.json → termos_nuevos. Todo lo que se dice sale de la web viva (cada bloque lleva su _origen) o de fuentes abiertas citadas. Títulos y descripciones de Google: src/data/seo-aprobado.json.",
+ "precios": {
+  "_origen": "Fichas «Termo eléctrico 30/50/80/100 litros · Garantía de 2 y 5 años · 125/149/175/199 €» de las páginas de termos y bloque «Precio Instalación de termo eléctrico · Desde 70/85/110/120 €» de /instalacion/termo-electrico-en-valencia/. «Tu termo en menos de 24 hs» y el precio final cerrado tras la visita, de esa misma página.",
+  "garantia": "Garantía de 2 y 5 años",
+  "plazo": "menos de 24 horas",
+  "filas": [
+   {
+    "litros": 30,
+    "termo": 125,
+    "instalacion": 70,
+    "personas": "1 o 2 personas",
+    "uso": "Uso limitado: lavabo o fregadero, y una ducha cada vez.",
+    "foto": "/img/2020/11/termo-electrico-30-litro-oferta-1024x1024.jpg",
+    "url": "/termo-electrico-30-litros/",
+    "url_instalacion": "/instalacion/termo-electrico-30-litros-valencia/"
+   },
+   {
+    "litros": 50,
+    "termo": 149,
+    "instalacion": 85,
+    "personas": "1 o 2 personas",
+    "uso": "Una ducha con dos grifos abiertos a la vez.",
+    "foto": "/img/2020/11/termo-electrico-50-LITROS-1-1024x1024.jpg",
+    "url": "/termo-electrico-50-litros/",
+    "url_instalacion": "/instalacion/termo-electrico-50-litros-valencia/"
+   },
+   {
+    "litros": 80,
+    "termo": 175,
+    "instalacion": 110,
+    "personas": "2 o 3 personas",
+    "uso": "Evita las duchas frías en invierno.",
+    "foto": "/img/2020/11/termo-electrico-80-LITROS-1024x1024.jpg",
+    "url": "/termo-electrico-80-litros/",
+    "url_instalacion": "/instalacion/termo-electrico-80-litros-valencia/"
+   },
+   {
+    "litros": 100,
+    "termo": 199,
+    "instalacion": 120,
+    "personas": "3 personas",
+    "uso": "Duchas y grifos a la vez, para toda la casa.",
+    "foto": "/img/2020/11/termo-electrico-100-LITROS-1024x1024.jpg",
+    "url": "/termo-electrico-100-litros/",
+    "url_instalacion": "/instalacion/termo-electrico-100-litros-valencia/"
+   }
+  ]
+ },
+ "incluye": {
+  "_origen": "«El servicio de instalación de termo eléctrico en valencia incluye / no incluye» de /instalacion/termo-electrico-en-valencia/ (erratas corregidas).",
+  "si": [
+   "Desmontar y retirar el termo antiguo, cuando lo haya.",
+   "Montaje del termo nuevo y modificación de las tomas de agua.",
+   "Transporte en la ciudad de Valencia.",
+   "Puesta en marcha."
+  ],
+  "no": [
+   "Conectar a un enchufe más allá de donde llegue el cable del aparato.",
+   "Desmontar muebles u otros elementos que tapen el termo."
+  ]
+ },
+ "elegir": {
+  "_origen": "«Capacidad del depósito del termo eléctrico» y «Cómo elegir un termo eléctrico» de las páginas de termos.",
+  "texto": "Para saber qué capacidad necesitas, calcula el agua caliente que se usa en casa en un día: cada persona gasta de media entre 30 y 40 litros.",
+  "ventajas": [
+   "No necesita instalación de gas.",
+   "Es fácil de instalar y cabe en cualquier espacio.",
+   "El agua caliente sale de inmediato."
+  ]
+ },
+ "reparacion": {
+  "_origen": "«Reparación» y «Servicio técnico de termo eléctrico» de las páginas de termos («Contamos con especialistas en reparación de equipos de termos eléctricos de las gamas domésticas, comerciales e industriales»). Los avisos de avería, de fuentes abiertas: que.es (29-10-2024, «Instalación termos eléctricos en Valencia»: la cal pica el calderín, el ánodo se gasta, salta el diferencial) y habitissimo.es (revisar el ánodo de magnesio).",
+  "texto": "Tenemos especialistas en reparación de termos eléctricos domésticos, comerciales e industriales, y hacemos su mantenimiento en viviendas, locales, oficinas y naves.",
+  "avisos": [
+   "Salta el diferencial al encender el termo: suele ser una fuga en el depósito.",
+   "El agua sale tibia o tarda mucho en calentar.",
+   "Gotea por debajo o por la válvula de seguridad.",
+   "Hace años que no se revisa el ánodo de magnesio: con la cal del agua se gasta y el depósito se pica."
+  ]
+ },
+ "paginas": {
+  "_nota": "Una entrada por página rehecha. pueblo: como se escribe; enfoque: pueblo (venta, instalación y reparación), instalacion o tienda; cerca: páginas de termo de pueblos cercanos (comarca), que ya existen.",
+  "termo-electrico-castellon-de-la-plana": {
+   "pueblo": "Castellón de la Plana",
+   "enfoque": "pueblo",
+   "foto": "/img/2021/01/termo-electrico-Castellon-de-la-Plana-1024x379.jpg",
+   "cerca": [
+    "termo-electrico-puerto-de-sagunto",
+    "termo-electrico-sagunto",
+    "termo-electrico-puebla-de-farnals",
+    "termo-electrico-el-puig"
+   ],
+   "h1": "Venta e instalación de termos eléctricos en Castellón de la Plana"
+  },
+  "termo-electrico-alzira": {
+   "pueblo": "Alzira",
+   "enfoque": "pueblo",
+   "foto": "/img/2020/11/termo-electrico-ALZIRA-1024x379.jpg",
+   "cerca": [
+    "termo-electrico-carcaixent",
+    "termo-electrico-algemesi",
+    "termo-electrico-la-alcudia",
+    "termo-electrico-carlet",
+    "termo-electrico-sueca"
+   ]
+  },
+  "termo-electrico-algemesi": {
+   "pueblo": "Algemesí",
+   "enfoque": "pueblo",
+   "foto": "/img/2020/11/termo-electrico-algemesi-1024x379.jpg",
+   "cerca": [
+    "termo-electrico-alzira",
+    "termo-electrico-la-alcudia",
+    "termo-electrico-carlet",
+    "termo-electrico-sueca",
+    "termo-electrico-carcaixent"
+   ]
+  },
+  "termo-electrico-carcaixent": {
+   "pueblo": "Carcaixent",
+   "enfoque": "pueblo",
+   "foto": "/img/2021/01/termo-electrico-carcaixent-1024x379.jpg",
+   "cerca": [
+    "termo-electrico-alzira",
+    "termo-electrico-algemesi",
+    "termo-electrico-la-alcudia",
+    "termo-electrico-jativa",
+    "termo-electrico-carlet"
+   ]
+  },
+  "termo-electrico-carlet": {
+   "pueblo": "Carlet",
+   "enfoque": "pueblo",
+   "foto": "/img/2021/01/termo-electrico-Carlet-1024x379.jpg",
+   "cerca": [
+    "termo-electrico-la-alcudia",
+    "termo-electrico-algemesi",
+    "termo-electrico-alzira",
+    "termo-electrico-carcaixent"
+   ]
+  },
+  "termo-electrico-la-alcudia": {
+   "pueblo": "L'Alcúdia",
+   "enfoque": "pueblo",
+   "foto": "/img/2021/01/termo-electrico-la-Alcudia-1024x379.jpg",
+   "cerca": [
+    "termo-electrico-carlet",
+    "termo-electrico-algemesi",
+    "termo-electrico-alzira",
+    "termo-electrico-carcaixent"
+   ]
+  },
+  "termo-electrico-sueca": {
+   "pueblo": "Sueca",
+   "enfoque": "pueblo",
+   "foto": "/img/2020/11/termo-electrico-sueca-1024x379.jpg",
+   "cerca": [
+    "termo-electrico-cullera",
+    "termo-electrico-algemesi",
+    "termo-electrico-alzira",
+    "termo-electrico-almussafes",
+    "termo-electrico-catarroja"
+   ]
+  },
+  "termo-electrico-valencia": {
+   "pueblo": "Valencia",
+   "enfoque": "pueblo",
+   "foto": "/img/2020/11/termo-electrico-valencia-4-1024x379.jpg",
+   "cerca": [
+    "termo-electrico-mislata",
+    "termo-electrico-paterna",
+    "termo-electrico-burjassot",
+    "termo-electrico-alboraya",
+    "termo-electrico-torrente",
+    "termo-electrico-manises"
+   ],
+   "h1": "Termo eléctrico en Valencia: venta, instalación y reparación"
+  },
+  "instalacion__termo-electrico-en-valencia": {
+   "pueblo": "Valencia",
+   "enfoque": "instalacion",
+   "foto": "/img/2020/11/termo-electrico-en-valencia-1024x379.jpg",
+   "cerca": [
+    "termo-electrico-mislata",
+    "termo-electrico-paterna",
+    "termo-electrico-burjassot",
+    "termo-electrico-alboraya",
+    "termo-electrico-torrente",
+    "termo-electrico-manises"
+   ]
+  },
+  "tienda__termo-electrico-valencia": {
+   "pueblo": "Valencia",
+   "enfoque": "tienda",
+   "foto": "/img/2020/11/tienda-termo-electrico-valencia-1024x379.jpg",
+   "cerca": [
+    "termo-electrico-mislata",
+    "termo-electrico-paterna",
+    "termo-electrico-burjassot",
+    "termo-electrico-alboraya",
+    "termo-electrico-torrente",
+    "termo-electrico-manises"
+   ]
+  }
+ },
+ "valencia": {
+  "_nota": "Las páginas de termos de Valencia y su papel (informes/termo.md, punto 7): se enlazan desde todas las rehechas.",
+  "enlaces": [
+   {
+    "url": "/termo-electrico-valencia/",
+    "texto": "Termos eléctricos en Valencia"
+   },
+   {
+    "url": "/instalacion/termo-electrico-en-valencia/",
+    "texto": "Instalación de termo eléctrico en Valencia"
+   },
+   {
+    "url": "/tienda/termo-electrico-valencia/",
+    "texto": "Tienda de termos eléctricos"
+   },
+   {
+    "url": "/termo-electrico-instalacion-incluida-valencia/",
+    "texto": "Termo con instalación incluida"
+   },
+   {
+    "url": "/termo-electrico-barato-valencia/",
+    "texto": "Termos baratos en Valencia"
+   }
+  ]
+ }
+}

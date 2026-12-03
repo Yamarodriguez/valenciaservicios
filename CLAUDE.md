@@ -6,9 +6,9 @@ Cada informe dice el estado (local / commit / main publicado).
 Diseño B (nuevo, «más profesional») decidido el 01-12-2026 y APROBADO el 02-12-2026 (sin referencias: «rediseño profesional»). El resto del formulario, más adelante.
 Interruptores del diseño en src/data/diseno.json: cabecera y pie en las 18 páginas «lienzo», migas visibles, listados sin autor,
 teléfono en la cabecera y bloque «Más páginas de…» (los dos de la Fase 4), encajonado (Yama, 02-12-2026: caja de 1280 px)
-y portada_nueva (Yama, 02-12-2026: «como la de Leroy Merlin»; textos en src/data/portada.json, informes/portada.md).
+y portada_nueva (Yama, 02-12-2026: «como la de Leroy Merlin»; textos en src/data/portada.json, informes/portada.md). termos_nuevos (Yama, 03-12-2026: 10 páginas de termo rehechas; src/data/termos.json, informes/termo.md).
 Diseño B · DNS en OVH (se quedan, por defecto). Por recomendación (Yama: «sigue», 02-12-2026; se pueden cambiar, ver informes/fase4.md):
-Países: todo en la raíz (15 de Argentina en src/data/paises.json) · Títulos: los de ahora (salvo la portada: seo-aprobado.json, Yama 02-12-2026) · Repetido: se deja · Sin clics: se quedan ·
+Países: todo en la raíz (15 de Argentina en src/data/paises.json) · Títulos: los de ahora (salvo la portada y 12 de termos: seo-aprobado.json, Yama 02/03-12-2026) · Repetido: se deja · Sin clics: se quedan ·
 AEO: llms.txt + datos + robots, sin reescribir textos (eso, después del lanzamiento) · WhatsApp sin el 34 arreglado (cambios-aprobados.json)
 
 ## Datos
@@ -61,6 +61,7 @@ Portada nueva (02-12-2026): buscador, servicios con foto, lo más pedido, todos 
 Títulos H1/H2/H3 de la portada para Google (Yama, 02-12-2026), con las búsquedas de Search Console: commit eb051ab, publicados en netlify.app (noindex). informes/portada.md.
 Título y descripción de Google de la portada nuevos (seo-aprobado.json, Yama 02-12-2026): commit 9ba53ba, publicados en netlify.app.
 Luego (Yama): listas por zonas solo de Valencia y H2/H3 con búsquedas de Valencia, sin título de Argentina: commit 8e3dafb, publicado.
+Termo eléctrico (Yama, 03-12-2026): competencia analizada y grupo A hecho en local (informes/termo.md); grupo B espera datos de Yama.
 Siguiente: Fase 5 (formulario), en sesión nueva.
 Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), formulario, lista de redirecciones del plugin, captura DNS, logo,
 dirección del titular, mensaje de privacidad UE en AdSense.
