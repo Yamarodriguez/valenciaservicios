@@ -176,4 +176,4 @@ Pedido por Yama: «el h1 de la home es valencia servicios y lo que quieras y el 
 - H1: «Valencia Servicios: servicios para el hogar y empresas en Valencia» (antes «Servicios para el hogar y empresas en Valencia»). El aviso de encima queda en «Más de 20 años en el sector», para no repetir la marca.
 - Segundo H2: «Servicios Valencia: contenedores de escombros, aire acondicionado y casas prefabricadas» (antes «Contenedores de escombros, aire acondicionado y casas prefabricadas en Valencia»).
 
-Estado: en local.
+Estado: **publicado** en netlify.app (commit 9602571 en main, noindex).
