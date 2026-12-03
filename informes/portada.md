@@ -187,7 +187,7 @@ Pedido por Yama: «el segundo h2 Reformas, electricistas, pintores e instaladore
 
 Estado: **publicado** en netlify.app (commit 4336667 en main, noindex).
 
-Corrección (03-12-2026): Yama no pidió cambiar el H2 de «lo más pedido». Vuelve a «Servicios Valencia: contenedores de escombros, aire acondicionado y casas prefabricadas», como estaba publicado en el commit 9602571. Estado: en local.
+Corrección (03-12-2026): Yama no pidió cambiar el H2 de «lo más pedido». Vuelve a «Servicios Valencia: contenedores de escombros, aire acondicionado y casas prefabricadas», como estaba publicado en el commit 9602571. Estado: publicado (commit 4e983f6).
 
 ## Sin Argentina, preguntas frecuentes y H2 para Google (03-12-2026)
 
@@ -206,4 +206,4 @@ Pedido por Yama: «esto de argentina quitarlo de la home, pensar en preguntas fr
 
 Se quedan igual «Todos los servicios por zonas en Valencia» y «Cómo elegir una empresa de reformas en Valencia».
 
-Estado: en local.
+Estado: **publicado** en netlify.app (commit 4e983f6 en main, noindex).

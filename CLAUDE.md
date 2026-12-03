@@ -62,7 +62,7 @@ Títulos H1/H2/H3 de la portada para Google (Yama, 02-12-2026), con las búsqued
 Título y descripción de Google de la portada nuevos (seo-aprobado.json, Yama 02-12-2026): commit 9ba53ba, publicados en netlify.app.
 Luego (Yama): listas por zonas solo de Valencia y H2/H3 con búsquedas de Valencia, sin título de Argentina: commit 8e3dafb, publicado.
 Termo eléctrico (Yama, 03-12-2026): competencia analizada; grupo A (10 páginas, 12 títulos) commit d0c5875, publicado en netlify.app (informes/termo.md); grupo B espera datos de Yama.
-Portada: H1 «Valencia Servicios: …» (Yama, 03-12-2026, commit 9602571) y primer H2 «Servicios en Valencia» (Yama, 03-12-2026), publicados.
+Portada (Yama, 03-12-2026): H1 «Valencia Servicios: …», H2 «Servicios en Valencia» y «Servicios Valencia: …», sin Argentina, 8 preguntas frecuentes (FAQPage) y 4 H2 con búsquedas: commit 4e983f6, publicado.
 Siguiente: Fase 5 (formulario), en sesión nueva.
 Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), formulario, lista de redirecciones del plugin, captura DNS, logo,
 dirección del titular, mensaje de privacidad UE en AdSense.
