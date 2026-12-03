@@ -168,3 +168,12 @@ El resto:
 - Los enlaces de Argentina se quedan, porque esas 15 páginas traen 445 clics.
 
 Comprobaciones: `npm run todo`, `npm run todo:visual` y `npm run auditar` a 0.
+
+## H1 con la marca y segundo H2 «Servicios Valencia» (03-12-2026)
+
+Pedido por Yama: «el h1 de la home es valencia servicios y lo que quieras y el h2 segundo servicios valencia».
+
+- H1: «Valencia Servicios: servicios para el hogar y empresas en Valencia» (antes «Servicios para el hogar y empresas en Valencia»). El aviso de encima queda en «Más de 20 años en el sector», para no repetir la marca.
+- Segundo H2: «Servicios Valencia: contenedores de escombros, aire acondicionado y casas prefabricadas» (antes «Contenedores de escombros, aire acondicionado y casas prefabricadas en Valencia»).
+
+Estado: en local.

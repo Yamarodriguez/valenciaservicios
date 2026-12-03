@@ -83,7 +83,7 @@ Fuentes de la competencia: [Cronoshare Alzira](https://www.cronoshare.com/servic
 
 ## Hecho: grupo A (03-12-2026, Yama: «Sí, hazlas»)
 
-Estado: **en local**, sin commit ni publicar.
+Estado: **publicado** en netlify.app (commit d0c5875 en main, noindex).
 
 **10 páginas rehechas** (misma dirección): Castellón de la Plana, Alzira, Algemesí, Carcaixent, Carlet, L'Alcúdia, Sueca y las tres de Valencia (principal, instalación y tienda).
 

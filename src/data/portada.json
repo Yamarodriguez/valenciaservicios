@@ -2,8 +2,9 @@
  "_nota": "Portada nueva (pedida por Yama el 02-12-2026: «analiza todos los servicios y haz una portada mucho más profesional y bonita tomando como referencia la de Leroy Merlin»). Se enciende con diseno.json → portada_nueva. Todos los textos salen de la portada en vivo (referencia/index.html) o del título de la página enlazada; las fotos, de la propia web (public/img). Solo se han puesto las tildes que faltaban. Los servicios y su orden, del análisis de Search Console (16 meses): informes/portada.md.",
  "hero": {
   "_origen": "H1 nuevo para Google (ver _titulos). Aviso: la marca y los «más de 20 años en el sector» de la portada en vivo. Subtítulo: los servicios con más clics de Google y el «presupuesto gratis y sin compromiso» de la portada en vivo. Texto: primer párrafo de la portada en vivo.",
-  "aviso": "Valencia Servicios · Más de 20 años en el sector",
-  "titulo": "Servicios para el hogar y empresas en Valencia",
+  "aviso": "Más de 20 años en el sector",
+  "titulo": "Valencia Servicios: servicios para el hogar y empresas en Valencia",
+  "_titulo": "Yama, 03-12-2026: «el h1 de la home es valencia servicios y lo que quieras». La marca va delante (por eso sale del aviso de encima).",
   "subtitulo": "Reformas, electricistas, aire acondicionado, contenedores de escombros y casas prefabricadas, con presupuesto gratis y sin compromiso.",
   "texto": "Nos dedicamos al diseño de proyectos, reformas integrales y menores de viviendas y locales comerciales. Además contamos con un equipo de urgencias para el hogar las 24 horas.",
   "fotos": [
@@ -131,7 +132,8 @@
  },
  "destacados": {
   "_origen": "Las 4 páginas de servicio con más clics de Google en 16 meses (Search Console), sin contar Argentina. La primera, la más grande, es la que tiene foto de verdad (los contenedores solo tienen fotos de producto sobre blanco, que lucen mejor en la tarjeta ancha). El texto pequeño sale de la descripción de Google de cada página.",
-  "titulo": "Contenedores de escombros, aire acondicionado y casas prefabricadas en Valencia",
+  "titulo": "Servicios Valencia: contenedores de escombros, aire acondicionado y casas prefabricadas",
+  "_titulo": "Yama, 03-12-2026: «el h2 segundo servicios valencia» (es el segundo H2 de la portada). Antes: «Contenedores de escombros, aire acondicionado y casas prefabricadas en Valencia».",
   "items": [
    {
     "nombre": "Casas prefabricadas",
