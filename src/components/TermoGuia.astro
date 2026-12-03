@@ -1,0 +1,147 @@
+---
+// Guía ampliada de termos eléctricos (Yama, 03-12-2026: «agregando más h2 optimizados y agrandar
+// (no modificar) la información de los h2»). Textos de fuentes abiertas en src/data/termos-guia.json,
+// cada punto con su fuente al final. Ver src/lib/termos.ts (guiaDe).
+// - completa: en las páginas de termo de siempre, debajo de su texto (que no se toca): precios,
+//   qué incluye, la guía, preguntas frecuentes y enlaces a los tamaños.
+// - si no: dentro de las 10 rehechas, que ya tienen precios, «qué incluye» y preguntas.
+import T from '../data/termos.json';
+import site from '../data/site.json';
+import { paginas } from '../lib/paginas';
+import { guia as G, preguntasGuia, euros, type GuiaTermo } from '../lib/termos';
+
+interface Props { g: GuiaTermo; completa?: boolean }
+const { g, completa = false } = Astro.props as Props;
+const en = g.lugar ? ` en ${g.lugar}` : '';
+const conPrecios = completa && g.enValencia;
+const fuentes = new Map(G.fuentes.map((f) => [f.id, f]));
+const usadas = new Set<string>();
+const cita = (ids: string[] = []) => { ids.forEach((i) => usadas.add(i)); return ids.map((i) => fuentes.get(i)!.nombre.split(',')[0]).join(', '); };
+const { propias, generales } = preguntasGuia(g);
+const preguntas = [...propias, ...generales];
+const publicadas = new Set(paginas.filter((p: any) => !p.redirige_a).map((p: any) => new URL(p.url).pathname));
+const ok = (u: string) => { if (!publicadas.has(u)) throw new Error(`TermoGuia: ${u} no es una página publicada`); return u; };
+const tamanos = [
+  ...T.precios.filas.map((f) => ({ url: ok(f.url), texto: `Termo eléctrico de ${f.litros} litros` })),
+  { url: ok(G.posicion.enlace.url), texto: 'Termo eléctrico horizontal' },
+];
+const valencia = T.valencia.enlaces.filter((e) => ok(e.url));
+const tel = site.telefono.replace(/\s+/g, '');
+const telVer = site.telefono.replace(/^\+34\s*/, '');
+const icono = 'M5 12l4.5 4.5L19 7';
+const cruz = 'M6 6l12 12M18 6 6 18';
+---
+<div class:list={['termo-nuevo', 'tn-guia', { 'tn-guia-vieja': completa }]}>
+  {conPrecios && (
+    <section class="tn-bloque" id="precios">
+      <h2>Precio del termo eléctrico con instalación{en}</h2>
+      <p class="tn-intro">Precio del termo y de su instalación según los litros, en {T.precios.plazo}. Para darte un precio final cerrado, uno de nuestros instaladores visita antes tu casa y comprueba que el termo se puede instalar en el sitio que quieres.</p>
+      <div class="tn-tabla-envoltura">
+        <table class="tn-tabla">
+          <thead><tr><th scope="col">Capacidad</th><th scope="col">Para</th><th scope="col">Termo</th><th scope="col">Instalación</th></tr></thead>
+          <tbody>{T.precios.filas.map((f) => <tr><th scope="row"><a href={f.url}>{f.litros} litros</a></th><td>{f.personas}</td><td><strong>{euros(f.termo)}</strong></td><td>desde {euros(f.instalacion)}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="tn-nota">{T.precios.garantia} en los equipos.</p>
+    </section>
+  )}
+
+  {conPrecios && (
+    <section class="tn-bloque tn-claro">
+      <h2>Qué incluye la instalación del termo{en}</h2>
+      <div class="tn-dos">
+        <div class="tn-caja"><h3>Incluye</h3><ul class="tn-lista">{T.incluye.si.map((t) => <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d={icono} /></svg>{t}</li>)}</ul></div>
+        <div class="tn-caja"><h3>No incluye</h3><ul class="tn-lista tn-no">{T.incluye.no.map((t) => <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d={cruz} /></svg>{t}</li>)}</ul></div>
+      </div>
+    </section>
+  )}
+
+  <section class="tn-bloque">
+    <h2>{completa && g.lugar ? `Cómo se instala un termo eléctrico${en}, paso a paso` : G.instalacion.titulo}</h2>
+    <p class="tn-intro">{G.instalacion.texto}</p>
+    <ol class="tn-pasos">
+      {G.instalacion.pasos.map((p, i) => <li><span class="tn-num">{i + 1}</span><div><h3>{p.titulo}</h3><p>{p.texto}</p></div></li>)}
+    </ol>
+    <p class="tn-fuente">Fuentes: {cita([...new Set(G.instalacion.pasos.flatMap((p) => p.fuentes))])}.</p>
+  </section>
+
+  <section class="tn-bloque tn-claro">
+    <div class="tn-dos tn-dos-arriba">
+      <div>
+        <h2>{G.duracion.titulo}</h2>
+        <p>{G.duracion.texto}</p>
+        <ul class="tn-lista">{G.duracion.senales.map((s) => <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d={icono} /></svg>{s.texto}</li>)}</ul>
+        <p class="tn-fuente">Fuentes: {cita([...G.duracion.fuentes_texto, ...G.duracion.senales.flatMap((s) => s.fuentes)].filter((x, i, a) => a.indexOf(x) === i))}.</p>
+      </div>
+      <div>
+        <h2>{G.mantenimiento.titulo}</h2>
+        <p>{G.mantenimiento.texto}</p>
+        <dl class="tn-puntos">{G.mantenimiento.puntos.map((p) => <div><dt>{p.titulo}</dt><dd>{p.texto}</dd></div>)}</dl>
+        <p class="tn-fuente">Fuentes: {cita([...new Set(G.mantenimiento.puntos.flatMap((p) => p.fuentes))])}.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="tn-bloque">
+    <h2>{G.ahorro.titulo}</h2>
+    <ul class="tn-consejos">{G.ahorro.consejos.map((c, i) => <li><span class="tn-num">{i + 1}</span><p>{c.texto}</p></li>)}</ul>
+    <p class="tn-fuente">Fuentes: {cita([...new Set(G.ahorro.consejos.flatMap((c) => c.fuentes))])}.</p>
+  </section>
+
+  <section class="tn-bloque tn-claro">
+    <h2>{G.gas.titulo}</h2>
+    <p class="tn-intro">{G.gas.texto}</p>
+    <div class="tn-dos">
+      {[G.gas.termo, G.gas.calentador].map((c, i) => (
+        <div class:list={['tn-caja', { 'tn-caja-destacada': i === 0 }]}>
+          <h3>{c.titulo}</h3>
+          <ul class="tn-lista">{c.puntos.map((t) => <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d={icono} /></svg>{t}</li>)}</ul>
+        </div>
+      ))}
+    </div>
+    <p class="tn-nota">{G.gas.nota}</p>
+    <p class="tn-fuente">Fuentes: {cita([...new Set([...G.gas.termo.fuentes, ...G.gas.calentador.fuentes, ...G.gas.nota_fuentes])])}.</p>
+  </section>
+
+  <section class="tn-bloque">
+    <h2>{G.posicion.titulo}</h2>
+    <p class="tn-intro">{G.posicion.texto}</p>
+    <a class="tn-mas" href={G.posicion.enlace.url}>{G.posicion.enlace.texto}</a>
+    <p class="tn-fuente">Fuentes: {cita(G.posicion.fuentes)}.</p>
+  </section>
+
+  {completa && (
+    <section class="tn-bloque tn-claro" id="preguntas">
+      <h2>Preguntas frecuentes sobre el termo eléctrico{en}</h2>
+      <div class="tn-preguntas">
+        {preguntas.map((f, i) => (
+          <details open={i === 0}><summary><h3>{f.pregunta}</h3></summary><p>{f.respuesta}</p></details>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {completa && (
+    <section class="tn-bloque">
+      <h2>Termos eléctricos por tamaño{g.enValencia ? ' y en Valencia' : ''}</h2>
+      <ul class="tn-etiquetas">{tamanos.map((e) => <li><a href={e.url}>{e.texto}</a></li>)}</ul>
+      {g.enValencia && <ul class="tn-etiquetas tn-etiquetas-2">{valencia.map((e) => <li><a href={e.url}>{e.texto}</a></li>)}</ul>}
+    </section>
+  )}
+
+  {completa && (
+    <section class="tn-presupuesto">
+      <div>
+        <h2>Presupuesto gratis para tu termo eléctrico{g.enValencia ? en : ''}</h2>
+        <p>Cuéntanos qué necesitas y te damos un presupuesto detallado, gratis y sin compromiso. De lunes a domingo, las 24 horas.</p>
+      </div>
+      <div class="tn-botones">
+        <a class="boton boton-claro" href="/contacto/">Pide tu presupuesto</a>
+        <a class="boton tn-boton-borde" href={`https://wa.me/${site.whatsapp}`}>Por WhatsApp</a>
+        <a class="boton tn-boton-borde" href={`tel:${tel}`}>Llamar al {telVer}</a>
+      </div>
+    </section>
+  )}
+
+  <p class="tn-bloque tn-fuentes">Información de: {[...usadas].map((id, i) => { const f = fuentes.get(id)!; return <>{i > 0 && ' · '}<a href={f.url} rel="nofollow noopener" target="_blank">{f.nombre}</a></>; })}.</p>
+</div>

@@ -72,3 +72,61 @@ export const faqTermoJsonLd = (slug: string, url: string) => {
     mainEntity: preguntasDe(p).map((f) => ({ '@type': 'Question', name: f.pregunta, acceptedAnswer: { '@type': 'Answer', text: f.respuesta } })),
   }];
 };
+
+// ---------------------------------------------------------------------------
+// Guía ampliada (Yama, 03-12-2026: «agregando más h2 optimizados y agrandar (no modificar) la
+// información»): src/data/termos-guia.json, pintada por src/components/TermoGuia.astro.
+// - En las páginas de termo de siempre va DEBAJO de su texto, que no se toca (fuera de <main>,
+//   como el bloque «Más páginas de…»), con precios e instalación si la página es de Valencia.
+// - En las 10 rehechas va dentro, antes de sus preguntas frecuentes.
+// Se enciende con diseno.json → termos_guia. Fuera: las de Argentina (Santa Fe).
+import G from '../data/termos-guia.json';
+import paises from '../data/paises.json';
+
+const argentina = new Set(paises.argentina);
+// Páginas de ciudades fuera de la provincia de Valencia: sin precios ni «qué incluye»
+// (son de Valencia: «Transporte en la ciudad de Valencia»).
+const FUERA = new Set(['malaga', 'murcia', 'barcelona', 'sevilla', 'alicante', 'ibiza', 'zaragoza', 'hellin', 'albacete', 'cartagena', 'madrid']);
+// Páginas de termo que no son de un pueblo
+const TEMA = /^(\d+-litros|horizontal|instalacion-incluida(-valencia)?|barato-valencia|online)$/;
+// Nombres que el título trae mal escritos
+const NOMBRES: Record<string, string> = { lliria: 'Llíria', alaquas: 'Alaquàs', 'pobla-de-vallbona': 'La Pobla de Vallbona', 'tavernes-blanques': 'Tavernes Blanques', 'puebla-de-farnals': 'Puebla de Farnals', 'el-puig': 'El Puig', canada: 'La Cañada', jativa: 'Xàtiva', 'quart-de-poblet': 'Quart de Poblet', 'ribarroja-de-turia': 'Riba-roja de Túria' };
+
+export interface GuiaTermo { lugar?: string; enValencia: boolean }
+
+export function guiaDe(data: any): GuiaTermo | undefined {
+  const slug: string = data.slug;
+  if (!(diseno as any).termos_guia || data.redirige_a || data.tipo === 'archivo') return undefined;
+  if (!/termo|calentador/.test(slug) || argentina.has(slug)) return undefined;
+  const m = slug.match(/^termo-electrico-(.+)$/);
+  if (m && !TEMA.test(m[1]) && m[1] !== 'valencia') {
+    const titulo = String(data.title || '').replace(/<[^>]+>/g, '').replace(/^\s*termo el[eé]ctrico\s+/i, '').trim();
+    const lugar = NOMBRES[m[1]] ?? titulo.toLowerCase().replace(/(^|\s)(\p{L})/gu, (_, a, b) => a + b.toUpperCase()).replace(/ (De|Del|La|El|Los|Las) /g, (x) => x.toLowerCase());
+    return { lugar, enValencia: !FUERA.has(m[1]) };
+  }
+  return { lugar: /valencia/.test(slug) ? 'Valencia' : undefined, enValencia: true };
+}
+
+export const guia = G;
+const en = (lugar?: string) => (lugar ? ` en ${lugar}` : '');
+
+// Preguntas de la guía. Las que no llevan el pueblo son iguales en todas las páginas: se
+// enseñan, pero no se marcan para Google (como en src/lib/faq.ts, una respuesta copiada por
+// toda la web no se marca). Las del pueblo, sí.
+export function preguntasGuia(g: GuiaTermo) {
+  const propias = g.enValencia && g.lugar ? [
+    { pregunta: `¿Cuánto cuesta instalar un termo eléctrico${en(g.lugar)}?`, respuesta: `La instalación cuesta desde ${lista(filas.map((f) => `${euros(f.instalacion)} (${f.litros} litros)`))}, y el termo, desde ${euros(Math.min(...filas.map((f) => f.termo)))}. Para darte un precio final cerrado, un instalador visita antes tu casa.` },
+    { pregunta: `¿En cuánto tiempo instaláis el termo${en(g.lugar)}?`, respuesta: `En ${T.precios.plazo}, retirando el termo antiguo si lo hay. Atendemos de lunes a domingo, las 24 horas.` },
+  ] : [];
+  const generales = G.preguntas.map(({ pregunta, respuesta }) => ({ pregunta, respuesta }));
+  return { propias, generales };
+}
+
+export const faqGuiaJsonLd = (data: any, url: string, otras: { pregunta: string; respuesta: string }[]) => {
+  const g = guiaDe(data);
+  const todas = [...otras, ...(g ? preguntasGuia(g).propias : [])];
+  return todas.length ? [{
+    '@type': 'FAQPage', '@id': `${url}#preguntas`,
+    mainEntity: todas.map((f) => ({ '@type': 'Question', name: f.pregunta, acceptedAnswer: { '@type': 'Answer', text: f.respuesta } })),
+  }] : [];
+};

@@ -15,5 +15,7 @@
  "encajonado": true,
  "_encajonado": "Pedido por Yama el 02-12-2026 («lo quiero encajonado»): la web en una caja blanca centrada (1280 px como mucho) sobre fondo gris claro, con todas las secciones alineadas con la cabecera, y los espaciadores de Elementor con tope de 32 px. false = a todo el ancho, como en la Fase 3.",
  "termos_nuevos": true,
- "_termos_nuevos": "Pedido por Yama el 03-12-2026 («Sí, hazlas», grupo A de informes/termo.md): 10 páginas de termo eléctrico (Castellón, La Ribera, Sueca y 3 de Valencia) con src/components/Termo.astro y los datos de src/data/termos.json. Mismas direcciones. false = las páginas de Elementor, como en vivo."
+ "_termos_nuevos": "Pedido por Yama el 03-12-2026 («Sí, hazlas», grupo A de informes/termo.md): 10 páginas de termo eléctrico (Castellón, La Ribera, Sueca y 3 de Valencia) con src/components/Termo.astro y los datos de src/data/termos.json. Mismas direcciones. false = las páginas de Elementor, como en vivo.",
+ "termos_guia": true,
+ "_termos_guia": "Pedido por Yama el 03-12-2026 («analizar todas las paginas de termo electrico y hacerlas mas bonitas … agregando mas h2 optimizados y agrandar (no modificar) la informacion de los h2»): guía ampliada de src/data/termos-guia.json (fuentes abiertas) debajo del texto de siempre de las páginas de termo, que no se toca, y dentro de las 10 rehechas; más el diseño de public/diseno/termo.css. false = sin guía, como antes."
 }

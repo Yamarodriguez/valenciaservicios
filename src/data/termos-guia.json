@@ -1,0 +1,282 @@
+{
+ "_nota": "Guía ampliada de las páginas de termo eléctrico (Yama, 03-12-2026: «analizar todas las paginas de termo electrico y hacerlas mas bonitas ademas hacer un estudio seoptimizado agregando mas h2 optimizados y agrandar (no modificar) la informacion de los h2»). La pinta src/components/TermoGuia.astro: debajo del texto de siempre en las páginas de termo (que no se toca) y dentro de las 10 rehechas. Solo dice lo que dicen las fuentes abiertas de «fuentes», con sus palabras cambiadas; {lugar} es el pueblo de la página. Informe: informes/termo.md.",
+ "fuentes": [
+  {
+   "id": "ocu",
+   "nombre": "OCU, «Cómo elegir un termo eléctrico» (20-01-2023)",
+   "url": "https://www.ocu.org/vivienda-y-energia/calefaccion/guia-de-compra/guia-compra-termos-electricos"
+  },
+  {
+   "id": "cronoshare",
+   "nombre": "Cronoshare, «Cómo instalar un termo eléctrico por pasos»",
+   "url": "https://www.cronoshare.com/blog/howto-como-instalar-termo-electrico/"
+  },
+  {
+   "id": "autosolar",
+   "nombre": "Autosolar, «¿Cómo instalar un termo eléctrico?»",
+   "url": "https://autosolar.es/aspectos-tecnicos/como-instalar-un-termo-electrico"
+  },
+  {
+   "id": "consumer",
+   "nombre": "Consumer (Eroski), «Instalar un termo eléctrico»",
+   "url": "https://www.consumer.es/?p=8243"
+  },
+  {
+   "id": "habitissimo",
+   "nombre": "Habitissimo, precio de mantenimiento de un termo eléctrico (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/reparar-termo-electrico"
+  },
+  {
+   "id": "quees",
+   "nombre": "que.es, «Instalación termos eléctricos en Valencia» (29-10-2024)",
+   "url": "https://www.que.es/2024/10/29/termos-electricos-valencia/"
+  }
+ ],
+ "instalacion": {
+  "titulo": "Cómo se instala un termo eléctrico paso a paso",
+  "texto": "La instalación la debe hacer un técnico cualificado. Estos son los pasos de un montaje bien hecho:",
+  "pasos": [
+   {
+    "titulo": "Cortar el agua y la luz",
+    "texto": "Se cierra la llave de paso y se desconecta la corriente. Si hay un termo viejo, se vacía y se descuelga.",
+    "fuentes": [
+     "consumer",
+     "cronoshare"
+    ]
+   },
+   {
+    "titulo": "Elegir la pared",
+    "texto": "Una pared que aguante el peso del termo lleno, cerca de los grifos (a menos de 2 metros) y con 30 a 50 cm libres encima para poder revisarlo.",
+    "fuentes": [
+     "ocu",
+     "cronoshare"
+    ]
+   },
+   {
+    "titulo": "Colgar el termo",
+    "texto": "Con tacos y tornillos adecuados a su peso. Lleno pesa mucho, así que se monta entre dos personas.",
+    "fuentes": [
+     "cronoshare",
+     "autosolar"
+    ]
+   },
+   {
+    "titulo": "Conectar el agua",
+    "texto": "Manguitos dieléctricos en la entrada y la salida para evitar la corrosión, y válvula de seguridad en la entrada de agua fría para que no suba la presión.",
+    "fuentes": [
+     "cronoshare",
+     "autosolar"
+    ]
+   },
+   {
+    "titulo": "Llenar y purgar",
+    "texto": "Se llena el depósito, se comprueba que no hay fugas y se saca el aire abriendo los grifos de agua caliente uno a uno.",
+    "fuentes": [
+     "cronoshare",
+     "autosolar"
+    ]
+   },
+   {
+    "titulo": "Conectar la luz",
+    "texto": "A un enchufe con toma de tierra y diferencial, lejos de la ducha y de los grifos, según el Reglamento Electrotécnico para Baja Tensión.",
+    "fuentes": [
+     "ocu",
+     "cronoshare",
+     "autosolar"
+    ]
+   }
+  ]
+ },
+ "duracion": {
+  "titulo": "Cuánto dura un termo eléctrico y cuándo cambiarlo",
+  "texto": "Un termo eléctrico dura entre 5 y 10 años, y hasta 15 si se cuida bien. Estas son las señales de que el tuyo está llegando al final:",
+  "fuentes_texto": [
+   "ocu"
+  ],
+  "senales": [
+   {
+    "texto": "Gotea la válvula de seguridad y tiene óxido.",
+    "fuentes": [
+     "ocu"
+    ]
+   },
+   {
+    "texto": "El agua sale fría o tibia: suele ser la resistencia o el termostato.",
+    "fuentes": [
+     "habitissimo"
+    ]
+   },
+   {
+    "texto": "Salta la luz al encenderlo: la resistencia se ha dañado al tocar el agua.",
+    "fuentes": [
+     "habitissimo",
+     "quees"
+    ]
+   },
+   {
+    "texto": "Tiene más de 8 o 10 años, o arreglarlo cuesta casi lo mismo que uno nuevo.",
+    "fuentes": [
+     "habitissimo"
+    ]
+   }
+  ]
+ },
+ "mantenimiento": {
+  "titulo": "Mantenimiento del termo eléctrico: ánodo, cal y válvula de seguridad",
+  "texto": "No hay una revisión obligatoria, pero cuidarlo alarga su vida y gasta menos luz.",
+  "puntos": [
+   {
+    "titulo": "Revisión cada 2 años",
+    "texto": "Es lo recomendable aunque no sea obligatorio.",
+    "fuentes": [
+     "ocu"
+    ]
+   },
+   {
+    "titulo": "Ánodo de magnesio",
+    "texto": "Protege el depósito de la corrosión y se gasta: hay que cambiarlo al menos cada dos años. Con la cal del agua de Valencia se gasta antes, y si no se cambia el depósito acaba picándose.",
+    "fuentes": [
+     "ocu",
+     "quees"
+    ]
+   },
+   {
+    "titulo": "Cal",
+    "texto": "Se pega a la resistencia y hace que caliente mucho peor. Vaciar el depósito una vez al año ayuda a quitar la cal y los sedimentos.",
+    "fuentes": [
+     "ocu",
+     "autosolar"
+    ]
+   },
+   {
+    "titulo": "Válvula de seguridad",
+    "texto": "Si gotea o tiene óxido, avisa al técnico: la presión no es la correcta.",
+    "fuentes": [
+     "ocu"
+    ]
+   }
+  ]
+ },
+ "ahorro": {
+  "titulo": "Cómo gastar menos luz con el termo eléctrico",
+  "consejos": [
+   {
+    "texto": "Si tu tarifa tiene horas más baratas, programa el termo para que caliente en esas horas (por ejemplo, de noche).",
+    "fuentes": [
+     "ocu",
+     "consumer"
+    ]
+   },
+   {
+    "texto": "Desconéctalo cuando te vayas de vacaciones.",
+    "fuentes": [
+     "ocu"
+    ]
+   },
+   {
+    "texto": "Al comprarlo, compara la etiqueta energética (de A+++ a G).",
+    "fuentes": [
+     "ocu"
+    ]
+   },
+   {
+    "texto": "Un termo con más potencia calienta antes y está menos tiempo encendido; a veces hay que subir la potencia contratada al menos 1 kW.",
+    "fuentes": [
+     "ocu"
+    ]
+   },
+   {
+    "texto": "Quita la cal: una resistencia con cal gasta más para calentar lo mismo.",
+    "fuentes": [
+     "ocu"
+    ]
+   }
+  ]
+ },
+ "gas": {
+  "titulo": "Termo eléctrico o calentador de gas: cuál te conviene",
+  "texto": "Si en casa no hay gas natural, el termo eléctrico suele ser la mejor opción.",
+  "termo": {
+   "titulo": "Termo eléctrico",
+   "puntos": [
+    "Más fácil, rápido y barato de instalar.",
+    "Sin revisiones obligatorias.",
+    "Sin humos ni emisiones dentro de casa.",
+    "Guarda el agua ya caliente en su depósito."
+   ],
+   "fuentes": [
+    "ocu",
+    "cronoshare"
+   ]
+  },
+  "calentador": {
+   "titulo": "Calentador de gas",
+   "puntos": [
+    "Necesita gas natural, o bombonas o depósito de butano o propano.",
+    "Lleva revisiones obligatorias.",
+    "Echa humos que hay que sacar fuera de casa."
+   ],
+   "fuentes": [
+    "ocu"
+   ]
+  },
+  "nota": "Los termos eléctricos instantáneos (sin depósito) necesitan mucha potencia y no se recomiendan para una vivienda. En Valencia, cambiar el calentador de gas por un termo eléctrico es de lo más pedido.",
+  "nota_fuentes": [
+   "ocu",
+   "quees"
+  ]
+ },
+ "posicion": {
+  "titulo": "Termo eléctrico vertical u horizontal",
+  "texto": "El vertical es el más común y el que se recomienda. El horizontal se pone cuando el espacio no deja otra opción: en un falso techo, encima de un armario o en un hueco bajo.",
+  "fuentes": [
+   "consumer",
+   "cronoshare",
+   "autosolar"
+  ],
+  "enlace": {
+   "texto": "Ver termos eléctricos horizontales",
+   "url": "/termo-electrico-horizontal/"
+  }
+ },
+ "preguntas": [
+  {
+   "pregunta": "¿Cuánto dura un termo eléctrico?",
+   "respuesta": "Entre 5 y 10 años, y hasta 15 con un buen mantenimiento: revisarlo cada 2 años y cambiar el ánodo de magnesio al menos cada dos años.",
+   "fuentes": [
+    "ocu"
+   ]
+  },
+  {
+   "pregunta": "¿Por qué salta la luz al encender el termo?",
+   "respuesta": "Casi siempre es la resistencia, que se ha dañado al entrar en contacto con el agua, o una fuga en el depósito picado por la cal. Hay que llamar al técnico.",
+   "fuentes": [
+    "habitissimo",
+    "quees"
+   ]
+  },
+  {
+   "pregunta": "¿Cada cuánto hay que cambiar el ánodo del termo?",
+   "respuesta": "Al menos cada dos años. Con agua con mucha cal, como la de Valencia, se gasta antes.",
+   "fuentes": [
+    "ocu",
+    "quees"
+   ]
+  },
+  {
+   "pregunta": "¿Es mejor un termo eléctrico o un calentador de gas?",
+   "respuesta": "Si no tienes gas natural, el termo eléctrico: es más fácil y barato de instalar, no necesita revisiones obligatorias y no echa humos dentro de casa.",
+   "fuentes": [
+    "ocu"
+   ]
+  },
+  {
+   "pregunta": "¿Cómo gastar menos luz con el termo eléctrico?",
+   "respuesta": "Prográmalo para que caliente en las horas más baratas de tu tarifa, desconéctalo en vacaciones y quítale la cal, que hace que gaste más.",
+   "fuentes": [
+    "ocu",
+    "consumer"
+   ]
+  }
+ ]
+}

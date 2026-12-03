@@ -108,3 +108,63 @@ Ojo: en la web vieja no queda claro si los 125–199 € del termo llevan la ins
 Lo que sigue igual: las otras 62 páginas de termos (se pueden pasar a este formato cuando digas) y el grupo B (necesita tus datos).
 
 Archivos: src/components/Termo.astro, src/lib/termos.ts, src/data/termos.json (textos con su origen), public/diseno/termo.css, interruptor diseno.json → termos_nuevos, cambios-aprobados.json → paginas_rediseñadas, seo-aprobado.json.
+
+## Todas las páginas de termo: más bonitas y con más H2 (03-12-2026)
+
+Pedido por Yama: «analizar todas las paginas de termo electrico y hacerlas mas bonitas ademas hacer un estudio seoptimizado agregando mas h2 optimizados y agrandar (no modificar) la informacion de los h2».
+
+Estado: en local.
+
+### Estudio
+
+- **81 páginas** de termos y calentadores. 10 ya rehechas; 70 con su texto de siempre (la de Santa Fe es de Argentina y se queda como está).
+- **Qué se busca** (Search Console, 16 meses): «instalación de termo eléctrico en [pueblo]» (unas 5.500 veces) y «reparación de termo eléctrico en [pueblo]» (unas 2.450), más «instalación de calentador valencia» y «precio montaje termo electrico».
+- **Lo que tiene la competencia y nos faltaba**: precio con instalación, qué incluye, cómo se instala paso a paso, cuánto dura, mantenimiento (ánodo, cal), ahorro de luz, termo o calentador de gas, vertical u horizontal, y preguntas frecuentes (Habitissimo, OCU, Cronoshare).
+- **Las páginas de siempre** tienen unos 20 H2, pero casi todos son de plantilla («Servicio técnico…», «Mantenimiento equipos…», «donde estamos…»), y ninguno de los temas de arriba.
+
+### Qué se ha hecho
+
+**1. El texto de siempre no se toca.** Debajo de él, en las 70 páginas, va una **guía nueva con 11 H2** (en las de fuera de la provincia de Valencia, 9: sin precios ni «qué incluye», que son de Valencia):
+
+1. Precio del termo eléctrico con instalación en [pueblo]: tabla de litros, personas, termo e instalación.
+2. Qué incluye la instalación del termo en [pueblo].
+3. Cómo se instala un termo eléctrico en [pueblo], paso a paso: 6 pasos.
+4. Cuánto dura un termo eléctrico y cuándo cambiarlo.
+5. Mantenimiento del termo eléctrico: ánodo, cal y válvula de seguridad.
+6. Cómo gastar menos luz con el termo eléctrico.
+7. Termo eléctrico o calentador de gas: cuál te conviene.
+8. Termo eléctrico vertical u horizontal (enlaza a la página del horizontal).
+9. Preguntas frecuentes sobre el termo eléctrico en [pueblo]: 7 preguntas. Para Google se marcan las 2 del pueblo (precio y plazo) y las que ya tenía la página; las generales no, porque serían la misma respuesta en 70 páginas.
+10. Termos eléctricos por tamaño y en Valencia: enlaces a 30, 50, 80, 100 litros, horizontal y las 5 de Valencia.
+11. Presupuesto gratis para tu termo eléctrico en [pueblo].
+
+**2. En las 10 rehechas** se añaden los H2 3 a 8 y las 5 preguntas generales debajo de las suyas.
+
+**3. Más bonitas.** La guía va con el diseño de las rehechas. En el texto de siempre:
+
+- las fichas de 30, 50, 80 y 100 litros van en tarjetas con borde, que se levantan al pasar el ratón;
+- las fotos van con esquinas redondeadas;
+- los títulos van en el color de la marca.
+
+Las palabras no cambian.
+
+**De dónde sale la información.** Cada bloque dice su fuente y, al final, van los enlaces:
+
+- OCU (guía de compra, 2023);
+- Consumer (Eroski);
+- Cronoshare;
+- Autosolar;
+- Habitissimo;
+- que.es.
+
+Precios, «qué incluye» y plazo: de la propia web.
+
+**Ojo.** La OCU recomienda más litros por persona que la web (50 L para 1 persona, 80 L para 2, 100 L para 3); la web dice 30 o 50 L para 1 o 2 personas. No se ha cambiado: se deja como dice la web hasta que lo decidas.
+
+Archivos:
+
+- src/data/termos-guia.json: textos y fuentes.
+- src/components/TermoGuia.astro.
+- src/lib/termos.ts: guiaDe.
+- public/diseno/termo.css.
+- Interruptor: diseno.json → termos_guia.

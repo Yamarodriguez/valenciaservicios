@@ -9,7 +9,9 @@ import T from '../data/termos.json';
 import site from '../data/site.json';
 import { paginas } from '../lib/paginas';
 import { nombreDe } from '../lib/nombre';
-import { h1De, preguntasDe, euros, desde, type PaginaTermo } from '../lib/termos';
+import { h1De, preguntasDe, preguntasGuia, euros, desde, type PaginaTermo } from '../lib/termos';
+import TermoGuia from './TermoGuia.astro';
+import diseno from '../data/diseno.json';
 
 interface Props { p: PaginaTermo; slug: string }
 const { p, slug } = Astro.props as Props;
@@ -31,7 +33,10 @@ const cerca = p.cerca.map((s) => {
 const filas = T.precios.filas.map((f) => ({ ...f, url: pagina(f.url), url_instalacion: pagina(f.url_instalacion) }));
 const propia = ruta(porSlug.get(slug));
 const valencia = T.valencia.enlaces.filter((e) => pagina(e.url) && e.url !== propia);
-const preguntas = preguntasDe(p);
+// Con la guía ampliada (diseno.json → termos_guia), sus preguntas generales se añaden debajo
+// (se enseñan; para Google solo van las de la página: src/lib/termos.ts)
+const guiaOn = !!(diseno as any).termos_guia;
+const preguntas = [...preguntasDe(p), ...(guiaOn ? preguntasGuia({ lugar: P, enValencia: true }).generales : [])];
 const tel = site.telefono.replace(/\s+/g, '');
 const telVer = site.telefono.replace(/^\+34\s*/, '');
 const whatsapp = `https://wa.me/${site.whatsapp}`;
@@ -130,6 +135,8 @@ const cruz = 'M6 6l12 12M18 6 6 18';
       <a class="boton" href="/contacto/">Pedir una reparación</a>
     </div>
   </section>}
+
+  {guiaOn && <TermoGuia g={{ lugar: P, enValencia: true }} />}
 
   <section class="tn-bloque" id="preguntas">
     <h2>Preguntas frecuentes sobre termos eléctricos en {P}</h2>

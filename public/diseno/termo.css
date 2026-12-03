@@ -117,3 +117,49 @@
   .tn-presupuesto .tn-botones { width: 100%; }
   .tn-tabla th, .tn-tabla td { padding: 10px 12px; }
 }
+
+/* =====================================================================
+   Guía ampliada (Yama, 03-12-2026; diseno.json → termos_guia): src/components/TermoGuia.astro
+   ===================================================================== */
+.tn-guia h2 { margin-bottom: 12px; }
+.tn-num { flex: none; display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--acento); color: #fff; font-weight: 700; font-size: 15px; }
+.tn-pasos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.tn-pasos li { display: flex; gap: 14px; align-items: flex-start; padding: 18px; border: 1px solid var(--linea); border-radius: var(--radio-g); background: #fff; }
+.tn-pasos h3 { font-size: 1rem; margin: 4px 0 6px; }
+.tn-pasos p { margin: 0; font-size: 15px; }
+.tn-dos-arriba { align-items: start; gap: clamp(24px, 4vw, 48px); }
+.tn-dos-arriba > div > h2 { font-size: clamp(1.25rem, 1.05rem + .7vw, 1.6rem); }
+.tn-puntos { margin: 14px 0 0; display: grid; gap: 10px; }
+.tn-puntos div { padding: 12px 16px; background: #fff; border-radius: var(--radio); border-left: 4px solid var(--turquesa); }
+.tn-puntos dt { font-weight: 700; color: var(--tinta); }
+.tn-puntos dd { margin: 2px 0 0; font-size: 15px; }
+.tn-consejos { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+.tn-consejos li { display: flex; gap: 12px; align-items: flex-start; padding: 16px; border-radius: var(--radio-g); background: var(--claro); }
+.tn-consejos p { margin: 4px 0 0; font-size: 15px; }
+.tn-caja-destacada { border: 2px solid var(--verde); }
+.tn-fuente { margin: 14px 0 0; font-size: 13px; color: var(--suave); }
+.tn-fuentes { margin: 0; padding-top: 0 !important; font-size: 13px; color: var(--suave); }
+.tn-fuentes a { color: var(--suave); }
+.tn-etiquetas-2 { margin-top: 12px; }
+.tn-guia > .tn-bloque:first-child { border-top: 1px solid var(--linea); }
+
+@media (max-width: 900px) {
+  .tn-pasos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .tn-pasos { grid-template-columns: 1fr; }
+}
+
+/* ---------- Páginas de termo de siempre: mismo texto, mejor presentado ----------
+   Solo cambia cómo se ve el contenido de Elementor de esas páginas (las que llevan la guía). */
+body:has(.tn-guia-vieja) main .elementor-widget-image img { border-radius: 12px; }
+body:has(.tn-guia-vieja) main .elementor-top-section:first-child .elementor-widget-image img { border-radius: 0; }
+body:has(.tn-guia-vieja) main .elementor-col-20 > .elementor-widget-wrap {
+  height: 100%; padding: 12px 12px 16px !important; border: 1px solid var(--linea); border-radius: 14px; background: #fff;
+  transition: box-shadow .2s, transform .2s;
+}
+body:has(.tn-guia-vieja) main .elementor-col-20 > .elementor-widget-wrap:hover { box-shadow: 0 10px 26px rgba(20, 50, 58, .12); transform: translateY(-2px); }
+body:has(.tn-guia-vieja) main .elementor-col-20 .elementor-widget-image img { background: #f6f8f8; }
+body:has(.tn-guia-vieja) main .elementor-col-20 h3.elementor-heading-title { font-size: 1rem !important; color: var(--tinta) !important; }
+body:has(.tn-guia-vieja) main h2.elementor-heading-title { color: var(--tinta) !important; letter-spacing: -.01em; }
+body:has(.tn-guia-vieja) main .elementor-col-50 > .elementor-widget-wrap { border-radius: 14px; }
