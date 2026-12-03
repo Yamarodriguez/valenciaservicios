@@ -113,7 +113,7 @@ Archivos: src/components/Termo.astro, src/lib/termos.ts, src/data/termos.json (t
 
 Pedido por Yama: «analizar todas las paginas de termo electrico y hacerlas mas bonitas ademas hacer un estudio seoptimizado agregando mas h2 optimizados y agrandar (no modificar) la informacion de los h2».
 
-Estado: en local.
+Estado: **publicado** en netlify.app (commit b5ce0b6 en main, noindex).
 
 ### Estudio
 
