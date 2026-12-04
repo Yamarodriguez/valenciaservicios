@@ -1,7 +1,7 @@
 # Auditoría SEO completa (04-12-2026)
 
 Pedido por Yama: «utiliza las skills de SEO y analiza todo en profundidad nuevamente».
-Estado: **solo informe, en local. No se ha cambiado nada de la web.**
+Estado: informe en commit 819416d; los 7 arreglos de plantilla, publicados (ver el final).
 
 Skills usadas: seo-master (método del máster BIGSEO, puesto al día a 2026), revisión de datos de Search Console, auditoría técnica del código, SEO local y búsqueda con IA (AEO/GEO).
 Cada parte la hizo un agente por separado, sin escribir en el proyecto. Luego comprobé a mano los hallazgos más importantes, y todos se confirmaron.
@@ -142,7 +142,7 @@ Hay que confirmar antes que hacéis el servicio.
 
 ## Hecho: los 7 arreglos de plantilla (04-12-2026)
 
-Yama: «Sí, hazlos». Estado: **en local, sin commit**. todo, todo:visual y auditar a 0. No cambia ningún texto original.
+Yama: «Sí, hazlos». Estado: **commit 819416d en main, publicado en netlify.app** (noindex hasta la Fase 7). todo, todo:visual y auditar a 0. No cambia ningún texto original.
 
 1. **Fechas reales.** Las páginas rehechas o ampliadas llevan la fecha de su último cambio en el mapa del sitio y en los datos para Google:
    - portada: 03-12-2026;
