@@ -3,6 +3,7 @@
 // la barra del menú que cada página tiene elegido en WordPress (src/data/menus.json,
 // sacado de la web viva). En el móvil, botón «Menú» que abre el menú a pantalla completa.
 import menusData from '../data/menus.json';
+import menuExtra from '../data/menu-extra.json';
 import site from '../data/site.json';
 import diseno from '../data/diseno.json';
 import MenuLista from './MenuLista.astro';
@@ -10,14 +11,20 @@ import MenuLista from './MenuLista.astro';
 interface Props { menu?: string; ruta: string }
 const { menu, ruta } = Astro.props as Props;
 const menus = menusData as Record<string, any[]>;
-const items = menus[menu || 'principal'] ?? menus.principal;
+// Más entradas (src/data/menu-extra.json): de último hijo de la entrada con su enlace «dentro_de»
+const conExtra = (lista: any[]): any[] => lista.map((i: any) => {
+  const extra = menuExtra.entradas.filter((e) => e.dentro_de === i.url && !(i.children ?? []).some((c: any) => c.url === e.url)).map((e) => ({ label: e.label, url: e.url }));
+  const hijos = [...conExtra(i.children ?? []), ...extra];
+  return hijos.length ? { ...i, children: hijos } : i;
+});
+const items = conExtra(menus[menu || 'principal'] ?? menus.principal);
 // Teléfono (Fase 4, diseno.json → telefono_cabecera): «+34 666 171 391» se enseña sin el prefijo
 const telefono = (diseno as any).telefono_cabecera && site.telefono ? { tel: site.telefono.replace(/\s+/g, ''), ver: site.telefono.replace(/^\+34\s*/, '') } : null;
 ---
 <header id="site-header" class="cabecera">
   <div class="cabecera-fila">
     <div class="contenedor">
-      <a href="/" class="logo" aria-label={`${site.nombre}, inicio`}><img src={site.logo.src} width={site.logo.w} height={site.logo.h} alt={site.logo.alt} fetchpriority="high" decoding="async" /></a>
+      <a href="/" class="logo" aria-label={`${site.nombre}, inicio`}><img src={site.logo.src} width={site.logo.w} height={site.logo.h} alt={site.logo.alt} loading="eager" decoding="async" /></a>
       <p class="lema">{diseno.lema}</p>
       {telefono && (
         <a class="boton boton-telefono" href={`tel:${telefono.tel}`} aria-label={`Llamar al ${telefono.ver}`}>

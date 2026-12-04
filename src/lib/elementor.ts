@@ -79,8 +79,11 @@ export function fotosDeHtml(html = ''): string {
 
 // HTML que pinta la web viva (shortcodes, páginas sin Elementor, listados de categoría):
 // sin scripts ni estilos, enlaces del propio dominio relativos y fotos en /img/.
-export function htmlVivo(html = ''): string {
-  return fotosDeHtml(rutasNuevas(html
+// primera = true: la primera foto es la principal de la página (listados y páginas sin Elementor):
+// se carga enseguida, no en diferido (auditoría SEO, 04-12-2026: tardaba 2,2 s en salir).
+export function htmlVivo(html = '', primera = false): string {
+  const h = fotosDeHtml(rutasNuevas(html
     .replace(/<(script|style|noscript)\b[\s\S]*?<\/\1>/gi, '')
     .replace(/<!--[\s\S]*?-->/g, '')));
+  return primera ? h.replace(/(<img\s[^>]*?) loading="lazy"/i, '$1 loading="eager" fetchpriority="high"') : h;
 }

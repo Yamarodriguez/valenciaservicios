@@ -1,0 +1,9 @@
+{
+ "_nota": "Fecha del último cambio de las páginas rehechas o ampliadas (auditoría SEO, 04-12-2026: el mapa del sitio y los datos para Google decían 2021 o 2023 en páginas cambiadas en diciembre de 2026). src/lib/fechas.ts usa la más reciente entre esta y la de WordPress. Al cambiar uno de los ficheros de «vigila», hay que poner aquí la fecha del cambio: scripts/validar.mjs lo comprueba con git y se para si se olvida.",
+ "grupos": {
+  "portada": { "fecha": "2026-12-03", "vigila": ["src/data/portada.json", "src/components/Portada.astro"] },
+  "termos_rehechos": { "fecha": "2026-12-04", "vigila": ["src/data/termos.json", "src/components/Termo.astro"] },
+  "termos_guia": { "fecha": "2026-12-04", "vigila": ["src/data/termos-guia.json", "src/components/TermoGuia.astro"] },
+  "gas": { "fecha": "2026-12-04", "vigila": ["src/data/gas.json", "src/components/Gas.astro"] }
+ }
+}

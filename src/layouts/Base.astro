@@ -5,6 +5,7 @@
 // Las páginas que en vivo no tienen cabecera o pie (plantilla «lienzo» de Elementor)
 // los llevan si diseno.cabecera_en_todas está encendido (decisión 4).
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import site from '../data/site.json';
@@ -17,6 +18,7 @@ interface Props {
   title: string;
   description?: string;
   canonical: string;
+  sinCanonica?: boolean; // la 404: su dirección no existe, así que sin <link rel="canonical"> (auditoría SEO, 04-12-2026)
   menu?: string;
   idPagina?: string; // id de WordPress: elige el post-<id>.css de Elementor
   imagen?: string;
@@ -30,7 +32,7 @@ interface Props {
   pais?: string; // 'AR' en las páginas de Argentina (src/data/paises.json)
   estilos?: string; // hoja de estilos propia (la portada nueva: /diseno/portada.css)
 }
-const { title, description = '', canonical, menu, idPagina, imagen = site.logo.src, datos = [], migas = [], indexar = true, fechas, cabecera: cabeceraViva = true, pie: pieVivo = true, articulo = false, pais, estilos } = Astro.props as Props;
+const { title, description = '', canonical, sinCanonica = false, menu, idPagina, imagen = site.logo.src, datos = [], migas = [], indexar = true, fechas, cabecera: cabeceraViva = true, pie: pieVivo = true, articulo = false, pais, estilos } = Astro.props as Props;
 const cabecera = cabeceraViva || diseno.cabecera_en_todas;
 const pie = pieVivo || diseno.cabecera_en_todas;
 const rel = (u: string) => u.replace(/^https?:\/\/[^/]+/, '') || '/';
@@ -40,6 +42,9 @@ const ruta = canonical.replace(/^https?:\/\/[^/]+/, '') || '/';
 const imagenAbsoluta = imagen ? (imagen.startsWith('http') ? imagen : `${dominio}${encodeURI(imagen)}`) : '';
 const medidas = imagen ? medidasDe(imagen) : undefined;
 const noindex = !indexar || !indexarSitio;
+// Versión (?v=) de los ficheros de /diseno/ (auditoría SEO, 04-12-2026): Netlify los guarda 7 días en la caché del
+// navegador; con la huella del contenido en la dirección, un cambio se ve enseguida.
+const version = (ruta: string) => { try { return ruta + '?v=' + createHash('md5').update(fs.readFileSync('public' + ruta)).digest('hex').slice(0, 8); } catch { return ruta; } };
 const colocacion = idPagina && fs.existsSync(`public/diseno/post-${idPagina}.css`) ? `/diseno/post-${idPagina}.css` : '';
 
 // Empresa (Fase 4): solo datos que se ven en la web viva (site.json dice de dónde sale cada uno).
@@ -72,7 +77,7 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
-    <link rel="canonical" href={canonical} />
+    {!sinCanonica && <link rel="canonical" href={canonical} />}
     {noindex && <meta name="robots" content="noindex, follow" />}
     {ruta === '/' && site.google_verificacion && <meta name="google-site-verification" content={site.google_verificacion} />}
     {site.bing && <meta name="msvalidate.01" content={site.bing} />}
@@ -81,16 +86,16 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
     <meta property="og:site_name" content={site.nombre} />
     <meta property="og:title" content={title} />
     {description && <meta property="og:description" content={description} />}
-    <meta property="og:url" content={canonical} />
+    {!sinCanonica && <meta property="og:url" content={canonical} />}
     {imagenAbsoluta && <meta property="og:image" content={imagenAbsoluta} />}
     {imagenAbsoluta && medidas && <meta property="og:image:width" content={String(medidas.w)} />}
     {imagenAbsoluta && medidas && <meta property="og:image:height" content={String(medidas.h)} />}
     {articulo && iso(fechas?.publicada) && <meta property="article:published_time" content={iso(fechas?.publicada)} />}
     {articulo && iso(fechas?.modificada) && <meta property="article:modified_time" content={iso(fechas?.modificada)} />}
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="stylesheet" href="/diseno/base.css" />
-    {colocacion && <link rel="stylesheet" href={colocacion} />}
-    {estilos && <link rel="stylesheet" href={estilos} />}
+    <link rel="stylesheet" href={version('/diseno/base.css')} />
+    {colocacion && <link rel="stylesheet" href={version(colocacion)} />}
+    {estilos && <link rel="stylesheet" href={version(estilos)} />}
     {site.analytics.ga4 && <script async src={`https://www.googletagmanager.com/gtag/js?id=${site.analytics.ga4}`}></script>}
     {site.analytics.adsense && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.analytics.adsense}`} crossorigin="anonymous"></script>}
     <script type="application/ld+json" set:html={jsonld} />
@@ -117,6 +122,6 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
     <slot name="despues" />
     {pie && <Footer />}
     </div>
-    <script is:inline src="/diseno/web.js" defer></script>
+    <script is:inline src={version('/diseno/web.js')} defer></script>
   </body>
 </html>

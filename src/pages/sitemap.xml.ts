@@ -7,6 +7,7 @@ import type { APIRoute } from 'astro';
 import site from '../data/site.json';
 import { sinIndexar } from '../lib/indexar';
 import { paginas } from '../lib/paginas';
+import { fechaModificada } from '../lib/fechas';
 
 const D = `https://${site.dominio}`;
 const xml = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -25,7 +26,7 @@ export const GET: APIRoute = () => {
     .filter((p: any) => !p.legal && !p.redirige_a && p.tipo !== 'archivo' && !sinIndexar.has(p.slug)) // las legales (como en el original) y las aprobadas sin indexar llevan noindex
     .sort((a: any, b: any) => (a.url as string).localeCompare(b.url));
   const cuerpo = lista.map((p: any) => {
-    const fecha = (p.modificada_gmt || p.modificada || '').slice(0, 10);
+    const fecha = (fechaModificada(p) || '').slice(0, 10); // la de WordPress, o la del último cambio si se rehízo (src/lib/fechas.ts)
     const fotos = fotosDe(p).map((s) => `<image:image><image:loc>${xml(D + encodeURI(s))}</image:loc></image:image>`).join('');
     return `  <url><loc>${p.url}</loc>${/^\d{4}-\d{2}-\d{2}$/.test(fecha) && fecha >= '2000-01-01' ?`<lastmod>${fecha}</lastmod>` : ''}${fotos}</url>`;
   }).join('\n');

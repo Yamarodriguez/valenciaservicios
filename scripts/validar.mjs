@@ -3,6 +3,7 @@
 // estructurados válidos, noindex donde toca y sin restos del kit.
 import fs from 'node:fs';
 import path from 'node:path';
+import { spawnSync } from 'node:child_process';
 import { variosH1Permitidos, rediseñadas } from './erratas.mjs';
 
 const site = JSON.parse(fs.readFileSync('src/data/site.json', 'utf8'));
@@ -126,6 +127,20 @@ if (fs.existsSync('src/data/nuevas')) for (const f of fs.readdirSync('src/data/n
   const d = JSON.parse(fs.readFileSync(path.join('src/data/nuevas', f), 'utf8'));
   if ((d.titulo_seo || '').length > 60) fallos.push(`${f}: título de ${d.titulo_seo.length} letras (máximo 60)`);
   if ((d.descripcion || '').length > 160) fallos.push(`${f}: descripción de ${d.descripcion.length} letras (máximo 160)`);
+}
+// Fecha de las páginas rehechas (src/data/fechas-cambios.json, auditoría SEO 04-12-2026): si un
+// fichero vigilado ha cambiado (en git o sin commit) después de la fecha guardada, el mapa del
+// sitio diría una fecha vieja.
+{
+  const hoy = new Date().toLocaleDateString('sv-SE'); // AAAA-MM-DD, hora de aquí
+  const git = (args) => { const r = spawnSync('git', args, { encoding: 'utf8' }); return r.status === 0 ? r.stdout.trim() : null; };
+  const cambios = JSON.parse(fs.readFileSync('src/data/fechas-cambios.json', 'utf8')).grupos;
+  for (const [grupo, { fecha, vigila }] of Object.entries(cambios)) {
+    const sinCommit = git(['status', '--porcelain', '--', ...vigila]);
+    const ultimo = sinCommit ? hoy : git(['log', '-1', '--format=%cs', '--', ...vigila]);
+    if (ultimo == null) { avisos.push('fechas-cambios: no se ha podido preguntar a git'); break; }
+    if (ultimo && ultimo > fecha) fallos.push(`src/data/fechas-cambios.json → ${grupo}: dice ${fecha} pero sus ficheros cambiaron el ${ultimo}: pon esa fecha`);
+  }
 }
 fs.mkdirSync('informes', { recursive: true });
 fs.writeFileSync('informes/validador.json', JSON.stringify({ paginas: ficheros.length, fallos, avisos }, null, 1));

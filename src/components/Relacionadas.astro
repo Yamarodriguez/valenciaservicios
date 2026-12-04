@@ -16,7 +16,12 @@ const g = grupoDe(slug);
 const enGoogle = (p: any) => !p.redirige_a && p.tipo !== 'archivo' && !sinIndexar.has(p.slug);
 const lista = g === -3 ? [] : paginas.filter((p: any) => enGoogle(p) && grupoDe(p.slug) === g).sort((a: any, b: any) => a.slug.localeCompare(b.slug));
 const i = lista.findIndex((p: any) => p.slug === slug);
-const vecinas = i < 0 ? [] : Array.from({ length: Math.min(N, lista.length - 1) }, (_, k) => lista[(i + 1 + k) % lista.length]);
+const anillo = i < 0 ? [] : Array.from({ length: Math.min(N, lista.length - 1) }, (_, k) => lista[(i + 1 + k) % lista.length]);
+// La página de cada grupo que más trae (auditoría SEO, 04-12-2026, Yama: «Sí, hazlos»), la primera en todas las
+// del grupo: /precio-contenedor-escombros-valencia/ tenía 260 clics y solo 4 enlaces desde el texto.
+const DESTACADAS: Record<string, string[]> = { 'contenedores de escombros': ['precio-contenedor-escombros-valencia'] };
+const fijas = g >= 0 && i >= 0 ? (DESTACADAS[GRUPOS[g].corto] ?? []).map((s) => lista.find((p: any) => p.slug === s)).filter((p: any) => p && p.slug !== slug && !anillo.includes(p)) : [];
+const vecinas = [...fijas, ...anillo];
 const titulo = g >= 0 ? `Más páginas de ${GRUPOS[g].corto}` : g === -2 ? 'Información legal' : 'Más servicios';
 const nombre = (p: any) => String(p.title || p.slug).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 ---

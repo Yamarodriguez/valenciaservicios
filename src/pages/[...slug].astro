@@ -22,6 +22,7 @@ import Portada from '../components/Portada.astro';
 import Termo from '../components/Termo.astro';
 import portada from '../data/portada.json';
 import { termoDe, faqTermoJsonLd, guiaDe, faqGuiaJsonLd } from '../lib/termos';
+import { fechaModificada } from '../lib/fechas';
 import TermoGuia from '../components/TermoGuia.astro';
 import Gas from '../components/Gas.astro';
 import gas from '../data/gas.json';
@@ -51,7 +52,7 @@ const articulo = esEntrada ? [{
   '@type': 'BlogPosting', '@id': `${data.url}#articulo`, headline: nombre.length > 110 ? nombre.slice(0, 109).replace(/\s+\S*$/, '') + '…' : nombre,
   ...(seo.descripcion ? { description: seo.descripcion } : {}),
   image: `${D}${encodeURI(seo.imagen)}`, mainEntityOfPage: { '@id': `${data.url}#pagina` }, inLanguage: 'es',
-  ...(iso(data.fecha_gmt) ? { datePublished: iso(data.fecha_gmt) } : {}), ...(iso(data.modificada_gmt) ? { dateModified: iso(data.modificada_gmt) } : {}),
+  ...(iso(data.fecha_gmt) ? { datePublished: iso(data.fecha_gmt) } : {}), ...(iso(fechaModificada(data)) ? { dateModified: iso(fechaModificada(data)) } : {}),
   author: { '@id': `${D}/#empresa` }, publisher: { '@id': `${D}/#empresa` },
   ...(data.categorias?.length ? { articleSection: data.categorias.map((c: any) => c.nombre) } : {}),
 }] : [];
@@ -86,7 +87,7 @@ const rehecha = portadaNueva || !!termo || esGas;
   estilos={portadaNueva ? '/diseno/portada.css' : termo || guiaVieja || esGas ? '/diseno/termo.css' : undefined}
   imagen={seo.imagen}
   migas={migasDe(data.url, nombre, data.menu)}
-  fechas={{ publicada: data.fecha_gmt, modificada: data.modificada_gmt }}
+  fechas={{ publicada: data.fecha_gmt, modificada: fechaModificada(data) }}
   indexar={!seo.noindex && !sinIndexar.has(data.slug)}
   cabecera={data.cabecera !== false}
   pie={data.pie !== false}
@@ -102,9 +103,9 @@ const rehecha = portadaNueva || !!termo || esGas;
   ) : termo ? (
     <Termo p={termo} slug={data.slug} />
   ) : data.archivo ? (
-    <div class="archivo contenedor" set:html={sinAutor(htmlVivo(data.archivo_html))} />
+    <div class="archivo contenedor" set:html={sinAutor(htmlVivo(data.archivo_html, true))} />
   ) : data.sin_elementor ? (
-    <article class="entry contenedor" set:html={data.html_vivo !== undefined ? htmlVivo(data.html_vivo) : htmlElementor(data.html)} />
+    <article class="entry contenedor" set:html={data.html_vivo !== undefined ? htmlVivo(data.html_vivo, true) : htmlElementor(data.html)} />
   ) : (
     <div data-elementor-type={tipoElementor} data-elementor-id={data.id} class={`elementor elementor-${data.id}`}>
       {data.elementor.map((n: any) => <Nodo n={n} blocks={data.blocks} primeraFoto={primeraFoto} pagina={data.slug} />)}

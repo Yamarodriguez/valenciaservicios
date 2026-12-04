@@ -35,4 +35,14 @@
     t.addEventListener('click', abrir);
     t.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrir(); } });
   });
+
+  // Mapas de Google (auditoría SEO, 04-12-2026): se cargan cuando quedan a 300 px de verse.
+  var mapas = document.querySelectorAll('iframe.mapa-diferido[data-src]');
+  var cargar = function (f) { if (f.dataset.src) { f.src = f.dataset.src; f.removeAttribute('data-src'); } };
+  if (mapas.length) {
+    if ('IntersectionObserver' in window) {
+      var vigia = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { cargar(e.target); vigia.unobserve(e.target); } }); }, { rootMargin: '300px 0px' });
+      mapas.forEach(function (f) { vigia.observe(f); });
+    } else mapas.forEach(cargar);
+  }
 })();

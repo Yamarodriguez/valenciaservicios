@@ -1,0 +1,6 @@
+{
+ "_nota": "Entradas de menú que no están en los menús de WordPress (src/data/menus.json se saca de la web viva y se sobrescribe con npm run generar). Cada una va como último hijo de la entrada cuyo enlace es «dentro_de», en todos los menús donde aparezca. Auditoría SEO (04-12-2026, Yama: «Sí, hazlos»): la página de gas no salía en ningún menú.",
+ "entradas": [
+  { "dentro_de": "/termo-electrico-valencia/", "label": "Calentador de gas", "url": "/calentador-de-gas-valencia/" }
+ ]
+}

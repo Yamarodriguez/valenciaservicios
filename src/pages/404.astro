@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import site from '../data/site.json';
 ---
-<Base indexar={false} title={`Página no encontrada - ${site.nombre}`} canonical={`https://${site.dominio}/404/`}>
+<Base indexar={false} title={`Página no encontrada - ${site.nombre}`} canonical={`https://${site.dominio}/404/`} sinCanonica>
   <div class="pagina-simple centrada">
     <h1>Página no encontrada</h1>
     <p>La página que buscas no existe o se ha movido.</p>

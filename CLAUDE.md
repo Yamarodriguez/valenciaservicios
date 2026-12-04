@@ -65,6 +65,7 @@ Termo eléctrico (Yama, 03-12-2026): competencia analizada; grupo A (10 páginas
 Portada (Yama, 03-12-2026): H1 «Valencia Servicios: …», H2 «Servicios en Valencia» y «Servicios Valencia: …», sin Argentina, 8 preguntas frecuentes (FAQPage) y 4 H2 con búsquedas: commit 4e983f6, publicado.
 Calentador y termo de gas (Yama, 04-12-2026): página nueva /calentador-de-gas-valencia/ (src/data/gas.json, precios de mercado con fuente): commit 110f7c6, publicada en netlify.app; informes/gas.md.
 Commit 670aa19, publicado en netlify.app (04-12-2026): termos con marcas, cambio gas→eléctrico y «mismo día»; títulos de las tarjetas de servicios en H2 (termo y gas); 6 fotos de licencia libre en la de gas (public/img/2026/12/, créditos en gas.json → fotos). informes/termo.md y gas.md.
+Auditoría SEO completa (04-12-2026, Yama: «analiza todo en profundidad»): informes/seo-auditoria.md + informes/seo-auditoria/ (4 partes). Los 7 arreglos de plantilla hechos en local, sin commit (fechas reales con src/data/fechas-cambios.json, comprobadas por validar; mapas diferidos; pie con contacto; gas en el menú con src/data/menu-extra.json; ?v= en los estilos); el resto espera decisiones de Yama.
 Siguiente: Fase 5 (formulario), en sesión nueva.
 Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), formulario, lista de redirecciones del plugin, captura DNS, logo,
 dirección del titular, mensaje de privacidad UE en AdSense.

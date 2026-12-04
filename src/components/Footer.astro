@@ -4,6 +4,8 @@
 // Sin la línea «Copyright - WordPress Theme by OceanWP»: la web ya no es WordPress.
 import site from '../data/site.json';
 import menus from '../data/menus.json';
+const tel = site.telefono.replace(/\s+/g, '');
+const telVer = site.telefono.replace(/^\+34\s*/, '');
 ---
 <footer id="footer" class="pie">
   <div class="contenedor pie-columnas">
@@ -17,6 +19,13 @@ import menus from '../data/menus.json';
     <div>
       <p class="pie-titulo">Horarios</p>
       <p>De lunes a domingo las 24 Horas</p>
+      {/* Datos de contacto y zona en el pie (auditoría SEO, 04-12-2026): confianza y SEO local; salen de site.json */}
+      <ul class="pie-contacto">
+        <li><a href={`tel:${tel}`}>Teléfono: {telVer}</a></li>
+        <li><a href={`https://wa.me/${site.whatsapp}`}>WhatsApp: {telVer}</a></li>
+        <li><a href={`mailto:${site.correo}`}>{site.correo}</a></li>
+        <li>Valencia y provincia</li>
+      </ul>
       <p><a class="boton boton-claro" href="/contacto/">Contacto</a></p>
     </div>
     <div>

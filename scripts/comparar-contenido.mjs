@@ -39,7 +39,8 @@ const imagenesDe = (html) => [...sinRuido(html).matchAll(/<img\b[^>]*>/gi)].map(
   const alt = norm((m[0].match(/\salt="([^"]*)"/i) || [])[1] || '');
   return decodeURI(src.split('?')[0].split('/').pop()).replace(/-\d+x\d+(?=\.\w+$)/, '') + ' | ' + alt;
 });
-const mapasDe = (html) => [...zona(html).matchAll(/<iframe\b[^>]*>/gi)].filter((m) => /maps\.google/.test(m[0])).map((m) => {
+// (el mapa de <noscript> es la copia del diferido para quien no tiene JavaScript: no cuenta dos veces)
+const mapasDe = (html) => [...zona(html).replace(/<noscript\b[\s\S]*?<\/noscript>/gi, '').matchAll(/<iframe\b[^>]*>/gi)].filter((m) => /maps\.google/.test(m[0])).map((m) => {
   const q = (m[0].match(/maps\?q=([^&"]+)/i) || [])[1] || '';
   return decodeURIComponent(q.replace(/\+/g, ' ')).trim();
 });
