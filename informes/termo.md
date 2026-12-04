@@ -188,7 +188,7 @@ Comprobaciones: todo, todo:visual y auditar a 0.
 
 ### Rediseño de las tarjetas (04-12-2026)
 
-Yama: «salió todo feo… las 4 tarjetas pero agregarlas más lindas antes de las preguntas frecuentes si es que sirven para el SEO». Estado: en local, sin commit.
+Yama: «salió todo feo… las 4 tarjetas pero agregarlas más lindas antes de las preguntas frecuentes si es que sirven para el SEO». Estado: commit b6eef0b en main, publicado en netlify.app (noindex).
 
 - **Sitio:** ya no van arriba. Van justo antes de las preguntas frecuentes, sobre fondo claro.
 - **Diseño:** 2 por fila. Foto a la izquierda; a la derecha, una etiqueta («Instalación», «Reparación»…), el título, el texto y un enlace con flecha. Ya no hay botones grandes. Una raya de color a la izquierda y una sombra suave. En el móvil, una por fila.
