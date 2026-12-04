@@ -5,6 +5,7 @@
 import cambios from '../data/fechas-cambios.json';
 import diseno from '../data/diseno.json';
 import gas from '../data/gas.json';
+import { oficioDe } from './oficios';
 import { termoDe, guiaDe } from './termos';
 
 const G = cambios.grupos;
@@ -12,6 +13,8 @@ const G = cambios.grupos;
 function grupoDe(p: any): string | undefined {
   if (p.slug === 'index' && (diseno as any).portada_nueva) return G.portada.fecha;
   if (p.slug === gas.slug) return G.gas.fecha;
+  const o = oficioDe(p.slug);
+  if (o) return (G as any)[o.oficio.fecha].fecha;
   if (termoDe(p.slug)) return G.termos_rehechos.fecha;
   if (guiaDe(p)) return G.termos_guia.fecha;
   return undefined;

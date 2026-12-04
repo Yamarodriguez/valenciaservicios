@@ -3,7 +3,7 @@
 // Elementor, el H1 es el título de la página.
 import fs from 'node:fs';
 import path from 'node:path';
-import { rediseñadas } from './erratas.mjs';
+import { rediseñadas, fusionadas } from './erratas.mjs';
 let rehechas = 0;
 
 const viva = JSON.parse(fs.readFileSync('estructura-viva.json', 'utf8'));
@@ -15,6 +15,7 @@ const diferencias = [];
 let comparadas = 0;
 for (const p of Object.values(viva)) {
   const ruta = new URL(p.url).pathname.replace(/^\/|\/$/g, '');
+  if (fusionadas.has(ruta)) continue; // juntada en otra con una 301 (cambios-aprobados.json → paginas_fusionadas)
   if (rediseñadas.has(ruta)) { rehechas++; continue; } // rehecha a petición de Yama (cambios-aprobados.json → paginas_rediseñadas)
   const f = path.join('dist', ruta, 'index.html');
   if (!fs.existsSync(f)) { diferencias.push(`${p.url}: no existe en dist`); continue; }

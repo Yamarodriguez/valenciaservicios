@@ -87,6 +87,86 @@
   to = "/pintores-en-paterna/"
   status = 301
   force = true
+# Páginas casi iguales juntadas en /pintor-valencia/ (Yama, 04-12-2026: «Sí, empieza»;
+# cambios-aprobados.json → paginas_fusionadas, interruptor diseno.json → pintor_nuevo):
+[[redirects]]
+  from = "/pintores-valencia/"
+  to = "/pintor-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/empresa-pintores-valencia/"
+  to = "/pintor-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pintores-casas-valencia/"
+  to = "/pintor-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/casas-de-pinturas-en-valencia/"
+  to = "/pintor-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pintor-de-pisos-valencia/"
+  to = "/pintor-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/presupuesto-pintores/"
+  to = "/pintor-valencia/"
+  status = 301
+  force = true
+# Pueblos con dos páginas, juntadas en la que más sale en Google (Yama, 04-12-2026; interruptor pintores_pueblos):
+[[redirects]]
+  from = "/pintores-en-mislata/"
+  to = "/pintor-mislata/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pintor-aldaya/"
+  to = "/pintores-en-aldaia/"
+  status = 301
+  force = true
+# Páginas casi iguales juntadas en /electricista-valencia/ y /electricista/24-horas-valencia/ (Yama, 04-12-2026:
+# «ahora hazlo para electricista»; cambios-aprobados.json → paginas_fusionadas, interruptor diseno.json → electricista_nuevo):
+[[redirects]]
+  from = "/electricista/cerca-de-mi/"
+  to = "/electricista-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/electricista/economico-valencia/"
+  to = "/electricista-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/electricista/valenciano/"
+  to = "/electricista-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/electricista/en-valenciano/"
+  to = "/electricista-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/electricista/reparaciones-electricas/"
+  to = "/electricista-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/electricista/24-horas/"
+  to = "/electricista/24-horas-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/electricista/emergencia-valencia/"
+  to = "/electricista/24-horas-valencia/"
+  status = 301
+  force = true
 
 # --- Enlaces del contenido que solo funcionaban porque WordPress redirige (generado) ---
 [[redirects]]
@@ -103,7 +183,7 @@
   status = 301
 [[redirects]]
   from = "/electricista-valencia/emergencia-valencia/"
-  to = "/electricista/emergencia-valencia/"
+  to = "/electricista/24-horas-valencia/"
   status = 301
 [[redirects]]
   from = "/electricista-valencia/precio-electricista-valencia/"

@@ -239,3 +239,30 @@ body:has(.tn-guia-vieja) main .elementor-col-50 > .elementor-widget-wrap { borde
   .gas-extras div { flex-direction: column; gap: 2px; }
   .gas-resumen, .gas-alerta { padding: 18px; }
 }
+
+/* ---------- Páginas de oficio: pintor, electricista (Yama, 04-12-2026; src/components/Oficio.astro) ---------- */
+.pt-tres { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 8px; }
+.pt-tres .tn-sub { margin-top: 18px; }
+.pt-clientes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.pt-clientes li { background: #fff; border: 1px solid var(--linea); border-radius: var(--radio-g); overflow: hidden; }
+.pt-clientes img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.pt-clientes h3 { font-size: 1.05rem; margin: 14px 16px 4px; }
+.pt-clientes p { margin: 0 16px 16px; font-size: 15px; color: var(--suave); }
+.pt-galeria { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pt-galeria img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radio); }
+.pt-pasos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 900px) {
+  .pt-tres { grid-template-columns: 1fr; }
+  .pt-clientes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pt-galeria { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pt-pasos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .pt-clientes, .pt-galeria, .pt-pasos { grid-template-columns: 1fr; }
+}
+.oficio-nuevo .tn-tabla td strong { white-space: nowrap; }
+/* En el móvil la tabla de precios cabe entera: los nombres de fila y los precios largos pasan a dos líneas */
+@media (max-width: 600px) {
+  .oficio-nuevo .tn-tabla th, .oficio-nuevo .tn-tabla td { padding: 10px 8px; font-size: 15px; }
+  .oficio-nuevo .tn-tabla th[scope=row], .oficio-nuevo .tn-tabla td strong { white-space: normal; }
+}

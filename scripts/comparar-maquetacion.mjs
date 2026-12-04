@@ -4,7 +4,7 @@
 // (Desde el rediseño del 16-11-2026 ya no se comparan las clases del <body> de OceanWP.)
 import fs from 'node:fs';
 import path from 'node:path';
-import { sinReferencia, zonaOriginal, zonaNueva, rediseñadas } from './erratas.mjs';
+import { sinReferencia, zonaOriginal, zonaNueva, rediseñadas, fusionadas } from './erratas.mjs';
 let rehechas = 0;
 
 // Secciones, columnas, contenedores y widgets (todo lo que lleva data-id de Elementor),
@@ -15,6 +15,7 @@ const viva = JSON.parse(fs.readFileSync('estructura-viva.json', 'utf8'));
 const dif = []; let comparadas = 0, elementosOk = 0;
 for (const p of Object.values(viva)) {
   const ruta = new URL(p.url).pathname.replace(/^\/|\/$/g, '');
+  if (fusionadas.has(ruta)) continue; // juntada en otra con una 301 (cambios-aprobados.json → paginas_fusionadas)
   if (rediseñadas.has(ruta)) { rehechas++; continue; } // rehecha a petición de Yama (cambios-aprobados.json → paginas_rediseñadas)
   const ref = path.join('referencia', (ruta || 'index').replace(/\//g, '__') + '.html');
   const nueva = path.join('dist', ruta, 'index.html');

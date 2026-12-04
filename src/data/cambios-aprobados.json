@@ -85,11 +85,406 @@
     "ruta": "tienda/termo-electrico-valencia",
     "interruptor": "termos_nuevos",
     "aprobado": "Yama, 03-12-2026: «Sí, hazlas» (informes/termo.md, grupo A: títulos claros, precios, qué incluye, preguntas frecuentes, pueblos cercanos; fuera las marcas de aire acondicionado y las erratas). Textos de la propia web (src/data/termos.json)."
+   },
+   {
+    "ruta": "pintor-valencia",
+    "interruptor": "pintor_nuevo",
+    "aprobado": "Yama, 04-12-2026: «Sí, empieza» (informes/pintores.md, A1 + B5: rehacer /pintor-valencia/ con precios de mercado con su fuente, plazos, servicios, zonas y preguntas frecuentes, y juntar en ella las 6 páginas que la copian). Textos de la propia página y fuentes abiertas (src/data/pintor.json)."
+   },
+   {
+    "ruta": "pintor-benimaclet",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-cabanal",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-alboraya",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-port-saplaya",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-almassera",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-tavernes-blanques",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-moncada",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintores-en-godella",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintores-en-el-puig",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintores-en-paterna",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-mislata",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-chirivella",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-quart-de-poblet",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintores-en-aldaia",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintores-en-alaquas",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-torrent-torrente",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintores-en-benetusser",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintores-en-massanassa",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-catarroja",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-sagunto",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-puerto-sagunto",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-lliria",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-chiva",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-bunol",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintores-en-benifaio",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-algemesi",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-alzira",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-sueca",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintores-en-xativa",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintores-en-ontinyent",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintores-en-gandia",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "pintor-oliva",
+    "interruptor": "pintores_pueblos",
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "ruta": "electricista-valencia",
+    "interruptor": "electricista_nuevo",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista» (después de las páginas de pintor; informes/electricista.md): rehacer /electricista-valencia/ y su variante /electricista/24-horas-valencia/ con precios de mercado con su fuente, plazos, consejos, servicios, zonas y preguntas frecuentes, y juntar en ellas las 7 páginas que las copian. Textos de las propias páginas y fuentes abiertas (src/data/electricista.json)."
+   },
+   {
+    "ruta": "electricista/24-horas-valencia",
+    "interruptor": "electricista_nuevo",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista» (después de las páginas de pintor; informes/electricista.md): rehacer /electricista-valencia/ y su variante /electricista/24-horas-valencia/ con precios de mercado con su fuente, plazos, consejos, servicios, zonas y preguntas frecuentes, y juntar en ellas las 7 páginas que las copian. Textos de las propias páginas y fuentes abiertas (src/data/electricista.json)."
+   },
+   {
+    "ruta": "electricista/en-el-cabanal",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-ciutat-vella",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-la-zaidia",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-ruzafa",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-benimaclet",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/algiros",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-ensanche",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-mestalla",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/campanar",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-gran-via",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-patraix",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-albors",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-ayora",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-favareta",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-mislata",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/electricista-en-manises",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/electricista-en-alaquas",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-torrente",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-paterna",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-burjassot",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/electricista-moncada",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/alboraya",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/electricista-en-port-saplaya",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-almassera",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-tavernes-blanques",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-el-puig",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-alfafar",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/picassent",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/electricista-en-sagunto",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-puerto-sagunto",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista-alzira",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/en-xativa",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "electricista/gandia",
+    "interruptor": "electricistas_pueblos",
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
    }
   ]
  },
  "paginas_sin_indexar": {
   "descripcion": "Páginas fuera de Google (noindex). Ninguna aprobada (formulario, punto 15).",
   "paginas": []
+ },
+ "paginas_fusionadas": {
+  "descripcion": "Páginas casi iguales que se juntan en otra (Google ve una sola página fuerte en vez de varias que compiten entre sí). Con su interruptor de diseno.json encendido, no se publican (src/lib/paginas.ts les pone redirige_a) y netlify.toml las manda con una 301 a la de destino; los comprobadores no las buscan en dist/ y validar comprueba que la 301 está.",
+  "grupos": [
+   {
+    "interruptor": "pintor_nuevo",
+    "destino": "pintor-valencia",
+    "paginas": [
+     "pintores-valencia",
+     "empresa-pintores-valencia",
+     "pintores-casas-valencia",
+     "casas-de-pinturas-en-valencia",
+     "pintor-de-pisos-valencia",
+     "presupuesto-pintores"
+    ],
+    "aprobado": "Yama, 04-12-2026: «Sí, empieza» (informes/pintores.md, A1 + B5: rehacer /pintor-valencia/ con precios de mercado con su fuente, plazos, servicios, zonas y preguntas frecuentes, y juntar en ella las 6 páginas que la copian). Textos de la propia página y fuentes abiertas (src/data/pintor.json)."
+   },
+   {
+    "interruptor": "pintores_pueblos",
+    "destino": "pintor-mislata",
+    "paginas": [
+     "pintores-en-mislata"
+    ],
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "interruptor": "pintores_pueblos",
+    "destino": "pintores-en-aldaia",
+    "paginas": [
+     "pintor-aldaya"
+    ],
+    "aprobado": "Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades» (después de rehacer /pintor-valencia/): las 32 páginas de pintor de pueblos de la provincia de Valencia con la misma plantilla (src/data/pintor.json → plantilla_pueblo y pueblos), y las 2 repetidas juntadas en la de su pueblo. Las de fuera de la provincia esperan su decisión."
+   },
+   {
+    "interruptor": "electricista_nuevo",
+    "destino": "electricista-valencia",
+    "paginas": [
+     "electricista/cerca-de-mi",
+     "electricista/economico-valencia",
+     "electricista/valenciano",
+     "electricista/en-valenciano",
+     "electricista/reparaciones-electricas"
+    ],
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista» (después de las páginas de pintor; informes/electricista.md): rehacer /electricista-valencia/ y su variante /electricista/24-horas-valencia/ con precios de mercado con su fuente, plazos, consejos, servicios, zonas y preguntas frecuentes, y juntar en ellas las 7 páginas que las copian. Textos de las propias páginas y fuentes abiertas (src/data/electricista.json)."
+   },
+   {
+    "interruptor": "electricista_nuevo",
+    "destino": "electricista/24-horas-valencia",
+    "paginas": [
+     "electricista/24-horas",
+     "electricista/emergencia-valencia"
+    ],
+    "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista» (después de las páginas de pintor; informes/electricista.md): rehacer /electricista-valencia/ y su variante /electricista/24-horas-valencia/ con precios de mercado con su fuente, plazos, consejos, servicios, zonas y preguntas frecuentes, y juntar en ellas las 7 páginas que las copian. Textos de las propias páginas y fuentes abiertas (src/data/electricista.json)."
+   }
+  ]
  }
 }

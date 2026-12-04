@@ -1,0 +1,1068 @@
+{
+ "_nota": "Página /pintor-valencia/ rehecha (Yama, 04-12-2026: «Sí, empieza», informes/pintores.md, A1 + B5). La pinta src/components/Oficio.astro, con el interruptor diseno.json → pintor_nuevo. Lo que se dice de la empresa sale de la página de siempre (visita y presupuesto gratis, garantía, particulares, empresas y comunidades, diseño 3D, zonas) y de site.json (teléfono, 24 h); los precios y plazos son de mercado, con su fuente y la fecha de consulta (04-12-2026), como en la página de gas. Fotos: las de la página de siempre.",
+ "oficio": {
+  "nombre": "pintor",
+  "interruptores": {
+   "principal": "pintor_nuevo",
+   "pueblos": "pintores_pueblos"
+  },
+  "fecha": "pintor",
+  "servicio": "Pintura de viviendas y locales",
+  "zona_enlace": "Pintor en"
+ },
+ "slug": "pintor-valencia",
+ "fuentes": [
+  {
+   "id": "cronoshare",
+   "nombre": "Cronoshare, «¿Cuánto cuesta pintar un piso en Valencia?» (04-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/pintar-piso/valencia"
+  },
+  {
+   "id": "habitissimo",
+   "nombre": "Habitissimo, «¿Cuánto cuesta pintar un piso?» (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/pintar-piso"
+  },
+  {
+   "id": "habitissimo-gotele",
+   "nombre": "Habitissimo, «Precio de quitar gotelé» (03-11-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/quitar-gotele"
+  },
+  {
+   "id": "habitissimo-lacar",
+   "nombre": "Habitissimo, «Precio de lacar puertas» (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/lacar-puertas"
+  }
+ ],
+ "hero": {
+  "h1": "Pintor en Valencia: pisos, casas, fachadas y gotelé",
+  "entrada": "Somos una empresa de pintores en Valencia. Pintamos pisos, casas, chalets, locales y comunidades de vecinos, por dentro y por fuera; quitamos gotelé y lacamos puertas y muebles. Visita y presupuesto gratis y sin compromiso, con garantía en los trabajos de pintura.",
+  "foto": "/img/2021/06/pintor-valencia-1-1.jpg",
+  "alt": "Rodillo pintando una pared de blanco"
+ },
+ "sellos": [
+  {
+   "fuerte": "Gratis",
+   "texto": "la visita y el presupuesto"
+  },
+  {
+   "fuerte": "Garantía",
+   "texto": "en los trabajos de pintura"
+  },
+  {
+   "fuerte": "24 h",
+   "texto": "de lunes a domingo"
+  },
+  {
+   "fuerte": "Particulares",
+   "texto": "empresas y comunidades"
+  }
+ ],
+ "resumen": {
+  "titulo": "Pintar un piso en Valencia: lo esencial",
+  "puntos": [
+   "Pintar un piso de 90 m² en Valencia cuesta de 800 a 1.500 €, con mano de obra y materiales.",
+   "Por metro cuadrado, de 4 a 8 €; lo más habitual es de 5 a 7 €/m², con protección, pequeñas reparaciones y dos manos de pintura plástica.",
+   "Quitar el gotelé y alisar cuesta de 12 a 20 €/m²; después se pinta como una pared lisa.",
+   "Un piso de 70 a 100 m² en buen estado se pinta en 2 a 4 días con dos pintores.",
+   "Con nosotros, la visita y el presupuesto son gratis y sin compromiso."
+  ],
+  "nota": "Precios de mercado en Valencia consultados el 04-12-2026. Tu precio final depende de tu casa: te lo damos cerrado después de verla.",
+  "fuentes": [
+   "cronoshare"
+  ]
+ },
+ "precios": {
+  "titulo": "Precio de pintar un piso en Valencia",
+  "intro": "Precios medios de mercado en Valencia, con mano de obra y materiales: protección, pequeñas reparaciones y dos manos de pintura plástica mate. No son una tarifa cerrada: para darte un precio final, vamos a ver tu casa, gratis y sin compromiso.",
+  "filas": [
+   {
+    "tamano": "40 m²",
+    "para": "Estudio o piso pequeño",
+    "precio": "300 – 700 €"
+   },
+   {
+    "tamano": "70 m²",
+    "para": "Piso de 2 habitaciones",
+    "precio": "500 – 1.100 €"
+   },
+   {
+    "tamano": "90 m²",
+    "para": "Piso de 3 habitaciones",
+    "precio": "800 – 1.500 €"
+   },
+   {
+    "tamano": "100 m²",
+    "para": "Piso grande",
+    "precio": "900 – 1.600 €"
+   }
+  ],
+  "nota_filas": "Habitissimo da cifras parecidas: unos 800 € un piso de 60 m², de 900 a 1.000 € uno de 90 m² y unos 1.600 € uno de 120 m²; para Valencia, de 4 a 7 €/m².",
+  "enlaces": [
+   {
+    "texto": "Guía completa del precio del pintor por m²",
+    "url": "/precio-pintar-metro-cuadrado/"
+   },
+   {
+    "texto": "Pintores baratos en Valencia",
+    "url": "/pintores-baratos-en-valencia/"
+   }
+  ],
+  "fuentes": [
+   "cronoshare",
+   "habitissimo"
+  ],
+  "columnas": [
+   "Tamaño",
+   "Vivienda",
+   "Precio medio"
+  ],
+  "listas": [
+   {
+    "titulo": "Precio del pintor por metro cuadrado",
+    "filas": [
+     {
+      "concepto": "Básico: vivienda vacía y paredes en buen estado",
+      "precio": "4 – 5 €/m²"
+     },
+     {
+      "concepto": "Estándar: protección completa y pequeñas reparaciones",
+      "precio": "5 – 7 €/m²"
+     },
+     {
+      "concepto": "Con más preparación: más reparaciones o imprimación",
+      "precio": "6 – 8 €/m²"
+     }
+    ]
+   },
+   {
+    "titulo": "Precio por habitación",
+    "filas": [
+     {
+      "concepto": "Habitación (12 – 15 m²)",
+      "precio": "120 – 250 €"
+     },
+     {
+      "concepto": "Salón (20 – 25 m²)",
+      "precio": "200 – 400 €"
+     },
+     {
+      "concepto": "Cocina (8 – 12 m²)",
+      "precio": "80 – 180 €"
+     },
+     {
+      "concepto": "Baño (6 – 8 m²)",
+      "precio": "60 – 150 €"
+     }
+    ]
+   },
+   {
+    "titulo": "Otros trabajos de pintura",
+    "filas": [
+     {
+      "concepto": "Quitar gotelé y alisar",
+      "precio": "12 – 20 €/m²"
+     },
+     {
+      "concepto": "Pintar techos",
+      "precio": "4 – 6 €/m²"
+     },
+     {
+      "concepto": "Tercera mano (colores oscuros o que cubren poco)",
+      "precio": "+ 1 – 2 €/m²"
+     },
+     {
+      "concepto": "Pintura antihumedad o antimoho",
+      "precio": "+ 1 – 3 €/m²"
+     },
+     {
+      "concepto": "Pintar o lacar una puerta",
+      "precio": "60 – 200 €"
+     },
+     {
+      "concepto": "Pintar un radiador",
+      "precio": "30 – 60 €"
+     }
+    ]
+   }
+  ]
+ },
+ "incluye": {
+  "titulo": "Qué incluye el precio del pintor por metro cuadrado",
+  "intro": "Un presupuesto de pintura por metro cuadrado suele incluir lo siguiente. Lo que no entra se presupuesta aparte; en nuestro presupuesto lo verás todo detallado.",
+  "si": [
+   "Protección de suelos y muebles.",
+   "Pequeñas reparaciones de las paredes.",
+   "Dos manos de pintura plástica mate lavable.",
+   "Limpieza al terminar."
+  ],
+  "no": [
+   "Quitar el gotelé y alisar.",
+   "Una tercera mano para colores oscuros.",
+   "Pintura antihumedad o antimoho.",
+   "Puertas, radiadores y carpintería."
+  ],
+  "fuentes": [
+   "cronoshare"
+  ]
+ },
+ "factores": {
+  "titulo": "¿Qué influye en el precio del pintor?",
+  "lista": [
+   {
+    "titulo": "El estado de las paredes",
+    "texto": "Grietas, desconchones o gotelé piden más preparación antes de pintar."
+   },
+   {
+    "titulo": "Los metros",
+    "texto": "El tamaño de la vivienda y de cada habitación."
+   },
+   {
+    "titulo": "La pintura",
+    "texto": "El tipo de pintura y el color: el blanco es lo más barato; los colores oscuros pueden necesitar una tercera mano."
+   },
+   {
+    "titulo": "Vacía o amueblada",
+    "texto": "Con muebles hay que proteger y mover más cosas."
+   },
+   {
+    "titulo": "Otros trabajos",
+    "texto": "Quitar gotelé o papel, techos, puertas, radiadores o la limpieza posterior."
+   }
+  ],
+  "fuentes": [
+   "cronoshare"
+  ]
+ },
+ "plazos": {
+  "titulo": "¿Cuánto se tarda en pintar un piso?",
+  "filas": [
+   {
+    "que": "Piso de 70 a 100 m² en buen estado",
+    "plazo": "2 a 4 días, con dos pintores"
+   },
+   {
+    "que": "Con reparaciones o alisado de paredes",
+    "plazo": "Varios días más"
+   },
+   {
+    "que": "Quitar el gotelé de un piso",
+    "plazo": "7 a 10 días"
+   },
+   {
+    "que": "Lacar una puerta",
+    "plazo": "1 día"
+   }
+  ],
+  "nota": "Son plazos de mercado. Te decimos los tuyos en el presupuesto, después de ver la casa.",
+  "fuentes": [
+   "cronoshare",
+   "habitissimo-gotele",
+   "habitissimo-lacar"
+  ]
+ },
+ "servicios": {
+  "titulo": "Servicios de pintura en Valencia",
+  "intro": "Realizamos cualquier tipo de trabajo de pintura, en viviendas, locales y comunidades.",
+  "items": [
+   {
+    "id": "pisos",
+    "etiqueta": "Pisos",
+    "titulo": "Pintores de pisos en Valencia",
+    "foto": "/img/2021/08/pintor-de-pisos.jpg",
+    "alt": "Piso pintado de blanco con la cocina abierta",
+    "texto": "Pintamos pisos completos o solo una habitación: paredes y techos.",
+    "boton": "Pintar un piso",
+    "url": "/pintores-de-pisos/"
+   },
+   {
+    "id": "paredes",
+    "etiqueta": "Paredes y techos",
+    "titulo": "Pintar paredes y techos",
+    "foto": "/img/2021/08/pintar-paredes-y-techos-1024x1024.png",
+    "alt": "Rodillo de pintura sobre una pared blanca",
+    "texto": "Renovamos la pintura de habitaciones, salones, cocinas y baños.",
+    "boton": "Ver el servicio",
+    "url": "/pintar-paredes/"
+   },
+   {
+    "id": "gotele",
+    "etiqueta": "Gotelé",
+    "titulo": "Quitar gotelé en Valencia",
+    "foto": "/img/2020/10/quitar-gotele-1.jpg",
+    "alt": "Espátula quitando el gotelé de una pared",
+    "texto": "Quitamos el gotelé, alisamos las paredes y las dejamos listas para pintar.",
+    "boton": "Quitar el gotelé",
+    "url": "/alisar-gotele-valencia/"
+   },
+   {
+    "id": "fachadas",
+    "etiqueta": "Fachadas",
+    "titulo": "Pintores de fachadas",
+    "foto": "/img/2020/10/pintar-fachadas.jpg",
+    "alt": "Fachada con balcones recién pintada",
+    "texto": "Pintamos fachadas de casas, chalets y comunidades de vecinos.",
+    "boton": "Pintar una fachada",
+    "url": "/pintores-fachadas/",
+    "mas": "Pintura de exteriores",
+    "mas_url": "/pintura-exteriores/"
+   },
+   {
+    "id": "lacado",
+    "etiqueta": "Lacado",
+    "titulo": "Lacado de puertas y muebles",
+    "foto": "/img/2021/08/lacadores-puertas.jpg",
+    "alt": "Puerta de interior lacada en blanco",
+    "texto": "Lacamos puertas y muebles para dejarlos como nuevos.",
+    "boton": "Lacar puertas",
+    "url": "/lacadores-de-puertas/",
+    "mas": "Lacado de muebles",
+    "mas_url": "/lacadores-de-muebles/"
+   },
+   {
+    "id": "decorativa",
+    "etiqueta": "Decoración",
+    "titulo": "Pintura decorativa y estuco",
+    "foto": "/img/2021/08/pintura-decorativa-1024x1024.jpg",
+    "alt": "Pared con pintura decorativa geométrica",
+    "texto": "Pintura decorativa, estuco veneciano y papel pintado para dar otro aire a tu casa.",
+    "boton": "Ver ideas",
+    "url": "/pintura-decorativa/",
+    "mas": "Estuco veneciano",
+    "mas_url": "/estuco-veneciano-valencia/"
+   },
+   {
+    "id": "antihumedad",
+    "etiqueta": "Humedad",
+    "titulo": "Pintura antihumedad",
+    "foto": "/img/2021/08/pintura-antihumedad-1024x1024.png",
+    "alt": "Pared con la pintura abombada por la humedad",
+    "texto": "Pintura antihumedad y antimoho para baños, cocinas y paredes con condensación.",
+    "boton": "Ver el servicio",
+    "url": "/pintura-antihumedad/",
+    "mas": "Impermeabilizaciones",
+    "mas_url": "/impermeabilizaciones/"
+   }
+  ]
+ },
+ "clientes": {
+  "titulo": "Pintores para particulares, empresas y comunidades",
+  "lista": [
+   {
+    "titulo": "Particulares",
+    "texto": "Cualquier trabajo de pintura en tu piso, casa o chalet.",
+    "foto": "/img/2020/10/pintor-para-particulares.jpg",
+    "alt": "Rodillo de pintura sobre una pared"
+   },
+   {
+    "titulo": "Empresas",
+    "texto": "Tiendas, locales de todos los sectores y centros comerciales.",
+    "foto": "/img/2020/10/pintor-para-empresas.jpg",
+    "alt": "Oficina recién pintada de blanco"
+   },
+   {
+    "titulo": "Comunidades de vecinos",
+    "texto": "Pintura y remodelaciones en comunidades de vecinos.",
+    "foto": "/img/2020/10/pinotr-comunidades-de-vecinos.jpg",
+    "alt": "Escalera y botes de pintura en una habitación vacía"
+   },
+   {
+    "titulo": "Reformas y obra nueva",
+    "texto": "Proyectos de pintura completos o parciales en viviendas, chalets y todo tipo de inmuebles.",
+    "foto": "/img/2020/10/remodelaciones-remoformas-proyectos.jpg",
+    "alt": "Planos y casco de obra de un proyecto de reforma"
+   }
+  ]
+ },
+ "diseno": {
+  "titulo": "Diseño en 3D de la pintura de tu casa",
+  "texto": "Antes de pintar, diseñamos contigo cómo quedará: ver el resultado final antes de empezar te ayuda a elegir colores y acabados, y trabajamos desde el principio con nuestros profesionales del diseño.",
+  "fotos": [
+   {
+    "src": "/img/2020/10/PINTURA-HABITACION-3D-768x432.jpeg",
+    "alt": "Diseño en 3D de la pintura de una habitación"
+   },
+   {
+    "src": "/img/2020/10/pintor-salon-comedor-3d-768x432.jpeg",
+    "alt": "Diseño en 3D de la pintura de un salón comedor"
+   },
+   {
+    "src": "/img/2020/10/diseno-cocina-living-768x435.jpg",
+    "alt": "Diseño en 3D de una cocina con salón"
+   },
+   {
+    "src": "/img/2020/10/DORMITORIO-768x435.jpg",
+    "alt": "Diseño en 3D de la pintura de un dormitorio"
+   },
+   {
+    "src": "/img/2020/10/render-local-comercial-proyecto-768x432.jpeg",
+    "alt": "Diseño en 3D de un local comercial"
+   },
+   {
+    "src": "/img/2020/10/Render-diseno-de-piso-para-reforma-0-768x432.jpg",
+    "alt": "Diseño en 3D de un piso para reformar"
+   }
+  ]
+ },
+ "pasos": {
+  "titulo": "Empresa de pintores en Valencia: cómo trabajamos",
+  "lista": [
+   {
+    "titulo": "Nos cuentas tu idea",
+    "texto": "Por teléfono o por WhatsApp, de lunes a domingo, las 24 horas."
+   },
+   {
+    "titulo": "Visita gratis",
+    "texto": "Vamos a tu casa o local sin coste para ver el trabajo."
+   },
+   {
+    "titulo": "Presupuesto detallado",
+    "texto": "Gratis y sin compromiso. Respetamos siempre el presupuesto."
+   },
+   {
+    "titulo": "Pintamos con garantía",
+    "texto": "Trabajo de pintura profesional y con garantía."
+   }
+  ]
+ },
+ "otros": {
+  "titulo": "Más servicios para tu casa",
+  "enlaces": [
+   {
+    "texto": "Papel pintado",
+    "url": "/papel-pintado/"
+   },
+   {
+    "texto": "Escayolista",
+    "url": "/escayolistas-valencia/"
+   },
+   {
+    "texto": "Pladur",
+    "url": "/pladur-valencia/"
+   },
+   {
+    "texto": "Pintar coches",
+    "url": "/pintar-coches/"
+   },
+   {
+    "texto": "Tienda de pinturas",
+    "url": "/tienda-de-pinturas/"
+   },
+   {
+    "texto": "Ideas y fotos de pintura",
+    "url": "/fotos-pintura/"
+   }
+  ]
+ },
+ "zonas": {
+  "titulo": "Pintores en Valencia y alrededores",
+  "intro": "Trabajamos en Valencia y en toda la Comunidad Valenciana. Estas son nuestras páginas de pintor por zonas:",
+  "grupos": [
+   {
+    "titulo": "Valencia y área metropolitana",
+    "paginas": [
+     {
+      "slug": "pintor-benimaclet",
+      "nombre": "Benimaclet"
+     },
+     {
+      "slug": "pintor-cabanal",
+      "nombre": "El Cabanyal"
+     },
+     {
+      "slug": "pintor-alboraya",
+      "nombre": "Alboraya"
+     },
+     {
+      "slug": "pintor-port-saplaya",
+      "nombre": "Port Saplaya"
+     },
+     {
+      "slug": "pintor-almassera",
+      "nombre": "Almàssera"
+     },
+     {
+      "slug": "pintor-tavernes-blanques",
+      "nombre": "Tavernes Blanques"
+     },
+     {
+      "slug": "pintor-moncada",
+      "nombre": "Moncada"
+     },
+     {
+      "slug": "pintores-en-godella",
+      "nombre": "Godella"
+     },
+     {
+      "slug": "pintores-en-paterna",
+      "nombre": "Paterna"
+     },
+     {
+      "slug": "pintor-mislata",
+      "nombre": "Mislata"
+     },
+     {
+      "slug": "pintor-chirivella",
+      "nombre": "Xirivella"
+     },
+     {
+      "slug": "pintor-quart-de-poblet",
+      "nombre": "Quart de Poblet"
+     },
+     {
+      "slug": "pintores-en-aldaia",
+      "nombre": "Aldaia"
+     },
+     {
+      "slug": "pintores-en-alaquas",
+      "nombre": "Alaquàs"
+     },
+     {
+      "slug": "pintor-torrent-torrente",
+      "nombre": "Torrent"
+     },
+     {
+      "slug": "pintores-en-benetusser",
+      "nombre": "Benetússer"
+     },
+     {
+      "slug": "pintores-en-massanassa",
+      "nombre": "Massanassa"
+     },
+     {
+      "slug": "pintor-catarroja",
+      "nombre": "Catarroja"
+     },
+     {
+      "slug": "pintores-en-el-puig",
+      "nombre": "El Puig"
+     }
+    ]
+   },
+   {
+    "titulo": "Provincia de Valencia",
+    "paginas": [
+     {
+      "slug": "pintor-sagunto",
+      "nombre": "Sagunto"
+     },
+     {
+      "slug": "pintor-puerto-sagunto",
+      "nombre": "Puerto de Sagunto"
+     },
+     {
+      "slug": "pintor-lliria",
+      "nombre": "Llíria"
+     },
+     {
+      "slug": "pintor-chiva",
+      "nombre": "Chiva"
+     },
+     {
+      "slug": "pintor-bunol",
+      "nombre": "Buñol"
+     },
+     {
+      "slug": "pintores-en-benifaio",
+      "nombre": "Benifaió"
+     },
+     {
+      "slug": "pintor-algemesi",
+      "nombre": "Algemesí"
+     },
+     {
+      "slug": "pintor-alzira",
+      "nombre": "Alzira"
+     },
+     {
+      "slug": "pintor-sueca",
+      "nombre": "Sueca"
+     },
+     {
+      "slug": "pintores-en-xativa",
+      "nombre": "Xàtiva"
+     },
+     {
+      "slug": "pintores-en-ontinyent",
+      "nombre": "Ontinyent"
+     },
+     {
+      "slug": "pintores-en-gandia",
+      "nombre": "Gandia"
+     },
+     {
+      "slug": "pintor-oliva",
+      "nombre": "Oliva"
+     }
+    ]
+   },
+   {
+    "titulo": "Otras zonas",
+    "paginas": [
+     {
+      "slug": "pintores-en-alicante",
+      "nombre": "Alicante"
+     },
+     {
+      "slug": "pintores-en-elche",
+      "nombre": "Elche"
+     },
+     {
+      "slug": "pintores-en-benidorm",
+      "nombre": "Benidorm"
+     },
+     {
+      "slug": "pintor-san-antonio-abad",
+      "nombre": "San Antonio Abad"
+     }
+    ]
+   }
+  ]
+ },
+ "preguntas": [
+  {
+   "pregunta": "¿Cuánto cuesta pintar un piso de 90 m² en Valencia?",
+   "respuesta": "Pintar un piso de 90 m² en Valencia cuesta de 800 a 1.500 € con mano de obra y materiales (protección, pequeñas reparaciones y dos manos de pintura plástica). Depende del estado de las paredes, del color y de si la casa está vacía o amueblada. Son precios de mercado consultados el 04-12-2026; te damos un precio cerrado gratis después de ver tu casa."
+  },
+  {
+   "pregunta": "¿Cuánto cobra un pintor por metro cuadrado en Valencia?",
+   "respuesta": "De 4 a 8 €/m² con materiales: de 4 a 5 € en una vivienda vacía con las paredes en buen estado, de 5 a 7 € lo más habitual (con protección y pequeñas reparaciones) y de 6 a 8 € si hace falta más preparación. Los techos se cobran aparte, de 4 a 6 €/m²."
+  },
+  {
+   "pregunta": "¿Cuánto cuesta quitar el gotelé en Valencia?",
+   "respuesta": "Quitar el gotelé y alisar cuesta de 12 a 20 €/m², según el grano del gotelé y el estado de la pared. Quitarlo, imprimar y dar dos manos de pintura plástica en un piso de 90 m² ronda los 2.400 €. Después, pintar la pared lisa se cobra como una pintura normal."
+  },
+  {
+   "pregunta": "¿Cuánto se tarda en pintar un piso?",
+   "respuesta": "Un piso de 70 a 100 m² en buen estado se pinta en 2 a 4 días con dos pintores, contando la protección, las dos manos y la limpieza. Si hay que reparar o alisar paredes, son varios días más; quitar el gotelé de todo un piso lleva de 7 a 10 días."
+  },
+  {
+   "pregunta": "¿Qué incluye el precio del pintor?",
+   "respuesta": "El precio por metro cuadrado suele incluir la protección de suelos y muebles, pequeñas reparaciones, dos manos de pintura plástica mate lavable y la limpieza final. Se cobran aparte la tercera mano para colores oscuros (de 1 a 2 €/m²), la pintura antihumedad (de 1 a 3 €/m²), el gotelé, las puertas y los radiadores."
+  },
+  {
+   "pregunta": "¿Qué pintura se usa en cocinas y baños con la humedad de Valencia?",
+   "respuesta": "En cocinas, baños y bajos cerca de la costa se recomienda pintura plástica lavable con antimoho o una pintura antihumedad específica, que cuesta de 1 a 3 €/m² más. Así se evita que salgan hongos con la condensación."
+  },
+  {
+   "pregunta": "¿La visita y el presupuesto son gratis?",
+   "respuesta": "Sí. Vamos a ver tu casa o tu local sin coste y te damos un presupuesto detallado, gratis y sin compromiso. Llámanos o escríbenos por WhatsApp, de lunes a domingo, las 24 horas."
+  },
+  {
+   "pregunta": "¿Pintáis locales, empresas y comunidades de vecinos?",
+   "respuesta": "Sí. Además de pisos, casas y chalets, pintamos tiendas, locales de todos los sectores, centros comerciales, comunidades de vecinos y fachadas, en Valencia y su provincia."
+  }
+ ],
+ "presupuesto": {
+  "titulo": "Presupuesto de pintor gratis en Valencia",
+  "texto": "Cuéntanos tu idea y te damos un presupuesto de pintura detallado, gratis y sin compromiso. De lunes a domingo, las 24 horas."
+ },
+ "preguntas_titulo": "Preguntas frecuentes sobre pintores en Valencia",
+ "plantilla_pueblo": {
+  "_nota": "Textos de las páginas de pueblo (src/lib/oficios.ts). {L}: el pueblo; {donde}: «en Paterna y en toda l'Horta Oest» o, en los barrios, «en Benimaclet (Valencia)». Lo demás (precios de mercado de Valencia con su fuente, servicios, plazos, diseño 3D…) es lo mismo que en /pintor-valencia/. Los títulos de las tarjetas de servicios cambian «en Valencia» por «en {L}».",
+  "h1": "Pintor en {L}: pisos, casas, fachadas y gotelé",
+  "entrada": "Pintores {donde}: pintamos pisos, casas, chalets, locales y comunidades de vecinos, por dentro y por fuera; quitamos gotelé y lacamos puertas y muebles. Visita y presupuesto gratis y sin compromiso, con garantía en los trabajos de pintura.",
+  "alt": "Pintores en {L}: diseños y colores en el hogar",
+  "resumen_titulo": "Pintar un piso en {L}: lo esencial",
+  "resumen_puntos": [
+   "Precio de mercado en Valencia: pintar un piso de 90 m² cuesta de 800 a 1.500 €, con mano de obra y materiales.",
+   "Por metro cuadrado, de 4 a 8 €; lo más habitual es de 5 a 7 €/m², con protección, pequeñas reparaciones y dos manos de pintura plástica.",
+   "Quitar el gotelé y alisar cuesta de 12 a 20 €/m²; después se pinta como una pared lisa.",
+   "Un piso de 70 a 100 m² en buen estado se pinta en 2 a 4 días con dos pintores.",
+   "En {L}, la visita y el presupuesto son gratis y sin compromiso."
+  ],
+  "resumen_nota": "Precios de mercado en Valencia consultados el 04-12-2026, como referencia para {L}. Tu precio final depende de tu casa: te lo damos cerrado después de verla.",
+  "precios_titulo": "Precio de pintar un piso en {L}",
+  "precios_intro": "Precios medios de mercado en Valencia, que sirven de referencia en {L}, con mano de obra y materiales: protección, pequeñas reparaciones y dos manos de pintura plástica mate. No son una tarifa cerrada: para darte un precio final, vamos a ver tu casa en {L}, gratis y sin compromiso.",
+  "servicios_titulo": "Servicios de pintura en {L}",
+  "clientes_titulo": "Pintores en {L} para particulares, empresas y comunidades",
+  "pasos_titulo": "Empresa de pintores en {L}: cómo trabajamos",
+  "pasos_visita": "Vamos a tu casa o local en {L} sin coste para ver el trabajo.",
+  "zonas_titulo": "Pintores cerca de {L}",
+  "zonas_intro": "También trabajamos en los pueblos cercanos, en Valencia y en toda la Comunidad Valenciana:",
+  "zonas_cercanos": "Cerca de {L}",
+  "zonas_todas": "Ver todas las zonas",
+  "preguntas_titulo": "Preguntas frecuentes sobre pintores en {L}",
+  "presupuesto_titulo": "Presupuesto de pintor gratis en {L}",
+  "preguntas": [
+   {
+    "pregunta": "¿Cuánto cuesta pintar un piso de 90 m² en {L}?",
+    "respuesta": "Como referencia, en Valencia pintar un piso de 90 m² cuesta de 800 a 1.500 € con mano de obra y materiales (protección, pequeñas reparaciones y dos manos de pintura plástica). Depende del estado de las paredes, del color y de si la casa está vacía o amueblada. Son precios de mercado consultados el 04-12-2026; en {L} te damos un precio cerrado gratis después de ver tu casa."
+   },
+   {
+    "pregunta": "¿Trabajáis en {L}?",
+    "respuesta": "Sí. Pintamos pisos, casas, chalets, locales y comunidades de vecinos {donde}. La visita y el presupuesto son gratis y sin compromiso: llámanos o escríbenos por WhatsApp, de lunes a domingo, las 24 horas."
+   },
+   {
+    "pregunta": "¿Cuánto cobra un pintor por metro cuadrado?",
+    "respuesta": "En Valencia, de 4 a 8 €/m² con materiales: de 4 a 5 € en una vivienda vacía con las paredes en buen estado, de 5 a 7 € lo más habitual (con protección y pequeñas reparaciones) y de 6 a 8 € si hace falta más preparación. Los techos se cobran aparte, de 4 a 6 €/m²."
+   },
+   {
+    "pregunta": "¿Cuánto cuesta quitar el gotelé?",
+    "respuesta": "Quitar el gotelé y alisar cuesta de 12 a 20 €/m², según el grano del gotelé y el estado de la pared. Quitarlo, imprimar y dar dos manos de pintura plástica en un piso de 90 m² ronda los 2.400 €. Después, pintar la pared lisa se cobra como una pintura normal."
+   },
+   {
+    "pregunta": "¿Cuánto se tarda en pintar un piso?",
+    "respuesta": "Un piso de 70 a 100 m² en buen estado se pinta en 2 a 4 días con dos pintores, contando la protección, las dos manos y la limpieza. Si hay que reparar o alisar paredes, son varios días más; quitar el gotelé de todo un piso lleva de 7 a 10 días."
+   },
+   {
+    "pregunta": "¿Qué incluye el precio del pintor?",
+    "respuesta": "El precio por metro cuadrado suele incluir la protección de suelos y muebles, pequeñas reparaciones, dos manos de pintura plástica mate lavable y la limpieza final. Se cobran aparte la tercera mano para colores oscuros (de 1 a 2 €/m²), la pintura antihumedad (de 1 a 3 €/m²), el gotelé, las puertas y los radiadores."
+   },
+   {
+    "pregunta": "¿Qué pintura se usa en cocinas y baños con humedad?",
+    "respuesta": "En cocinas, baños y bajos cerca de la costa se recomienda pintura plástica lavable con antimoho o una pintura antihumedad específica, que cuesta de 1 a 3 €/m² más. Así se evita que salgan hongos con la condensación."
+   },
+   {
+    "pregunta": "¿Pintáis locales, empresas y comunidades de vecinos en {L}?",
+    "respuesta": "Sí. Además de pisos, casas y chalets, pintamos tiendas, locales de todos los sectores, centros comerciales, comunidades de vecinos y fachadas en {L}."
+   }
+  ],
+  "consejo_titulo": "Pintura para la humedad: cocinas, baños y bajos"
+ },
+ "pueblos": {
+  "_nota": "Páginas de pintor de los pueblos de la provincia de Valencia, rehechas con la misma plantilla (Yama, 04-12-2026: «lo mismo para todas las poblaciones y ciudades»; interruptor diseno.json → pintores_pueblos). lugar: como se escribe; zona: la comarca («ciudad» = barrio de Valencia); cerca: páginas de pintor de pueblos cercanos; foto: la primera foto de la página de siempre (su fichero con el nombre del pueblo). Las de fuera de la provincia (Alicante, Elche, Benidorm, Mallorca, Ibiza, San Antonio Abad y Santa Fe) esperan la decisión de Yama.",
+  "pintor-benimaclet": {
+   "lugar": "Benimaclet",
+   "zona": "ciudad",
+   "cerca": [
+    "pintor-cabanal",
+    "pintor-alboraya",
+    "pintor-tavernes-blanques",
+    "pintor-almassera"
+   ],
+   "foto": "/img/2021/08/pintor-benimaclet.jpg"
+  },
+  "pintor-cabanal": {
+   "lugar": "El Cabanyal",
+   "zona": "ciudad",
+   "cerca": [
+    "pintor-benimaclet",
+    "pintor-alboraya",
+    "pintor-port-saplaya"
+   ],
+   "foto": "/img/2021/08/pintor-cabanal.jpg"
+  },
+  "pintor-alboraya": {
+   "lugar": "Alboraya",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "pintor-port-saplaya",
+    "pintor-almassera",
+    "pintor-benimaclet",
+    "pintor-tavernes-blanques"
+   ],
+   "foto": "/img/2021/08/pintor-alboraya.jpg"
+  },
+  "pintor-port-saplaya": {
+   "lugar": "Port Saplaya",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "pintor-alboraya",
+    "pintor-cabanal",
+    "pintor-almassera",
+    "pintores-en-el-puig"
+   ],
+   "foto": "/img/2020/11/pintor-Port-Saplaya-1024x493.jpg"
+  },
+  "pintor-almassera": {
+   "lugar": "Almàssera",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "pintor-alboraya",
+    "pintor-tavernes-blanques",
+    "pintor-moncada",
+    "pintor-port-saplaya"
+   ],
+   "foto": "/img/2021/08/pintor-almassera.jpg"
+  },
+  "pintor-tavernes-blanques": {
+   "lugar": "Tavernes Blanques",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "pintor-almassera",
+    "pintor-alboraya",
+    "pintor-benimaclet",
+    "pintor-moncada"
+   ],
+   "foto": "/img/2020/11/pintor-Tavernes-Blanques-1024x493.jpg"
+  },
+  "pintor-moncada": {
+   "lugar": "Moncada",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "pintor-almassera",
+    "pintores-en-godella",
+    "pintor-tavernes-blanques",
+    "pintores-en-el-puig"
+   ],
+   "foto": "/img/2021/08/pintor-moncada.jpg"
+  },
+  "pintores-en-godella": {
+   "lugar": "Godella",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "pintor-moncada",
+    "pintores-en-paterna",
+    "pintor-almassera",
+    "pintor-lliria"
+   ],
+   "foto": "/img/2021/02/Pintores-en-GODELLA.jpg"
+  },
+  "pintores-en-el-puig": {
+   "lugar": "El Puig",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "pintor-puerto-sagunto",
+    "pintor-sagunto",
+    "pintor-moncada",
+    "pintor-port-saplaya"
+   ],
+   "foto": "/img/2021/02/Pintores-en-el-puig.jpg"
+  },
+  "pintores-en-paterna": {
+   "lugar": "Paterna",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "pintores-en-godella",
+    "pintor-mislata",
+    "pintor-quart-de-poblet",
+    "pintor-lliria"
+   ],
+   "foto": "/img/2021/02/Pintores-en-paterna.jpg"
+  },
+  "pintor-mislata": {
+   "lugar": "Mislata",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "pintor-chirivella",
+    "pintor-quart-de-poblet",
+    "pintores-en-paterna",
+    "pintores-en-aldaia"
+   ],
+   "foto": "/img/2021/08/pintor-Mislata.jpg"
+  },
+  "pintor-chirivella": {
+   "lugar": "Xirivella",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "pintor-mislata",
+    "pintores-en-aldaia",
+    "pintores-en-alaquas",
+    "pintor-quart-de-poblet"
+   ],
+   "foto": "/img/2021/08/pintor-chirivella.jpg"
+  },
+  "pintor-quart-de-poblet": {
+   "lugar": "Quart de Poblet",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "pintor-mislata",
+    "pintores-en-aldaia",
+    "pintor-chirivella",
+    "pintores-en-paterna"
+   ],
+   "foto": "/img/2020/10/pintor-Quart-de-Poblet-1024x493.jpg"
+  },
+  "pintores-en-aldaia": {
+   "lugar": "Aldaia",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "pintores-en-alaquas",
+    "pintor-quart-de-poblet",
+    "pintor-chirivella",
+    "pintor-torrent-torrente"
+   ],
+   "foto": "/img/2021/02/Pintores-en-aldaia.jpg"
+  },
+  "pintores-en-alaquas": {
+   "lugar": "Alaquàs",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "pintores-en-aldaia",
+    "pintor-chirivella",
+    "pintor-torrent-torrente",
+    "pintor-mislata"
+   ],
+   "foto": "/img/2021/02/Pintores-en-alaquas.jpg"
+  },
+  "pintor-torrent-torrente": {
+   "lugar": "Torrent",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "pintores-en-alaquas",
+    "pintores-en-aldaia",
+    "pintor-catarroja",
+    "pintores-en-benetusser"
+   ],
+   "foto": "/img/2020/10/pintor-torrent-torrente-1024x493.jpg"
+  },
+  "pintores-en-benetusser": {
+   "lugar": "Benetússer",
+   "zona": "l'Horta Sud",
+   "cerca": [
+    "pintores-en-massanassa",
+    "pintor-catarroja",
+    "pintor-torrent-torrente"
+   ],
+   "foto": "/img/2021/02/Pintores-en-Benetusser.jpg"
+  },
+  "pintores-en-massanassa": {
+   "lugar": "Massanassa",
+   "zona": "l'Horta Sud",
+   "cerca": [
+    "pintores-en-benetusser",
+    "pintor-catarroja",
+    "pintor-torrent-torrente"
+   ],
+   "foto": "/img/2021/02/Pintores-en-Massanassa.jpg"
+  },
+  "pintor-catarroja": {
+   "lugar": "Catarroja",
+   "zona": "l'Horta Sud",
+   "cerca": [
+    "pintores-en-massanassa",
+    "pintores-en-benetusser",
+    "pintor-torrent-torrente",
+    "pintores-en-benifaio"
+   ],
+   "foto": "/img/2021/08/pintor-catarroja.jpg"
+  },
+  "pintor-sagunto": {
+   "lugar": "Sagunto",
+   "zona": "el Camp de Morvedre",
+   "cerca": [
+    "pintor-puerto-sagunto",
+    "pintores-en-el-puig"
+   ],
+   "foto": "/img/2021/08/pintor-sagunto.jpg"
+  },
+  "pintor-puerto-sagunto": {
+   "lugar": "Puerto de Sagunto",
+   "zona": "el Camp de Morvedre",
+   "cerca": [
+    "pintor-sagunto",
+    "pintores-en-el-puig"
+   ],
+   "foto": "/img/2020/10/pintor-puerto-sagunto-1024x493.jpg"
+  },
+  "pintor-lliria": {
+   "lugar": "Llíria",
+   "zona": "el Camp de Túria",
+   "cerca": [
+    "pintores-en-paterna",
+    "pintores-en-godella",
+    "pintor-moncada"
+   ],
+   "foto": "/img/2021/08/pintor-lliria.jpg"
+  },
+  "pintor-chiva": {
+   "lugar": "Chiva",
+   "zona": "la Hoya de Buñol",
+   "cerca": [
+    "pintor-bunol",
+    "pintor-quart-de-poblet",
+    "pintores-en-aldaia"
+   ],
+   "foto": "/img/2021/08/pintor-chiva.jpg"
+  },
+  "pintor-bunol": {
+   "lugar": "Buñol",
+   "zona": "la Hoya de Buñol",
+   "cerca": [
+    "pintor-chiva",
+    "pintor-quart-de-poblet"
+   ],
+   "foto": "/img/2021/08/pintor-bunol.jpg"
+  },
+  "pintores-en-benifaio": {
+   "lugar": "Benifaió",
+   "zona": "la Ribera Alta",
+   "cerca": [
+    "pintor-algemesi",
+    "pintor-alzira",
+    "pintor-sueca",
+    "pintor-catarroja"
+   ],
+   "foto": "/img/2021/02/Pintores-en-benifaio.jpg"
+  },
+  "pintor-algemesi": {
+   "lugar": "Algemesí",
+   "zona": "la Ribera Alta",
+   "cerca": [
+    "pintor-alzira",
+    "pintores-en-benifaio",
+    "pintor-sueca"
+   ],
+   "foto": "/img/2021/08/pintor-algemesi.jpg"
+  },
+  "pintor-alzira": {
+   "lugar": "Alzira",
+   "zona": "la Ribera Alta",
+   "cerca": [
+    "pintor-algemesi",
+    "pintores-en-benifaio",
+    "pintores-en-xativa",
+    "pintor-sueca"
+   ],
+   "foto": "/img/2021/08/pintor-alzira.jpg"
+  },
+  "pintor-sueca": {
+   "lugar": "Sueca",
+   "zona": "la Ribera Baixa",
+   "cerca": [
+    "pintor-algemesi",
+    "pintores-en-benifaio",
+    "pintor-alzira"
+   ],
+   "foto": "/img/2020/10/pintor-sueca-1024x493.jpg"
+  },
+  "pintores-en-xativa": {
+   "lugar": "Xàtiva",
+   "zona": "la Costera",
+   "cerca": [
+    "pintor-alzira",
+    "pintores-en-ontinyent",
+    "pintor-algemesi"
+   ],
+   "foto": "/img/2021/02/Pintores-en-xativa.jpg"
+  },
+  "pintores-en-ontinyent": {
+   "lugar": "Ontinyent",
+   "zona": "la Vall d'Albaida",
+   "cerca": [
+    "pintores-en-xativa",
+    "pintores-en-gandia"
+   ],
+   "foto": "/img/2021/02/Pintores-en-Ontinyent.jpg"
+  },
+  "pintores-en-gandia": {
+   "lugar": "Gandia",
+   "zona": "la Safor",
+   "cerca": [
+    "pintor-oliva",
+    "pintores-en-xativa"
+   ],
+   "foto": "/img/2021/02/pintores-en-Gandia.jpg"
+  },
+  "pintor-oliva": {
+   "lugar": "Oliva",
+   "zona": "la Safor",
+   "cerca": [
+    "pintores-en-gandia"
+   ],
+   "foto": "/img/2021/08/pintor-oliva.jpg"
+  }
+ },
+ "consejo": {
+  "titulo": "Pintura para la humedad de Valencia: cocinas, baños y bajos",
+  "texto": "En cocinas, baños y bajos cerca de la costa se recomienda pintura plástica lavable con antimoho, o una pintura antihumedad específica (de 1 a 3 €/m² más). En baños y cocinas hace falta una pintura que aguante la humedad y evite los hongos. Y en cualquier habitación se pinta primero el techo y después las paredes.",
+  "enlace": {
+   "texto": "Pintura antihumedad en Valencia",
+   "url": "/pintura-antihumedad/"
+  },
+  "fuentes": [
+   "cronoshare",
+   "habitissimo"
+  ]
+ }
+}

@@ -26,6 +26,8 @@ import { fechaModificada } from '../lib/fechas';
 import TermoGuia from '../components/TermoGuia.astro';
 import Gas from '../components/Gas.astro';
 import gas from '../data/gas.json';
+import Oficio from '../components/Oficio.astro';
+import { oficioDe } from '../lib/oficios';
 // Enlaces quitados con el visto bueno de Yama (cambios-aprobados.json → quitar_enlaces): /author/aire/ en los listados
 const escapar = (t: string) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const sinAutor = (h: string) => (cambios.quitar_enlaces?.enlaces ?? []).reduce((acc: string, e: string) => acc.replace(new RegExp(`<a\\b[^>]*href="(?:https?://[^/"]+)?${escapar(e)}"[^>]*>([\\s\\S]*?)</a>`, 'g'), '<span>$1</span>'), h);
@@ -60,23 +62,28 @@ const articulo = esEntrada ? [{
 const termo = termoDe(data.slug);
 // Página nueva de calentador y termo de gas (Yama, 04-12-2026; src/data/gas.json): preguntas y servicio para Google
 const esGas = data.slug === gas.slug;
+// Páginas de oficio rehechas (Yama, 04-12-2026: pintor y electricista; src/lib/oficios.ts): preguntas y servicio para Google
+const oficio = oficioDe(data.slug);
+const esOficio = !!oficio;
 // Portada nueva (pedida por Yama el 02-12-2026; diseno.json → portada_nueva): sustituye el contenido
 // de Elementor de la portada. Mismo título, descripción, canónica y datos para Google, más sus
 // preguntas frecuentes (Yama, 03-12-2026; src/data/portada.json → preguntas).
 const portadaNueva = data.slug === 'index' && (diseno as any).portada_nueva;
 // Guía ampliada de termos (Yama, 03-12-2026; diseno.json → termos_guia): debajo del texto de siempre
-const guiaVieja = !termo && !portadaNueva && !esGas ? guiaDe(data) : undefined;
+const guiaVieja = !termo && !portadaNueva && !esGas && !esOficio ? guiaDe(data) : undefined;
 const servicioGas = esGas ? [{ '@type': 'Service', '@id': `${data.url}#servicio`, name: 'Instalación, cambio y reparación de calentadores de gas', serviceType: 'Instalación de calentadores de gas', provider: { '@id': `${D}/#empresa` }, areaServed: { '@type': 'City', name: 'Valencia' }, url: data.url }] : [];
+const servicioOficio = esOficio ? [{ '@type': 'Service', '@id': `${data.url}#servicio`, name: oficio!.c.hero.h1, serviceType: oficio!.c.oficio.servicio, provider: { '@id': `${D}/#empresa` }, areaServed: { '@type': 'City', name: oficio!.lugar }, url: data.url }] : [];
 const faq = esGas ? faqJsonLd(gas.preguntas, data.url)
+  : oficio ? faqJsonLd(oficio.c.preguntas, data.url)
   : termo ? faqTermoJsonLd(data.slug, data.url)
   : portadaNueva ? faqJsonLd(portada.preguntas.items, data.url)
   : guiaVieja ? faqGuiaJsonLd(data, data.url, faqDe(data.blocks))
   : faqJsonLd(faqDe(data.blocks), data.url);
-const datos = [...articulo, ...servicioGas, ...faq];
+const datos = [...articulo, ...servicioGas, ...servicioOficio, ...faq];
 const pais = paises.argentina.includes(data.slug) ? 'AR' : undefined;
 const primeraFoto = data.blocks.findIndex((b: any) => b.type === 'image' && !b.no_vivo);
 const tipoElementor = data.tipo === 'post' ? 'wp-post' : 'wp-page';
-const rehecha = portadaNueva || !!termo || esGas;
+const rehecha = portadaNueva || !!termo || esGas || esOficio;
 ---
 <Base
   title={seo.titulo || data.title}
@@ -84,7 +91,7 @@ const rehecha = portadaNueva || !!termo || esGas;
   canonical={data.url}
   menu={data.menu}
   idPagina={data.archivo || data.sin_elementor || rehecha ? undefined : data.id}
-  estilos={portadaNueva ? '/diseno/portada.css' : termo || guiaVieja || esGas ? '/diseno/termo.css' : undefined}
+  estilos={portadaNueva ? '/diseno/portada.css' : termo || guiaVieja || esGas || esOficio ? '/diseno/termo.css' : undefined}
   imagen={seo.imagen}
   migas={migasDe(data.url, nombre, data.menu)}
   fechas={{ publicada: data.fecha_gmt, modificada: fechaModificada(data) }}
@@ -100,6 +107,8 @@ const rehecha = portadaNueva || !!termo || esGas;
     <Portada />
   ) : esGas ? (
     <Gas />
+  ) : esOficio ? (
+    <Oficio c={oficio!.c} />
   ) : termo ? (
     <Termo p={termo} slug={data.slug} />
   ) : data.archivo ? (

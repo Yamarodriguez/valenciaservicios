@@ -37,6 +37,9 @@ export const sinReferencia = new Set(fallos.paginas_con_error_500?.paginas ?? []
 // interruptor de diseno.json encendido: su contenido ya no se compara con la web viva (sí su
 // título, descripción, dirección y datos para Google). Rutas sin barras: '' es la portada.
 const DISENO = JSON.parse(fs.readFileSync('src/data/diseno.json', 'utf8'));
+// Páginas juntadas en otra con una 301 (cambios-aprobados.json → paginas_fusionadas), con su
+// interruptor encendido: no se publican, así que no se buscan en dist/. Rutas sin barras.
+export const fusionadas = new Map((CAMBIOS.paginas_fusionadas?.grupos ?? []).filter((g) => DISENO[g.interruptor]).flatMap((g) => g.paginas.map((s) => [s, g.destino])));
 export const rediseñadas = new Set((CAMBIOS.paginas_rediseñadas?.paginas ?? []).filter((p) => DISENO[p.interruptor]).map((p) => p.ruta));
 
 // Zona de contenido de una página de la web viva (valenciaservicios, Fase 2): sin cabecera,

@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { variosH1Permitidos, rediseñadas } from './erratas.mjs';
+import { variosH1Permitidos, rediseñadas, fusionadas } from './erratas.mjs';
 
 const site = JSON.parse(fs.readFileSync('src/data/site.json', 'utf8'));
 const DOMINIO = `https://${site.dominio}`;
@@ -114,6 +114,13 @@ const fallosOriginal = JSON.parse(fs.readFileSync('src/data/fallos-original.json
 const conocidos = new Set(fallosOriginal.enlaces_a_paginas_que_no_existen?.destinos ?? []);
 const sinMigrar = new Set(fallosOriginal.paginas_automaticas_de_wordpress_sin_migrar?.paginas ?? []);
 let porRedireccion = 0;
+// Páginas juntadas en otra (cambios-aprobados.json → paginas_fusionadas): la 301 tiene que estar en
+// netlify.toml, con force (para que gane aunque quede el fichero de una compilación vieja).
+for (const [de, a] of fusionadas) {
+  const bloques = toml.split('[[redirects]]').map((b) => b.replace(/^\s*#.*$/gm, '').replace(/\s+/g, ' ').trim());
+  if (!bloques.includes(`from = "/${de}/" to = "/${a}/" status = 301 force = true`)) fallos.push(`/${de}/ está juntada en /${a}/ pero falta su 301 (con force) en netlify.toml`);
+  if (existe(`/${de}/index.html`)) fallos.push(`/${de}/ está juntada en /${a}/ pero se sigue publicando`);
+}
 for (const [u, n] of enlacesRotos) {
   let d; try { d = decodeURI(u); } catch { d = u; }
   if (rutasPublicadas.has(d + '/') || redirigidas.has(u) || redirigidas.has(d)) { porRedireccion += n; continue; }

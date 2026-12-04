@@ -4,6 +4,7 @@
 // Yoast), etiquetas para compartir presentes y todas las URL en sitemap.xml.
 import fs from 'node:fs';
 import path from 'node:path';
+import { fusionadas } from './erratas.mjs';
 
 const decode = (s = '') => s
   .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
@@ -16,7 +17,7 @@ const seo = JSON.parse(fs.readFileSync('src/data/seo.json', 'utf8'));
 // Títulos y descripciones nuevos aprobados por Yama (parte B, 18-11-2026): se comparan con esos
 const aprobado = JSON.parse(fs.readFileSync('src/data/seo-aprobado.json', 'utf8')).paginas;
 // Las 3 páginas que la web viva redirige (pintor-elche…) no se publican: van con 301
-const paginas = fs.readdirSync('src/content/pages').map((f) => JSON.parse(fs.readFileSync(path.join('src/content/pages', f), 'utf8'))).filter((p) => !p.redirige_a);
+const paginas = fs.readdirSync('src/content/pages').map((f) => JSON.parse(fs.readFileSync(path.join('src/content/pages', f), 'utf8'))).filter((p) => !p.redirige_a && !fusionadas.has(new URL(p.url).pathname.replace(/^\/|\/$/g, ''))); // ni las juntadas en otra (cambios-aprobados.json → paginas_fusionadas)
 const dif = [];
 let comparadas = 0;
 let rellenadas = 0;

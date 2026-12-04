@@ -1,0 +1,1198 @@
+{
+ "_nota": "Página /electricista-valencia/ rehecha (Yama, 04-12-2026: «ahora hazlo para electricista», informes/electricista.md), con su variante /electricista/24-horas-valencia/ y las páginas de barrio y de pueblo. La pinta src/components/Oficio.astro (src/lib/oficios.ts), con los interruptores diseno.json → electricista_nuevo y electricistas_pueblos. Lo que se dice de la empresa sale de sus páginas de siempre y de sus carteles (urgencias a domicilio las 24 horas, los 365 días; el mismo presupuesto a cualquier hora; desplazamiento y presupuesto gratis; instalaciones certificadas cuando hace falta, con garantía; boletín y aumentos de potencia; particulares, empresas, industria y obra; consejos para elegir electricista) y de site.json (teléfono y WhatsApp); los precios y plazos son de mercado, con su fuente y su fecha, y lo legal, del BOE y de la Generalitat. Fotos: las de las páginas de siempre.",
+ "oficio": {
+  "nombre": "electricista",
+  "interruptores": {
+   "principal": "electricista_nuevo",
+   "pueblos": "electricistas_pueblos"
+  },
+  "fecha": "electricista",
+  "servicio": "Servicios de electricista",
+  "zona_enlace": "Electricista en"
+ },
+ "slug": "electricista-valencia",
+ "fuentes": [
+  {
+   "id": "cronoshare",
+   "nombre": "Cronoshare, «¿Cuánto cuesta un electricista en Valencia?» (13-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/electricista/valencia"
+  },
+  {
+   "id": "cronoshare-levante",
+   "nombre": "Cronoshare en Levante-EMV, precios de electricistas en Valencia (19-01-2026)",
+   "url": "https://www.cronoshare.com/comunidad/p/sala-prensa/levante-emv/cronoshare-precios-electricistas-valencia"
+  },
+  {
+   "id": "cronoshare-listado",
+   "nombre": "Cronoshare, «Electricistas en Valencia» (consultado el 04-12-2026)",
+   "url": "https://www.cronoshare.com/servicios/electricistas/valencia"
+  },
+  {
+   "id": "cronoshare-paterna",
+   "nombre": "Cronoshare, «Electricistas en Paterna» (consultado el 04-12-2026)",
+   "url": "https://www.cronoshare.com/servicios/electricistas/valencia/paterna"
+  },
+  {
+   "id": "cronoshare-burjassot",
+   "nombre": "Cronoshare, «Electricistas en Burjassot» (consultado el 04-12-2026)",
+   "url": "https://www.cronoshare.com/servicios/electricistas/valencia/burjassot"
+  },
+  {
+   "id": "cronoshare-boletin",
+   "nombre": "Cronoshare, «¿Cuánto cuesta un boletín eléctrico?» (09-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/boletin-electrico"
+  },
+  {
+   "id": "habitissimo",
+   "nombre": "Habitissimo, «¿Cuánto cobra un electricista por hora?» (03-11-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/electricista"
+  },
+  {
+   "id": "habitissimo-diferencial",
+   "nombre": "Habitissimo, «¿Cuánto cobra un electricista por cambiar un diferencial?» (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/reparar-averia-electrica"
+  },
+  {
+   "id": "habitissimo-instalacion",
+   "nombre": "Habitissimo, «¿Cuánto cuesta cambiar la instalación eléctrica?» (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/cambiar-instalacion-electrica"
+  },
+  {
+   "id": "habitissimo-revision",
+   "nombre": "Habitissimo, «Revisión de la instalación eléctrica» (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/revisar-instalacion-electrica"
+  },
+  {
+   "id": "boe-rebt",
+   "nombre": "BOE, Reglamento Electrotécnico para Baja Tensión (Real Decreto 842/2002, arts. 18 y 22)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099"
+  },
+  {
+   "id": "gva",
+   "nombre": "Generalitat Valenciana, preguntas frecuentes sobre el registro de instalaciones de baja tensión (11-05-2026)",
+   "url": "https://sede.gva.es/descarregues/2026/05/148029-39.2_PREGUNTAS_FRECUENTES_NUEVA_TRAMITE_ASIGNACION_REGISTRO_RBT_11-05-2026.pdf"
+  }
+ ],
+ "hero": {
+  "h1": "Electricista en Valencia: averías, instalaciones y urgencias 24 horas",
+  "entrada": "Somos una empresa de electricistas en Valencia: reparamos averías, hacemos instalaciones y reformas eléctricas, cambiamos cuadros y tramitamos boletines. Urgencias a domicilio las 24 horas, los 365 días, con el mismo presupuesto a cualquier hora. Desplazamiento y presupuesto gratis.",
+  "foto": "/img/2022/01/electricista-valencia-1024x379.jpg",
+  "alt": "Electricista con casco amarillo y planos delante de una obra"
+ },
+ "sellos": [
+  {
+   "fuerte": "24 h",
+   "texto": "los 365 días"
+  },
+  {
+   "fuerte": "Gratis",
+   "texto": "desplazamiento y presupuesto"
+  },
+  {
+   "fuerte": "Mismo precio",
+   "texto": "a cualquier hora"
+  },
+  {
+   "fuerte": "WhatsApp",
+   "texto": "mándanos una foto"
+  }
+ ],
+ "resumen": {
+  "titulo": "Electricista en Valencia: lo esencial",
+  "puntos": [
+   "Un electricista cobra en Valencia de 20 a 50 € la hora en horario laboral; el desplazamiento suele ir aparte, de 20 a 40 €.",
+   "Una urgencia cuesta de 110 a más de 130 €; en festivo suele costar el doble.",
+   "Reparar una avería cuesta de 50 a 250 €, y cambiar un diferencial, de 70 a 280 €.",
+   "El boletín eléctrico cuesta de 220 a 380 € y se hace en 24 a 72 horas si no hay que adecuar nada.",
+   "Con nosotros, el desplazamiento y el presupuesto son gratis, y el precio es el mismo a cualquier hora del día."
+  ],
+  "nota": "Precios de mercado en Valencia consultados el 04-12-2026. Tu precio final depende del trabajo: te lo damos antes de empezar.",
+  "fuentes": [
+   "cronoshare",
+   "cronoshare-listado",
+   "habitissimo",
+   "habitissimo-diferencial",
+   "cronoshare-boletin"
+  ]
+ },
+ "precios": {
+  "titulo": "Precio de un electricista en Valencia",
+  "intro": "Precios medios de mercado en Valencia en 2026, sin materiales. No son nuestra tarifa: te damos el precio de tu trabajo antes de empezar, con el desplazamiento y el presupuesto gratis.",
+  "columnas": [
+   "Trabajo",
+   "Qué es",
+   "Precio medio"
+  ],
+  "filas": [
+   {
+    "trabajo": "Hora de electricista",
+    "que": "En horario laboral",
+    "precio": "20 – 50 €/h"
+   },
+   {
+    "trabajo": "Desplazamiento",
+    "que": "Cuando se cobra aparte",
+    "precio": "20 – 40 €"
+   },
+   {
+    "trabajo": "Reparar una avería",
+    "que": "Buscar el fallo y arreglarlo",
+    "precio": "50 – 250 €"
+   },
+   {
+    "trabajo": "Urgencia",
+    "que": "Salida fuera de horario",
+    "precio": "110 – 130 € o más"
+   },
+   {
+    "trabajo": "Cambiar un diferencial",
+    "que": "En Valencia",
+    "precio": "70 – 280 €"
+   },
+   {
+    "trabajo": "Cuadro eléctrico",
+    "que": "Cambiarlo o ponerlo nuevo",
+    "precio": "300 – 600 €"
+   },
+   {
+    "trabajo": "Boletín eléctrico",
+    "que": "Certificado de la instalación",
+    "precio": "220 – 380 €"
+   }
+  ],
+  "nota_filas": "En la hora hay diferencias: la guía de Cronoshare para Valencia habla de unos 50 €/h (de 35 a 60 €) y su listado de profesionales da una media de 28 €/h. Para el boletín, Cronoshare da en Valencia unos 300 € de media.",
+  "listas": [
+   {
+    "titulo": "Pequeños trabajos",
+    "filas": [
+     {
+      "concepto": "Poner un enchufe (mano de obra)",
+      "precio": "30 – 40 €"
+     },
+     {
+      "concepto": "Poner un punto de luz",
+      "precio": "30 – 50 €"
+     },
+     {
+      "concepto": "Foco LED",
+      "precio": "18 – 30 €"
+     },
+     {
+      "concepto": "Tira LED",
+      "precio": "unos 60 €"
+     },
+     {
+      "concepto": "Panel LED",
+      "precio": "más de 90 €"
+     },
+     {
+      "concepto": "Cambiar un magnetotérmico",
+      "precio": "50 – 150 €"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgencias (media de España)",
+    "filas": [
+     {
+      "concepto": "Urgencia en horario laboral",
+      "precio": "50 – 100 €"
+     },
+     {
+      "concepto": "Urgencia fuera de horario",
+      "precio": "100 – 200 €"
+     },
+     {
+      "concepto": "Domingo o festivo",
+      "precio": "suele ser el doble"
+     }
+    ]
+   },
+   {
+    "titulo": "Boletín, revisión y reformas",
+    "filas": [
+     {
+      "concepto": "Boletín por aumento de potencia (España)",
+      "precio": "90 – 160 €"
+     },
+     {
+      "concepto": "Revisar la instalación de un piso de 100 m² (España)",
+      "precio": "unos 350 €"
+     },
+     {
+      "concepto": "Reforma de la instalación",
+      "precio": "800 – 1.600 €"
+     },
+     {
+      "concepto": "Reforma eléctrica integral",
+      "precio": "2.800 – 5.900 €"
+     },
+     {
+      "concepto": "Cambiar la instalación de un piso de 90 m²",
+      "precio": "unos 3.500 €"
+     }
+    ]
+   }
+  ],
+  "enlaces": [
+   {
+    "texto": "Precios del electricista en Valencia",
+    "url": "/precio-electricista-valencia/"
+   },
+   {
+    "texto": "Electricista barato en Valencia",
+    "url": "/electricista/barato/"
+   }
+  ],
+  "fuentes": [
+   "cronoshare",
+   "cronoshare-listado",
+   "cronoshare-levante",
+   "habitissimo",
+   "habitissimo-diferencial",
+   "cronoshare-boletin",
+   "habitissimo-revision",
+   "habitissimo-instalacion"
+  ]
+ },
+ "incluye": {
+  "titulo": "Qué suele incluir el precio de un electricista",
+  "intro": "Así suelen cobrar los electricistas en Valencia. En nuestro presupuesto verás qué entra y qué no, y el desplazamiento no se cobra.",
+  "si": [
+   "La mano de obra, por horas o por trabajo.",
+   "En un boletín: la visita, las pruebas de la instalación y su tramitación."
+  ],
+  "no": [
+   "El desplazamiento, de 20 a 40 € (con nosotros, gratis).",
+   "Los materiales: mecanismos, cables, diferenciales, focos…",
+   "Las tasas del boletín, de 0 a 30 €.",
+   "Lo que haya que adecuar para el boletín, de 60 a 200 € más."
+  ],
+  "fuentes": [
+   "cronoshare",
+   "cronoshare-boletin"
+  ]
+ },
+ "factores": {
+  "titulo": "¿Qué influye en el precio de un electricista?",
+  "lista": [
+   {
+    "titulo": "La hora del aviso",
+    "texto": "De noche, en fin de semana o en festivo, una urgencia cuesta más: en festivo suele ser el doble. Nosotros mantenemos el mismo presupuesto a cualquier hora."
+   },
+   {
+    "titulo": "El trabajo",
+    "texto": "No es lo mismo poner un enchufe (de 30 a 40 €) que cambiar el cuadro eléctrico (de 300 a 600 €)."
+   },
+   {
+    "titulo": "Los materiales",
+    "texto": "Al cambiar la instalación de una casa, los materiales son del 60 al 65 % del total."
+   },
+   {
+    "titulo": "El estado de la instalación",
+    "texto": "Si para el boletín hay que adecuar algo, suma de 60 a 200 €."
+   },
+   {
+    "titulo": "Los metros",
+    "texto": "Cambiar la instalación cuesta de 35 a 40 €/m²: unos 1.700 € en 70 m² y unos 2.500 € en 100 m² (media de España)."
+   }
+  ],
+  "fuentes": [
+   "habitissimo",
+   "cronoshare-levante",
+   "habitissimo-instalacion",
+   "cronoshare-boletin"
+  ]
+ },
+ "plazos": {
+  "titulo": "¿Cuánto se tarda?",
+  "filas": [
+   {
+    "que": "Urgencias con nosotros",
+    "plazo": "Las 24 horas, los 365 días"
+   },
+   {
+    "que": "Boletín, si no hay que adecuar nada",
+    "plazo": "24 a 72 horas"
+   },
+   {
+    "que": "Registro del boletín en Industria",
+    "plazo": "Algunos días más"
+   },
+   {
+    "que": "Revisar la instalación de un piso",
+    "plazo": "1 día"
+   }
+  ],
+  "nota": "Los plazos del boletín y de la revisión son de mercado. Te decimos los tuyos en el presupuesto.",
+  "fuentes": [
+   "cronoshare-boletin",
+   "habitissimo-revision"
+  ]
+ },
+ "consejo": {
+  "titulo": "Cómo elegir un buen electricista",
+  "texto": "Nuestros consejos de siempre para no llevarte sorpresas, y lo que dice la norma:",
+  "lista": [
+   "Pide un presupuesto que diga claramente lo que contratas y pacta el precio antes de empezar.",
+   "Pregunta qué materiales va a poner: que sean de calidad y con garantía del fabricante.",
+   "Compara varios presupuestos: cada electricista fija sus tarifas y pueden variar mucho por el mismo trabajo.",
+   "Las instalaciones eléctricas de baja tensión las tiene que hacer una empresa instaladora en baja tensión (REBT, art. 22).",
+   "Al terminar, la empresa instaladora emite el certificado de instalación o boletín (REBT, art. 18): es el documento obligatorio para contratar la luz.",
+   "El número de registro de tu instalación se puede consultar en portalindustria.gva.es, con el CUPS o la dirección."
+  ],
+  "enlace": {
+   "texto": "¿Quién puede firmar un boletín eléctrico?",
+   "url": "/quien-puede-firmar-un-boletin-electrico/"
+  },
+  "fuentes": [
+   "boe-rebt",
+   "gva"
+  ]
+ },
+ "servicios": {
+  "titulo": "Servicios de electricista en Valencia",
+  "intro": "Hacemos cualquier trabajo de electricidad en viviendas, locales, naves y obras.",
+  "items": [
+   {
+    "id": "averias",
+    "etiqueta": "Averías",
+    "titulo": "Reparaciones eléctricas en Valencia",
+    "foto": "/img/2021/02/reparaciones-electricas-1024x576.jpg",
+    "alt": "Electricista con casco trabajando en un cuadro eléctrico",
+    "texto": "Averías, cortocircuitos, derivaciones y diferenciales que saltan, también de urgencia.",
+    "boton": "Urgencias 24 horas",
+    "url": "/electricista/24-horas-valencia/"
+   },
+   {
+    "id": "instalaciones",
+    "etiqueta": "Instalaciones",
+    "titulo": "Instalaciones eléctricas en Valencia",
+    "foto": "/img/2021/09/instalacion-electrica.jpg",
+    "alt": "Electricista midiendo con un polímetro en una pared",
+    "texto": "Instalaciones nuevas en pisos, casas, locales y naves, certificadas cuando hace falta.",
+    "boton": "Ver el servicio",
+    "url": "/instalacion/electrica-valencia/",
+    "mas": "Reformas eléctricas",
+    "mas_url": "/reformas-electricas/"
+   },
+   {
+    "id": "cuadro",
+    "etiqueta": "Cuadro",
+    "titulo": "Cuadro eléctrico",
+    "foto": "/img/2021/09/cuadros-electricos.jpg",
+    "alt": "Cuadro eléctrico con sus diferenciales y magnetotérmicos",
+    "texto": "Instalamos, cambiamos y ampliamos cuadros eléctricos.",
+    "boton": "Ver el servicio",
+    "url": "/cuadro-electrico/"
+   },
+   {
+    "id": "boletin",
+    "etiqueta": "Boletín",
+    "titulo": "Boletín eléctrico en Valencia",
+    "foto": "/img/2023/01/Precios-electricistas-valencia-1024x576.jpg",
+    "alt": "Plano eléctrico con alicates, polímetro y enchufes",
+    "texto": "Tramitamos el boletín eléctrico (certificado de instalación) y los aumentos de potencia.",
+    "boton": "Pedir el boletín",
+    "url": "/boletin-electrico-valencia/",
+    "mas": "Quién puede firmarlo",
+    "mas_url": "/quien-puede-firmar-un-boletin-electrico/"
+   },
+   {
+    "id": "iluminacion",
+    "etiqueta": "Iluminación",
+    "titulo": "Iluminación LED",
+    "foto": "/img/2021/09/instalacion-led-iluminacion-300x167.jpg",
+    "alt": "Dos focos LED de techo",
+    "texto": "Pasamos tu casa o tu local a LED: focos, tiras, paneles y lámparas.",
+    "boton": "Instalar LED",
+    "url": "/instalar-led/",
+    "mas": "Instalar lámparas",
+    "mas_url": "/instalar-lampara/"
+   },
+   {
+    "id": "enchufes",
+    "etiqueta": "Enchufes",
+    "titulo": "Enchufes e interruptores",
+    "foto": "/img/2021/09/instalar-enchufe-cambiar-enchufe-300x167.jpg",
+    "alt": "Destornillador montando un enchufe en la pared",
+    "texto": "Ponemos, cambiamos o movemos enchufes, interruptores y puntos de luz.",
+    "boton": "Instalar un enchufe",
+    "url": "/instalar-enchufe/",
+    "mas": "Interruptores",
+    "mas_url": "/interruptores-electricos/"
+   },
+   {
+    "id": "cocina",
+    "etiqueta": "Cocina",
+    "titulo": "Vitrocerámica, horno y campana",
+    "foto": "/img/2021/09/instalar-vitroceramica.jpg",
+    "alt": "Mano tocando el panel de una placa vitrocerámica encendida",
+    "texto": "Conectamos vitrocerámicas, hornos y campanas extractoras.",
+    "boton": "Instalar vitrocerámica",
+    "url": "/instalacion-vitroceramica/",
+    "mas": "Instalar horno",
+    "mas_url": "/instalacion-horno-electrico/"
+   },
+   {
+    "id": "alarmas",
+    "etiqueta": "Más",
+    "titulo": "Alarmas, antenas y placas solares",
+    "foto": "/img/2021/02/Alarmas-1024x576.jpg",
+    "alt": "Dedo pulsando el teclado de una alarma",
+    "texto": "También instalamos alarmas, antenas, ventiladores de techo y placas solares.",
+    "boton": "Instalar una alarma",
+    "url": "/instalar-alarma/",
+    "mas": "Placas solares",
+    "mas_url": "/placas-solares-valencia/"
+   }
+  ]
+ },
+ "clientes": {
+  "titulo": "Electricistas para particulares, empresas e industria",
+  "lista": [
+   {
+    "titulo": "Particulares",
+    "texto": "Pisos, casas y chalets: averías, enchufes, luces, cuadro y boletín.",
+    "foto": "/img/2023/01/electricista-24-horas-valencia.jpg",
+    "alt": "Electricista con cinturón de herramientas conectando cables"
+   },
+   {
+    "titulo": "Empresas y negocios",
+    "texto": "Instalaciones eléctricas para locales, tiendas y oficinas.",
+    "foto": "/img/2021/09/reformas-electrica.jpg",
+    "alt": "Plano eléctrico con polímetro, cinta aislante y bombillas"
+   },
+   {
+    "titulo": "Industria y obra",
+    "texto": "Electricistas industriales y para la construcción.",
+    "foto": "/img/2023/01/instalador-electricista-1024x1024.jpg",
+    "alt": "Electricista con casco amarillo y planos en la mano"
+   }
+  ]
+ },
+ "pasos": {
+  "titulo": "Electricista en Valencia: cómo trabajamos",
+  "lista": [
+   {
+    "titulo": "Nos llamas o escribes",
+    "texto": "Por teléfono o WhatsApp, las 24 horas, los 365 días. Con una foto o un vídeo de la avería te orientamos sobre el precio."
+   },
+   {
+    "titulo": "Vamos a verlo",
+    "texto": "Desplazamiento y presupuesto gratis."
+   },
+   {
+    "titulo": "Presupuesto claro",
+    "texto": "Gratis y sin compromiso, con el mismo precio a cualquier hora del día."
+   },
+   {
+    "titulo": "Trabajo con garantía",
+    "texto": "Instalaciones certificadas cuando hace falta y con garantía de trabajo."
+   }
+  ]
+ },
+ "otros": {
+  "titulo": "Más sobre electricidad",
+  "enlaces": [
+   {
+    "texto": "Precio del electricista",
+    "url": "/precio-electricista-valencia/"
+   },
+   {
+    "texto": "Electricista barato",
+    "url": "/electricista/barato/"
+   },
+   {
+    "texto": "Instalar una antena",
+    "url": "/instalar-antena/"
+   },
+   {
+    "texto": "Ventilador de techo",
+    "url": "/instalar-ventilador-de-techo/"
+   },
+   {
+    "texto": "Tienda de electricidad",
+    "url": "/tienda-electricidad/"
+   },
+   {
+    "texto": "Trabaja con nosotros",
+    "url": "/trabajo-electricista/"
+   }
+  ]
+ },
+ "zonas": {
+  "titulo": "Electricistas en Valencia y alrededores",
+  "intro": "Trabajamos en toda Valencia y su provincia. Estas son nuestras páginas de electricista por barrios y pueblos:",
+  "grupos": [
+   {
+    "titulo": "Barrios de Valencia",
+    "paginas": [
+     {
+      "slug": "electricista/en-el-cabanal",
+      "nombre": "El Cabanyal"
+     },
+     {
+      "slug": "electricista/en-ciutat-vella",
+      "nombre": "Ciutat Vella"
+     },
+     {
+      "slug": "electricista/en-la-zaidia",
+      "nombre": "La Zaidía"
+     },
+     {
+      "slug": "electricista/en-ruzafa",
+      "nombre": "Ruzafa"
+     },
+     {
+      "slug": "electricista/en-benimaclet",
+      "nombre": "Benimaclet"
+     },
+     {
+      "slug": "electricista/algiros",
+      "nombre": "Algirós"
+     },
+     {
+      "slug": "electricista/en-ensanche",
+      "nombre": "el Ensanche"
+     },
+     {
+      "slug": "electricista/en-mestalla",
+      "nombre": "Mestalla"
+     },
+     {
+      "slug": "electricista/campanar",
+      "nombre": "Campanar"
+     },
+     {
+      "slug": "electricista/en-gran-via",
+      "nombre": "Gran Vía"
+     },
+     {
+      "slug": "electricista/en-patraix",
+      "nombre": "Patraix"
+     },
+     {
+      "slug": "electricista/en-albors",
+      "nombre": "Albors"
+     },
+     {
+      "slug": "electricista/en-ayora",
+      "nombre": "Ayora"
+     },
+     {
+      "slug": "electricista/en-favareta",
+      "nombre": "Favareta"
+     }
+    ]
+   },
+   {
+    "titulo": "Área metropolitana",
+    "paginas": [
+     {
+      "slug": "electricista/en-mislata",
+      "nombre": "Mislata"
+     },
+     {
+      "slug": "electricista/electricista-en-manises",
+      "nombre": "Manises"
+     },
+     {
+      "slug": "electricista/electricista-en-alaquas",
+      "nombre": "Alaquàs"
+     },
+     {
+      "slug": "electricista/en-torrente",
+      "nombre": "Torrent"
+     },
+     {
+      "slug": "electricista/en-paterna",
+      "nombre": "Paterna"
+     },
+     {
+      "slug": "electricista/en-burjassot",
+      "nombre": "Burjassot"
+     },
+     {
+      "slug": "electricista/electricista-moncada",
+      "nombre": "Moncada"
+     },
+     {
+      "slug": "electricista/alboraya",
+      "nombre": "Alboraya"
+     },
+     {
+      "slug": "electricista/electricista-en-port-saplaya",
+      "nombre": "Port Saplaya"
+     },
+     {
+      "slug": "electricista/en-almassera",
+      "nombre": "Almàssera"
+     },
+     {
+      "slug": "electricista/en-tavernes-blanques",
+      "nombre": "Tavernes Blanques"
+     },
+     {
+      "slug": "electricista/en-el-puig",
+      "nombre": "El Puig"
+     },
+     {
+      "slug": "electricista/en-alfafar",
+      "nombre": "Alfafar"
+     },
+     {
+      "slug": "electricista/picassent",
+      "nombre": "Picassent"
+     }
+    ]
+   },
+   {
+    "titulo": "Provincia de Valencia",
+    "paginas": [
+     {
+      "slug": "electricista/electricista-en-sagunto",
+      "nombre": "Sagunto"
+     },
+     {
+      "slug": "electricista/en-puerto-sagunto",
+      "nombre": "Puerto de Sagunto"
+     },
+     {
+      "slug": "electricista-alzira",
+      "nombre": "Alzira"
+     },
+     {
+      "slug": "electricista/en-xativa",
+      "nombre": "Xàtiva"
+     },
+     {
+      "slug": "electricista/gandia",
+      "nombre": "Gandia"
+     }
+    ]
+   }
+  ]
+ },
+ "preguntas_titulo": "Preguntas frecuentes sobre electricistas en Valencia",
+ "preguntas": [
+  {
+   "pregunta": "¿Cuánto cobra un electricista por hora en Valencia?",
+   "respuesta": "Según Cronoshare, de 20 a 50 € la hora de mano de obra en horario laboral: su guía de Valencia habla de unos 50 €/h y su listado de profesionales da una media de 28 €/h. El desplazamiento suele ir aparte, de 20 a 40 €. Con nosotros, el desplazamiento y el presupuesto son gratis."
+  },
+  {
+   "pregunta": "¿Cuánto cuesta un electricista urgente en Valencia?",
+   "respuesta": "Una urgencia cuesta en Valencia de 110 a más de 130 € (Cronoshare, 13-01-2026), y en festivo suele costar el doble que en horario normal. Nosotros atendemos urgencias las 24 horas, los 365 días, con el mismo presupuesto a cualquier hora del día."
+  },
+  {
+   "pregunta": "¿Cuánto cuesta un boletín eléctrico en Valencia?",
+   "respuesta": "En Valencia, de 220 a 380 € (unos 300 € de media), según Cronoshare en 2026. Es el documento obligatorio para contratar la luz con la compañía. Si no hay que adecuar nada en la instalación, se hace en 24 a 72 horas."
+  },
+  {
+   "pregunta": "¿Cuánto cuesta cambiar un diferencial?",
+   "respuesta": "En Valencia, de 70 a 280 € según Habitissimo (16-09-2026); un magnetotérmico, de 50 a 150 €. Si el diferencial salta, lo revisamos: reparamos derivaciones, cortocircuitos y diferenciales que saltan, también de urgencia."
+  },
+  {
+   "pregunta": "¿Cuánto cuesta cambiar la instalación eléctrica de un piso?",
+   "respuesta": "En Valencia, cambiar la instalación de un piso de 90 m² cuesta unos 3.500 € y puede pasar de 4.000 € (Habitissimo, 16-09-2026). Una reforma eléctrica integral va de 2.800 a 5.900 € (Cronoshare, 19-01-2026). Al terminar, la empresa instaladora emite el boletín."
+  },
+  {
+   "pregunta": "¿Quién puede hacer una instalación eléctrica?",
+   "respuesta": "Según el Reglamento Electrotécnico para Baja Tensión (REBT, art. 22), las instalaciones de baja tensión las ejecutan empresas instaladoras en baja tensión, y al terminar emiten el certificado de instalación o boletín (art. 18). El número de registro de tu instalación se puede consultar en portalindustria.gva.es."
+  },
+  {
+   "pregunta": "¿Atendéis urgencias de noche y en festivos?",
+   "respuesta": "Sí: urgencias eléctricas a domicilio las 24 horas, los 365 días del año, con el mismo presupuesto a cualquier hora. Llámanos o escríbenos por WhatsApp; con una foto o un vídeo de la avería te orientamos sobre el precio."
+  },
+  {
+   "pregunta": "¿El desplazamiento y el presupuesto son gratis?",
+   "respuesta": "Sí. Vamos a tu casa, local o nave sin coste y te damos el presupuesto gratis y sin compromiso. Trabajamos para particulares, empresas, industria y obra."
+  }
+ ],
+ "presupuesto": {
+  "titulo": "Presupuesto de electricista gratis en Valencia",
+  "texto": "Cuéntanos qué necesitas y te damos un presupuesto gratis y sin compromiso. Urgencias las 24 horas, los 365 días."
+ },
+ "variantes": {
+  "_nota": "Variantes de la principal con el interruptor electricista_nuevo: cada bloque sustituye sus campos; el resto, igual que /electricista-valencia/.",
+  "electricista/24-horas-valencia": {
+   "hero": {
+    "h1": "Electricista 24 horas en Valencia: urgencias y averías",
+    "entrada": "Electricistas 24 horas en Valencia, los 365 días del año: urgencias eléctricas a domicilio, averías, cortocircuitos y diferenciales que saltan. Mantenemos el mismo presupuesto a cualquier hora del día, y el desplazamiento y el presupuesto son gratis.",
+    "foto": "/img/2020/03/electricicista-24-horas-valencia.png",
+    "alt": "Electricista con alicates y cables de colores: urgencias 24 horas"
+   },
+   "resumen": {
+    "titulo": "Electricista 24 horas en Valencia: lo esencial",
+    "puntos": [
+     "Atendemos urgencias eléctricas a domicilio las 24 horas, los 365 días del año.",
+     "Con nosotros, el precio es el mismo a cualquier hora del día, y el desplazamiento y el presupuesto son gratis.",
+     "En el mercado, una urgencia cuesta en Valencia de 110 a más de 130 €; en festivo suele costar el doble.",
+     "Reparar una avería cuesta de 50 a 250 €, y cambiar un diferencial, de 70 a 280 €.",
+     "Mándanos una foto o un vídeo de la avería por WhatsApp y te orientamos sobre el precio."
+    ],
+    "fuentes": [
+     "cronoshare",
+     "habitissimo",
+     "habitissimo-diferencial"
+    ]
+   },
+   "precios": {
+    "titulo": "Precio de un electricista 24 horas en Valencia"
+   },
+   "consejo": {
+    "titulo": "Cómo elegir una empresa de electricistas 24 horas"
+   },
+   "pasos": {
+    "titulo": "Electricista 24 horas: cómo trabajamos"
+   },
+   "preguntas_titulo": "Preguntas frecuentes sobre electricistas 24 horas en Valencia",
+   "preguntas": [
+    {
+     "pregunta": "¿Atendéis urgencias de noche y en festivos?",
+     "respuesta": "Sí: urgencias eléctricas a domicilio las 24 horas, los 365 días del año, con el mismo presupuesto a cualquier hora. Llámanos o escríbenos por WhatsApp; con una foto o un vídeo de la avería te orientamos sobre el precio."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta un electricista urgente en Valencia?",
+     "respuesta": "Una urgencia cuesta en Valencia de 110 a más de 130 € (Cronoshare, 13-01-2026), y en festivo suele costar el doble que en horario normal. Nosotros atendemos urgencias las 24 horas, los 365 días, con el mismo presupuesto a cualquier hora del día."
+    },
+    {
+     "pregunta": "¿Cuánto cobra un electricista por hora en Valencia?",
+     "respuesta": "Según Cronoshare, de 20 a 50 € la hora de mano de obra en horario laboral: su guía de Valencia habla de unos 50 €/h y su listado de profesionales da una media de 28 €/h. El desplazamiento suele ir aparte, de 20 a 40 €. Con nosotros, el desplazamiento y el presupuesto son gratis."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta cambiar un diferencial?",
+     "respuesta": "En Valencia, de 70 a 280 € según Habitissimo (16-09-2026); un magnetotérmico, de 50 a 150 €. Si el diferencial salta, lo revisamos: reparamos derivaciones, cortocircuitos y diferenciales que saltan, también de urgencia."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta un boletín eléctrico en Valencia?",
+     "respuesta": "En Valencia, de 220 a 380 € (unos 300 € de media), según Cronoshare en 2026. Es el documento obligatorio para contratar la luz con la compañía. Si no hay que adecuar nada en la instalación, se hace en 24 a 72 horas."
+    },
+    {
+     "pregunta": "¿El desplazamiento y el presupuesto son gratis?",
+     "respuesta": "Sí. Vamos a tu casa, local o nave sin coste y te damos el presupuesto gratis y sin compromiso. Trabajamos para particulares, empresas, industria y obra."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "¿Una urgencia eléctrica? Llámanos",
+    "texto": "Las 24 horas, los 365 días, con el mismo presupuesto a cualquier hora. Desplazamiento y presupuesto gratis."
+   }
+  }
+ },
+ "plantilla_pueblo": {
+  "_nota": "Textos de las páginas de barrio y de pueblo (src/lib/oficios.ts → pueblo). {L}: el barrio o pueblo; {donde}: «en Paterna y en toda l'Horta Oest» o, en los barrios, «en Benimaclet (Valencia)». Lo demás (precios de mercado de Valencia con su fuente, servicios, plazos, consejos…) es lo mismo que en /electricista-valencia/. Los títulos de las tarjetas de servicios cambian «en Valencia» por «en {L}».",
+  "h1": "Electricista en {L}: averías, instalaciones y urgencias 24 horas",
+  "entrada": "Electricistas {donde}: reparamos averías, hacemos instalaciones y reformas eléctricas, cambiamos cuadros y tramitamos boletines. Urgencias a domicilio las 24 horas, los 365 días, con el mismo presupuesto a cualquier hora. Desplazamiento y presupuesto gratis.",
+  "alt": "Electricista en {L} con alicates y cables de colores",
+  "resumen_titulo": "Electricista en {L}: lo esencial",
+  "resumen_puntos": [
+   "Precio de mercado en Valencia: un electricista cobra de 20 a 50 € la hora en horario laboral; el desplazamiento suele ir aparte, de 20 a 40 €.",
+   "Una urgencia cuesta de 110 a más de 130 €; en festivo suele costar el doble.",
+   "Reparar una avería cuesta de 50 a 250 €, y cambiar un diferencial, de 70 a 280 €.",
+   "El boletín eléctrico cuesta de 220 a 380 € y se hace en 24 a 72 horas si no hay que adecuar nada.",
+   "En {L}, el desplazamiento y el presupuesto son gratis, y el precio es el mismo a cualquier hora del día."
+  ],
+  "resumen_nota": "Precios de mercado en Valencia consultados el 04-12-2026, como referencia para {L}. Tu precio final depende del trabajo: te lo damos antes de empezar.",
+  "precios_titulo": "Precio de un electricista en {L}",
+  "precios_intro": "Precios medios de mercado en Valencia en 2026, sin materiales, que sirven de referencia en {L}. No son nuestra tarifa: te damos el precio de tu trabajo antes de empezar, y en {L} el desplazamiento y el presupuesto son gratis.",
+  "consejo_titulo": "Cómo elegir un buen electricista en {L}",
+  "servicios_titulo": "Servicios de electricista en {L}",
+  "clientes_titulo": "Electricistas en {L} para particulares, empresas e industria",
+  "pasos_titulo": "Electricista en {L}: cómo trabajamos",
+  "pasos_visita": "Vamos a tu casa o local en {L}: desplazamiento y presupuesto gratis.",
+  "zonas_titulo": "Electricistas cerca de {L}",
+  "zonas_intro": "También trabajamos en los barrios y pueblos de alrededor y en toda Valencia:",
+  "zonas_cercanos": "Cerca de {L}",
+  "zonas_todas": "Ver todas las zonas",
+  "preguntas_titulo": "Preguntas frecuentes sobre electricistas en {L}",
+  "presupuesto_titulo": "Presupuesto de electricista gratis en {L}",
+  "preguntas": [
+   {
+    "pregunta": "¿Trabajáis en {L}?",
+    "respuesta": "Sí. Reparamos averías y hacemos instalaciones eléctricas {donde}, en viviendas, locales y naves. Urgencias a domicilio las 24 horas, los 365 días; el desplazamiento y el presupuesto son gratis."
+   },
+   {
+    "pregunta": "¿Cuánto cobra un electricista por hora en {L}?",
+    "respuesta": "Como referencia, en Valencia la hora de mano de obra va de 20 a 50 € en horario laboral, según Cronoshare; el desplazamiento suele ir aparte, de 20 a 40 €. En {L}, con nosotros, el desplazamiento y el presupuesto son gratis."
+   },
+   {
+    "pregunta": "¿Cuánto cuesta un electricista urgente?",
+    "respuesta": "Una urgencia cuesta en Valencia de 110 a más de 130 € (Cronoshare, 13-01-2026), y en festivo suele costar el doble que en horario normal. Nosotros atendemos urgencias en {L} las 24 horas, los 365 días, con el mismo presupuesto a cualquier hora del día."
+   },
+   {
+    "pregunta": "¿Cuánto cuesta un boletín eléctrico?",
+    "respuesta": "En Valencia, de 220 a 380 € (unos 300 € de media), según Cronoshare en 2026. Es el documento obligatorio para contratar la luz con la compañía. Si no hay que adecuar nada en la instalación, se hace en 24 a 72 horas."
+   },
+   {
+    "pregunta": "¿Cuánto cuesta cambiar un diferencial?",
+    "respuesta": "En Valencia, de 70 a 280 € según Habitissimo (16-09-2026); un magnetotérmico, de 50 a 150 €. Si el diferencial salta, lo revisamos: reparamos derivaciones, cortocircuitos y diferenciales que saltan, también de urgencia."
+   },
+   {
+    "pregunta": "¿Quién puede hacer una instalación eléctrica?",
+    "respuesta": "Según el Reglamento Electrotécnico para Baja Tensión (REBT, art. 22), las instalaciones de baja tensión las ejecutan empresas instaladoras en baja tensión, y al terminar emiten el certificado de instalación o boletín (art. 18). El número de registro de tu instalación se puede consultar en portalindustria.gva.es."
+   },
+   {
+    "pregunta": "¿Atendéis urgencias de noche y en festivos en {L}?",
+    "respuesta": "Sí: urgencias eléctricas a domicilio las 24 horas, los 365 días del año, con el mismo presupuesto a cualquier hora. Llámanos o escríbenos por WhatsApp; con una foto o un vídeo de la avería te orientamos sobre el precio."
+   }
+  ]
+ },
+ "pueblos": {
+  "_nota": "Páginas de electricista de barrios de Valencia y pueblos de la provincia, con la plantilla de la principal (Yama, 04-12-2026: «ahora hazlo para electricista»; interruptor diseno.json → electricistas_pueblos). La clave es la ruta. lugar, zona (comarca; «ciudad» = barrio de Valencia), cerca (páginas de electricista cercanas) y foto (la primera de la página de siempre). Ayora, Albors y Favareta se toman como barrios de Valencia (la página no lo dice; junto a Albors, Gran Vía y Patraix). Sin tocar: /electricista/electricista-ibiza/ (fuera de la provincia, espera a Yama).",
+  "electricista/en-el-cabanal": {
+   "lugar": "El Cabanyal",
+   "zona": "ciudad",
+   "cerca": [
+    "electricista/algiros",
+    "electricista/en-ayora",
+    "electricista/en-albors",
+    "electricista/en-benimaclet",
+    "electricista/alboraya"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/en-ciutat-vella": {
+   "lugar": "Ciutat Vella",
+   "zona": "ciudad",
+   "cerca": [
+    "electricista/en-ruzafa",
+    "electricista/en-ensanche",
+    "electricista/en-gran-via",
+    "electricista/en-la-zaidia",
+    "electricista/campanar"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/en-la-zaidia": {
+   "lugar": "La Zaidía",
+   "zona": "ciudad",
+   "cerca": [
+    "electricista/en-ciutat-vella",
+    "electricista/en-benimaclet",
+    "electricista/campanar",
+    "electricista/en-mestalla"
+   ],
+   "foto": "/img/2020/02/electricista-en-la-zaidia.png"
+  },
+  "electricista/en-ruzafa": {
+   "lugar": "Ruzafa",
+   "zona": "ciudad",
+   "cerca": [
+    "electricista/en-ensanche",
+    "electricista/en-gran-via",
+    "electricista/en-ciutat-vella",
+    "electricista/en-patraix"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/en-benimaclet": {
+   "lugar": "Benimaclet",
+   "zona": "ciudad",
+   "cerca": [
+    "electricista/algiros",
+    "electricista/en-mestalla",
+    "electricista/en-la-zaidia",
+    "electricista/alboraya",
+    "electricista/en-tavernes-blanques"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/algiros": {
+   "lugar": "Algirós",
+   "zona": "ciudad",
+   "cerca": [
+    "electricista/en-benimaclet",
+    "electricista/en-mestalla",
+    "electricista/en-ayora",
+    "electricista/en-albors",
+    "electricista/en-el-cabanal"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/en-ensanche": {
+   "lugar": "el Ensanche",
+   "zona": "ciudad",
+   "cerca": [
+    "electricista/en-ruzafa",
+    "electricista/en-gran-via",
+    "electricista/en-ciutat-vella"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/en-mestalla": {
+   "lugar": "Mestalla",
+   "zona": "ciudad",
+   "cerca": [
+    "electricista/algiros",
+    "electricista/en-benimaclet",
+    "electricista/en-gran-via",
+    "electricista/en-la-zaidia"
+   ],
+   "foto": "/img/2020/02/electricista-en-mestalla.png"
+  },
+  "electricista/campanar": {
+   "lugar": "Campanar",
+   "zona": "ciudad",
+   "cerca": [
+    "electricista/en-la-zaidia",
+    "electricista/en-ciutat-vella",
+    "electricista/en-mislata",
+    "electricista/en-burjassot"
+   ],
+   "foto": "/img/2020/02/electricista-campanar.png"
+  },
+  "electricista/en-gran-via": {
+   "lugar": "Gran Vía",
+   "zona": "ciudad",
+   "cerca": [
+    "electricista/en-ensanche",
+    "electricista/en-ruzafa",
+    "electricista/en-mestalla",
+    "electricista/en-ciutat-vella"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/en-patraix": {
+   "lugar": "Patraix",
+   "zona": "ciudad",
+   "cerca": [
+    "electricista/en-ruzafa",
+    "electricista/en-favareta",
+    "electricista/en-mislata"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/en-albors": {
+   "lugar": "Albors",
+   "zona": "ciudad",
+   "cerca": [
+    "electricista/en-ayora",
+    "electricista/algiros",
+    "electricista/en-el-cabanal"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/en-ayora": {
+   "lugar": "Ayora",
+   "zona": "ciudad",
+   "cerca": [
+    "electricista/en-albors",
+    "electricista/algiros",
+    "electricista/en-el-cabanal"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/en-favareta": {
+   "lugar": "Favareta",
+   "zona": "ciudad",
+   "cerca": [
+    "electricista/en-patraix",
+    "electricista/en-ruzafa"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/en-mislata": {
+   "lugar": "Mislata",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "electricista/campanar",
+    "electricista/en-paterna",
+    "electricista/electricista-en-manises",
+    "electricista/en-patraix"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/electricista-en-manises": {
+   "lugar": "Manises",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "electricista/en-paterna",
+    "electricista/en-mislata",
+    "electricista/electricista-en-alaquas"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/electricista-en-alaquas": {
+   "lugar": "Alaquàs",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "electricista/en-torrente",
+    "electricista/en-mislata",
+    "electricista/electricista-en-manises"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/en-torrente": {
+   "lugar": "Torrent",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "electricista/electricista-en-alaquas",
+    "electricista/picassent",
+    "electricista/en-alfafar",
+    "electricista/electricista-en-manises"
+   ],
+   "foto": "/img/2020/02/electricista-torrente.jpg"
+  },
+  "electricista/en-paterna": {
+   "lugar": "Paterna",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "electricista/en-burjassot",
+    "electricista/electricista-en-manises",
+    "electricista/en-mislata",
+    "electricista/electricista-moncada"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png",
+   "dato": {
+    "texto": "En Paterna, la hora de electricista sale a 32 € de media (de 25 a 42 €), según Cronoshare.",
+    "fuente": "cronoshare-paterna"
+   }
+  },
+  "electricista/en-burjassot": {
+   "lugar": "Burjassot",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "electricista/en-paterna",
+    "electricista/electricista-moncada",
+    "electricista/campanar",
+    "electricista/en-benimaclet"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png",
+   "dato": {
+    "texto": "En Burjassot, la hora de electricista sale a 25 € de media (de 20 a 33 €), según Cronoshare.",
+    "fuente": "cronoshare-burjassot"
+   }
+  },
+  "electricista/electricista-moncada": {
+   "lugar": "Moncada",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "electricista/en-burjassot",
+    "electricista/en-almassera",
+    "electricista/en-paterna",
+    "electricista/en-tavernes-blanques"
+   ],
+   "foto": "/img/2020/09/ELECTRICISTA-Moncada-1024x379.jpg",
+   "alt": "Casa moderna iluminada de noche: electricista en {L}"
+  },
+  "electricista/alboraya": {
+   "lugar": "Alboraya",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "electricista/electricista-en-port-saplaya",
+    "electricista/en-almassera",
+    "electricista/en-tavernes-blanques",
+    "electricista/en-benimaclet"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/electricista-en-port-saplaya": {
+   "lugar": "Port Saplaya",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "electricista/alboraya",
+    "electricista/en-almassera",
+    "electricista/en-el-cabanal",
+    "electricista/en-el-puig"
+   ],
+   "foto": "/img/2020/07/electricista-port-saplaya.jpg"
+  },
+  "electricista/en-almassera": {
+   "lugar": "Almàssera",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "electricista/alboraya",
+    "electricista/en-tavernes-blanques",
+    "electricista/electricista-moncada",
+    "electricista/electricista-en-port-saplaya"
+   ],
+   "foto": "/img/2020/03/electricista-en_almacera.png"
+  },
+  "electricista/en-tavernes-blanques": {
+   "lugar": "Tavernes Blanques",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "electricista/en-almassera",
+    "electricista/alboraya",
+    "electricista/en-benimaclet",
+    "electricista/electricista-moncada"
+   ],
+   "foto": "/img/2020/03/electricista-tavernes-blanques.png"
+  },
+  "electricista/en-el-puig": {
+   "lugar": "El Puig",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "electricista/en-puerto-sagunto",
+    "electricista/electricista-en-sagunto",
+    "electricista/electricista-en-port-saplaya",
+    "electricista/electricista-moncada"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/en-alfafar": {
+   "lugar": "Alfafar",
+   "zona": "l'Horta Sud",
+   "cerca": [
+    "electricista/en-torrente",
+    "electricista/picassent",
+    "electricista/en-favareta"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/picassent": {
+   "lugar": "Picassent",
+   "zona": "l'Horta Sud",
+   "cerca": [
+    "electricista/en-alfafar",
+    "electricista/en-torrente",
+    "electricista-alzira"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/electricista-en-sagunto": {
+   "lugar": "Sagunto",
+   "zona": "el Camp de Morvedre",
+   "cerca": [
+    "electricista/en-puerto-sagunto",
+    "electricista/en-el-puig"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/en-puerto-sagunto": {
+   "lugar": "Puerto de Sagunto",
+   "zona": "el Camp de Morvedre",
+   "cerca": [
+    "electricista/electricista-en-sagunto",
+    "electricista/en-el-puig"
+   ],
+   "foto": "/img/2020/03/electricista-en-puerto-sagunto.png"
+  },
+  "electricista-alzira": {
+   "lugar": "Alzira",
+   "zona": "la Ribera Alta",
+   "cerca": [
+    "electricista/en-xativa",
+    "electricista/picassent"
+   ],
+   "foto": "/img/2020/09/electricista-alzira.jpg"
+  },
+  "electricista/en-xativa": {
+   "lugar": "Xàtiva",
+   "zona": "la Costera",
+   "cerca": [
+    "electricista-alzira",
+    "electricista/gandia"
+   ],
+   "foto": "/img/2020/02/electricista-en-alfafar.png"
+  },
+  "electricista/gandia": {
+   "lugar": "Gandia",
+   "zona": "la Safor",
+   "cerca": [
+    "electricista/en-xativa"
+   ],
+   "foto": "/img/2020/02/electricista-gandia.png"
+  }
+ }
+}

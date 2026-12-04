@@ -281,7 +281,7 @@
   "antetitulo": "Consejos"
  },
  "directorio": {
-  "_origen": "Debajo de cada servicio, sus páginas con más clics de Google en 16 meses (Search Console), solo de la provincia de Valencia o sin lugar (Yama, 02-12-2026: «dejar solo Valencia»; se quitaron Madrid, Murcia, Barcelona, Tarragona, Baleares, Palma, Alicante e Ibiza). En reformas, piscinas y limpieza, que casi no tienen clics, las principales por su nombre. El total de páginas de cada servicio se cuenta al compilar (src/lib/grupos.ts).",
+  "_origen": "Debajo de cada servicio, sus páginas con más clics de Google en 16 meses (Search Console), solo de la provincia de Valencia o sin lugar (Yama, 02-12-2026: «dejar solo Valencia»; se quitaron Madrid, Murcia, Barcelona, Tarragona, Baleares, Palma, Alicante e Ibiza). En reformas, piscinas y limpieza, que casi no tienen clics, las principales por su nombre. 04-12-2026: /electricista/emergencia-valencia/ se juntó en /electricista/24-horas-valencia/ (que ya estaba en la lista); en su sitio, la siguiente de Valencia con más clics (1 clic, la de más impresiones). El total de páginas de cada servicio se cuenta al compilar (src/lib/grupos.ts).",
   "titulo": "Todos los servicios por zonas en Valencia",
   "grupos": [
    {
@@ -344,9 +344,9 @@
      "/reformas-electricas/",
      "/precio-boletin-electrico/",
      "/electricista/24-horas-valencia/",
-     "/electricista/emergencia-valencia/",
      "/boletin-electrico-cullera/",
-     "/boletin-electrico-sagunto-y-puerto-de-sagunto/"
+     "/boletin-electrico-sagunto-y-puerto-de-sagunto/",
+     "/empresa/reformas-valencia/boletin-electrico-ruzafa/"
     ]
    },
    {
