@@ -80,12 +80,13 @@
   ]
  },
  "servicios": {
-  "_origen": "Las 4 cajas de las páginas de termo de siempre («Instalación de termo eléctrico en…», «Reparación de termo eléctrico…», «Servicio técnico de termo eléctrico en…», «Mantenimiento equipos de termo eléctrico…»), puestas otra vez en las 10 rehechas (Yama, 03-12-2026: «Sí, ponlas… pero mejóralas»). Mismas fotos y mismo contenido, mejor escrito; fuera las marcas de aire acondicionado (Mitsubishi, Daikin, Fujitsu, LG, Panasonic), que no son de termos. «Desde {desde}» y el plazo salen de precios.",
+  "_origen": "Las 4 cajas de las páginas de termo de siempre («Instalación de termo eléctrico en…», «Reparación de termo eléctrico…», «Servicio técnico de termo eléctrico en…», «Mantenimiento equipos de termo eléctrico…»), puestas otra vez en las 10 rehechas (Yama, 03-12-2026: «Sí, ponlas… pero mejóralas»; 04-12-2026: más bonitas y antes de las preguntas frecuentes). Mismas fotos y mismo contenido, mejor escrito; fuera las marcas de aire acondicionado (Mitsubishi, Daikin, Fujitsu, LG, Panasonic), que no son de termos. «Desde {desde}» y el plazo salen de precios.",
   "titulo": "Servicios de termo eléctrico en {P}",
   "intro": "Instalamos, reparamos y mantenemos termos eléctricos en {P}: en casas, locales comerciales y empresas.",
   "items": [
    {
     "id": "instalacion",
+    "etiqueta": "Instalación",
     "titulo": "Instalación de termo eléctrico en {P}",
     "foto": "/img/2020/11/INSTALACION-TERMO-ELECTRICO-VALENCIA.jpg",
     "texto": "Instalaciones certificadas desde {desde}, en {plazo}. Te explicamos todos los tipos de instalación y sus precios.",
@@ -94,6 +95,7 @@
   },
    {
     "id": "reparacion",
+    "etiqueta": "Reparación",
     "titulo": "Reparación de termo eléctrico en {P}",
     "foto": "/img/2020/11/REPARACION-TERMO-ELECTRICO-1024x1024.jpg",
     "texto": "Si tu termo da problemas, llámanos antes de que la avería vaya a más: detectarla a tiempo puede ahorrarte comprar uno nuevo.",
@@ -104,6 +106,7 @@
   },
    {
     "id": "servicio-tecnico",
+    "etiqueta": "Servicio técnico",
     "titulo": "Servicio técnico de termo eléctrico en {P}",
     "foto": "/img/2020/11/SERVICIO-TECNICO-TERMO-ELECTRICO-1024x1024.jpg",
     "texto": "Contamos con especialistas en reparación de termos eléctricos de las gamas doméstica, comercial e industrial.",
@@ -112,6 +115,7 @@
   },
    {
     "id": "mantenimiento",
+    "etiqueta": "Mantenimiento",
     "titulo": "Mantenimiento de termos eléctricos en {P}",
     "foto": "/img/2020/11/MANTENIMIENTO-TERMO-ELECTRICO-1024x1024.jpg",
     "texto": "Tarifas de mantenimiento para tu vivienda, local comercial o empresa (naves industriales, oficinas…), con amplia experiencia en termos eléctricos.",

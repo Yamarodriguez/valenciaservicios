@@ -89,26 +89,6 @@ const cruz = 'M6 6l12 12M18 6 6 18';
     {sellos.map((s) => <li><strong>{s.fuerte}</strong><span>{s.texto}</span></li>)}
   </ul>
 
-  <section class="tn-bloque tn-servicios-bloque" id="servicios">
-    <h2>{poner(T.servicios.titulo)}</h2>
-    <p class="tn-intro">{poner(T.servicios.intro)}</p>
-    <ul class="tn-servicios">
-      {servicios.map((s: any) => (
-        <li id={`servicio-${s.id}`}>
-          <div class="tn-servicio-foto"><Foto src={s.foto} alt={s.titulo} sizes="(max-width: 600px) 35vw, (max-width: 1000px) 45vw, 300px" /></div>
-          <div class="tn-servicio-texto">
-            <h3>{s.titulo}</h3>
-            <p>{s.texto}</p>
-            <div class="tn-servicio-enlaces">
-              {s.mas && <a class="tn-mas" href={s.mas_url}>{s.mas}</a>}
-              <a class="boton" href={s.url}>{s.boton}</a>
-            </div>
-          </div>
-        </li>
-      ))}
-    </ul>
-  </section>
-
   <section class="tn-bloque" id="precios">
     <h2>{tituloPrecios}</h2>
     <p class="tn-intro">Precio del termo y de su instalación según los litros. Para darte un precio final cerrado, uno de nuestros instaladores visita antes tu casa y comprueba que el termo se puede instalar en el sitio que quieres.</p>
@@ -170,6 +150,27 @@ const cruz = 'M6 6l12 12M18 6 6 18';
   </section>}
 
   {guiaOn && <TermoGuia g={{ lugar: P, enValencia: true }} />}
+
+  <section class="tn-bloque tn-claro" id="servicios">
+    <h2>{poner(T.servicios.titulo)}</h2>
+    <p class="tn-intro">{poner(T.servicios.intro)}</p>
+    <ul class="tn-servicios">
+      {servicios.map((s: any) => (
+        <li id={'servicio-' + s.id}>
+          <div class="tn-servicio-foto"><Foto src={s.foto} alt={s.titulo} sizes="(max-width: 600px) 34vw, 220px" /></div>
+          <div class="tn-servicio-texto">
+            <span class="tn-servicio-etiqueta">{s.etiqueta}</span>
+            <h3>{s.titulo}</h3>
+            <p>{s.texto}</p>
+            <div class="tn-servicio-enlaces">
+              <a class="tn-servicio-ir" href={s.url}>{s.boton}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+              {s.mas && <a class="tn-servicio-mas" href={s.mas_url}>{s.mas}</a>}
+            </div>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </section>
 
   <section class="tn-bloque" id="preguntas">
     <h2>Preguntas frecuentes sobre termos eléctricos en {P}</h2>

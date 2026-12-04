@@ -185,3 +185,101 @@ Mejoras:
 
 Archivos: src/data/termos.json → servicios; src/components/Termo.astro; public/diseno/termo.css.
 Comprobaciones: todo, todo:visual y auditar a 0.
+
+### Rediseño de las tarjetas (04-12-2026)
+
+Yama: «salió todo feo… las 4 tarjetas pero agregarlas más lindas antes de las preguntas frecuentes si es que sirven para el SEO». Estado: en local, sin commit.
+
+- **Sitio:** ya no van arriba. Van justo antes de las preguntas frecuentes, sobre fondo claro.
+- **Diseño:** 2 por fila. Foto a la izquierda; a la derecha, una etiqueta («Instalación», «Reparación»…), el título, el texto y un enlace con flecha. Ya no hay botones grandes. Una raya de color a la izquierda y una sombra suave. En el móvil, una por fila.
+- **¿Sirven para Google?** Sí, algo:
+  - Sus 4 títulos llevan búsquedas que la gente hace por pueblo, como «reparación de termo eléctrico en Alzira» o «servicio técnico de termo eléctrico en…» (Search Console, informe de arriba).
+  - Enlazan a la página de instalación de Valencia.
+  - No pesan tanto como un H2 propio: son H3.
+
+## Estudio de todas las páginas de termo y de la competencia (04-12-2026)
+
+Pedido por Yama. Estado: **solo estudio, en local**. No se ha tocado ninguna página por esto.
+
+Ojo con las cifras de Google: son de la web de WordPress (16 meses). Las páginas nuevas aún no están en el dominio, así que todavía no se puede medir si mejoran.
+
+### Nuestras 81 páginas de termo, una a una
+
+Medido en la web nueva (dist), página por página:
+
+- 10 rehechas;
+- 70 de siempre con la guía debajo;
+- 1 sin guía: Santa Fe, que es de Argentina.
+
+**Las 10 rehechas están bien:**
+
+- 1 H1 y 12–14 H2, sin mayúsculas ni repetidos.
+- Unas 1.900 palabras.
+- Precios y preguntas para Google.
+- Todas las fotos con texto alternativo.
+- 0 enlaces rotos.
+
+**A las 71 de siempre (70 con la guía y la de Santa Fe) les falta o les sobra esto** (su texto no se ha tocado, por la regla de «original intocable»):
+
+| Qué | Dónde | Arreglo |
+|---|---|---|
+| El bloque «Servicio técnico» nombra marcas de **aire acondicionado** (Mitsubishi, Daikin, Fujitsu, LG, Panasonic) | Las 71 | Quitarlas, o cambiarlas por las marcas de termo que trabajéis |
+| Erratas: «Pude ponerse», «encontrara»; y «Valenci» en las 4 de litros | Las 71 | Corregirlas |
+| 1 o 2 H2 en MAYÚSCULAS («TERMO ELECTRICO EN BETERA PRECIOS») | 66 de 71 | Ponerlos en minúsculas normales |
+| Fotos sin texto alternativo (Google no sabe qué son) | 28 en cada página de litros de Valencia (30, 50, 80, 100 L); 2 o 3 en las demás | Ponerles «Termo eléctrico de 50 litros…» |
+| Título de Google de más de 60 letras (se corta) | 42 de 71 | Se decidió dejar los de ahora (Fase 4); se pueden acortar si quieres |
+| Sin precios y sin preguntas para Google | Las 10 de fuera de la Comunidad (Madrid, Barcelona, Málaga, Sevilla, Murcia, Alicante, Zaragoza, Albacete, Hellín, Cartagena) | Depende de si trabajáis allí (grupo B) |
+| Dos páginas del mismo pueblo: /termo-electrico-aldaia/ y /termo-electrico-aldaya/ | — | Ninguna sale en Google (0 veces en 16 meses); se puede dejar una sola más adelante |
+| Las de Valencia no enlazan a las de barrios (Benimaclet, Cabanyal, Ruzafa) | 5 de Valencia | Añadir «Termos eléctricos en barrios de Valencia» |
+
+Las que más salen en Google y no reciben clics, en la página 7 de Google o más abajo:
+
+- /instalacion/termo-electrico-en-valencia/: 2.591 veces.
+- Bétera: 2.340.
+- /tienda/termo-electrico-valencia/: 1.673.
+- Mislata: 1.455.
+- 100 litros: 1.041.
+- Instalación incluida: 997.
+- Calentador eléctrico: 901.
+
+Por ahí conviene empezar.
+
+### La competencia en Google (termo eléctrico Valencia, instalación, precio, cambiar, reparar)
+
+He leído 14 páginas. Las que más salen son:
+
+- Cronoshare (una por pueblo y otra para Valencia).
+- Habitissimo (guía de precio y guía de averías).
+- Instaladores de Valencia: Vainsmon, Fredcals, Fontanería y Gas, HogarAssist y Fergosol.
+- El Corte Inglés y Leroy Merlin, que no dejan leerse.
+
+Lo que nosotros tenemos y casi nadie:
+
+- Precio por litros con la instalación.
+- Qué incluye.
+- La instalación, paso a paso.
+- Duración y mantenimiento.
+- Termo o gas.
+- Preguntas.
+- Fuentes citadas.
+
+**Lo que tienen ellos y nos falta** (entre paréntesis, cuántas de las 14 páginas lo tienen):
+
+| H2 que nos falta | Cuántas lo tienen | ¿Se puede hacer ya? |
+|---|---|---|
+| **Averías más frecuentes del termo eléctrico**, con un H3 por avería: pierde agua, no calienta, salta el diferencial, resistencia, termostato, hace ruido, huele mal | 6 (Habitissimo: un H3 por avería) | **Sí**, sin precios, con fuentes abiertas como en la guía |
+| **Por qué elegirnos**: más de 20 años, menos de 24 h, 2 y 5 años de garantía, presupuesto gratis, instalaciones certificadas, retiramos el termo viejo | 6 | **Sí**, todo sale de nuestra web |
+| **Tipos de termo eléctrico** (acumulación, instantáneo, doble depósito) y **termo, termodinámico o aerotermia** | 4 y 2 | **Sí**, con fuentes abiertas (OCU, Consumer) |
+| **¿Reparar o cambiar el termo?** | 2 | **Sí**, con fuentes abiertas |
+| Preguntas nuevas: ¿se puede poner un termo vertical en horizontal o en el suelo?, ¿por qué huele mal el agua?, ¿cuánto se tarda en instalar?, ¿retiráis el viejo? | 3–6 | **Sí** |
+| Barrios de Valencia | 1 (Cronoshare) | **Sí**, enlazando las páginas de barrio que ya tenemos |
+| **Marcas que instalamos y reparamos** (las más nombradas: Ariston, Junkers, Cointra, Fleck, Thermor, Edesa, Baxi) | 8 | **No**: hace falta saber con cuáles trabajáis |
+| **Cambiar el calentador de gas por un termo eléctrico** | 3 (es lo que más se pide en Cronoshare Valencia) | **No**: hace falta saber si lo hacéis |
+| **Extras con precio** (falso techo, más de 2 m de altura, cambiar de sitio, enchufe nuevo, válvula reductora) | 4 | **No**: hacen falta vuestros precios |
+| Urgencias y **mismo día** | 5 | Solo si es verdad: la web dice «en menos de 24 horas» |
+| **Opiniones de clientes** | 3 | Solo con opiniones reales (por ejemplo, las de Google) |
+| «Mándanos una foto de tu termo por WhatsApp» para dar precio | 1 | Si te parece bien |
+
+Ninguno da todo junto. Con los 6 que se pueden hacer ya, nuestras páginas serían las más completas de los resultados.
+
+Detalle de cada página de la competencia, con sus H2 y precios: en el informe del agente, fuera del proyecto (scratchpad/serp-termo-valencia.md).
