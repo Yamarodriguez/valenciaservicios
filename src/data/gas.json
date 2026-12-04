@@ -1,0 +1,575 @@
+{
+ "_nota": "Página nueva «Calentador y termo de gas en Valencia» (Yama, 04-12-2026: «crear una página de termo de gas igual a termo eléctrico pero de gas, misma estructura y seoptimizada y aeo»). Datos de Yama (04-12-2026): instaláis gas (empresa instaladora autorizada), cambiáis calentadores de gas por termos eléctricos, instaláis en el mismo día, marcas Junkers/Bosch, Cointra y Ariston. Precios: Yama pidió sacarlos de otras webs («analízalo tú en otras webs»): son PRECIOS DE MERCADO con su fuente, no tarifas propias. El resto, de fuentes abiertas (BOE, Repsol, OCU, Endesa, Cronoshare, Habitissimo), con su fuente en cada bloque. Estudio: scratchpad serp-gas-valencia.md (informes/gas.md).",
+ "slug": "calentador-de-gas-valencia",
+ "fuentes": [
+  {
+   "id": "rite",
+   "nombre": "BOE, Reglamento de Instalaciones Térmicas en los Edificios (RITE, RD 1027/2007), versión consolidada de 02-08-2022",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+  },
+  {
+   "id": "gas",
+   "nombre": "BOE, Reglamento técnico de distribución y utilización de combustibles gaseosos (RD 919/2006), versión consolidada de 03-09-2025",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-15345"
+  },
+  {
+   "id": "nox",
+   "nombre": "Reglamento (UE) 814/2013 (DOUE L 239, 06-09-2013)",
+   "url": "https://www.boe.es/doue/2013/239/L00162-00183.pdf"
+  },
+  {
+   "id": "repsol-tipos",
+   "nombre": "Repsol, «Diferencia entre calentador estanco y atmosférico» (18-11-2026)",
+   "url": "https://www.repsol.es/particulares/asesoramiento-consumo/diferencia-calentador-estanco-atmosferico/"
+  },
+  {
+   "id": "repsol-instalar",
+   "nombre": "Repsol, «Cómo instalar un calentador de gas» (09-09-2026)",
+   "url": "https://www.repsol.es/particulares/asesoramiento-consumo/como-instalar-calentador-gas/"
+  },
+  {
+   "id": "repsol-averias",
+   "nombre": "Repsol, «Averías del calentador de gas y soluciones» (30-09-2026)",
+   "url": "https://www.repsol.es/particulares/asesoramiento-consumo/averias-calentador-gas-soluciones/"
+  },
+  {
+   "id": "repsol-olor",
+   "nombre": "Repsol, «Qué hacer si huele a gas en casa» (18-11-2026)",
+   "url": "https://www.repsol.es/particulares/asesoramiento-consumo/"
+  },
+  {
+   "id": "ocu",
+   "nombre": "OCU, informe de calentadores",
+   "url": "https://www.ocu.org/vivienda-y-energia/calefaccion/informe/calentadores"
+  },
+  {
+   "id": "endesa",
+   "nombre": "Endesa, «Termo eléctrico vs termo de gas» (30-10-2023)",
+   "url": "https://www.endesa.com/es/blog/blog-de-endesa/luz/termo-electrico-vs-termo-gas"
+  },
+  {
+   "id": "junkers",
+   "nombre": "Junkers, catálogo de calentadores estancos Hydronext (2020)",
+   "url": "https://static.eseficiencia.es/media/2021/11/2021110-calentadores-estancos-junkers-catalogo.pdf"
+  },
+  {
+   "id": "cronoshare",
+   "nombre": "Cronoshare, «¿Cuánto cuesta instalar un calentador de gas?» (08-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/instalar-calentador-gas"
+  },
+  {
+   "id": "habitissimo",
+   "nombre": "Habitissimo, precio de un calentador de gas natural con instalación (15-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/instalar-o-cambiar-calentador-gas"
+  },
+  {
+   "id": "climelectric",
+   "nombre": "Climelectric, calentadores de gas en Valencia (consultado el 04-12-2026)",
+   "url": "https://climelectric.com/calentadores-de-gas-valencia"
+  }
+ ],
+ "hero": {
+  "h1": "Calentador y termo de gas en Valencia: instalación, cambio y reparación",
+  "entrada": "Instalamos, cambiamos y reparamos calentadores de gas en Valencia: estancos de bajo NOx para gas natural, butano o propano. Somos instaladores de gas autorizados, te lo instalamos en el mismo día y te dejamos el certificado. Presupuesto gratis y sin compromiso."
+ },
+ "sellos": [
+  {
+   "fuerte": "Autorizados",
+   "texto": "instaladores de gas"
+  },
+  {
+   "fuerte": "Mismo día",
+   "texto": "tu calentador instalado"
+  },
+  {
+   "fuerte": "24 h",
+   "texto": "todos los días"
+  },
+  {
+   "fuerte": "Gratis",
+   "texto": "el presupuesto"
+  }
+ ],
+ "resumen": {
+  "titulo": "Lo esencial en 30 segundos",
+  "puntos": [
+   "Lo que mucha gente llama «termo de gas» es casi siempre un calentador de gas: calienta el agua al momento, sin depósito.",
+   "Precio de mercado en Valencia: de 650 a 1.175 € con el aparato y la instalación básica, según los litros.",
+   "Dentro de casa, el calentador tiene que ser estanco: los atmosféricos solo se permiten fuera (terraza, galería) o en sala de máquinas.",
+   "Solo lo puede instalar una empresa instaladora de gas autorizada, que te entrega el certificado.",
+   "La instalación de gas se revisa cada 5 años; el calentador, cada 5 o cada 2 años según su potencia."
+  ],
+  "fuentes": [
+   "endesa",
+   "climelectric",
+   "rite",
+   "gas"
+  ]
+ },
+ "queEs": {
+  "titulo": "Termo de gas o calentador de gas: qué es cada uno",
+  "texto": "En la calle se dice «termo de gas», pero lo que se instala en casi todas las casas es un calentador de gas: un aparato pequeño que calienta el agua en el momento en que abres el grifo, sin depósito. El termo, en cambio, guarda el agua caliente en un depósito y la mantiene a temperatura; en las viviendas casi siempre es eléctrico.",
+  "cajas": [
+   {
+    "titulo": "Calentador de gas (instantáneo)",
+    "puntos": [
+     "Calienta el agua al momento, al pasar por el aparato.",
+     "El agua caliente no se acaba: no depende de un depósito.",
+     "Ocupa poco: va colgado en la pared.",
+     "Necesita gas, salida de humos y un instalador autorizado."
+    ]
+   },
+   {
+    "titulo": "Termo (acumulador)",
+    "puntos": [
+     "Guarda el agua caliente en un depósito.",
+     "Cuando se gasta el depósito, hay que esperar a que se vuelva a calentar.",
+     "Ocupa más, según los litros.",
+     "El eléctrico solo necesita agua y un enchufe."
+    ]
+   }
+  ],
+  "enlace": {
+   "texto": "Ver termos eléctricos en Valencia",
+   "url": "/termo-electrico-valencia/"
+  },
+  "fuentes": [
+   "repsol-tipos",
+   "endesa"
+  ]
+ },
+ "precios": {
+  "titulo": "Precio de un calentador de gas con instalación en Valencia",
+  "intro": "Precios de mercado en Valencia, con IVA, consultados en otras webs el 04-12-2026. No son una tarifa cerrada: para darte un precio final, uno de nuestros instaladores mira antes tu casa (el tipo de gas, la salida de humos y el sitio), gratis y sin compromiso.",
+  "filas": [
+   {
+    "litros": "11",
+    "para": "Un baño y la cocina",
+    "aparato": "200 – 380 €",
+    "instalado": "650 – 799 €"
+   },
+   {
+    "litros": "12 – 14",
+    "para": "Dos grifos a la vez",
+    "aparato": "300 – 550 €",
+    "instalado": "750 – 850 €"
+   },
+   {
+    "litros": "15 – 17",
+    "para": "Dos baños a la vez",
+    "aparato": "450 – 750 €",
+    "instalado": "950 – 1.175 €"
+   }
+  ],
+  "nota_filas": "Aparato: calentador estanco de bajo NOx, sin instalar (Cronoshare). Instalado: aparato con instalación básica en Valencia, con IVA (Climelectric).",
+  "extras_titulo": "Otros trabajos que pueden hacer falta",
+  "extras": [
+   {
+    "concepto": "Solo la mano de obra para cambiar un calentador por otro en el mismo sitio",
+    "precio": "100 – 180 €"
+   },
+   {
+    "concepto": "Salida de humos nueva",
+    "precio": "+ 250 – 600 €"
+   },
+   {
+    "concepto": "Cambiar el calentador de sitio (todo incluido)",
+    "precio": "650 – 1.150 €"
+   },
+   {
+    "concepto": "Certificado de la instalación de gas",
+    "precio": "60 – 150 €"
+   },
+   {
+    "concepto": "Acometida de gas, si la vivienda no tiene",
+    "precio": "700 – 1.200 €"
+   }
+  ],
+  "media": "En Valencia ciudad, instalar un calentador de gas cuesta de media 416 € (Cronoshare).",
+  "fuentes": [
+   "cronoshare",
+   "climelectric",
+   "habitissimo"
+  ]
+ },
+ "incluye": {
+  "titulo": "Qué incluye la instalación del calentador de gas",
+  "intro": "Esto es lo que suele incluir un cambio de calentador en el mismo sitio. En tu presupuesto te decimos por escrito qué entra y qué no.",
+  "si": [
+   "Desmontar y retirar el calentador antiguo.",
+   "Montar el nuevo en el mismo sitio y conectarlo al agua y al gas.",
+   "Prueba de estanquidad del gas y puesta en marcha.",
+   "Explicarte cómo se usa."
+  ],
+  "no": [
+   "Una salida de humos nueva o cambiar el calentador de sitio.",
+   "La acometida de gas, si la vivienda no tiene.",
+   "Remates de albañilería o de pintura."
+  ],
+  "certificado": "Al terminar te entregamos el certificado de la instalación, como pide la ley.",
+  "fuentes": [
+   "cronoshare",
+   "gas"
+  ]
+ },
+ "litros": {
+  "titulo": "¿Qué calentador de gas necesito? 11, 14 o 17 litros",
+  "texto": "Los litros del calentador son los litros por minuto que puede calentar subiendo el agua 25 grados. Cuantos más grifos uses a la vez, más litros necesitas. La presión del agua, la temperatura a la que llega y el sitio donde va el aparato también cuentan.",
+  "filas": [
+   {
+    "litros": "11 litros",
+    "para": "Una ducha",
+    "uso": "Piso con un baño y la cocina."
+   },
+   {
+    "litros": "14 litros",
+    "para": "Dos grifos a la vez",
+    "uso": "Ducha y fregadero a la vez, o una ducha con margen."
+   },
+   {
+    "litros": "16 o 17 litros",
+    "para": "Dos duchas a la vez",
+    "uso": "Casas con dos baños."
+   }
+  ],
+  "fuentes": [
+   "junkers",
+   "ocu",
+   "cronoshare"
+  ]
+ },
+ "norma": {
+  "titulo": "Calentador estanco o atmosférico: qué dice la norma",
+  "texto": "El atmosférico coge el aire de la habitación donde está; el estanco tiene la cámara cerrada, coge el aire de fuera y saca los humos con un ventilador por un tubo doble.",
+  "puntos": [
+   {
+    "titulo": "Dentro de casa, estanco",
+    "texto": "El RITE prohíbe instalar calentadores de gas de tipo B (atmosféricos) de hasta 70 kW. Solo se permiten en una zona exterior, como una terraza o galería abierta, o en una sala de máquinas. Los de tipo B3x quedan fuera de la prohibición."
+   },
+   {
+    "titulo": "Nunca en un dormitorio",
+    "texto": "En el baño, solo un calentador estanco. Los dormitorios, sótanos sin ventilación y armarios cerrados sin rejillas no valen."
+   },
+   {
+    "titulo": "Bajo NOx",
+    "texto": "Desde el 26-09-2018, los calentadores nuevos no pueden echar más de 56 mg/kWh de óxidos de nitrógeno: todos los que se venden hoy son de bajo NOx."
+   },
+   {
+    "titulo": "Salida de humos",
+    "texto": "Por norma, los humos salen por el tejado. Pueden salir por la fachada o por un patio si el aparato es estanco o de tiro forzado de hasta 70 kW, o de tiro natural de hasta 24,4 kW."
+   }
+  ],
+  "fuentes": [
+   "rite",
+   "repsol-instalar",
+   "nox",
+   "gas",
+   "repsol-tipos"
+  ]
+ },
+ "tipoGas": {
+  "titulo": "Gas natural, butano o propano",
+  "texto": "Cada calentador se vende para un tipo de gas: el modelo es el mismo, pero la versión cambia. Pasar un aparato de un gas a otro solo lo puede hacer el servicio técnico del fabricante o un instalador autorizado, con piezas aprobadas. Si pasas de bombona a gas natural, te ponemos el calentador que corresponde.",
+  "fuentes": [
+   "junkers",
+   "gas"
+  ]
+ },
+ "pasos": {
+  "titulo": "Cómo se instala un calentador de gas, paso a paso",
+  "texto": "Así es una instalación hecha por un profesional:",
+  "lista": [
+   {
+    "titulo": "Desmontaje",
+    "texto": "Se cierra el gas y el agua y se quita el calentador antiguo."
+   },
+   {
+    "titulo": "Pared y fijación",
+    "texto": "Se comprueba que la pared aguanta y se cuelga el aparato nuevo."
+   },
+   {
+    "titulo": "Tomas de agua",
+    "texto": "Se conectan la entrada de agua fría y la salida de agua caliente."
+   },
+   {
+    "titulo": "Gas y prueba de estanquidad",
+    "texto": "Se conecta el gas y se comprueba que no hay ninguna fuga."
+   },
+   {
+    "titulo": "Salida de humos",
+    "texto": "Se monta el tubo de humos, doble en los estancos, hacia fuera."
+   },
+   {
+    "titulo": "Puesta en marcha y certificado",
+    "texto": "Se enciende, se regula y se entrega el certificado de la instalación."
+   }
+  ],
+  "fuentes": [
+   "repsol-instalar"
+  ]
+ },
+ "quien": {
+  "titulo": "Quién puede instalar un calentador de gas",
+  "texto": "Solo una empresa instaladora de gas habilitada. Por ley, la conexión de los aparatos de gas la hace siempre un instalador; lo único que puede poner el usuario es el tubo flexible de la bombona con su abrazadera. El instalador hace la prueba de estanquidad y te entrega el certificado de la instalación. Nosotros somos instaladores de gas autorizados.",
+  "fuentes": [
+   "gas"
+  ]
+ },
+ "revisiones": {
+  "titulo": "Revisiones obligatorias del calentador y de la instalación de gas",
+  "texto": "Hay dos revisiones distintas, y las dos son obligatorias:",
+  "filas": [
+   {
+    "que": "La instalación de gas natural de la casa",
+    "cada": "Cada 5 años",
+    "quien": "La distribuidora (en la Comunitat Valenciana, Nedgia Cegas) o una empresa instaladora habilitada"
+   },
+   {
+    "que": "La instalación con bombona (butano o propano)",
+    "cada": "Cada 5 años",
+    "quien": "Una empresa instaladora habilitada, que encarga el titular"
+   },
+   {
+    "que": "El calentador de una vivienda, de hasta 24,4 kW (los de 11 y 14 litros suelen estar por debajo)",
+    "cada": "Cada 5 años",
+    "quien": "Una empresa mantenedora o instaladora"
+   },
+   {
+    "que": "El calentador de más de 24,4 kW y hasta 70 kW",
+    "cada": "Cada 2 años",
+    "quien": "Una empresa mantenedora o instaladora"
+   }
+  ],
+  "nota": "Ninguna ley obliga a revisar cada año un calentador de casa de hasta 24,4 kW: es solo una recomendación. Si la inspección de los 5 años sale desfavorable, te lo arreglamos.",
+  "fuentes": [
+   "gas",
+   "rite",
+   "junkers"
+  ]
+ },
+ "averias": {
+  "titulo": "Averías del calentador de gas y cuándo llamar al técnico",
+  "texto": "Las averías más comunes y lo que suele haber detrás. Si no se arregla con lo más sencillo (pilas, llaves, bombona), llámanos: lo reparamos.",
+  "lista": [
+   {
+    "titulo": "El calentador no enciende",
+    "texto": "Pilas gastadas, gas cerrado o bombona casi vacía, poca presión de agua, el electrodo sucio o un fallo del microinterruptor. Prueba con pilas alcalinas nuevas y mira las llaves y la bombona."
+   },
+   {
+    "titulo": "Se apaga mientras te duchas",
+    "texto": "El termopar sucio o estropeado, la salida de humos tapada, la presión del agua que sube y baja, pilas bajas o cal."
+   },
+   {
+    "titulo": "El agua no sale bastante caliente",
+    "texto": "La membrana de agua gastada, cal en el intercambiador, la sonda de temperatura estropeada o la temperatura mal puesta."
+   },
+   {
+    "titulo": "Hace ruido",
+    "texto": "Golpes: suele ser cal. Silbidos: demasiada presión. Un pequeño «pop» al encender: aire o inyectores sucios. Zumbido en los estancos: el ventilador."
+   },
+   {
+    "titulo": "La llama es amarilla o hay hollín",
+    "texto": "Es una mala combustión y puede haber monóxido de carbono: ventila y llama a un técnico en el momento."
+   }
+  ],
+  "fuentes": [
+   "repsol-averias"
+  ]
+ },
+ "olor": {
+  "titulo": "Qué hacer si huele a gas en casa",
+  "pasos": [
+   "No toques interruptores, enchufes ni el móvil dentro de casa.",
+   "Abre puertas y ventanas.",
+   "Cierra la llave general del gas (o la del regulador, si es bombona).",
+   "Si el olor es fuerte, sal de casa y avisa a los vecinos por la escalera, nunca en ascensor.",
+   "Llama desde fuera: urgencias de gas de Nedgia, 900 750 750 (24 horas), o el 112.",
+   "No busques la fuga con fuego ni intentes arreglarla tú."
+  ],
+  "nota": "El butano y el propano pesan más que el aire y se quedan abajo; el gas natural sube al techo.",
+  "fuentes": [
+   "repsol-olor"
+  ]
+ },
+ "duracion": {
+  "titulo": "Cuánto dura un calentador de gas y cuándo cambiarlo",
+  "texto": "Un calentador de gas dura de media de 10 a 15 años; los fabricantes hablan de 8 a 12. La cal puede acortarle la vida, y con un buen mantenimiento dura más.",
+  "senales": [
+   "Las averías cuestan casi lo mismo que uno nuevo.",
+   "El agua cambia de temperatura de golpe.",
+   "Tiene óxido o pierde algo de agua.",
+   "El agua sale amarillenta.",
+   "La factura del gas sube sin gastar más.",
+   "La llama es amarilla."
+  ],
+  "mantenimiento": "Lo que puedes hacer tú: limpiar los filtros de entrada y los aireadores de grifos y ducha, mirar que la salida de humos no esté tapada y, si es de bombona, cambiar el regulador si tiene más de 5 años. Por dentro, solo el técnico.",
+  "fuentes": [
+   "repsol-averias",
+   "ocu"
+  ]
+ },
+ "comparar": {
+  "titulo": "Calentador de gas, termo eléctrico o aerotermia: cuál te conviene",
+  "texto": "Los tres dan agua caliente; cambian el gasto, lo que cuesta ponerlos y lo que necesitan.",
+  "columnas": [
+   "Calentador de gas",
+   "Termo eléctrico",
+   "Aerotermia"
+  ],
+  "filas": [
+   {
+    "que": "Gasto",
+    "valores": [
+     "Calienta solo cuando abres el grifo: suele salir más barato, sobre todo si ya tienes gas",
+     "Gasta más: mantiene el agua caliente todo el día",
+     "La que menos energía gasta"
+    ]
+   },
+   {
+    "que": "Agua caliente",
+    "valores": [
+     "Sin límite",
+     "Lo que quepa en el depósito; luego hay que esperar",
+     "Según el equipo"
+    ]
+   },
+   {
+    "que": "Instalación",
+    "valores": [
+     "Gas, salida de humos, instalador autorizado y certificado",
+     "Agua y un enchufe",
+     "Equipo más caro de comprar"
+    ]
+   },
+   {
+    "que": "Revisiones",
+    "valores": [
+     "Cada 5 años (hasta 24,4 kW)",
+     "No obligatorias",
+     "—"
+    ]
+   },
+   {
+    "que": "Precio orientativo",
+    "valores": [
+     "650 – 1.175 € instalado",
+     "Desde 125 € el termo y 70 € la instalación",
+     "1.800 – 2.900 €"
+    ]
+   }
+  ],
+  "cambio": "¿Quieres quitar el gas? Cambiamos tu calentador de gas por un termo eléctrico: puede compensarte si así te das de baja del gas.",
+  "enlace": {
+   "texto": "Instalación de termo eléctrico en Valencia",
+   "url": "/instalacion/termo-electrico-en-valencia/"
+  },
+  "fuentes": [
+   "ocu",
+   "endesa",
+   "habitissimo"
+  ]
+ },
+ "marcas": {
+  "titulo": "Marcas de calentadores de gas que instalamos",
+  "texto": "Instalamos y reparamos calentadores de gas de estas marcas:",
+  "lista": [
+   {
+    "nombre": "Junkers (Bosch)",
+    "texto": "Por ejemplo, los estancos Hydronext, que se venden para gas natural, butano y propano."
+   },
+   {
+    "nombre": "Cointra",
+    "texto": ""
+   },
+   {
+    "nombre": "Ariston",
+    "texto": ""
+   }
+  ],
+  "fuentes": [
+   "junkers"
+  ]
+ },
+ "servicios": {
+  "titulo": "Servicios de calentadores de gas en Valencia",
+  "intro": "Todo lo que necesitas para el agua caliente con gas, con instaladores autorizados.",
+  "items": [
+   {
+    "id": "instalacion",
+    "etiqueta": "Instalación",
+    "titulo": "Instalación de calentador de gas en Valencia",
+    "foto": "/img/2020/11/MANTENIMIENTO-TERMO-ELECTRICO-1024x1024.jpg",
+    "texto": "Instalamos tu calentador estanco en el mismo día, con la prueba de estanquidad y el certificado.",
+    "boton": "Pedir presupuesto",
+    "url": "/contacto/"
+   },
+   {
+    "id": "cambio",
+    "etiqueta": "Cambio",
+    "titulo": "Cambiar un calentador atmosférico por uno estanco",
+    "foto": "/img/2020/11/SERVICIO-TECNICO-TERMO-ELECTRICO-1024x1024.jpg",
+    "texto": "Si la inspección de los 5 años te pide cambiarlo, lo hacemos en el mismo sitio y con su salida de humos.",
+    "boton": "Pedir presupuesto",
+    "url": "/contacto/"
+   },
+   {
+    "id": "reparacion",
+    "etiqueta": "Reparación",
+    "titulo": "Reparación de calentadores de gas en Valencia",
+    "foto": "/img/2020/11/REPARACION-TERMO-ELECTRICO-1024x1024.jpg",
+    "texto": "No enciende, se apaga o no calienta bastante: lo revisamos y lo arreglamos.",
+    "boton": "Pedir una reparación",
+    "url": "/contacto/",
+    "mas": "Averías más comunes",
+    "mas_url": "#averias"
+   },
+   {
+    "id": "a-electrico",
+    "etiqueta": "De gas a eléctrico",
+    "titulo": "Cambiar el calentador de gas por un termo eléctrico",
+    "foto": "/img/2020/11/INSTALACION-TERMO-ELECTRICO-VALENCIA.jpg",
+    "texto": "Quitamos el calentador de gas y te ponemos un termo eléctrico de 30 a 100 litros.",
+    "boton": "Ver termos eléctricos",
+    "url": "/instalacion/termo-electrico-en-valencia/"
+   }
+  ]
+ },
+ "preguntas": [
+  {
+   "pregunta": "¿Cuánto cuesta instalar un calentador de gas en Valencia?",
+   "respuesta": "En Valencia, un calentador de gas estanco con la instalación básica cuesta de 650 a 1.175 € con IVA, según los litros (precios de mercado consultados el 04-12-2026). Si hace falta una salida de humos nueva, suma de 250 a 600 €. Te damos un precio cerrado gratis después de ver tu casa."
+  },
+  {
+   "pregunta": "¿Termo de gas y calentador de gas son lo mismo?",
+   "respuesta": "Casi siempre, sí: lo que se llama «termo de gas» suele ser un calentador de gas, que calienta el agua al momento y no tiene depósito. El termo propiamente dicho guarda el agua caliente en un depósito y en las casas casi siempre es eléctrico."
+  },
+  {
+   "pregunta": "¿Se puede seguir poniendo un calentador atmosférico?",
+   "respuesta": "Dentro de casa, no: el RITE prohíbe los calentadores de gas de tipo B (atmosféricos) de hasta 70 kW, salvo en una zona exterior como una terraza o galería abierta, en una sala de máquinas o si son del tipo B3x. Dentro de casa hay que poner uno estanco."
+  },
+  {
+   "pregunta": "¿De cuántos litros tiene que ser mi calentador de gas?",
+   "respuesta": "De 11 litros para un baño y la cocina; de 14 litros si usas dos grifos a la vez; y de 16 o 17 litros si tienes dos baños que se usan a la vez."
+  },
+  {
+   "pregunta": "¿Quién puede instalar un calentador de gas?",
+   "respuesta": "Solo una empresa instaladora de gas habilitada, que hace la prueba de estanquidad y te entrega el certificado. Nosotros somos instaladores de gas autorizados."
+  },
+  {
+   "pregunta": "¿Cada cuánto hay que revisar el calentador de gas?",
+   "respuesta": "La instalación de gas se revisa cada 5 años. El calentador de una vivienda, cada 5 años si es de hasta 24,4 kW y cada 2 años si es más potente. No hay obligación de revisarlo cada año."
+  },
+  {
+   "pregunta": "¿En cuánto tiempo me instaláis el calentador de gas?",
+   "respuesta": "Te lo instalamos en el mismo día. Atendemos de lunes a domingo, las 24 horas."
+  },
+  {
+   "pregunta": "¿Cambiáis calentadores de gas por termos eléctricos?",
+   "respuesta": "Sí. Quitamos el calentador de gas y te instalamos un termo eléctrico de 30, 50, 80 o 100 litros. Puede compensarte si así te das de baja del gas."
+  },
+  {
+   "pregunta": "¿Qué hago si huele a gas en casa?",
+   "respuesta": "No toques interruptores ni enchufes, abre las ventanas, cierra la llave del gas y llama desde fuera de casa a urgencias de gas (Nedgia, 900 750 750) o al 112."
+  }
+ ]
+}

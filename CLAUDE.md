@@ -17,7 +17,7 @@ Verificación Google: meta zdP9y3TGjCzD-JXGiS8LiMLhERF7dDiIiGcl48r0n1A · Bing: 
 Formulario avisa a: el Hotmail de los 8 formularios de CF7 (confirmar)
 Titular: el de las legales vivas, que se publican tal cual (la dirección no cuadra: Finestrat con CP 46004, pendiente de Yama)
 Teléfono +34 666 171 391 · WhatsApp el mismo · correo administracion@valenciaservicios.com · 24 h (site.json, con su fuente)
-Servicios sí [?] / no [?] · Palabras prohibidas [?] · Con clics en 16 meses: 225 de 507 URL (2.521 clics)
+Servicios sí: gas (instaladores autorizados), cambiar gas por termo eléctrico, instalación en el mismo día; marcas Junkers/Bosch, Cointra, Ariston/Fleck (Yama, 04-12-2026) / no [?] · Palabras prohibidas [?] · Con clics en 16 meses: 225 de 507 URL (2.521 clics)
 Repositorio https://github.com/Yamarodriguez/valenciaservicios (público; rama main) · Netlify https://valenciaservicios.netlify.app (se publica solo al subir a main) · DNS y correo en OVH
 
 ## Origen
@@ -63,6 +63,7 @@ Título y descripción de Google de la portada nuevos (seo-aprobado.json, Yama 0
 Luego (Yama): listas por zonas solo de Valencia y H2/H3 con búsquedas de Valencia, sin título de Argentina: commit 8e3dafb, publicado.
 Termo eléctrico (Yama, 03-12-2026): competencia analizada; grupo A (10 páginas, 12 títulos) commit d0c5875, publicado en netlify.app (informes/termo.md); guía ampliada con más H2 en todas (diseno.json → termos_guia, src/data/termos-guia.json) commit b5ce0b6, publicada; las 4 tarjetas de servicios otra vez en las 10 rehechas, mejoradas (termos.json → servicios) commit e7f306d, rediseñadas y antes de las preguntas commit b6eef0b, publicadas; estudio de las 81 páginas y de la competencia en informes/termo.md; grupo B espera datos de Yama.
 Portada (Yama, 03-12-2026): H1 «Valencia Servicios: …», H2 «Servicios en Valencia» y «Servicios Valencia: …», sin Argentina, 8 preguntas frecuentes (FAQPage) y 4 H2 con búsquedas: commit 4e983f6, publicado.
+Calentador y termo de gas (Yama, 04-12-2026): página nueva /calentador-de-gas-valencia/ (src/data/gas.json, precios de mercado con fuente), en local sin commit: informes/gas.md.
 Siguiente: Fase 5 (formulario), en sesión nueva.
 Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), formulario, lista de redirecciones del plugin, captura DNS, logo,
 dirección del titular, mensaje de privacidad UE en AdSense.

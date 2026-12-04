@@ -1,0 +1,18 @@
+{
+ "slug": "calentador-de-gas-valencia",
+ "id": "nueva-gas",
+ "tipo": "page",
+ "nueva": true,
+ "title": "Calentador y termo de gas en Valencia",
+ "url": "https://www.valenciaservicios.com/calentador-de-gas-valencia/",
+ "menu": "menu-429",
+ "foto_destacada": "/img/2020/11/MANTENIMIENTO-TERMO-ELECTRICO-1024x1024.jpg",
+ "fecha": "2026-12-04 12:00:00",
+ "modificada": "2026-12-04 12:00:00",
+ "fecha_gmt": "2026-12-04 11:00:00",
+ "modificada_gmt": "2026-12-04 11:00:00",
+ "h1_es_titulo": false,
+ "blocks": [],
+ "elementor": [],
+ "_nota": "Página nueva (no viene de WordPress): Yama, 04-12-2026. Contenido en src/data/gas.json y src/components/Gas.astro."
+}

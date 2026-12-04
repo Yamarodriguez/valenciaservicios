@@ -191,3 +191,40 @@ body:has(.tn-guia-vieja) main .elementor-col-20 .elementor-widget-image img { ba
 body:has(.tn-guia-vieja) main .elementor-col-20 h3.elementor-heading-title { font-size: 1rem !important; color: var(--tinta) !important; }
 body:has(.tn-guia-vieja) main h2.elementor-heading-title { color: var(--tinta) !important; letter-spacing: -.01em; }
 body:has(.tn-guia-vieja) main .elementor-col-50 > .elementor-widget-wrap { border-radius: 14px; }
+
+/* =====================================================================
+   Página «Calentador y termo de gas en Valencia» (Yama, 04-12-2026): src/components/Gas.astro.
+   Usa los mismos bloques que las de termo; aquí, solo lo suyo.
+   ===================================================================== */
+.gas-hero-dibujo { display: flex; justify-content: center; }
+.gas-hero-dibujo svg { width: min(100%, 300px); height: auto; stroke: none; filter: drop-shadow(0 18px 30px rgba(0, 0, 0, .35)); }
+.gas-resumen { padding: 22px 26px; border-radius: var(--radio-g); background: linear-gradient(135deg, #f0f8f5 0%, #e8f3f4 100%); border: 1px solid var(--linea); }
+.gas-resumen h2 { font-size: clamp(1.2rem, 1rem + .6vw, 1.45rem) !important; }
+.gas-resumen-bloque { padding-bottom: 8px; }
+.gas-extras { margin: 0; display: grid; gap: 0; border: 1px solid var(--linea); border-radius: var(--radio-g); background: #fff; overflow: hidden; }
+.gas-extras div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 12px 18px; }
+.gas-extras div + div { border-top: 1px solid var(--linea); }
+.gas-extras dt { font-size: 15px; }
+.gas-extras dd { margin: 0; font-weight: 700; color: var(--tinta); white-space: nowrap; }
+.gas-puntos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.gas-averias { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.gas-averias .tn-caja h3 { margin-bottom: 6px; }
+.gas-averias .tn-caja p { margin: 0; font-size: 15px; color: var(--suave); }
+.gas-alerta { padding: 24px 28px; border-radius: var(--radio-g); background: #fff7ed; border: 1px solid #f3d3a8; border-left: 6px solid #e08a1e; }
+.gas-alerta ol { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
+.gas-alerta li { margin: 0; }
+.gas-sub-arriba { margin-top: 0 !important; }
+.gas-comparar th[scope="col"]:not(:first-child) { min-width: 180px; }
+.gas-marcas { display: flex; flex-wrap: wrap; gap: 12px; }
+.gas-marcas li { display: flex; flex-direction: column; gap: 4px; padding: 14px 20px; background: #fff; border: 1px solid var(--linea); border-radius: var(--radio-g); max-width: 420px; }
+.gas-marcas strong { font-size: 1.05rem; color: var(--tinta); }
+.gas-marcas span { font-size: 14px; color: var(--suave); }
+#revisiones, #averias, #servicios { scroll-margin-top: 90px; }
+@media (max-width: 900px) {
+  .gas-hero-dibujo svg { width: 200px; }
+}
+@media (max-width: 600px) {
+  .gas-puntos { grid-template-columns: 1fr; }
+  .gas-extras div { flex-direction: column; gap: 2px; }
+  .gas-resumen, .gas-alerta { padding: 18px; }
+}

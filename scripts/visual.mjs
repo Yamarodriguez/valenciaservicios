@@ -17,7 +17,7 @@ const TIPOS = [
   ['inicio', '/'], ['servicio', '/precio-contenedor-escombros-valencia/'], ['servicio-electricista', '/electricista-valencia/'],
   ['lienzo-argentina', '/instalacion/aire-acondicionado-santa-fe/'], ['lienzo-sin-pie', '/casas-prefabricadas-argentina/'],
   ['listado', '/instalacion/'], ['listado-pagina-2', '/instalacion/page/2/'], ['sin-elementor', '/fontanero-en-valencia/'],
-  ['termo', '/termo-electrico-alzira/'], ['termo-guia', '/termo-electrico-betera/'], ['contacto', '/contacto/'], ['legal', '/privacidad/'], ['404', '/esta-pagina-no-existe/'],
+  ['termo', '/termo-electrico-alzira/'], ['termo-guia', '/termo-electrico-betera/'], ['gas', '/calentador-de-gas-valencia/'], ['contacto', '/contacto/'], ['legal', '/privacidad/'], ['404', '/esta-pagina-no-existe/'],
 ];
 const VISTAS = [['1400', 1400, 900], ['1100', 1100, 900], ['390', 390, 800]];
 

@@ -100,6 +100,8 @@ const cruz = 'M6 6l12 12M18 6 6 18';
       ))}
     </div>
     <p class="tn-nota">{G.gas.nota}</p>
+    {/* Página nueva de gas (Yama, 04-12-2026): enlazada desde aquí para que se pueda llegar a ella */}
+    <a class="tn-mas" href={ok('/calentador-de-gas-valencia/')}>Calentador y termo de gas en Valencia: precio e instalación</a>
     <p class="tn-fuente">Fuentes: {cita([...new Set([...G.gas.termo.fuentes, ...G.gas.calentador.fuentes, ...G.gas.nota_fuentes])])}.</p>
   </section>
 
