@@ -73,7 +73,7 @@ const cruz = 'M6 6l12 12M18 6 6 18';
         <ul class="tn-lista">{G.duracion.senales.map((s) => <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d={icono} /></svg>{s.texto}</li>)}</ul>
         <p class="tn-fuente">Fuentes: {cita([...G.duracion.fuentes_texto, ...G.duracion.senales.flatMap((s) => s.fuentes)].filter((x, i, a) => a.indexOf(x) === i))}.</p>
       </div>
-      <div>
+      <div id="mantenimiento">
         <h2>{G.mantenimiento.titulo}</h2>
         <p>{G.mantenimiento.texto}</p>
         <dl class="tn-puntos">{G.mantenimiento.puntos.map((p) => <div><dt>{p.titulo}</dt><dd>{p.texto}</dd></div>)}</dl>

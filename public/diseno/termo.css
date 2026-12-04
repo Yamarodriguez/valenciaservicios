@@ -93,8 +93,28 @@
 .tn-boton-borde { background: transparent; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .7); }
 .tn-boton-borde:hover { background: rgba(255, 255, 255, .14); }
 
+/* Servicios: las 4 cajas de las páginas de siempre, en tarjetas */
+.tn-servicios { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.tn-servicios > li { display: flex; flex-direction: column; border: 1px solid var(--linea); border-radius: var(--radio-g); overflow: hidden; background: #fff; scroll-margin-top: 90px; transition: box-shadow .2s, transform .2s; }
+.tn-servicios > li:hover { box-shadow: 0 12px 28px rgba(15, 39, 45, .12); transform: translateY(-2px); }
+.tn-servicio-foto { aspect-ratio: 4 / 3; overflow: hidden; background: var(--claro); }
+.tn-servicio-foto picture { display: block; height: 100%; }
+.tn-servicio-foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tn-servicio-texto { display: flex; flex-direction: column; gap: 8px; padding: 18px 18px 20px; flex: 1; }
+.tn-servicio-texto h3 { margin: 0; font-size: 1.08rem; line-height: 1.3; color: var(--tinta); }
+.tn-servicio-texto p { margin: 0; font-size: 15px; color: var(--suave); }
+.tn-servicio-enlaces { margin-top: auto; padding-top: 8px; display: flex; flex-direction: column; align-items: stretch; gap: 8px; text-align: center; }
+.tn-servicio-enlaces .boton { font-size: 14px; padding: 10px 16px; justify-content: center; text-align: center; }
+#reparacion, #mantenimiento, #precios { scroll-margin-top: 90px; }
+
 @media (max-width: 1000px) {
-  .tn-precios { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tn-precios, .tn-servicios { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .tn-servicios { grid-template-columns: 1fr; }
+  .tn-servicios > li { flex-direction: row; }
+  .tn-servicio-foto { flex: none; width: 34%; aspect-ratio: auto; }
+  .tn-servicio-texto { padding: 14px; }
 }
 @media (max-width: 900px) {
   .tn-hero { grid-template-columns: 1fr; }

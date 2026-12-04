@@ -79,6 +79,49 @@
    "Hace años que no se revisa el ánodo de magnesio: con la cal del agua se gasta y el depósito se pica."
   ]
  },
+ "servicios": {
+  "_origen": "Las 4 cajas de las páginas de termo de siempre («Instalación de termo eléctrico en…», «Reparación de termo eléctrico…», «Servicio técnico de termo eléctrico en…», «Mantenimiento equipos de termo eléctrico…»), puestas otra vez en las 10 rehechas (Yama, 03-12-2026: «Sí, ponlas… pero mejóralas»). Mismas fotos y mismo contenido, mejor escrito; fuera las marcas de aire acondicionado (Mitsubishi, Daikin, Fujitsu, LG, Panasonic), que no son de termos. «Desde {desde}» y el plazo salen de precios.",
+  "titulo": "Servicios de termo eléctrico en {P}",
+  "intro": "Instalamos, reparamos y mantenemos termos eléctricos en {P}: en casas, locales comerciales y empresas.",
+  "items": [
+   {
+    "id": "instalacion",
+    "titulo": "Instalación de termo eléctrico en {P}",
+    "foto": "/img/2020/11/INSTALACION-TERMO-ELECTRICO-VALENCIA.jpg",
+    "texto": "Instalaciones certificadas desde {desde}, en {plazo}. Te explicamos todos los tipos de instalación y sus precios.",
+    "boton": "Ver la instalación",
+    "url": "/instalacion/termo-electrico-en-valencia/"
+  },
+   {
+    "id": "reparacion",
+    "titulo": "Reparación de termo eléctrico en {P}",
+    "foto": "/img/2020/11/REPARACION-TERMO-ELECTRICO-1024x1024.jpg",
+    "texto": "Si tu termo da problemas, llámanos antes de que la avería vaya a más: detectarla a tiempo puede ahorrarte comprar uno nuevo.",
+    "boton": "Pedir una reparación",
+    "url": "/contacto/",
+    "mas": "Cuándo llamar al técnico",
+    "mas_url": "#reparacion"
+  },
+   {
+    "id": "servicio-tecnico",
+    "titulo": "Servicio técnico de termo eléctrico en {P}",
+    "foto": "/img/2020/11/SERVICIO-TECNICO-TERMO-ELECTRICO-1024x1024.jpg",
+    "texto": "Contamos con especialistas en reparación de termos eléctricos de las gamas doméstica, comercial e industrial.",
+    "boton": "Pedir servicio técnico",
+    "url": "/contacto/"
+  },
+   {
+    "id": "mantenimiento",
+    "titulo": "Mantenimiento de termos eléctricos en {P}",
+    "foto": "/img/2020/11/MANTENIMIENTO-TERMO-ELECTRICO-1024x1024.jpg",
+    "texto": "Tarifas de mantenimiento para tu vivienda, local comercial o empresa (naves industriales, oficinas…), con amplia experiencia en termos eléctricos.",
+    "boton": "Pedir tarifas",
+    "url": "/contacto/",
+    "mas": "Qué mantenimiento necesita un termo",
+    "mas_url": "#mantenimiento"
+  }
+  ]
+ },
  "paginas": {
   "_nota": "Una entrada por página rehecha. pueblo: como se escribe; enfoque: pueblo (venta, instalación y reparación), instalacion o tienda; cerca: páginas de termo de pueblos cercanos (comarca), que ya existen.",
   "termo-electrico-castellon-de-la-plana": {

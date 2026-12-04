@@ -168,3 +168,20 @@ Archivos:
 - src/lib/termos.ts: guiaDe.
 - public/diseno/termo.css.
 - Interruptor: diseno.json → termos_guia.
+
+## Las 4 cajas de servicios, otra vez en las 10 rehechas (03-12-2026)
+
+Pedido por Yama («Sí, ponlas… pero mejóralas»). Estado: en local, sin commit.
+
+En las páginas de siempre hay 4 cajas: instalación, reparación, servicio técnico y mantenimiento. Al rehacer las 10 se habían repartido en otras secciones; ahora vuelven, arriba (después de los sellos), con el título «Servicios de termo eléctrico en [pueblo]».
+
+Mejoras:
+
+- Tarjetas con la misma foto de antes, título con el pueblo, texto más claro y botón.
+- Textos sacados de las cajas originales, sin erratas, con el precio «desde 70 €» y el plazo de la propia web.
+- Fuera las marcas de aire acondicionado (Mitsubishi, Daikin, Fujitsu, LG, Panasonic).
+- Enlaces a la parte de la página que toca: «Cuándo llamar al técnico» (solo en las 8 de pueblo) y «Qué mantenimiento necesita un termo» (la guía). En la página de instalación, el botón lleva a sus precios.
+- En el móvil, foto a la izquierda y texto a la derecha.
+
+Archivos: src/data/termos.json → servicios; src/components/Termo.astro; public/diseno/termo.css.
+Comprobaciones: todo, todo:visual y auditar a 0.
