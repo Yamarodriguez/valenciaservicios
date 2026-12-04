@@ -171,7 +171,7 @@ Archivos:
 
 ## Las 4 cajas de servicios, otra vez en las 10 rehechas (03-12-2026)
 
-Pedido por Yama («Sí, ponlas… pero mejóralas»). Estado: en local, sin commit.
+Pedido por Yama («Sí, ponlas… pero mejóralas»). Estado: commit e7f306d en main, publicado en netlify.app (noindex).
 
 En las páginas de siempre hay 4 cajas: instalación, reparación, servicio técnico y mantenimiento. Al rehacer las 10 se habían repartido en otras secciones; ahora vuelven, arriba (después de los sellos), con el título «Servicios de termo eléctrico en [pueblo]».
 
