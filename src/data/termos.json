@@ -1,9 +1,9 @@
 {
  "_nota": "Páginas de termo eléctrico rehechas para Google (Yama, 03-12-2026: «Sí, hazlas», grupo A de informes/termo.md). Las pinta src/components/Termo.astro con diseno.json → termos_nuevos. Todo lo que se dice sale de la web viva (cada bloque lleva su _origen) o de fuentes abiertas citadas. Títulos y descripciones de Google: src/data/seo-aprobado.json.",
  "precios": {
-  "_origen": "Fichas «Termo eléctrico 30/50/80/100 litros · Garantía de 2 y 5 años · 125/149/175/199 €» de las páginas de termos y bloque «Precio Instalación de termo eléctrico · Desde 70/85/110/120 €» de /instalacion/termo-electrico-en-valencia/. «Tu termo en menos de 24 hs» y el precio final cerrado tras la visita, de esa misma página.",
+  "_origen": "Fichas «Termo eléctrico 30/50/80/100 litros · Garantía de 2 y 5 años · 125/149/175/199 €» de las páginas de termos y bloque «Precio Instalación de termo eléctrico · Desde 70/85/110/120 €» de /instalacion/termo-electrico-en-valencia/. Plazo: la web decía «Tu termo en menos de 24 hs»; Yama, 04-12-2026: instaláis en el mismo día. El precio final cerrado tras la visita, de esa misma página.",
   "garantia": "Garantía de 2 y 5 años",
-  "plazo": "menos de 24 horas",
+  "plazo": "el mismo día",
   "filas": [
    {
     "litros": 30,

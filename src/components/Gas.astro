@@ -20,6 +20,13 @@ const whatsapp = `https://wa.me/${site.whatsapp}`;
 const icono = 'M5 12l4.5 4.5L19 7';
 const cruz = 'M6 6l12 12M18 6 6 18';
 const servicios = G.servicios.items.map((s: any) => ({ ...s, url: ok(s.url) }));
+// Fotos de licencia libre (Yama, 04-12-2026): las CC BY / CC BY-SA piden el autor, la licencia y
+// el enlace: van en la línea «Fotos» del final, solo las que salen en la página.
+const F = G.fotos;
+const creditos = new Map(F.creditos.map((c) => [c.id, c]));
+const fotosUsadas = [F.hero.credito, ...servicios.map((s: any) => s.credito), F.tipoGas.credito, F.revisiones.credito]
+  .filter((x, i, a) => x && a.indexOf(x) === i)
+  .map((id) => { const c = creditos.get(id); if (!c) throw new Error(`Gas: crédito de foto ${id} no existe`); return c; });
 ---
 <div class="termo-nuevo gas-nuevo">
   <section class="tn-hero">
@@ -32,26 +39,7 @@ const servicios = G.servicios.items.map((s: any) => ({ ...s, url: ok(s.url) }));
         <a class="tn-whatsapp" href={whatsapp}>o escríbenos por WhatsApp</a>
       </div>
     </div>
-    <div class="gas-hero-dibujo" aria-hidden="true">
-      <svg viewBox="0 0 320 360" role="presentation">
-        <defs>
-          <linearGradient id="gas-cuerpo" x1="0" x2="1"><stop offset="0" stop-color="#ffffff" /><stop offset="1" stop-color="#e4ecec" /></linearGradient>
-          <linearGradient id="gas-llama" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1f6fd1" /><stop offset=".55" stop-color="#3fa0ff" /><stop offset="1" stop-color="#bfe3ff" /></linearGradient>
-        </defs>
-        <rect x="138" y="8" width="44" height="40" rx="8" fill="#cfd9da" />
-        <rect x="150" y="0" width="20" height="16" rx="4" fill="#b7c4c5" />
-        <rect x="70" y="44" width="180" height="250" rx="22" fill="url(#gas-cuerpo)" />
-        <rect x="70" y="44" width="180" height="250" rx="22" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2" />
-        <rect x="104" y="84" width="112" height="46" rx="10" fill="#14353d" />
-        <text x="160" y="116" text-anchor="middle" font-size="26" font-weight="700" fill="#7fe0c4" font-family="Manrope, system-ui, sans-serif">42°</text>
-        <circle cx="128" cy="160" r="13" fill="#d7e1e2" /><circle cx="192" cy="160" r="13" fill="#d7e1e2" />
-        <circle cx="128" cy="160" r="5" fill="#9fb0b2" /><circle cx="192" cy="160" r="5" fill="#9fb0b2" />
-        <rect x="112" y="196" width="96" height="72" rx="14" fill="#0f272d" />
-        <path d="M160 258c-17 0-26-11-26-24 0-15 13-22 15-36 9 7 10 16 9 22 4-4 7-10 7-17 13 9 21 20 21 31 0 13-10 24-26 24z" fill="url(#gas-llama)" />
-        <rect x="100" y="294" width="14" height="40" rx="4" fill="#b7c4c5" /><rect x="153" y="294" width="14" height="52" rx="4" fill="#e0b44c" /><rect x="206" y="294" width="14" height="40" rx="4" fill="#b7c4c5" />
-        <rect x="96" y="330" width="22" height="12" rx="3" fill="#3f7fd8" /><rect x="202" y="330" width="22" height="12" rx="3" fill="#d8563f" />
-      </svg>
-    </div>
+    <div class="tn-hero-foto gas-hero-foto"><Foto src={F.hero.src} alt={F.hero.alt} prioridad sizes="(max-width: 900px) 70vw, 380px" /></div>
   </section>
 
   <ul class="tn-sellos">
@@ -131,6 +119,7 @@ const servicios = G.servicios.items.map((s: any) => ({ ...s, url: ok(s.url) }));
       <div>
         <h2>{G.tipoGas.titulo}</h2>
         <p>{G.tipoGas.texto}</p>
+        <figure class="gas-foto"><Foto src={F.tipoGas.src} alt={F.tipoGas.alt} sizes="(max-width: 900px) 95vw, 560px" /><figcaption>{F.tipoGas.pie}</figcaption></figure>
         <p class="tn-fuente">Fuentes: {cita(G.tipoGas.fuentes)}.</p>
       </div>
       <div>
@@ -153,6 +142,7 @@ const servicios = G.servicios.items.map((s: any) => ({ ...s, url: ok(s.url) }));
   <section class="tn-bloque" id="revisiones">
     <h2>{G.revisiones.titulo}</h2>
     <p class="tn-intro">{G.revisiones.texto}</p>
+    <figure class="gas-foto gas-foto-ancha"><Foto src={F.revisiones.src} alt={F.revisiones.alt} sizes="(max-width: 900px) 95vw, 1100px" /><figcaption>{F.revisiones.pie}</figcaption></figure>
     <div class="tn-tabla-envoltura">
       <table class="tn-tabla">
         <thead><tr><th scope="col">Qué se revisa</th><th scope="col">Cada cuánto</th><th scope="col">Quién</th></tr></thead>
@@ -222,10 +212,10 @@ const servicios = G.servicios.items.map((s: any) => ({ ...s, url: ok(s.url) }));
     <ul class="tn-servicios">
       {servicios.map((s: any) => (
         <li id={'servicio-' + s.id}>
-          <div class="tn-servicio-foto"><Foto src={s.foto} alt={s.titulo} sizes="(max-width: 600px) 34vw, 220px" /></div>
+          <div class="tn-servicio-foto"><Foto src={s.foto} alt={s.alt ?? s.titulo}sizes="(max-width: 600px) 34vw, 220px" /></div>
           <div class="tn-servicio-texto">
             <span class="tn-servicio-etiqueta">{s.etiqueta}</span>
-            <h3>{s.titulo}</h3>
+            <h2 class="tn-servicio-titulo">{s.titulo}</h2>
             <p>{s.texto}</p>
             <div class="tn-servicio-enlaces">
               <a class="tn-servicio-ir" href={s.url}>{s.boton}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
@@ -259,4 +249,5 @@ const servicios = G.servicios.items.map((s: any) => ({ ...s, url: ok(s.url) }));
   </section>
 
   <p class="tn-bloque tn-fuentes">Información de: {[...usadas].map((id, i) => { const f = fuentes.get(id)!; return <>{i > 0 && ' · '}<a href={f.url} rel="nofollow noopener" target="_blank">{f.nombre}</a></>; })}.</p>
+  <p class="tn-bloque tn-fuentes gas-creditos">Fotos (tamaño reducido): {fotosUsadas.map((c, i) => <>{i > 0 && ' · '}<a href={c.url} rel="nofollow noopener" target="_blank">{c.autor}</a>, {c.licencia_url ? <a href={c.licencia_url} rel="nofollow noopener license" target="_blank">{c.licencia}</a> : c.licencia}, {c.origen}</>)}.</p>
 </div>

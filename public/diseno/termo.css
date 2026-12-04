@@ -104,7 +104,7 @@
 .tn-servicios > li:hover .tn-servicio-foto img { transform: scale(1.04); }
 .tn-servicio-texto { display: flex; flex-direction: column; gap: 8px; padding: 22px 24px; }
 .tn-servicio-etiqueta { align-self: flex-start; padding: 3px 10px; border-radius: 99px; background: var(--claro); color: var(--acento); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
-.tn-servicio-texto h3 { margin: 2px 0 0; font-size: 1.15rem; line-height: 1.3; color: var(--tinta); }
+.tn-servicio-texto h3, .termo-nuevo .tn-servicio-texto .tn-servicio-titulo { margin: 2px 0 0; font-size: 1.15rem; letter-spacing: 0; line-height: 1.3; color: var(--tinta); }
 .tn-servicio-texto p { margin: 0; font-size: 15px; line-height: 1.55; color: var(--suave); }
 .tn-servicio-enlaces { margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; }
 .tn-servicio-ir { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: 15px; color: var(--acento); text-decoration: none; }
@@ -122,7 +122,7 @@
   .tn-servicios > li { grid-template-columns: 34% minmax(0, 1fr); }
   .tn-servicio-foto img { min-height: 0; }
   .tn-servicio-texto { padding: 16px 16px 16px 18px; }
-  .tn-servicio-texto h3 { font-size: 1.02rem; }
+  .tn-servicio-texto h3, .termo-nuevo .tn-servicio-texto .tn-servicio-titulo { font-size: 1.02rem; }
 }
 @media (max-width: 900px) {
   .tn-hero { grid-template-columns: 1fr; }
@@ -192,12 +192,23 @@ body:has(.tn-guia-vieja) main .elementor-col-20 h3.elementor-heading-title { fon
 body:has(.tn-guia-vieja) main h2.elementor-heading-title { color: var(--tinta) !important; letter-spacing: -.01em; }
 body:has(.tn-guia-vieja) main .elementor-col-50 > .elementor-widget-wrap { border-radius: 14px; }
 
+/* Marcas de termos (Yama, 04-12-2026) */
+.tn-marcas { display: flex; flex-wrap: wrap; gap: 12px; }
+.tn-marcas li { padding: 14px 26px; background: #fff; border: 1px solid var(--linea); border-radius: var(--radio-g); font-weight: 700; font-size: 1.05rem; color: var(--tinta); box-shadow: 0 1px 2px rgba(15, 39, 45, .05); }
+#cambiar-gas { scroll-margin-top: 90px; }
+
 /* =====================================================================
    Página «Calentador y termo de gas en Valencia» (Yama, 04-12-2026): src/components/Gas.astro.
    Usa los mismos bloques que las de termo; aquí, solo lo suyo.
    ===================================================================== */
-.gas-hero-dibujo { display: flex; justify-content: center; }
-.gas-hero-dibujo svg { width: min(100%, 300px); height: auto; stroke: none; filter: drop-shadow(0 18px 30px rgba(0, 0, 0, .35)); }
+/* Fotos de licencia libre (Yama, 04-12-2026: «agregarle fotos»): src/data/gas.json → fotos */
+.gas-hero-foto { display: flex; justify-content: center; }
+.gas-hero-foto img { display: block; width: auto; max-width: 100%; max-height: 440px; object-fit: cover; }
+.gas-foto { margin: 18px 0 8px; }
+.gas-foto img { display: block; width: 100%; height: auto; border-radius: var(--radio-g); box-shadow: 0 1px 2px rgba(15, 39, 45, .06), 0 6px 18px rgba(15, 39, 45, .08); }
+.gas-foto figcaption { margin-top: 8px; font-size: 13.5px; color: var(--suave); }
+.gas-foto-ancha { max-width: 680px; }
+.gas-creditos { padding-top: 0 !important; }
 .gas-resumen { padding: 22px 26px; border-radius: var(--radio-g); background: linear-gradient(135deg, #f0f8f5 0%, #e8f3f4 100%); border: 1px solid var(--linea); }
 .gas-resumen h2 { font-size: clamp(1.2rem, 1rem + .6vw, 1.45rem) !important; }
 .gas-resumen-bloque { padding-bottom: 8px; }
@@ -221,7 +232,7 @@ body:has(.tn-guia-vieja) main .elementor-col-50 > .elementor-widget-wrap { borde
 .gas-marcas span { font-size: 14px; color: var(--suave); }
 #revisiones, #averias, #servicios { scroll-margin-top: 90px; }
 @media (max-width: 900px) {
-  .gas-hero-dibujo svg { width: 200px; }
+  .gas-hero-foto img { max-height: 320px; }
 }
 @media (max-width: 600px) {
   .gas-puntos { grid-template-columns: 1fr; }

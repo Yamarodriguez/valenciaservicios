@@ -30,6 +30,16 @@
    "id": "quees",
    "nombre": "que.es, «Instalación termos eléctricos en Valencia» (29-10-2024)",
    "url": "https://www.que.es/2024/10/29/termos-electricos-valencia/"
+  },
+  {
+   "id": "cronoshare-valencia",
+   "nombre": "Cronoshare, «Instalar o cambiar termo eléctrico en Valencia» (peticiones de clientes)",
+   "url": "https://www.cronoshare.com/servicios/instalar-cambiar-termo-electrico/valencia/valencia"
+  },
+  {
+   "id": "rd919",
+   "nombre": "BOE, Reglamento técnico de distribución y utilización de combustibles gaseosos (RD 919/2006)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-15345"
   }
  ],
  "instalacion": {
@@ -226,6 +236,39 @@
    "quees"
   ]
  },
+ "cambio": {
+  "_origen": "Yama, 04-12-2026: «Si cambiáis calentadores de gas por termos: sí» y «Si instaláis en el mismo día: sí»; sois instaladores de gas autorizados. Lo que se pide en Valencia, de las peticiones de Cronoshare (retirar el tubo de gas y la salida de humos); quién puede tocar el gas, del RD 919/2006.",
+  "titulo": "Cambiar el calentador de gas por un termo eléctrico",
+  "texto": "Es de lo que más se pide en Valencia, y lo hacemos: quitamos tu calentador de gas y te ponemos un termo eléctrico en el mismo día. Como somos instaladores de gas autorizados, también dejamos la toma de gas cerrada como manda la norma.",
+  "pasos": [
+   {
+    "titulo": "Eliges los litros",
+    "texto": "El termo da el agua caliente que cabe en su depósito: te ayudamos a elegir entre 30, 50, 80 y 100 litros."
+   },
+   {
+    "titulo": "Quitamos el calentador de gas",
+    "texto": "Retiramos el aparato, su tubo de gas y su salida de humos, y dejamos la toma de gas cerrada."
+   },
+   {
+    "titulo": "Instalamos el termo",
+    "texto": "Lo colgamos y lo conectamos al agua y a un enchufe cercano."
+   },
+   {
+    "titulo": "Lo ponemos en marcha",
+    "texto": "En el mismo día, y te explicamos cómo usarlo."
+   }
+  ],
+  "nota": "Con el termo eléctrico ya no hay humos en casa ni revisión obligatoria del calentador.",
+  "fuentes": [
+   "cronoshare-valencia",
+   "rd919",
+   "ocu"
+  ],
+  "enlace": {
+   "texto": "¿Prefieres seguir con gas? Calentador y termo de gas en Valencia",
+   "url": "/calentador-de-gas-valencia/"
+  }
+ },
  "posicion": {
   "titulo": "Termo eléctrico vertical u horizontal",
   "texto": "El vertical es el más común y el que se recomienda. El horizontal se pone cuando el espacio no deja otra opción: en un falso techo, encima de un armario o en un hueco bajo.",
@@ -238,6 +281,17 @@
    "texto": "Ver termos eléctricos horizontales",
    "url": "/termo-electrico-horizontal/"
   }
+ },
+ "marcas": {
+  "_origen": "Yama, 04-12-2026: marcas con las que trabajáis.",
+  "titulo": "Marcas de termos eléctricos que instalamos",
+  "texto": "Instalamos y reparamos termos eléctricos de estas marcas:",
+  "lista": [
+   "Ariston",
+   "Fleck",
+   "Junkers (Bosch)",
+   "Cointra"
+  ]
  },
  "preguntas": [
   {
@@ -277,6 +331,18 @@
     "ocu",
     "consumer"
    ]
+  },
+  {
+   "pregunta": "¿Cambiáis el calentador de gas por un termo eléctrico?",
+   "respuesta": "Sí: quitamos el calentador de gas con su tubo y su salida de humos, dejamos la toma de gas cerrada (somos instaladores de gas autorizados) y te instalamos el termo eléctrico en el mismo día.",
+   "fuentes": [
+    "rd919"
+   ]
+  },
+  {
+   "pregunta": "¿Con qué marcas de termos eléctricos trabajáis?",
+   "respuesta": "Instalamos y reparamos termos eléctricos de Ariston, Fleck, Junkers (Bosch) y Cointra.",
+   "fuentes": []
   }
  ]
 }

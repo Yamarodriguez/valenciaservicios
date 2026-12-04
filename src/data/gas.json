@@ -68,6 +68,76 @@
    "url": "https://climelectric.com/calentadores-de-gas-valencia"
   }
  ],
+ "fotos": {
+  "_nota": "Fotos de licencia libre (Yama, 04-12-2026: «agregarle fotos con nombres seoptimizados»; bajada aprobada: «Sí, bájalas»). Reducidas de tamaño y sin datos EXIF; nombre del fichero cambiado. Las CC BY / CC BY-SA llevan su crédito en la línea «Fotos» del final de la página. Descartada: Gas_meter.JPG (contador de EE. UU./Canadá, en pies cúbicos).",
+  "hero": {
+   "src": "/img/2026/12/instalacion-calentador-gas-valencia.jpg",
+   "alt": "Aparato de gas Junkers colgado en la pared, con las tomas de gas y agua por debajo",
+   "credito": "pixabay-pared"
+  },
+  "tipoGas": {
+   "src": "/img/2026/12/bombonas-butano-calentador-gas.jpg",
+   "alt": "Bombonas de butano naranjas en un balcón",
+   "pie": "Bombonas de butano en un balcón de Salobre (Albacete).",
+   "credito": "anidae"
+  },
+  "revisiones": {
+   "src": "/img/2026/12/revision-calentador-gas-camara-combustion.jpg",
+   "alt": "Cámara de combustión de un aparato de gas abierta durante su revisión",
+   "pie": "Cámara de combustión de un aparato de gas, abierta para la revisión.",
+   "credito": "vitodens"
+  },
+  "creditos": [
+   {
+    "id": "pixabay-pared",
+    "autor": "reverent",
+    "licencia": "Licencia de Pixabay",
+    "licencia_url": "https://pixabay.com/service/license-summary/",
+    "origen": "Pixabay",
+    "url": "https://pixabay.com/photos/heating-water-heater-bulge-gas-706945/"
+   },
+   {
+    "id": "pixabay-abierta",
+    "autor": "reverent",
+    "licencia": "Licencia de Pixabay",
+    "licencia_url": "https://pixabay.com/service/license-summary/",
+    "origen": "Pixabay",
+    "url": "https://pixabay.com/photos/heating-gas-boiler-cerapur-junkers-706956/"
+   },
+   {
+    "id": "old-copper",
+    "autor": "Afbeelding4",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
+    "origen": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_copper.jpg"
+   },
+   {
+    "id": "mora",
+    "autor": "Juan de Vojníkov",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.es",
+    "origen": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Karma_Mora_typ_PO_35_detail_006.JPG"
+   },
+   {
+    "id": "vitodens",
+    "autor": "Bin im Garten",
+    "licencia": "dominio público",
+    "licencia_url": "",
+    "origen": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Brennkammer_einer_Kleinfeuerungsanlage_Viallant_Vitodens_200-1.jpg"
+   },
+   {
+    "id": "anidae",
+    "autor": "Anidae",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+    "origen": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Balcony_with_butane_cylinders_in_Salobre,_Albacete.jpg"
+   }
+  ]
+ },
  "hero": {
   "h1": "Calentador y termo de gas en Valencia: instalación, cambio y reparación",
   "entrada": "Instalamos, cambiamos y reparamos calentadores de gas en Valencia: estancos de bajo NOx para gas natural, butano o propano. Somos instaladores de gas autorizados, te lo instalamos en el mismo día y te dejamos el certificado. Presupuesto gratis y sin compromiso."
@@ -498,30 +568,36 @@
     "id": "instalacion",
     "etiqueta": "Instalación",
     "titulo": "Instalación de calentador de gas en Valencia",
-    "foto": "/img/2020/11/MANTENIMIENTO-TERMO-ELECTRICO-1024x1024.jpg",
+    "foto": "/img/2026/12/calentador-gas-nuevo-por-dentro.jpg",
     "texto": "Instalamos tu calentador estanco en el mismo día, con la prueba de estanquidad y el certificado.",
     "boton": "Pedir presupuesto",
-    "url": "/contacto/"
+    "url": "/contacto/",
+    "alt": "Aparato de gas Junkers abierto por dentro: quemador, válvula de gas y tubos de cobre",
+    "credito": "pixabay-abierta"
    },
    {
     "id": "cambio",
     "etiqueta": "Cambio",
     "titulo": "Cambiar un calentador atmosférico por uno estanco",
-    "foto": "/img/2020/11/SERVICIO-TECNICO-TERMO-ELECTRICO-1024x1024.jpg",
+    "foto": "/img/2026/12/cambio-calentador-gas-antiguo.jpg",
     "texto": "Si la inspección de los 5 años te pide cambiarlo, lo hacemos en el mismo sitio y con su salida de humos.",
     "boton": "Pedir presupuesto",
-    "url": "/contacto/"
+    "url": "/contacto/",
+    "alt": "Calentador de gas antiguo sin la tapa: intercambiador de cobre, quemador y mandos",
+    "credito": "old-copper"
    },
    {
     "id": "reparacion",
     "etiqueta": "Reparación",
     "titulo": "Reparación de calentadores de gas en Valencia",
-    "foto": "/img/2020/11/REPARACION-TERMO-ELECTRICO-1024x1024.jpg",
+    "foto": "/img/2026/12/reparacion-calentador-gas-quemador.jpg",
     "texto": "No enciende, se apaga o no calienta bastante: lo revisamos y lo arreglamos.",
     "boton": "Pedir una reparación",
     "url": "/contacto/",
     "mas": "Averías más comunes",
-    "mas_url": "#averias"
+    "mas_url": "#averias",
+    "alt": "Llama azul en el quemador de un calentador de gas",
+    "credito": "mora"
    },
    {
     "id": "a-electrico",

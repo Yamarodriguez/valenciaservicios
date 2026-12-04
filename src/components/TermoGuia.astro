@@ -13,6 +13,8 @@ import { guia as G, preguntasGuia, euros, type GuiaTermo } from '../lib/termos';
 interface Props { g: GuiaTermo; completa?: boolean }
 const { g, completa = false } = Astro.props as Props;
 const en = g.lugar ? ` en ${g.lugar}` : '';
+// Solo con el pueblo si es de Valencia (los de fuera: sin confirmar que se trabaje allí)
+const enV = g.enValencia && g.lugar ? en : '';
 const conPrecios = completa && g.enValencia;
 const fuentes = new Map(G.fuentes.map((f) => [f.id, f]));
 const usadas = new Set<string>();
@@ -35,7 +37,7 @@ const cruz = 'M6 6l12 12M18 6 6 18';
   {conPrecios && (
     <section class="tn-bloque" id="precios">
       <h2>Precio del termo eléctrico con instalación{en}</h2>
-      <p class="tn-intro">Precio del termo y de su instalación según los litros, en {T.precios.plazo}. Para darte un precio final cerrado, uno de nuestros instaladores visita antes tu casa y comprueba que el termo se puede instalar en el sitio que quieres.</p>
+      <p class="tn-intro">Precio del termo y de su instalación según los litros; te lo instalamos en {T.precios.plazo}. Para darte un precio final cerrado, uno de nuestros instaladores visita antes tu casa y comprueba que el termo se puede instalar en el sitio que quieres.</p>
       <div class="tn-tabla-envoltura">
         <table class="tn-tabla">
           <thead><tr><th scope="col">Capacidad</th><th scope="col">Para</th><th scope="col">Termo</th><th scope="col">Instalación</th></tr></thead>
@@ -105,11 +107,28 @@ const cruz = 'M6 6l12 12M18 6 6 18';
     <p class="tn-fuente">Fuentes: {cita([...new Set([...G.gas.termo.fuentes, ...G.gas.calentador.fuentes, ...G.gas.nota_fuentes])])}.</p>
   </section>
 
-  <section class="tn-bloque">
+  <section class="tn-bloque" id="cambiar-gas">
+    <h2>{G.cambio.titulo}{enV}</h2>
+    <p class="tn-intro">{G.cambio.texto}</p>
+    <ol class="tn-pasos">
+      {G.cambio.pasos.map((p, i) => <li><span class="tn-num">{i + 1}</span><div><h3>{p.titulo}</h3><p>{p.texto}</p></div></li>)}
+    </ol>
+    <p class="tn-nota">{G.cambio.nota}</p>
+    <a class="tn-mas" href={ok(G.cambio.enlace.url)}>{G.cambio.enlace.texto}</a>
+    <p class="tn-fuente">Fuentes: {cita(G.cambio.fuentes)}.</p>
+  </section>
+
+  <section class="tn-bloque tn-claro">
     <h2>{G.posicion.titulo}</h2>
     <p class="tn-intro">{G.posicion.texto}</p>
     <a class="tn-mas" href={G.posicion.enlace.url}>{G.posicion.enlace.texto}</a>
     <p class="tn-fuente">Fuentes: {cita(G.posicion.fuentes)}.</p>
+  </section>
+
+  <section class="tn-bloque">
+    <h2>{G.marcas.titulo}</h2>
+    <p class="tn-intro">{G.marcas.texto}</p>
+    <ul class="tn-marcas">{G.marcas.lista.map((m) => <li>{m}</li>)}</ul>
   </section>
 
   {completa && (

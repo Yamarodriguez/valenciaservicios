@@ -18,7 +18,7 @@ En las búsquedas manda «calentador de gas». «Termo de gas» casi no tiene p�
 
 ## Qué tiene la página
 
-1. **Arriba:** H1 «Calentador y termo de gas en Valencia: instalación, cambio y reparación», botones y un dibujo de un calentador (no hay fotos de gas en la web).
+1. **Arriba:** H1 «Calentador y termo de gas en Valencia: instalación, cambio y reparación», botones y una foto de un aparato de gas colgado en la pared.
 2. **Sellos:** instaladores autorizados, mismo día, 24 h, presupuesto gratis.
 3. **Lo esencial en 30 segundos:** resumen corto, pensado para los buscadores con IA (AEO).
 4. **17 H2 más:**
@@ -81,3 +81,22 @@ Se enlaza desde el apartado «Termo eléctrico o calentador de gas» de la guía
 - scripts/visual.mjs: ya mira esta página.
 
 Comprobaciones: todo, todo:visual y auditar a 0.
+
+## Fotos (04-12-2026)
+
+Yama: «la página de calentador a gas no tiene ninguna foto, agregarle fotos con nombres seoptimizados». Se bajaron 7 fotos de licencia libre (Yama: «Sí, bájalas»), se miraron una a una y se pusieron 6. Están reducidas de tamaño, sin datos de la cámara, en public/img/2026/12/:
+
+| Fichero | Dónde sale | Autor y licencia |
+|---|---|---|
+| instalacion-calentador-gas-valencia.jpg | Arriba (y la imagen al compartir la página) | reverent, Pixabay |
+| calentador-gas-nuevo-por-dentro.jpg | Tarjeta «Instalación» | reverent, Pixabay |
+| cambio-calentador-gas-antiguo.jpg | Tarjeta «Cambio» | Afbeelding4, CC BY-SA 4.0, Wikimedia Commons |
+| reparacion-calentador-gas-quemador.jpg | Tarjeta «Reparación» | Juan de Vojníkov, CC BY-SA 3.0, Wikimedia Commons |
+| revision-calentador-gas-camara-combustion.jpg | «Revisiones obligatorias» | Bin im Garten, dominio público, Wikimedia Commons |
+| bombonas-butano-calentador-gas.jpg | «Gas natural, butano o propano» | Anidae, CC BY 4.0, Wikimedia Commons |
+
+- La tarjeta «De gas a eléctrico» sigue con la foto de termo eléctrico de la web, porque habla de eso.
+- Cada foto lleva un texto alternativo con lo que se ve. Las dos de Junkers son calderas, por eso dicen «aparato de gas».
+- Al final de la página hay una línea «Fotos» con el autor, la licencia y el enlace, como piden las licencias CC.
+- Descartada: la foto del contador de gas, que es de Estados Unidos o Canadá (mide en pies cúbicos).
+- Cuando tengas fotos de vuestros trabajos, se cambian en src/data/gas.json → fotos y servicios.

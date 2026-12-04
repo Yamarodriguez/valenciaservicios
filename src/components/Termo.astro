@@ -51,7 +51,7 @@ const entrada = tienda
   : `Vendemos, instalamos y reparamos termos eléctricos en ${P}. Instalación desde ${desde}, en ${T.precios.plazo}, retirando el termo antiguo. Presupuesto gratis y sin compromiso.`;
 const sellos = [
   { fuerte: `Desde ${desde}`, texto: 'la instalación' },
-  { fuerte: '< 24 h', texto: 'tu termo instalado' },
+  { fuerte: 'Mismo día', texto: 'tu termo instalado' },
   { fuerte: '2 y 5 años', texto: 'de garantía' },
   { fuerte: 'Gratis', texto: 'el presupuesto' },
 ];
@@ -160,7 +160,7 @@ const cruz = 'M6 6l12 12M18 6 6 18';
           <div class="tn-servicio-foto"><Foto src={s.foto} alt={s.titulo} sizes="(max-width: 600px) 34vw, 220px" /></div>
           <div class="tn-servicio-texto">
             <span class="tn-servicio-etiqueta">{s.etiqueta}</span>
-            <h3>{s.titulo}</h3>
+            <h2 class="tn-servicio-titulo">{s.titulo}</h2>
             <p>{s.texto}</p>
             <div class="tn-servicio-enlaces">
               <a class="tn-servicio-ir" href={s.url}>{s.boton}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>

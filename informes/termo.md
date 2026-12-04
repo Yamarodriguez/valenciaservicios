@@ -283,3 +283,16 @@ Lo que nosotros tenemos y casi nadie:
 Ninguno da todo junto. Con los 6 que se pueden hacer ya, nuestras páginas serían las más completas de los resultados.
 
 Detalle de cada página de la competencia, con sus H2 y precios: en el informe del agente, fuera del proyecto (scratchpad/serp-termo-valencia.md).
+
+## Marcas, cambio de gas a eléctrico y mismo día (04-12-2026)
+
+Yama confirmó: «Si cambiáis calentadores de gas por termos: sí», «Si instaláis en el mismo día: sí», marcas Junkers/Bosch, Cointra y Ariston/Fleck. Con eso («Sí, añádelos»), en las 80 páginas de termo:
+
+- H2 nuevo **«Cambiar el calentador de gas por un termo eléctrico»**, con el pueblo solo si es de Valencia: 4 pasos, una nota y un enlace a la página de gas. Fuentes: Cronoshare Valencia y el reglamento de gas (RD 919/2006).
+- H2 nuevo **«Marcas de termos eléctricos que instalamos»**: Ariston, Fleck, Junkers (Bosch) y Cointra.
+- 2 preguntas frecuentes nuevas: cambiar el calentador de gas por un termo, y las marcas.
+- El plazo pasa a **«el mismo día»**: en el precio, en los sellos de arriba (antes «Menos de 24 h») y en las preguntas.
+
+## Tarjetas de servicios: títulos en H2 (04-12-2026)
+
+Yama: «Servicios de calentadores de gas en Valencia y servicios de termo eléctrico Valencia, las dos tienen 4 H3: esos H3 ponerlos en H2». Hecho en las dos (las 10 páginas de termo rehechas y la de gas). Se ven igual que antes.
