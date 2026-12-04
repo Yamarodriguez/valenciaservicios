@@ -1,7 +1,7 @@
 # Calentador y termo de gas en Valencia: página nueva (04-12-2026)
 
 Pedido por Yama: «crear una página de termo de gas igual a termo eléctrico pero de gas, misma estructura y seoptimizada y aeo».
-Estado: **commit 110f7c6 en main, publicada en netlify.app (noindex)**. Dirección: /calentador-de-gas-valencia/.
+Estado: **commit 110f7c6 en main, publicada en netlify.app (noindex)**. Fotos: commit 670aa19, publicadas. Dirección: /calentador-de-gas-valencia/.
 
 ## Lo que dijo Yama (04-12-2026)
 
