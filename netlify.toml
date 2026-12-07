@@ -167,6 +167,63 @@
   to = "/electricista/24-horas-valencia/"
   status = 301
   force = true
+# Páginas casi iguales juntadas en las de aire acondicionado (Yama, 07-12-2026: «ahora para instalación de aire
+# acondicionado…»; cambios-aprobados.json → paginas_fusionadas, interruptores diseno.json → aire_nuevo y aires_pueblos):
+[[redirects]]
+  from = "/instalador/de-aires-acondicionados/"
+  to = "/instalacion/aire-acondicionado-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/aire-acondicionado-en-valencia/"
+  to = "/instalacion/aire-acondicionado-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/presupuesto/aire-acondicionado/"
+  to = "/instalacion/aire-acondicionado-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/servicios-electricos/instalador-aire-acondicionado/"
+  to = "/instalacion/aire-acondicionado-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/instalacion/aire-acondicionado-ofertas/"
+  to = "/instalacion/aire-acondicionado-precios-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/aire-acondicionado-split/"
+  to = "/instalacion/aire-acondicionado-split-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/aire-acondicionado-en-torrente/"
+  to = "/instalacion/aire-acondicionado-torrente/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/aire-acondicionado-en-gandia/"
+  to = "/instalacion/aire-acondicionado-gandia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/aire-acondicionado-en-alzira/"
+  to = "/instalacion/aire-acondicionado-alzira/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/aire-acondicionado-en-sagunto/"
+  to = "/instalacion/aire-acondicionado-sagunto/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/aire-acondicionado-en-paterna/"
+  to = "/instalacion/aire-acondicionado-paterna/"
+  status = 301
+  force = true
 
 # --- Enlaces del contenido que solo funcionaban porque WordPress redirige (generado) ---
 [[redirects]]

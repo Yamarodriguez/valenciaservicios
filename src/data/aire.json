@@ -1,0 +1,2077 @@
+{
+ "_nota": "Página /instalacion/aire-acondicionado-valencia/ rehecha (Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades», informes/aire.md), con sus variantes (precios, split, multisplit, conductos, cassette y servicio técnico) y las páginas de barrio y de pueblo. La pinta src/components/Oficio.astro (src/lib/oficios.ts), con los interruptores diseno.json → aire_nuevo y aires_pueblos. Lo que se dice de la empresa sale de sus páginas de siempre (precios «desde» con IVA incluido de la lista de /instalacion/aire-acondicionado-valencia/ y de la de multisplit; qué incluye y qué no la instalación; «tu aire en menos de 24 horas»; precio final cerrado tras la visita; asesoramiento y presupuesto sin compromiso; marcas; venta en toda España e instalación en toda la provincia; gamas domésticas, comerciales e industriales; servicio técnico a domicilio de todas las marcas y «más de 20 años de experiencia en reparación de climatización») y de site.json (teléfono y WhatsApp); los precios y plazos de mercado, con su fuente y su fecha; lo legal, del BOE y del Ayuntamiento de Valencia; la potencia, de la OCU. Fotos: las de las páginas de siempre.",
+ "oficio": {
+  "nombre": "aire",
+  "interruptores": {
+   "principal": "aire_nuevo",
+   "pueblos": "aires_pueblos"
+  },
+  "fecha": "aire",
+  "servicio": "Instalación de aire acondicionado",
+  "zona_enlace": "Aire acondicionado en"
+ },
+ "slug": "instalacion/aire-acondicionado-valencia",
+ "fuentes": [
+  {
+   "id": "cronoshare-valencia",
+   "nombre": "Cronoshare, «¿Cuánto cuesta instalar un aire acondicionado en Valencia?» (11-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/instalar-aire-acondicionado/valencia"
+  },
+  {
+   "id": "cronoshare-espana",
+   "nombre": "Cronoshare, «¿Cuánto cuesta instalar un sistema de aire acondicionado?» (04-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/instalar-aire-acondicionado"
+  },
+  {
+   "id": "cronoshare-conductos",
+   "nombre": "Cronoshare, precio de instalar aire acondicionado por conductos (08-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/instalacion-aire-acondicionado-conductos"
+  },
+  {
+   "id": "cronoshare-reparar",
+   "nombre": "Cronoshare, precio de reparar un aire acondicionado (05-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/reparar-aire-acondicionado"
+  },
+  {
+   "id": "cronoshare-mantenimiento",
+   "nombre": "Cronoshare, precio del mantenimiento del aire acondicionado (06-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/mantenimiento-aire-acondicionado"
+  },
+  {
+   "id": "cronoshare-desmontar",
+   "nombre": "Cronoshare, precio de desmontar un aire acondicionado (11-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/desmontar-aire-acondicionado"
+  },
+  {
+   "id": "habitissimo",
+   "nombre": "Habitissimo, «¿Cuál es el precio de instalación de un aire acondicionado?» (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/aires-acondicionados"
+  },
+  {
+   "id": "habitissimo-conductos",
+   "nombre": "Habitissimo, precio de instalar aire acondicionado por conductos (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/instalar-aire-acondicionado-por-conductos"
+  },
+  {
+   "id": "habitissimo-recargar",
+   "nombre": "Habitissimo, precio de recargar el aire acondicionado (10-06-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/recargar-aire-acondicionado"
+  },
+  {
+   "id": "habitissimo-mantenimiento",
+   "nombre": "Habitissimo, precio del mantenimiento del aire acondicionado (15-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/mantenimiento-aire-acondicionado"
+  },
+  {
+   "id": "ocu-potencia",
+   "nombre": "OCU, «Qué potencia de aire acondicionado necesito» (20-05-2026)",
+   "url": "https://www.ocu.org/vivienda-y-energia/aire-acondicionado/consejos/potencia-aire-acondicionado"
+  },
+  {
+   "id": "boe-rite",
+   "nombre": "BOE, Reglamento de Instalaciones Térmicas en los Edificios (RITE, Real Decreto 1027/2007, arts. 15, 19 y 24)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+  },
+  {
+   "id": "boe-gases",
+   "nombre": "BOE, Real Decreto 1066/2026 de gases fluorados (en vigor desde el 02-01-2027)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24928"
+  },
+  {
+   "id": "boe-gases-2017",
+   "nombre": "BOE, Real Decreto 115/2017 de gases fluorados (vigente hasta el 01-01-2027)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-1679"
+  },
+  {
+   "id": "boe-lph",
+   "nombre": "BOE, Ley de Propiedad Horizontal (art. 7.1)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906"
+  },
+  {
+   "id": "ayto-valencia",
+   "nombre": "Ayuntamiento de Valencia, normas para los aparatos de aire acondicionado en las fachadas (consultado el 07-12-2026)",
+   "url": "https://sede.valencia.es/sede/registro/procedimiento/LA.AI.90?lang=1"
+  },
+  {
+   "id": "ivace",
+   "nombre": "IVACE, ayudas de energía (consultado el 07-12-2026)",
+   "url": "https://www.ivace.es/index.php/es/ayudas/energia"
+  }
+ ],
+ "hero": {
+  "h1": "Instalación de aire acondicionado en Valencia: split, multisplit y conductos",
+  "entrada": "Somos instaladores de aire acondicionado en Valencia: vendemos e instalamos split, multisplit, conductos y cassette en toda la provincia, con las mejores marcas (Daikin, Mitsubishi, LG, Samsung, Fujitsu…). Instalación de split desde 200 €, IVA incluido, y presupuesto gratis y sin compromiso.",
+  "foto": "/img/2020/11/instalacion-aire-acondicionado-PRECIOS-VALENCIA-1024x379.jpg",
+  "alt": "Técnico con casco amarillo instalando un aire acondicionado split en Valencia"
+ },
+ "sellos": [
+  {
+   "fuerte": "Desde 200 €",
+   "texto": "instalación de split, IVA incluido"
+  },
+  {
+   "fuerte": "Menos de 24 h",
+   "texto": "para tener tu aire"
+  },
+  {
+   "fuerte": "Gratis",
+   "texto": "presupuesto y asesoramiento"
+  },
+  {
+   "fuerte": "Todas las marcas",
+   "texto": "Daikin, Mitsubishi, LG…"
+  }
+ ],
+ "resumen": {
+  "titulo": "Instalación de aire acondicionado en Valencia: lo esencial",
+  "puntos": [
+   "Instalar un split cuesta en Valencia de 200 a 320 € de mano de obra; con el aparato incluido, de 550 a 1.500 € según la potencia.",
+   "Un multisplit sale por 320 a 450 € de instalación, un cassette por 500 a 565 € y unos conductos por 1.000 a 2.000 € sin obra (unos 2.000 € en un piso de 70 m²).",
+   "La instalación básica suele incluir unos 3 metros de tubería; cada metro de más cuesta de 20 a 30 €.",
+   "Un split se instala en unas 3 horas; unos conductos con la preinstalación hecha, en 4 a 6 horas.",
+   "Con nosotros, la instalación de un split cuesta desde 200 €, IVA incluido, y el presupuesto es gratis y sin compromiso."
+  ],
+  "nota": "Precios de mercado consultados el 07-12-2026. Tu precio final depende del aparato y de la instalación: te lo cerramos antes de empezar.",
+  "fuentes": [
+   "cronoshare-valencia",
+   "cronoshare-espana",
+   "habitissimo",
+   "cronoshare-conductos"
+  ]
+ },
+ "precios": {
+  "titulo": "Precio de instalación de aire acondicionado en Valencia",
+  "intro": "Lo que cuesta solo la instalación, sin el aparato: el precio medio de mercado en Valencia y nuestro precio «desde», con IVA incluido.",
+  "columnas": [
+   "Instalación",
+   "Mercado en Valencia",
+   "Nuestro precio desde"
+  ],
+  "filas": [
+   {
+    "tipo": "Split 1x1",
+    "mercado": "200 – 320 €",
+    "nuestro": "200 €"
+   },
+   {
+    "tipo": "Multisplit 2x1",
+    "mercado": "320 – 450 €",
+    "nuestro": "380 €"
+   },
+   {
+    "tipo": "Multisplit 3x1",
+    "mercado": "900 – 1.350 € (España)",
+    "nuestro": "550 €"
+   },
+   {
+    "tipo": "Conductos",
+    "mercado": "1.000 – 2.000 € sin obra",
+    "nuestro": "400 €"
+   },
+   {
+    "tipo": "Suelo o techo",
+    "mercado": "sin dato",
+    "nuestro": "240 €"
+   },
+   {
+    "tipo": "Cassette",
+    "mercado": "500 – 565 €",
+    "nuestro": "320 €"
+   }
+  ],
+  "nota_filas": "Nuestros precios «desde» son los de siempre de nuestra web, para la instalación básica. El del multisplit 3x1 de mercado es la media de España. En conductos, otra guía da para Valencia de 5.500 a 11.200 €: el precio cambia mucho si hay que hacer la red de conductos y el falso techo.",
+  "listas": [
+   {
+    "titulo": "Aparato + instalación (media de España)",
+    "filas": [
+     {
+      "concepto": "Split para una habitación (2,5 – 3 kW)",
+      "precio": "550 – 1.100 €"
+     },
+     {
+      "concepto": "Split para un salón (3,5 – 5 kW)",
+      "precio": "800 – 1.600 €"
+     },
+     {
+      "concepto": "Multisplit 2x1 o 3x1",
+      "precio": "1.000 – 2.500 €"
+     },
+     {
+      "concepto": "Conductos con preinstalación",
+      "precio": "1.900 – 3.600 €"
+     },
+     {
+      "concepto": "Cassette",
+      "precio": "1.200 – 2.200 €"
+     }
+    ]
+   },
+   {
+    "titulo": "Extras que se cobran aparte",
+    "filas": [
+     {
+      "concepto": "Metro de tubería de más",
+      "precio": "20 – 30 €"
+     },
+     {
+      "concepto": "Canaleta, por metro",
+      "precio": "10 – 15 €"
+     },
+     {
+      "concepto": "Bomba de condensados",
+      "precio": "60 – 120 €"
+     },
+     {
+      "concepto": "Trabajo en altura o grúa",
+      "precio": "150 – 300 €"
+     },
+     {
+      "concepto": "Retirar el aparato viejo",
+      "precio": "30 – 150 €"
+     },
+     {
+      "concepto": "Licencias y tasas",
+      "precio": "30 – 90 €"
+     }
+    ]
+   },
+   {
+    "titulo": "Servicio técnico",
+    "filas": [
+     {
+      "concepto": "Diagnóstico y desplazamiento",
+      "precio": "30 – 60 €"
+     },
+     {
+      "concepto": "Carga de gas sin fuga",
+      "precio": "80 – 150 €"
+     },
+     {
+      "concepto": "Reparar la fuga y cargar el gas",
+      "precio": "120 – 250 €"
+     },
+     {
+      "concepto": "Mantenimiento de un split",
+      "precio": "50 – 100 €"
+     },
+     {
+      "concepto": "Hora de técnico",
+      "precio": "30 – 50 €"
+     }
+    ]
+   }
+  ],
+  "enlaces": [
+   {
+    "texto": "Precios y ofertas de instalación",
+    "url": "/instalacion/aire-acondicionado-precios-valencia/"
+   },
+   {
+    "texto": "Tienda de aire acondicionado",
+    "url": "/tienda/aire-acondicionado-en-valencia/"
+   }
+  ],
+  "fuentes": [
+   "cronoshare-valencia",
+   "cronoshare-espana",
+   "habitissimo-conductos",
+   "cronoshare-desmontar",
+   "cronoshare-reparar",
+   "cronoshare-mantenimiento"
+  ]
+ },
+ "incluye": {
+  "titulo": "Qué incluye nuestra instalación de aire acondicionado",
+  "intro": "Esto es lo que entra en nuestra instalación básica; lo demás te lo presupuestamos aparte, antes de empezar. En el mercado se suelen incluir de 2 a 3 metros de tubería: compara presupuestos con los mismos metros.",
+  "si_titulo": "Incluye",
+  "si": [
+   "Transporte y toma de medidas previa.",
+   "Instalación de la unidad interior y de la exterior, en un sitio al que pueda llegar el servicio técnico de la marca.",
+   "3 m de línea frigorífica con su aislamiento, 3 m de línea eléctrica con clavija y 3 m de manguera de conexión.",
+   "1 m de canaleta interior.",
+   "Pasamuros y sellado.",
+   "Puesta en marcha, según la normativa y las recomendaciones del fabricante."
+  ],
+  "no_titulo": "No incluye (se presupuesta aparte)",
+  "no": [
+   "Desmontar el aparato viejo.",
+   "Hacer o cambiar tomas eléctricas.",
+   "Remates de albañilería y pintura.",
+   "Andamios y trabajos en altura.",
+   "Aporte de gas.",
+   "Licencias de obra y permisos de la comunidad."
+  ],
+  "fuentes": [
+   "cronoshare-espana",
+   "habitissimo"
+  ]
+ },
+ "factores": {
+  "titulo": "¿Qué influye en el precio?",
+  "lista": [
+   {
+    "titulo": "El tipo de aparato",
+    "texto": "Un split es lo más barato de instalar; un multisplit, un cassette o unos conductos llevan más trabajo y más material."
+   },
+   {
+    "titulo": "Los metros de tubería",
+    "texto": "La instalación básica incluye unos 3 m; cada metro de más cuesta de 20 a 30 €."
+   },
+   {
+    "titulo": "La preinstalación",
+    "texto": "En conductos cambia mucho: en un piso de 60 a 80 m², de 1.500 a 3.000 € con preinstalación y de 2.400 a 5.500 € sin ella (con el aparato, media de España)."
+   },
+   {
+    "titulo": "Dónde va la unidad exterior",
+    "texto": "Si hay que trabajar en altura o con grúa, suma de 150 a 300 €."
+   },
+   {
+    "titulo": "La potencia",
+    "texto": "Cuanta más superficie, más potencia: con la instalación, un split para una habitación sale por 550 a 1.100 € y uno para un salón, por 800 a 1.600 €."
+   }
+  ],
+  "fuentes": [
+   "cronoshare-espana",
+   "cronoshare-conductos"
+  ]
+ },
+ "plazos": {
+  "titulo": "¿Cuánto se tarda?",
+  "filas": [
+   {
+    "que": "Tener tu aire con nosotros",
+    "plazo": "Menos de 24 horas"
+   },
+   {
+    "que": "Instalar un split",
+    "plazo": "Unas 3 horas"
+   },
+   {
+    "que": "Conductos o cassette con preinstalación",
+    "plazo": "4 a 6 horas"
+   },
+   {
+    "que": "Desmontar un split viejo",
+    "plazo": "45 a 90 minutos"
+   }
+  ],
+  "nota": "Los tiempos de instalación son de mercado. Te decimos los tuyos en el presupuesto.",
+  "fuentes": [
+   "habitissimo",
+   "cronoshare-conductos",
+   "cronoshare-desmontar"
+  ]
+ },
+ "consejo": {
+  "titulo": "Antes de instalar: potencia, normas y permisos",
+  "texto": "Lo que conviene saber antes de elegir y colocar tu aire acondicionado:",
+  "lista": [
+   "Potencia según la superficie (OCU): de 10 a 20 m², de 1,2 a 2,3 kW; de 20 a 30 m², de 2,3 a 3,4 kW; de 30 a 50 m², de 3,4 a 5,7 kW. 1 kW son 860 frigorías por hora.",
+   "En la etiqueta, mira el SEER (frío) y el SCOP (calor): cuanto más altos, menos gasta.",
+   "La instalación la tiene que hacer una empresa instaladora habilitada (RITE, art. 19.1). Por debajo de 5 kW no hay que presentar papeles a la Generalitat; de 5 a 70 kW hace falta una memoria técnica y registrar la instalación (RITE, arts. 15 y 24).",
+   "Desde el 2 de enero de 2027, los aparatos que no son herméticos, como los split, los tiene que instalar un instalador certificado o una empresa habilitada en gases fluorados (Real Decreto 1066/2026).",
+   "Si la unidad exterior va en la fachada o en la azotea, avisa antes a tu comunidad de propietarios (Ley de Propiedad Horizontal, art. 7.1).",
+   "En la ciudad de Valencia, el Ayuntamiento no permite, salvo excepciones, la unidad exterior en las fachadas a la calle, y nunca a menos de 3 m de la acera, goteando a la calle o sobresaliendo más de 40 cm. En otros municipios, pregunta en tu ayuntamiento."
+  ],
+  "enlace": {
+   "texto": "Servicio técnico y mantenimiento",
+   "url": "/servicio-tecnico/de-aire-acondicionado-valencia/"
+  },
+  "fuentes": [
+   "ocu-potencia",
+   "boe-rite",
+   "boe-gases",
+   "boe-lph",
+   "ayto-valencia"
+  ]
+ },
+ "servicios": {
+  "titulo": "Servicios de aire acondicionado en Valencia",
+  "intro": "Instalamos y reparamos todo tipo de aire acondicionado en casas, locales, oficinas y naves: gamas domésticas, comerciales e industriales.",
+  "items": [
+   {
+    "id": "split",
+    "etiqueta": "Split",
+    "titulo": "Aire acondicionado split en Valencia",
+    "foto": "/img/2020/07/aparato-aire-acondicionado-split-1024x1024.jpg",
+    "alt": "Aire acondicionado split: unidad interior de pared y unidad exterior",
+    "texto": "El más instalado en las casas: una unidad dentro y otra fuera. Instalación desde 200 €.",
+    "boton": "Ver split",
+    "url": "/instalacion/aire-acondicionado-split-valencia/"
+   },
+   {
+    "id": "multisplit",
+    "etiqueta": "Multisplit",
+    "titulo": "Multisplit en Valencia",
+    "foto": "/img/2020/07/aparato-aire-acondicionado-multisplit-1024x1024.jpg",
+    "alt": "Multisplit: dos unidades interiores de pared, un mando y una sola unidad exterior",
+    "texto": "Una sola unidad exterior para varias habitaciones, cada una con su mando. 2x1 desde 380 €.",
+    "boton": "Ver multisplit",
+    "url": "/instalacion/aire-acondicionado-multisplit-valencia/"
+   },
+   {
+    "id": "conductos",
+    "etiqueta": "Conductos",
+    "titulo": "Aire acondicionado por conductos en Valencia",
+    "foto": "/img/2020/07/aparato-aire-acondicionado-por-conducto-1024x1024.jpg",
+    "alt": "Aire acondicionado por conductos: unidad para el falso techo, termostato y unidad exterior",
+    "texto": "Toda la casa con una sola máquina, escondida en el falso techo. Desde 400 €.",
+    "boton": "Ver conductos",
+    "url": "/instalacion/aire-acondicionado-por-conducto-valencia/"
+   },
+   {
+    "id": "cassette",
+    "etiqueta": "Cassette",
+    "titulo": "Aire acondicionado cassette en Valencia",
+    "foto": "/img/2020/07/aparato-aire-acondicionado-cassete-1024x1024.jpg",
+    "alt": "Aire acondicionado cassette de techo con su mando y su unidad exterior",
+    "texto": "Va empotrado en el techo: para oficinas, comercios y locales, y también para casas. Desde 320 €.",
+    "boton": "Ver cassette",
+    "url": "/instalacion/aire-acondicionado-cassettes-valencia/"
+   },
+   {
+    "id": "tecnico",
+    "etiqueta": "Reparación",
+    "titulo": "Servicio técnico de aire acondicionado en Valencia",
+    "foto": "/img/2020/07/reparacion-aire-acondicionado-1024x1024.jpg",
+    "alt": "Técnico midiendo con un polímetro dentro de un aire acondicionado split",
+    "texto": "Reparamos averías de todas las marcas a domicilio: no enfría, no enciende, pierde agua o hace ruido.",
+    "boton": "Ver el servicio técnico",
+    "url": "/servicio-tecnico/de-aire-acondicionado-valencia/"
+   },
+   {
+    "id": "gas",
+    "etiqueta": "Gas y mantenimiento",
+    "titulo": "Carga de gas y mantenimiento",
+    "foto": "/img/2020/07/CARGA-DE-ARIE-ACONDICIONADO-1-1024x1024.jpg",
+    "alt": "Manos con los manómetros para cargar el gas de un aire acondicionado",
+    "texto": "Buscamos fugas, cargamos el gas y hacemos el mantenimiento para que tu aire gaste menos y dure más.",
+    "boton": "Pedir una revisión",
+    "url": "/servicio-tecnico/de-aire-acondicionado-valencia/"
+   },
+   {
+    "id": "cortinas",
+    "etiqueta": "Cortinas de aire",
+    "titulo": "Cortinas de aire en Valencia",
+    "foto": "/img/2020/07/instalacion-cortina-de-aire.jpg",
+    "alt": "Cortina de aire blanca para poner encima de una puerta",
+    "texto": "Para la entrada de tiendas y locales: van encima de la puerta.",
+    "boton": "Ver cortinas de aire",
+    "url": "/instalacion/cortinas-de-aire-valencia/"
+   },
+   {
+    "id": "tienda",
+    "etiqueta": "Tienda",
+    "titulo": "Tienda de aire acondicionado",
+    "foto": "/img/2020/07/marcas-aire-acondicionado-1024x1024.jpg",
+    "alt": "Logotipos de Panasonic, LG, Mitsubishi Electric, Daikin y Fujitsu",
+    "texto": "Aparatos de las mejores marcas, con la instalación. Vendemos en toda España.",
+    "boton": "Ver la tienda",
+    "url": "/tienda/aire-acondicionado-en-valencia/",
+    "mas": "Precios y ofertas",
+    "mas_url": "/instalacion/aire-acondicionado-precios-valencia/"
+   }
+  ]
+ },
+ "pasos": {
+  "titulo": "Instalación de aire acondicionado: cómo trabajamos",
+  "lista": [
+   {
+    "titulo": "Nos llamas o escribes",
+    "texto": "Por teléfono o WhatsApp. Te asesoramos sin compromiso para elegir el aparato que te conviene."
+   },
+   {
+    "titulo": "Vamos a verlo",
+    "texto": "Tomamos medidas en tu casa o local y te damos el precio final cerrado."
+   },
+   {
+    "titulo": "Presupuesto gratis",
+    "texto": "Sin compromiso y con todo detallado: lo que incluye y lo que no."
+   },
+   {
+    "titulo": "Instalación y puesta en marcha",
+    "texto": "Tu aire en menos de 24 horas, instalado según la normativa y las recomendaciones del fabricante."
+   }
+  ]
+ },
+ "otros": {
+  "titulo": "Más sobre climatización",
+  "enlaces": [
+   {
+    "texto": "Precios y ofertas",
+    "url": "/instalacion/aire-acondicionado-precios-valencia/"
+   },
+   {
+    "texto": "Tienda de aire acondicionado",
+    "url": "/tienda/aire-acondicionado-en-valencia/"
+   },
+   {
+    "texto": "Cortinas de aire",
+    "url": "/instalacion/cortinas-de-aire-valencia/"
+   },
+   {
+    "texto": "Calentadores de gas",
+    "url": "/calentador-de-gas-valencia/"
+   },
+   {
+    "texto": "Electricista en Valencia",
+    "url": "/electricista-valencia/"
+   }
+  ]
+ },
+ "zonas": {
+  "titulo": "Instalación de aire acondicionado en Valencia y alrededores",
+  "intro": "Instalamos en toda la provincia de Valencia. Estas son nuestras páginas de aire acondicionado por barrios y pueblos:",
+  "grupos": [
+   {
+    "titulo": "Barrios de Valencia",
+    "paginas": [
+     {
+      "slug": "instalacion/aire-acondicionado-el-cabanal",
+      "nombre": "El Cabanyal"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-ruzafa",
+      "nombre": "Ruzafa"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-torrefiel",
+      "nombre": "Torrefiel"
+     }
+    ]
+   },
+   {
+    "titulo": "L'Horta Nord",
+    "paginas": [
+     {
+      "slug": "instalacion/aire-acondicionado-alboraya",
+      "nombre": "Alboraya"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-port-saplaya",
+      "nombre": "Port Saplaya"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-burjassot",
+      "nombre": "Burjassot"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-rafelbunol",
+      "nombre": "Rafelbunyol"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-el-puig",
+      "nombre": "El Puig"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-moncada",
+      "nombre": "Moncada"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-puzol",
+      "nombre": "Puçol"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-masamagrell",
+      "nombre": "Massamagrell"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-tavernes-blanques",
+      "nombre": "Tavernes Blanques"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-almassera",
+      "nombre": "Almàssera"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-meliana",
+      "nombre": "Meliana"
+     }
+    ]
+   },
+   {
+    "titulo": "L'Horta Oest",
+    "paginas": [
+     {
+      "slug": "instalacion/aire-acondicionado-torrente",
+      "nombre": "Torrent"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-xirivella",
+      "nombre": "Xirivella"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-aldaia-aldaya",
+      "nombre": "Aldaia"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-mislata",
+      "nombre": "Mislata"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-manises",
+      "nombre": "Manises"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-alaquas",
+      "nombre": "Alaquàs"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-paterna",
+      "nombre": "Paterna"
+     }
+    ]
+   },
+   {
+    "titulo": "L'Horta Sud",
+    "paginas": [
+     {
+      "slug": "instalacion/aire-acondicionado-picanya",
+      "nombre": "Picanya"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-catarroja",
+      "nombre": "Catarroja"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-silla",
+      "nombre": "Silla"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-benetuser",
+      "nombre": "Benetússer"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-albal",
+      "nombre": "Albal"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-alcasser",
+      "nombre": "Alcàsser"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-alfafar",
+      "nombre": "Alfafar"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-picassent",
+      "nombre": "Picassent"
+     }
+    ]
+   },
+   {
+    "titulo": "El Camp de Túria",
+    "paginas": [
+     {
+      "slug": "instalacion/aire-acondicionado-la-eliana",
+      "nombre": "L'Eliana"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-betera",
+      "nombre": "Bétera"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-villamarchante",
+      "nombre": "Vilamarxant"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-ribarroja-turia",
+      "nombre": "Riba-roja de Túria"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-puebla-de-valbona",
+      "nombre": "La Pobla de Vallbona"
+     }
+    ]
+   },
+   {
+    "titulo": "La Ribera",
+    "paginas": [
+     {
+      "slug": "instalacion/aire-acondicionado-alginet",
+      "nombre": "Alginet"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-algemesi",
+      "nombre": "Algemesí"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-alzira",
+      "nombre": "Alzira"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-carlet",
+      "nombre": "Carlet"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-benifaio",
+      "nombre": "Benifaió"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-almussafes",
+      "nombre": "Almussafes"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-sueca",
+      "nombre": "Sueca"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-cullera",
+      "nombre": "Cullera"
+     }
+    ]
+   },
+   {
+    "titulo": "Resto de la provincia",
+    "paginas": [
+     {
+      "slug": "instalacion/aire-acondicionado-gandia",
+      "nombre": "Gandia"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-xativa",
+      "nombre": "Xàtiva"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-chiva",
+      "nombre": "Chiva"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-sagunto",
+      "nombre": "Sagunto"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-puerto-sagunto",
+      "nombre": "Puerto de Sagunto"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-requena",
+      "nombre": "Requena"
+     },
+     {
+      "slug": "instalacion/aire-acondicionado-ontinyent",
+      "nombre": "Ontinyent"
+     }
+    ]
+   }
+  ]
+ },
+ "preguntas_titulo": "Preguntas frecuentes sobre la instalación de aire acondicionado en Valencia",
+ "presupuesto": {
+  "titulo": "Presupuesto de instalación de aire acondicionado gratis",
+  "texto": "Cuéntanos qué necesitas y te damos un presupuesto gratis y sin compromiso, con el precio final cerrado."
+ },
+ "preguntas": [
+  {
+   "pregunta": "¿Cuánto cuesta instalar un aire acondicionado en Valencia?",
+   "respuesta": "Solo la instalación de un split cuesta en Valencia de 200 a 320 € (Cronoshare, 11-01-2026); con el aparato, de 550 a 1.500 € según la potencia. Nuestra instalación de split cuesta desde 200 €, IVA incluido, y el presupuesto es gratis."
+  },
+  {
+   "pregunta": "¿Qué incluye la instalación?",
+   "respuesta": "Transporte, toma de medidas, la unidad interior y la exterior, 3 m de línea frigorífica con aislamiento, 3 m de línea eléctrica con clavija, 3 m de manguera, 1 m de canaleta, pasamuros y sellado, y la puesta en marcha. No incluye desmontar el aparato viejo, tomas eléctricas nuevas, albañilería, andamios, aporte de gas ni permisos."
+  },
+  {
+   "pregunta": "¿Cuánto se tarda en instalar un aire acondicionado?",
+   "respuesta": "Un split se instala en unas 3 horas (Habitissimo); unos conductos o un cassette con la preinstalación hecha, en 4 a 6 horas (Cronoshare). Con nosotros tienes tu aire en menos de 24 horas."
+  },
+  {
+   "pregunta": "¿Qué potencia de aire acondicionado necesito?",
+   "respuesta": "Según la OCU: de 10 a 20 m², de 1,2 a 2,3 kW; de 20 a 30 m², de 2,3 a 3,4 kW; de 30 a 50 m², de 3,4 a 5,7 kW. Para 70 m² o más, varios aparatos o conductos. 1 kW son 860 frigorías por hora. Te asesoramos sin compromiso."
+  },
+  {
+   "pregunta": "¿Necesito permiso para poner la unidad exterior?",
+   "respuesta": "Si va en la fachada o en la azotea, avisa antes a tu comunidad de propietarios (Ley de Propiedad Horizontal, art. 7.1). Cada ayuntamiento tiene además sus normas: en la ciudad de Valencia, la unidad exterior no puede ir, salvo excepciones, en las fachadas a la calle, ni a menos de 3 m de la acera, ni gotear a la calle, ni sobresalir más de 40 cm."
+  },
+  {
+   "pregunta": "¿Quién puede instalar un aire acondicionado?",
+   "respuesta": "Una empresa instaladora habilitada (RITE, art. 19.1). Por debajo de 5 kW no hay que presentar papeles a la Generalitat; de 5 a 70 kW hace falta una memoria técnica y registrar la instalación. Desde el 2 de enero de 2027, los split que no son herméticos los tiene que instalar un instalador certificado o una empresa habilitada en gases fluorados (Real Decreto 1066/2026)."
+  },
+  {
+   "pregunta": "¿Cuánto cuesta reparar un aire acondicionado o cargar el gas?",
+   "respuesta": "Según Cronoshare (05-01-2026), el diagnóstico con desplazamiento cuesta de 30 a 60 €; cargar el gas sin fuga, de 80 a 150 €, y reparar la fuga y cargarlo, de 120 a 250 €. Si el aire no enfría, lo más habitual es una fuga de gas."
+  },
+  {
+   "pregunta": "¿Qué marcas instaláis?",
+   "respuesta": "Trabajamos con las mejores marcas: Hisense, Carrier, Samsung, LG, Daikin, Mitsubishi, Fujitsu y Panasonic, entre otras. Te asesoramos sin compromiso para elegir el aparato que te conviene."
+  },
+  {
+   "pregunta": "¿Hay ayudas para cambiar el aire acondicionado?",
+   "respuesta": "En la Comunitat Valenciana no hemos encontrado ninguna ayuda abierta para particulares: la página de ayudas de energía del IVACE (consultada el 07-12-2026) no recoge ninguna para aire acondicionado en viviendas."
+  }
+ ],
+ "variantes": {
+  "_nota": "Variantes de la principal con el interruptor aire_nuevo: cada bloque sustituye sus campos; el resto, igual que /instalacion/aire-acondicionado-valencia/.",
+  "instalacion/aire-acondicionado-precios-valencia": {
+   "hero": {
+    "h1": "Precios de instalación de aire acondicionado en Valencia",
+    "entrada": "Todos nuestros precios de instalación, con IVA incluido: split desde 200 €, multisplit 2x1 desde 380 €, conductos desde 400 € y cassette desde 320 €. Al lado, el precio medio de mercado en Valencia, con su fuente, para que compares.",
+    "foto": "/img/2020/11/instalacion-de-aire-acondicionado-en-valencia-1024x1024.jpg",
+    "alt": "Aire acondicionado split: unidad interior de pared y unidad exterior"
+   },
+   "resumen": {
+    "titulo": "Precios de aire acondicionado en Valencia: lo esencial",
+    "puntos": [
+     "Nuestros precios de instalación, IVA incluido: split desde 200 €, 2x1 desde 380 €, 3x1 desde 550 €, conductos desde 400 €, suelo o techo desde 240 € y cassette desde 320 €.",
+     "En el mercado de Valencia, instalar un split cuesta de 200 a 320 €, un multisplit de 320 a 450 € y un cassette de 500 a 565 €.",
+     "Con el aparato incluido, un split sale por 550 a 1.500 € según la potencia (media de España).",
+     "Cada metro de tubería de más cuesta de 20 a 30 €, y retirar el aparato viejo, de 30 a 150 €.",
+     "Te damos el precio final cerrado antes de empezar, con el presupuesto gratis."
+    ],
+    "fuentes": [
+     "cronoshare-valencia",
+     "cronoshare-espana",
+     "cronoshare-desmontar"
+    ]
+   },
+   "precios": {
+    "titulo": "Precios de instalación de aire acondicionado en Valencia en 2026",
+    "enlaces": [
+     {
+      "texto": "Instalación de aire acondicionado en Valencia",
+      "url": "/instalacion/aire-acondicionado-valencia/"
+     },
+     {
+      "texto": "Tienda de aire acondicionado",
+      "url": "/tienda/aire-acondicionado-en-valencia/"
+     }
+    ]
+   },
+   "otros": {
+    "titulo": "Más sobre climatización",
+    "enlaces": [
+     {
+      "texto": "Instalación de aire acondicionado",
+      "url": "/instalacion/aire-acondicionado-valencia/"
+     },
+     {
+      "texto": "Tienda de aire acondicionado",
+      "url": "/tienda/aire-acondicionado-en-valencia/"
+     },
+     {
+      "texto": "Cortinas de aire",
+      "url": "/instalacion/cortinas-de-aire-valencia/"
+     },
+     {
+      "texto": "Calentadores de gas",
+      "url": "/calentador-de-gas-valencia/"
+     },
+     {
+      "texto": "Electricista en Valencia",
+      "url": "/electricista-valencia/"
+     }
+    ]
+   },
+   "pasos": {
+    "titulo": "Del presupuesto a la instalación: cómo trabajamos"
+   },
+   "preguntas_titulo": "Preguntas frecuentes sobre el precio del aire acondicionado",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto cuesta instalar un aire acondicionado en Valencia?",
+     "respuesta": "Solo la instalación de un split cuesta en Valencia de 200 a 320 € (Cronoshare, 11-01-2026); con el aparato, de 550 a 1.500 € según la potencia. Nuestra instalación de split cuesta desde 200 €, IVA incluido, y el presupuesto es gratis."
+    },
+    {
+     "pregunta": "¿Vuestros precios llevan IVA?",
+     "respuesta": "Sí: nuestros precios «desde» llevan el IVA incluido y son de la instalación básica, sin el aparato. Después de ver tu casa o tu local te damos el precio final cerrado."
+    },
+    {
+     "pregunta": "¿Qué se cobra aparte?",
+     "respuesta": "Lo que no entra en la instalación básica: desmontar el aparato viejo, tomas eléctricas nuevas, albañilería y pintura, andamios, aporte de gas y permisos. En el mercado, cada metro de tubería de más cuesta de 20 a 30 € y retirar el aparato viejo, de 30 a 150 € (Cronoshare)."
+    },
+    {
+     "pregunta": "¿Qué incluye la instalación?",
+     "respuesta": "Transporte, toma de medidas, la unidad interior y la exterior, 3 m de línea frigorífica con aislamiento, 3 m de línea eléctrica con clavija, 3 m de manguera, 1 m de canaleta, pasamuros y sellado, y la puesta en marcha. No incluye desmontar el aparato viejo, tomas eléctricas nuevas, albañilería, andamios, aporte de gas ni permisos."
+    },
+    {
+     "pregunta": "¿Qué potencia de aire acondicionado necesito?",
+     "respuesta": "Según la OCU: de 10 a 20 m², de 1,2 a 2,3 kW; de 20 a 30 m², de 2,3 a 3,4 kW; de 30 a 50 m², de 3,4 a 5,7 kW. Para 70 m² o más, varios aparatos o conductos. 1 kW son 860 frigorías por hora. Te asesoramos sin compromiso."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta reparar un aire acondicionado o cargar el gas?",
+     "respuesta": "Según Cronoshare (05-01-2026), el diagnóstico con desplazamiento cuesta de 30 a 60 €; cargar el gas sin fuga, de 80 a 150 €, y reparar la fuga y cargarlo, de 120 a 250 €. Si el aire no enfría, lo más habitual es una fuga de gas."
+    },
+    {
+     "pregunta": "¿Hay ayudas para cambiar el aire acondicionado?",
+     "respuesta": "En la Comunitat Valenciana no hemos encontrado ninguna ayuda abierta para particulares: la página de ayudas de energía del IVACE (consultada el 07-12-2026) no recoge ninguna para aire acondicionado en viviendas."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "Pide tu precio cerrado, gratis"
+   }
+  },
+  "instalacion/aire-acondicionado-split-valencia": {
+   "hero": {
+    "h1": "Instalación de aire acondicionado split en Valencia, desde 200 €",
+    "entrada": "Vendemos e instalamos aire acondicionado split en toda la provincia de Valencia: el aparato más instalado en las casas, con una unidad dentro y otra fuera. Instalación desde 200 €, IVA incluido, y asesoramiento sin compromiso para elegir el equipo.",
+    "foto": "/img/2020/07/instalacion-aires-acondicionados-split.jpg",
+    "alt": "Aire acondicionado split: unidad interior de pared y unidad exterior"
+   },
+   "resumen": {
+    "titulo": "Aire acondicionado split en Valencia: lo esencial",
+    "puntos": [
+     "Instalar un split cuesta en Valencia de 200 a 320 € de mano de obra (Cronoshare).",
+     "Con el aparato incluido: de 550 a 1.100 € para una habitación y de 800 a 1.600 € para un salón (media de España).",
+     "La instalación básica incluye unos 3 m de tubería; cada metro de más cuesta de 20 a 30 €.",
+     "Se instala en unas 3 horas.",
+     "Con nosotros, la instalación de un split cuesta desde 200 €, IVA incluido."
+    ],
+    "fuentes": [
+     "cronoshare-valencia",
+     "cronoshare-espana",
+     "habitissimo"
+    ]
+   },
+   "precios": {
+    "titulo": "Precio de instalación de un split en Valencia"
+   },
+   "pasos": {
+    "titulo": "Instalación de un split: cómo trabajamos"
+   },
+   "preguntas_titulo": "Preguntas frecuentes sobre el aire acondicionado split",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto cuesta instalar un split en Valencia?",
+     "respuesta": "Solo la mano de obra, de 200 a 320 € (Cronoshare, 11-01-2026). Con el aparato, de 550 a 1.100 € para una habitación y de 800 a 1.600 € para un salón (Cronoshare, media de España). Nuestra instalación de split cuesta desde 200 €, IVA incluido."
+    },
+    {
+     "pregunta": "¿Cuántas frigorías necesito para una habitación?",
+     "respuesta": "Según la OCU, para 20 a 30 m² hacen falta de 2,3 a 3,4 kW, es decir, unas 2.000 a 2.900 frigorías por hora (1 kW son 860 frigorías). Para 10 a 20 m², de 1,2 a 2,3 kW."
+    },
+    {
+     "pregunta": "¿Qué incluye la instalación?",
+     "respuesta": "Transporte, toma de medidas, la unidad interior y la exterior, 3 m de línea frigorífica con aislamiento, 3 m de línea eléctrica con clavija, 3 m de manguera, 1 m de canaleta, pasamuros y sellado, y la puesta en marcha. No incluye desmontar el aparato viejo, tomas eléctricas nuevas, albañilería, andamios, aporte de gas ni permisos."
+    },
+    {
+     "pregunta": "¿Cuánto se tarda en instalar un aire acondicionado?",
+     "respuesta": "Un split se instala en unas 3 horas (Habitissimo); unos conductos o un cassette con la preinstalación hecha, en 4 a 6 horas (Cronoshare). Con nosotros tienes tu aire en menos de 24 horas."
+    },
+    {
+     "pregunta": "¿Necesito permiso para poner la unidad exterior?",
+     "respuesta": "Si va en la fachada o en la azotea, avisa antes a tu comunidad de propietarios (Ley de Propiedad Horizontal, art. 7.1). Cada ayuntamiento tiene además sus normas: en la ciudad de Valencia, la unidad exterior no puede ir, salvo excepciones, en las fachadas a la calle, ni a menos de 3 m de la acera, ni gotear a la calle, ni sobresalir más de 40 cm."
+    },
+    {
+     "pregunta": "¿Quién puede instalar un aire acondicionado?",
+     "respuesta": "Una empresa instaladora habilitada (RITE, art. 19.1). Por debajo de 5 kW no hay que presentar papeles a la Generalitat; de 5 a 70 kW hace falta una memoria técnica y registrar la instalación. Desde el 2 de enero de 2027, los split que no son herméticos los tiene que instalar un instalador certificado o una empresa habilitada en gases fluorados (Real Decreto 1066/2026)."
+    },
+    {
+     "pregunta": "¿Qué marcas instaláis?",
+     "respuesta": "Trabajamos con las mejores marcas: Hisense, Carrier, Samsung, LG, Daikin, Mitsubishi, Fujitsu y Panasonic, entre otras. Te asesoramos sin compromiso para elegir el aparato que te conviene."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "Presupuesto de split gratis"
+   }
+  },
+  "instalacion/aire-acondicionado-multisplit-valencia": {
+   "hero": {
+    "h1": "Instalación de aire acondicionado multisplit en Valencia",
+    "entrada": "Un multisplit tiene una sola unidad exterior y varias interiores: climatizas varias habitaciones con una sola máquina fuera. Lo vendemos e instalamos en toda la provincia de Valencia, con la instalación de un 2x1 desde 380 €, IVA incluido.",
+    "foto": "/img/2020/07/instalacion-aires-acondicionados-multiesplit.jpg",
+    "alt": "Multisplit: dos unidades interiores de pared, un mando y una sola unidad exterior"
+   },
+   "resumen": {
+    "titulo": "Multisplit en Valencia: lo esencial",
+    "puntos": [
+     "En Valencia, instalar un multisplit cuesta de 320 a 450 € de mano de obra (Cronoshare).",
+     "En la media de España, la mano de obra va de 550 a 900 € en un 2x1, de 900 a 1.350 € en un 3x1 y de 1.000 a 1.600 € en un 4x1 (Habitissimo).",
+     "Con el aparato incluido, un 2x1 o un 3x1 cuesta de 1.000 a 2.500 € sin obra.",
+     "Nuestra instalación, IVA incluido: 2x1 desde 380 €, 3x1 desde 550 €, 4x1 desde 740 € y 5x1 desde 925 €.",
+     "Cada unidad interior tiene su mando: cada habitación, a su temperatura."
+    ],
+    "fuentes": [
+     "cronoshare-valencia",
+     "habitissimo",
+     "cronoshare-espana"
+    ]
+   },
+   "precios": {
+    "titulo": "Precio de instalación de un multisplit en Valencia"
+   },
+   "pasos": {
+    "titulo": "Instalación de un multisplit: cómo trabajamos"
+   },
+   "preguntas_titulo": "Preguntas frecuentes sobre el multisplit",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto cuesta instalar un multisplit 2x1 o 3x1?",
+     "respuesta": "En Valencia, la mano de obra va de 320 a 450 € (Cronoshare, 11-01-2026); en la media de España, de 550 a 900 € en un 2x1 y de 900 a 1.350 € en un 3x1 (Habitissimo, 16-09-2026). Nuestra instalación cuesta desde 380 € el 2x1 y desde 550 € el 3x1, IVA incluido."
+    },
+    {
+     "pregunta": "¿Qué ventajas tiene un multisplit?",
+     "respuesta": "Con una sola unidad exterior climatizas varias habitaciones, así que ahorras espacio en la fachada o en la terraza. Cada unidad interior tiene su mando, y cada habitación puede ir a su temperatura."
+    },
+    {
+     "pregunta": "¿Qué incluye la instalación?",
+     "respuesta": "Transporte, toma de medidas, la unidad interior y la exterior, 3 m de línea frigorífica con aislamiento, 3 m de línea eléctrica con clavija, 3 m de manguera, 1 m de canaleta, pasamuros y sellado, y la puesta en marcha. No incluye desmontar el aparato viejo, tomas eléctricas nuevas, albañilería, andamios, aporte de gas ni permisos."
+    },
+    {
+     "pregunta": "¿Qué potencia de aire acondicionado necesito?",
+     "respuesta": "Según la OCU: de 10 a 20 m², de 1,2 a 2,3 kW; de 20 a 30 m², de 2,3 a 3,4 kW; de 30 a 50 m², de 3,4 a 5,7 kW. Para 70 m² o más, varios aparatos o conductos. 1 kW son 860 frigorías por hora. Te asesoramos sin compromiso."
+    },
+    {
+     "pregunta": "¿Necesito permiso para poner la unidad exterior?",
+     "respuesta": "Si va en la fachada o en la azotea, avisa antes a tu comunidad de propietarios (Ley de Propiedad Horizontal, art. 7.1). Cada ayuntamiento tiene además sus normas: en la ciudad de Valencia, la unidad exterior no puede ir, salvo excepciones, en las fachadas a la calle, ni a menos de 3 m de la acera, ni gotear a la calle, ni sobresalir más de 40 cm."
+    },
+    {
+     "pregunta": "¿Quién puede instalar un aire acondicionado?",
+     "respuesta": "Una empresa instaladora habilitada (RITE, art. 19.1). Por debajo de 5 kW no hay que presentar papeles a la Generalitat; de 5 a 70 kW hace falta una memoria técnica y registrar la instalación. Desde el 2 de enero de 2027, los split que no son herméticos los tiene que instalar un instalador certificado o una empresa habilitada en gases fluorados (Real Decreto 1066/2026)."
+    },
+    {
+     "pregunta": "¿Qué marcas instaláis?",
+     "respuesta": "Trabajamos con las mejores marcas: Hisense, Carrier, Samsung, LG, Daikin, Mitsubishi, Fujitsu y Panasonic, entre otras. Te asesoramos sin compromiso para elegir el aparato que te conviene."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "Presupuesto de multisplit gratis"
+   }
+  },
+  "instalacion/aire-acondicionado-por-conducto-valencia": {
+   "hero": {
+    "h1": "Instalación de aire acondicionado por conductos en Valencia",
+    "entrada": "Con los conductos climatizas toda la casa con una sola máquina: la unidad interior va escondida en el falso techo, normalmente el del baño, y la exterior suele ir en la azotea. Lo instalamos en toda la provincia de Valencia, desde 400 €, IVA incluido.",
+    "foto": "/img/2020/07/instalacion-aires-acondicionados-por-conducto.jpg",
+    "alt": "Aire acondicionado por conductos: unidad para el falso techo, termostato y unidad exterior"
+   },
+   "resumen": {
+    "titulo": "Aire acondicionado por conductos en Valencia: lo esencial",
+    "puntos": [
+     "En Valencia, instalar conductos cuesta de 1.000 a 2.000 € sin obra, unos 2.000 € en un piso de 70 m² (Cronoshare).",
+     "Con el aparato, en un piso de 60 a 80 m²: de 1.500 a 3.000 € si ya hay preinstalación y de 2.400 a 5.500 € si no (media de España).",
+     "Con la preinstalación hecha, se instala en 4 a 6 horas.",
+     "Unos conductos para toda la casa suelen pasar de 5 kW: necesitan una memoria técnica y registrar la instalación (RITE).",
+     "Nuestra instalación de conductos cuesta desde 400 €, IVA incluido."
+    ],
+    "fuentes": [
+     "cronoshare-valencia",
+     "cronoshare-conductos",
+     "cronoshare-espana",
+     "boe-rite"
+    ]
+   },
+   "precios": {
+    "titulo": "Precio de instalación de aire por conductos en Valencia"
+   },
+   "pasos": {
+    "titulo": "Instalación de conductos: cómo trabajamos"
+   },
+   "preguntas_titulo": "Preguntas frecuentes sobre el aire acondicionado por conductos",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto cuesta instalar aire acondicionado por conductos en Valencia?",
+     "respuesta": "Según Cronoshare (11-01-2026), de 1.000 a 2.000 € sin obra, y unos 2.000 € en un piso de 70 m². Otra guía, la de Habitissimo (16-09-2026), da para Valencia de 5.500 a 11.200 €: el precio cambia mucho si hay que hacer la red de conductos y el falso techo. Nuestra instalación cuesta desde 400 €, IVA incluido."
+    },
+    {
+     "pregunta": "¿Qué es la preinstalación y por qué cambia el precio?",
+     "respuesta": "Es la red de conductos, rejillas y tubos que se deja hecha, normalmente en obra nueva. Si ya la tienes, solo hay que poner las máquinas; si no, hay que hacerla: según Cronoshare (08-01-2026), el conducto cuesta de 20 a 35 € el metro, cada rejilla de 15 a 30 € y el falso techo de 25 a 45 € el m²."
+    },
+    {
+     "pregunta": "¿Cuánto se tarda en instalar un aire acondicionado?",
+     "respuesta": "Un split se instala en unas 3 horas (Habitissimo); unos conductos o un cassette con la preinstalación hecha, en 4 a 6 horas (Cronoshare). Con nosotros tienes tu aire en menos de 24 horas."
+    },
+    {
+     "pregunta": "¿Quién puede instalar un aire acondicionado?",
+     "respuesta": "Una empresa instaladora habilitada (RITE, art. 19.1). Por debajo de 5 kW no hay que presentar papeles a la Generalitat; de 5 a 70 kW hace falta una memoria técnica y registrar la instalación. Desde el 2 de enero de 2027, los split que no son herméticos los tiene que instalar un instalador certificado o una empresa habilitada en gases fluorados (Real Decreto 1066/2026)."
+    },
+    {
+     "pregunta": "¿Necesito permiso para poner la unidad exterior?",
+     "respuesta": "Si va en la fachada o en la azotea, avisa antes a tu comunidad de propietarios (Ley de Propiedad Horizontal, art. 7.1). Cada ayuntamiento tiene además sus normas: en la ciudad de Valencia, la unidad exterior no puede ir, salvo excepciones, en las fachadas a la calle, ni a menos de 3 m de la acera, ni gotear a la calle, ni sobresalir más de 40 cm."
+    },
+    {
+     "pregunta": "¿Qué potencia de aire acondicionado necesito?",
+     "respuesta": "Según la OCU: de 10 a 20 m², de 1,2 a 2,3 kW; de 20 a 30 m², de 2,3 a 3,4 kW; de 30 a 50 m², de 3,4 a 5,7 kW. Para 70 m² o más, varios aparatos o conductos. 1 kW son 860 frigorías por hora. Te asesoramos sin compromiso."
+    },
+    {
+     "pregunta": "¿Qué marcas instaláis?",
+     "respuesta": "Trabajamos con las mejores marcas: Hisense, Carrier, Samsung, LG, Daikin, Mitsubishi, Fujitsu y Panasonic, entre otras. Te asesoramos sin compromiso para elegir el aparato que te conviene."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "Presupuesto de conductos gratis"
+   }
+  },
+  "instalacion/aire-acondicionado-cassettes-valencia": {
+   "hero": {
+    "h1": "Instalación de aire acondicionado cassette en Valencia",
+    "entrada": "El cassette va empotrado en el techo y es la opción más buscada para oficinas, comercios y locales, aunque también se pone en casas. Lo vendemos e instalamos en toda la provincia de Valencia, desde 320 €, IVA incluido.",
+    "foto": "/img/2020/07/instalacion-aires-acondicionados-cassetes.jpg",
+    "alt": "Aire acondicionado cassette de techo con su mando y su unidad exterior"
+   },
+   "resumen": {
+    "titulo": "Aire acondicionado cassette en Valencia: lo esencial",
+    "puntos": [
+     "En Valencia, instalar un cassette cuesta de 500 a 565 € de mano de obra (Cronoshare).",
+     "Con el aparato incluido, de 1.200 a 2.200 € (media de España).",
+     "Con la preinstalación hecha, se instala en unas 6 horas.",
+     "Es la opción más buscada para oficinas, comercios y locales.",
+     "Nuestra instalación de cassette cuesta desde 320 €, IVA incluido."
+    ],
+    "fuentes": [
+     "cronoshare-valencia",
+     "cronoshare-espana",
+     "habitissimo"
+    ]
+   },
+   "precios": {
+    "titulo": "Precio de instalación de un cassette en Valencia"
+   },
+   "pasos": {
+    "titulo": "Instalación de un cassette: cómo trabajamos"
+   },
+   "preguntas_titulo": "Preguntas frecuentes sobre el aire acondicionado cassette",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto cuesta instalar un cassette en Valencia?",
+     "respuesta": "Solo la mano de obra, de 500 a 565 € (Cronoshare, 11-01-2026); con el aparato, de 1.200 a 2.200 € (Cronoshare, media de España). Nuestra instalación de cassette cuesta desde 320 €, IVA incluido."
+    },
+    {
+     "pregunta": "¿Dónde se pone un aire acondicionado cassette?",
+     "respuesta": "Va empotrado en el techo. Es la opción más buscada para oficinas, comercios y locales, aunque también se puede poner en una casa."
+    },
+    {
+     "pregunta": "¿Cuánto se tarda en instalar un aire acondicionado?",
+     "respuesta": "Un split se instala en unas 3 horas (Habitissimo); unos conductos o un cassette con la preinstalación hecha, en 4 a 6 horas (Cronoshare). Con nosotros tienes tu aire en menos de 24 horas."
+    },
+    {
+     "pregunta": "¿Quién puede instalar un aire acondicionado?",
+     "respuesta": "Una empresa instaladora habilitada (RITE, art. 19.1). Por debajo de 5 kW no hay que presentar papeles a la Generalitat; de 5 a 70 kW hace falta una memoria técnica y registrar la instalación. Desde el 2 de enero de 2027, los split que no son herméticos los tiene que instalar un instalador certificado o una empresa habilitada en gases fluorados (Real Decreto 1066/2026)."
+    },
+    {
+     "pregunta": "¿Qué potencia de aire acondicionado necesito?",
+     "respuesta": "Según la OCU: de 10 a 20 m², de 1,2 a 2,3 kW; de 20 a 30 m², de 2,3 a 3,4 kW; de 30 a 50 m², de 3,4 a 5,7 kW. Para 70 m² o más, varios aparatos o conductos. 1 kW son 860 frigorías por hora. Te asesoramos sin compromiso."
+    },
+    {
+     "pregunta": "¿Necesito permiso para poner la unidad exterior?",
+     "respuesta": "Si va en la fachada o en la azotea, avisa antes a tu comunidad de propietarios (Ley de Propiedad Horizontal, art. 7.1). Cada ayuntamiento tiene además sus normas: en la ciudad de Valencia, la unidad exterior no puede ir, salvo excepciones, en las fachadas a la calle, ni a menos de 3 m de la acera, ni gotear a la calle, ni sobresalir más de 40 cm."
+    },
+    {
+     "pregunta": "¿Qué marcas instaláis?",
+     "respuesta": "Trabajamos con las mejores marcas: Hisense, Carrier, Samsung, LG, Daikin, Mitsubishi, Fujitsu y Panasonic, entre otras. Te asesoramos sin compromiso para elegir el aparato que te conviene."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "Presupuesto de cassette gratis"
+   }
+  },
+  "servicio-tecnico/de-aire-acondicionado-valencia": {
+   "hero": {
+    "h1": "Servicio técnico de aire acondicionado en Valencia: reparación, mantenimiento y gas",
+    "entrada": "Reparamos, revisamos y mantenemos aires acondicionados de todas las marcas a domicilio, en toda la provincia de Valencia: split, multisplit, conductos, cassette y cortinas de aire. Más de 20 años de experiencia en reparación de climatización.",
+    "foto": "/img/2020/07/reparacion-aire-acondicionado.jpg",
+    "alt": "Técnico midiendo con un polímetro dentro de un aire acondicionado split"
+   },
+   "sellos": [
+    {
+     "fuerte": "+20 años",
+     "texto": "reparando climatización"
+    },
+    {
+     "fuerte": "A domicilio",
+     "texto": "vamos donde nos digas"
+    },
+    {
+     "fuerte": "Todas las marcas",
+     "texto": "Daikin, Mitsubishi, LG…"
+    },
+    {
+     "fuerte": "Gratis",
+     "texto": "presupuesto sin compromiso"
+    }
+   ],
+   "resumen": {
+    "titulo": "Servicio técnico de aire acondicionado: lo esencial",
+    "puntos": [
+     "El diagnóstico con desplazamiento cuesta de 30 a 60 €, y la hora de técnico, de 30 a 50 € (de 45 a 70 € en un servicio oficial).",
+     "Cargar el gas sin fuga cuesta de 80 a 150 €; si hay fuga, repararla y cargarlo cuesta de 120 a 250 €.",
+     "El mantenimiento de un split cuesta de 50 a 100 € (Cronoshare); la media es de unos 120 € (Habitissimo).",
+     "Si el aire no enfría, lo más habitual es una fuga de gas, a menudo por una instalación poco profesional.",
+     "Reparamos todas las marcas: no enfría, no enciende, se apaga, pierde agua o no gira el ventilador."
+    ],
+    "nota": "Precios de mercado (media de España) consultados el 07-12-2026. Te damos el precio de tu reparación antes de empezar.",
+    "fuentes": [
+     "cronoshare-reparar",
+     "cronoshare-mantenimiento",
+     "habitissimo-mantenimiento"
+    ]
+   },
+   "precios": {
+    "titulo": "Precio del servicio técnico de aire acondicionado",
+    "intro": "Precios medios de mercado de reparación (media de España, 2026). No son nuestra tarifa: te damos el precio de tu reparación antes de empezar.",
+    "columnas": [
+     "Servicio",
+     "Qué es",
+     "Precio medio"
+    ],
+    "filas": [
+     {
+      "servicio": "Diagnóstico",
+      "que": "Desplazamiento y revisión",
+      "precio": "30 – 60 €"
+     },
+     {
+      "servicio": "Avería pequeña",
+      "que": "Reparación sencilla",
+      "precio": "50 – 90 €"
+     },
+     {
+      "servicio": "Fuga de agua",
+      "que": "Cuando gotea",
+      "precio": "60 – 120 €"
+     },
+     {
+      "servicio": "Carga de gas",
+      "que": "Sin fuga",
+      "precio": "80 – 150 €"
+     },
+     {
+      "servicio": "Fuga de gas",
+      "que": "Repararla y cargar el gas",
+      "precio": "120 – 250 €"
+     },
+     {
+      "servicio": "Placa electrónica",
+      "que": "Cambiarla",
+      "precio": "150 – 300 €"
+     },
+     {
+      "servicio": "Compresor",
+      "que": "Cambiarlo",
+      "precio": "300 – 450 €"
+     }
+    ],
+    "nota_filas": "Las urgencias cuestan de un 20 a un 50 % más, y en temporada alta, de un 10 a un 25 % más (Cronoshare).",
+    "listas": [
+     {
+      "titulo": "Mantenimiento",
+      "filas": [
+       {
+        "concepto": "Split",
+        "precio": "50 – 100 €"
+       },
+       {
+        "concepto": "Multisplit",
+        "precio": "90 – 150 €"
+       },
+       {
+        "concepto": "Conductos",
+        "precio": "120 – 200 €"
+       },
+       {
+        "concepto": "Cassette",
+        "precio": "80 – 150 €"
+       },
+       {
+        "concepto": "Desinfección",
+        "precio": "20 – 50 €"
+       }
+      ]
+     },
+     {
+      "titulo": "Carga de gas",
+      "filas": [
+       {
+        "concepto": "1 kg de R410A en un split",
+        "precio": "120 €"
+       },
+       {
+        "concepto": "2 kg de R410A",
+        "precio": "190 €"
+       },
+       {
+        "concepto": "Split inverter",
+        "precio": "150 – 200 €"
+       },
+       {
+        "concepto": "Desplazamiento",
+        "precio": "15 – 40 €"
+       }
+      ]
+     },
+     {
+      "titulo": "Desmontar",
+      "filas": [
+       {
+        "concepto": "Desmontar un split",
+        "precio": "80 – 120 €"
+       },
+       {
+        "concepto": "Retirar el viejo al cambiarlo",
+        "precio": "100 – 150 €"
+       },
+       {
+        "concepto": "Desmontar y volver a montar",
+        "precio": "180 – 300 €"
+       }
+      ]
+     }
+    ],
+    "enlaces": [
+     {
+      "texto": "Instalación de aire acondicionado",
+      "url": "/instalacion/aire-acondicionado-valencia/"
+     },
+     {
+      "texto": "Precios de instalación",
+      "url": "/instalacion/aire-acondicionado-precios-valencia/"
+     }
+    ],
+    "fuentes": [
+     "cronoshare-reparar",
+     "cronoshare-mantenimiento",
+     "habitissimo-recargar",
+     "cronoshare-desmontar"
+    ]
+   },
+   "incluye": {
+    "titulo": "Qué incluye nuestro servicio técnico",
+    "intro": "Lo que hacemos, y lo que en el mercado se suele cobrar aparte. En el presupuesto te lo detallamos todo.",
+    "si_titulo": "Nuestro servicio",
+    "si": [
+     "Técnicos que van a domicilio, donde nos digas.",
+     "Reparación de averías de todas las marcas, en gamas domésticas, comerciales e industriales.",
+     "Revisión, mantenimiento y carga de gas.",
+     "Consejos sobre el mantenimiento y el cuidado de tu aparato, para que dure más.",
+     "Comunicación directa con los técnicos."
+    ],
+    "no_titulo": "Suele cobrarse aparte",
+    "no": [
+     "Las piezas: una placa electrónica, de 150 a 300 €; un compresor, de 300 a 450 €.",
+     "El gas: de 80 a 150 € una carga sin fuga.",
+     "Las urgencias: de un 20 a un 50 % más."
+    ],
+    "fuentes": [
+     "cronoshare-reparar"
+    ]
+   },
+   "factores": {
+    "titulo": "¿Qué influye en el precio de una reparación?",
+    "lista": [
+     {
+      "titulo": "La avería",
+      "texto": "Una avería pequeña cuesta de 50 a 90 €; cambiar el compresor, de 300 a 450 €."
+     },
+     {
+      "titulo": "El gas",
+      "texto": "Cargarlo sin fuga cuesta de 80 a 150 €; si hay fuga, de 120 a 250 €."
+     },
+     {
+      "titulo": "Cuándo llamas",
+      "texto": "Las urgencias cuestan de un 20 a un 50 % más, y en temporada alta, de un 10 a un 25 % más."
+     },
+     {
+      "titulo": "El tipo de aparato",
+      "texto": "El mantenimiento de un split cuesta de 50 a 100 €; el de unos conductos, de 120 a 200 €."
+     },
+     {
+      "titulo": "Servicio oficial o no",
+      "texto": "La hora de técnico va de 30 a 50 €; en un servicio oficial, de 45 a 70 €."
+     }
+    ],
+    "fuentes": [
+     "cronoshare-reparar",
+     "cronoshare-mantenimiento"
+    ]
+   },
+   "plazos": {
+    "titulo": "Plazos y revisiones",
+    "filas": [
+     {
+      "que": "Revisión que te recomendamos",
+      "plazo": "Una vez al año, antes del verano"
+     },
+     {
+      "que": "Equipos comerciales e industriales",
+      "plazo": "Al menos dos veces al año"
+     },
+     {
+      "que": "Desmontar un split con buen acceso",
+      "plazo": "45 a 90 minutos"
+     }
+    ],
+    "nota": "Las revisiones son la recomendación de nuestros técnicos. El tiempo de tu reparación te lo decimos al ver la avería.",
+    "fuentes": [
+     "cronoshare-desmontar"
+    ]
+   },
+   "consejo": {
+    "titulo": "Lo que conviene saber antes de llamar al técnico",
+    "texto": "Averías, gas y normas:",
+    "lista": [
+     "Las averías más frecuentes: no enfría, no enciende, se apaga, pierde agua, no gira el ventilador, huele mal o hace ruido.",
+     "Si pierde gas, hay que buscar y reparar la fuga antes de cargarlo: en el mercado, las dos cosas juntas cuestan de 120 a 250 €.",
+     "El gas refrigerante solo lo puede manipular un profesional con certificado de gases fluorados (Real Decreto 115/2017; desde el 2 de enero de 2027, Real Decreto 1066/2026).",
+     "Desde 2027, esos certificados se tienen que renovar al menos cada siete años (Real Decreto 1066/2026).",
+     "Un buen mantenimiento ahorra energía y alarga la vida del aparato."
+    ],
+    "enlace": {
+     "texto": "Instalación de aire acondicionado",
+     "url": "/instalacion/aire-acondicionado-valencia/"
+    },
+    "fuentes": [
+     "cronoshare-reparar",
+     "boe-gases-2017",
+     "boe-gases"
+    ]
+   },
+   "pasos": {
+    "titulo": "Servicio técnico: cómo trabajamos",
+    "lista": [
+     {
+      "titulo": "Nos llamas o escribes",
+      "texto": "Cuéntanos qué le pasa a tu aire. Si se puede, te ayudamos a solucionarlo por teléfono."
+     },
+     {
+      "titulo": "Vamos a tu casa",
+      "texto": "Nuestros técnicos van a donde nos digas."
+     },
+     {
+      "titulo": "Presupuesto claro",
+      "texto": "Te decimos qué tiene y cuánto cuesta antes de reparar."
+     },
+     {
+      "titulo": "Reparación y consejos",
+      "texto": "Lo dejamos funcionando y te aconsejamos sobre su mantenimiento."
+     }
+    ]
+   },
+   "preguntas_titulo": "Preguntas frecuentes sobre el servicio técnico de aire acondicionado",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto cuesta reparar un aire acondicionado?",
+     "respuesta": "Según Cronoshare (05-01-2026), el diagnóstico con desplazamiento cuesta de 30 a 60 €; una avería pequeña, de 50 a 90 €; una placa electrónica, de 150 a 300 €, y un compresor, de 300 a 450 €. Te damos el precio antes de reparar."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta cargar el gas del aire acondicionado?",
+     "respuesta": "Sin fuga, de 80 a 150 € (Cronoshare); en un split, unos 100 € con mano de obra y desplazamiento (Habitissimo, 10-06-2026). Si hay fuga, repararla y cargar el gas cuesta de 120 a 250 €."
+    },
+    {
+     "pregunta": "¿Por qué mi aire acondicionado no enfría?",
+     "respuesta": "Lo más habitual es una fuga de gas, a menudo por una instalación poco profesional. También puede ser el filtro, la placa o el compresor: lo revisamos y te decimos qué tiene antes de repararlo."
+    },
+    {
+     "pregunta": "¿Cada cuánto hay que hacer el mantenimiento?",
+     "respuesta": "Te recomendamos una revisión al año, antes del verano. En equipos comerciales e industriales, nuestros técnicos recomiendan al menos dos revisiones al año. El mantenimiento de un split cuesta de 50 a 100 € (Cronoshare)."
+    },
+    {
+     "pregunta": "¿Reparáis todas las marcas?",
+     "respuesta": "Sí: Daikin, Mitsubishi, LG, Samsung, Fujitsu, Panasonic, Hisense, Carrier y otras, en gamas domésticas, comerciales e industriales. Más de 20 años de experiencia en reparación de climatización."
+    },
+    {
+     "pregunta": "¿Quién puede cargar el gas del aire acondicionado?",
+     "respuesta": "Solo un profesional con certificado de gases fluorados (Real Decreto 115/2017; desde el 2 de enero de 2027, Real Decreto 1066/2026, que además obliga a renovar ese certificado al menos cada siete años)."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta instalar un aire acondicionado en Valencia?",
+     "respuesta": "Solo la instalación de un split cuesta en Valencia de 200 a 320 € (Cronoshare, 11-01-2026); con el aparato, de 550 a 1.500 € según la potencia. Nuestra instalación de split cuesta desde 200 €, IVA incluido, y el presupuesto es gratis."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "¿Tu aire no funciona? Llámanos",
+    "texto": "Servicio técnico a domicilio en toda la provincia de Valencia, de todas las marcas. Presupuesto gratis y sin compromiso."
+   }
+  }
+ },
+ "plantilla_pueblo": {
+  "_nota": "Textos de las páginas de barrio y de pueblo (src/lib/oficios.ts → pueblo). {L}: el barrio o pueblo; {donde}: «en Paterna y en toda l'Horta Oest» o, en los barrios, «en Ruzafa (Valencia)». Lo demás (precios de mercado de Valencia con su fuente, nuestros precios «desde», servicios, plazos, consejos…) es lo mismo que en /instalacion/aire-acondicionado-valencia/. Los títulos de las tarjetas de servicios cambian «en Valencia» por «en {L}».",
+  "h1": "Instalación de aire acondicionado en {L}: split, multisplit y conductos",
+  "entrada": "Instaladores de aire acondicionado {donde}: vendemos e instalamos split, multisplit, conductos y cassette de las mejores marcas. Instalación de split desde 200 €, IVA incluido, y presupuesto gratis y sin compromiso.",
+  "alt": "Técnico con casco amarillo instalando un aire acondicionado split en {L}",
+  "resumen_titulo": "Aire acondicionado en {L}: lo esencial",
+  "resumen_puntos": [
+   "Precio de mercado en Valencia: instalar un split cuesta de 200 a 320 € de mano de obra; con el aparato incluido, de 550 a 1.500 € según la potencia.",
+   "Un multisplit sale por 320 a 450 € de instalación, un cassette por 500 a 565 € y unos conductos por 1.000 a 2.000 € sin obra.",
+   "La instalación básica suele incluir unos 3 metros de tubería; cada metro de más cuesta de 20 a 30 €.",
+   "Un split se instala en unas 3 horas; unos conductos con la preinstalación hecha, en 4 a 6 horas.",
+   "En {L}, nuestra instalación de split cuesta desde 200 €, IVA incluido, con el presupuesto gratis."
+  ],
+  "resumen_nota": "Precios de mercado en Valencia consultados el 07-12-2026, como referencia para {L}. Tu precio final depende del aparato y de la instalación: te lo cerramos antes de empezar.",
+  "precios_titulo": "Precio de instalación de aire acondicionado en {L}",
+  "precios_intro": "Lo que cuesta solo la instalación, sin el aparato: el precio medio de mercado en Valencia, que sirve de referencia en {L}, y nuestro precio «desde», con IVA incluido.",
+  "consejo_titulo": "Antes de instalar el aire en {L}: potencia, normas y permisos",
+  "servicios_titulo": "Servicios de aire acondicionado en {L}",
+  "pasos_titulo": "Instalación de aire acondicionado en {L}: cómo trabajamos",
+  "pasos_visita": "Vamos a tu casa o local en {L}, tomamos medidas y te damos el precio final cerrado.",
+  "zonas_titulo": "Aire acondicionado cerca de {L}",
+  "zonas_intro": "También instalamos en los barrios y pueblos de alrededor y en toda la provincia de Valencia:",
+  "zonas_cercanos": "Cerca de {L}",
+  "zonas_todas": "Ver todas las zonas",
+  "preguntas_titulo": "Preguntas frecuentes sobre el aire acondicionado en {L}",
+  "presupuesto_titulo": "Presupuesto de aire acondicionado gratis en {L}",
+  "preguntas": [
+   {
+    "pregunta": "¿Instaláis aire acondicionado en {L}?",
+    "respuesta": "Sí. Vendemos e instalamos aire acondicionado {donde}: split, multisplit, conductos y cassette, en casas, locales y oficinas. Presupuesto gratis y sin compromiso."
+   },
+   {
+    "pregunta": "¿Cuánto cuesta instalar un aire acondicionado en {L}?",
+    "respuesta": "Como referencia, en Valencia la instalación de un split cuesta de 200 a 320 € (Cronoshare, 11-01-2026), y con el aparato, de 550 a 1.500 € según la potencia. Nuestra instalación de split en {L} cuesta desde 200 €, IVA incluido."
+   },
+   {
+    "pregunta": "¿Qué incluye la instalación?",
+    "respuesta": "Transporte, toma de medidas, la unidad interior y la exterior, 3 m de línea frigorífica con aislamiento, 3 m de línea eléctrica con clavija, 3 m de manguera, 1 m de canaleta, pasamuros y sellado, y la puesta en marcha. No incluye desmontar el aparato viejo, tomas eléctricas nuevas, albañilería, andamios, aporte de gas ni permisos."
+   },
+   {
+    "pregunta": "¿Cuánto se tarda en instalar un aire acondicionado?",
+    "respuesta": "Un split se instala en unas 3 horas (Habitissimo); unos conductos o un cassette con la preinstalación hecha, en 4 a 6 horas (Cronoshare). Con nosotros tienes tu aire en menos de 24 horas."
+   },
+   {
+    "pregunta": "¿Qué potencia de aire acondicionado necesito?",
+    "respuesta": "Según la OCU: de 10 a 20 m², de 1,2 a 2,3 kW; de 20 a 30 m², de 2,3 a 3,4 kW; de 30 a 50 m², de 3,4 a 5,7 kW. Para 70 m² o más, varios aparatos o conductos. 1 kW son 860 frigorías por hora. Te asesoramos sin compromiso."
+   },
+   {
+    "pregunta": "¿Necesito permiso para poner la unidad exterior en {L}?",
+    "respuesta": "Si va en la fachada o en la azotea, avisa antes a tu comunidad de propietarios (Ley de Propiedad Horizontal, art. 7.1). Cada ayuntamiento tiene además sus normas sobre las fachadas: en la ciudad de Valencia, por ejemplo, la unidad exterior no puede ir a menos de 3 m de la acera, ni gotear a la calle, ni sobresalir más de 40 cm."
+   },
+   {
+    "pregunta": "¿Quién puede instalar un aire acondicionado?",
+    "respuesta": "Una empresa instaladora habilitada (RITE, art. 19.1). Por debajo de 5 kW no hay que presentar papeles a la Generalitat; de 5 a 70 kW hace falta una memoria técnica y registrar la instalación. Desde el 2 de enero de 2027, los split que no son herméticos los tiene que instalar un instalador certificado o una empresa habilitada en gases fluorados (Real Decreto 1066/2026)."
+   },
+   {
+    "pregunta": "¿Qué marcas instaláis?",
+    "respuesta": "Trabajamos con las mejores marcas: Hisense, Carrier, Samsung, LG, Daikin, Mitsubishi, Fujitsu y Panasonic, entre otras. Te asesoramos sin compromiso para elegir el aparato que te conviene."
+   }
+  ]
+ },
+ "pueblos": {
+  "_nota": "Barrios de Valencia y pueblos de la provincia con página de aire acondicionado (zona «ciudad» = barrio de Valencia; si no, su comarca). cerca: las 4 páginas más cercanas. foto: la de su página de siempre (el técnico con casco amarillo; en Carlet, el cartel de ofertas, con su propio alt).",
+  "instalacion/aire-acondicionado-el-cabanal": {
+   "lugar": "El Cabanyal",
+   "zona": "ciudad",
+   "cerca": [
+    "instalacion/aire-acondicionado-ruzafa",
+    "instalacion/aire-acondicionado-alboraya",
+    "instalacion/aire-acondicionado-port-saplaya",
+    "instalacion/aire-acondicionado-tavernes-blanques"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-EL-CABANAL-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-ruzafa": {
+   "lugar": "Ruzafa",
+   "zona": "ciudad",
+   "cerca": [
+    "instalacion/aire-acondicionado-torrefiel",
+    "instalacion/aire-acondicionado-el-cabanal",
+    "instalacion/aire-acondicionado-mislata",
+    "instalacion/aire-acondicionado-alfafar"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-RUZAFA-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-torrefiel": {
+   "lugar": "Torrefiel",
+   "zona": "ciudad",
+   "cerca": [
+    "instalacion/aire-acondicionado-tavernes-blanques",
+    "instalacion/aire-acondicionado-alboraya",
+    "instalacion/aire-acondicionado-almassera",
+    "instalacion/aire-acondicionado-burjassot"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-TORREFIEL-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-alboraya": {
+   "lugar": "Alboraya",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "instalacion/aire-acondicionado-tavernes-blanques",
+    "instalacion/aire-acondicionado-almassera",
+    "instalacion/aire-acondicionado-torrefiel",
+    "instalacion/aire-acondicionado-port-saplaya"
+   ],
+   "foto": "/img/2020/07/instalacion-aire-acondicionado-alboraya.jpg"
+  },
+  "instalacion/aire-acondicionado-port-saplaya": {
+   "lugar": "Port Saplaya",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "instalacion/aire-acondicionado-alboraya",
+    "instalacion/aire-acondicionado-almassera",
+    "instalacion/aire-acondicionado-meliana",
+    "instalacion/aire-acondicionado-tavernes-blanques"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-port-saplaya-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-burjassot": {
+   "lugar": "Burjassot",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "instalacion/aire-acondicionado-paterna",
+    "instalacion/aire-acondicionado-torrefiel",
+    "instalacion/aire-acondicionado-mislata",
+    "instalacion/aire-acondicionado-moncada"
+   ],
+   "foto": "/img/2020/10/instalacion-aire-acondicionado-BURJASSOT.jpg"
+  },
+  "instalacion/aire-acondicionado-rafelbunol": {
+   "lugar": "Rafelbunyol",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "instalacion/aire-acondicionado-masamagrell",
+    "instalacion/aire-acondicionado-el-puig",
+    "instalacion/aire-acondicionado-puzol",
+    "instalacion/aire-acondicionado-meliana"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-RAFELBUNOL-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-el-puig": {
+   "lugar": "El Puig",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "instalacion/aire-acondicionado-rafelbunol",
+    "instalacion/aire-acondicionado-masamagrell",
+    "instalacion/aire-acondicionado-puzol",
+    "instalacion/aire-acondicionado-meliana"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-el-puig-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-moncada": {
+   "lugar": "Moncada",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "instalacion/aire-acondicionado-burjassot",
+    "instalacion/aire-acondicionado-meliana",
+    "instalacion/aire-acondicionado-tavernes-blanques",
+    "instalacion/aire-acondicionado-almassera"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-moncada-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-puzol": {
+   "lugar": "Puçol",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "instalacion/aire-acondicionado-el-puig",
+    "instalacion/aire-acondicionado-rafelbunol",
+    "instalacion/aire-acondicionado-masamagrell",
+    "instalacion/aire-acondicionado-sagunto"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-PUZOL-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-masamagrell": {
+   "lugar": "Massamagrell",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "instalacion/aire-acondicionado-rafelbunol",
+    "instalacion/aire-acondicionado-el-puig",
+    "instalacion/aire-acondicionado-meliana",
+    "instalacion/aire-acondicionado-puzol"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-Masamagrell-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-tavernes-blanques": {
+   "lugar": "Tavernes Blanques",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "instalacion/aire-acondicionado-almassera",
+    "instalacion/aire-acondicionado-alboraya",
+    "instalacion/aire-acondicionado-torrefiel",
+    "instalacion/aire-acondicionado-meliana"
+   ],
+   "foto": "/img/2020/07/aire-acondicionado-tavernes-blanques-1.jpg"
+  },
+  "instalacion/aire-acondicionado-almassera": {
+   "lugar": "Almàssera",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "instalacion/aire-acondicionado-tavernes-blanques",
+    "instalacion/aire-acondicionado-alboraya",
+    "instalacion/aire-acondicionado-meliana",
+    "instalacion/aire-acondicionado-torrefiel"
+   ],
+   "foto": "/img/2020/08/aire-acondicionado-almassera.jpg"
+  },
+  "instalacion/aire-acondicionado-meliana": {
+   "lugar": "Meliana",
+   "zona": "l'Horta Nord",
+   "cerca": [
+    "instalacion/aire-acondicionado-almassera",
+    "instalacion/aire-acondicionado-tavernes-blanques",
+    "instalacion/aire-acondicionado-port-saplaya",
+    "instalacion/aire-acondicionado-alboraya"
+   ],
+   "foto": "/img/2020/08/aire-acondicionado-meliana.jpg"
+  },
+  "instalacion/aire-acondicionado-torrente": {
+   "lugar": "Torrent",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "instalacion/aire-acondicionado-alaquas",
+    "instalacion/aire-acondicionado-picanya",
+    "instalacion/aire-acondicionado-aldaia-aldaya",
+    "instalacion/aire-acondicionado-xirivella"
+   ],
+   "foto": "/img/2020/10/instalacion-aire-acondicionado-torrente.jpg"
+  },
+  "instalacion/aire-acondicionado-xirivella": {
+   "lugar": "Xirivella",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "instalacion/aire-acondicionado-mislata",
+    "instalacion/aire-acondicionado-aldaia-aldaya",
+    "instalacion/aire-acondicionado-alaquas",
+    "instalacion/aire-acondicionado-picanya"
+   ],
+   "foto": "/img/2020/10/aire-acondicionado-chirivella.jpg"
+  },
+  "instalacion/aire-acondicionado-aldaia-aldaya": {
+   "lugar": "Aldaia",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "instalacion/aire-acondicionado-alaquas",
+    "instalacion/aire-acondicionado-xirivella",
+    "instalacion/aire-acondicionado-manises",
+    "instalacion/aire-acondicionado-torrente"
+   ],
+   "foto": "/img/2020/10/instalacion-aire-acondicionado-Aldaia-ALDAYA.jpg"
+  },
+  "instalacion/aire-acondicionado-mislata": {
+   "lugar": "Mislata",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "instalacion/aire-acondicionado-xirivella",
+    "instalacion/aire-acondicionado-paterna",
+    "instalacion/aire-acondicionado-burjassot",
+    "instalacion/aire-acondicionado-torrefiel"
+   ],
+   "foto": "/img/2020/10/instalacion-aire-acondicionado-Mislata.jpg"
+  },
+  "instalacion/aire-acondicionado-manises": {
+   "lugar": "Manises",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "instalacion/aire-acondicionado-paterna",
+    "instalacion/aire-acondicionado-aldaia-aldaya",
+    "instalacion/aire-acondicionado-alaquas",
+    "instalacion/aire-acondicionado-xirivella"
+   ],
+   "foto": "/img/2020/10/instalacion-aire-acondicionado-Manises.jpg"
+  },
+  "instalacion/aire-acondicionado-alaquas": {
+   "lugar": "Alaquàs",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "instalacion/aire-acondicionado-aldaia-aldaya",
+    "instalacion/aire-acondicionado-torrente",
+    "instalacion/aire-acondicionado-xirivella",
+    "instalacion/aire-acondicionado-picanya"
+   ],
+   "foto": "/img/2020/10/aire-acondicionado-aire-alaquas.jpg"
+  },
+  "instalacion/aire-acondicionado-paterna": {
+   "lugar": "Paterna",
+   "zona": "l'Horta Oest",
+   "cerca": [
+    "instalacion/aire-acondicionado-manises",
+    "instalacion/aire-acondicionado-burjassot",
+    "instalacion/aire-acondicionado-mislata",
+    "instalacion/aire-acondicionado-xirivella"
+   ],
+   "foto": "/img/2020/10/instalacion-aire-acondicionado-Paterna.jpg"
+  },
+  "instalacion/aire-acondicionado-picanya": {
+   "lugar": "Picanya",
+   "zona": "l'Horta Sud",
+   "cerca": [
+    "instalacion/aire-acondicionado-torrente",
+    "instalacion/aire-acondicionado-alaquas",
+    "instalacion/aire-acondicionado-xirivella",
+    "instalacion/aire-acondicionado-benetuser"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-PICANYA-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-catarroja": {
+   "lugar": "Catarroja",
+   "zona": "l'Horta Sud",
+   "cerca": [
+    "instalacion/aire-acondicionado-albal",
+    "instalacion/aire-acondicionado-benetuser",
+    "instalacion/aire-acondicionado-alfafar",
+    "instalacion/aire-acondicionado-picanya"
+   ],
+   "foto": "/img/2020/10/aire-acondicionado-catarroja.jpg"
+  },
+  "instalacion/aire-acondicionado-silla": {
+   "lugar": "Silla",
+   "zona": "l'Horta Sud",
+   "cerca": [
+    "instalacion/aire-acondicionado-alcasser",
+    "instalacion/aire-acondicionado-albal",
+    "instalacion/aire-acondicionado-picassent",
+    "instalacion/aire-acondicionado-catarroja"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-SILLA-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-benetuser": {
+   "lugar": "Benetússer",
+   "zona": "l'Horta Sud",
+   "cerca": [
+    "instalacion/aire-acondicionado-alfafar",
+    "instalacion/aire-acondicionado-catarroja",
+    "instalacion/aire-acondicionado-albal",
+    "instalacion/aire-acondicionado-picanya"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-BENETUSER-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-albal": {
+   "lugar": "Albal",
+   "zona": "l'Horta Sud",
+   "cerca": [
+    "instalacion/aire-acondicionado-catarroja",
+    "instalacion/aire-acondicionado-benetuser",
+    "instalacion/aire-acondicionado-alfafar",
+    "instalacion/aire-acondicionado-silla"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-ALBAL-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-alcasser": {
+   "lugar": "Alcàsser",
+   "zona": "l'Horta Sud",
+   "cerca": [
+    "instalacion/aire-acondicionado-picassent",
+    "instalacion/aire-acondicionado-silla",
+    "instalacion/aire-acondicionado-albal",
+    "instalacion/aire-acondicionado-catarroja"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-ALCASSER-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-alfafar": {
+   "lugar": "Alfafar",
+   "zona": "l'Horta Sud",
+   "cerca": [
+    "instalacion/aire-acondicionado-benetuser",
+    "instalacion/aire-acondicionado-catarroja",
+    "instalacion/aire-acondicionado-albal",
+    "instalacion/aire-acondicionado-picanya"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-ALFAFAR-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-picassent": {
+   "lugar": "Picassent",
+   "zona": "l'Horta Sud",
+   "cerca": [
+    "instalacion/aire-acondicionado-alcasser",
+    "instalacion/aire-acondicionado-silla",
+    "instalacion/aire-acondicionado-albal",
+    "instalacion/aire-acondicionado-catarroja"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-PICASSENT-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-la-eliana": {
+   "lugar": "L'Eliana",
+   "zona": "el Camp de Túria",
+   "cerca": [
+    "instalacion/aire-acondicionado-puebla-de-valbona",
+    "instalacion/aire-acondicionado-ribarroja-turia",
+    "instalacion/aire-acondicionado-betera",
+    "instalacion/aire-acondicionado-villamarchante"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-LA-ELIANA-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-betera": {
+   "lugar": "Bétera",
+   "zona": "el Camp de Túria",
+   "cerca": [
+    "instalacion/aire-acondicionado-la-eliana",
+    "instalacion/aire-acondicionado-moncada",
+    "instalacion/aire-acondicionado-puebla-de-valbona",
+    "instalacion/aire-acondicionado-burjassot"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-BETERA-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-villamarchante": {
+   "lugar": "Vilamarxant",
+   "zona": "el Camp de Túria",
+   "cerca": [
+    "instalacion/aire-acondicionado-ribarroja-turia",
+    "instalacion/aire-acondicionado-puebla-de-valbona",
+    "instalacion/aire-acondicionado-la-eliana",
+    "instalacion/aire-acondicionado-chiva"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-VILLAMARCHANTE-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-ribarroja-turia": {
+   "lugar": "Riba-roja de Túria",
+   "zona": "el Camp de Túria",
+   "cerca": [
+    "instalacion/aire-acondicionado-la-eliana",
+    "instalacion/aire-acondicionado-puebla-de-valbona",
+    "instalacion/aire-acondicionado-villamarchante",
+    "instalacion/aire-acondicionado-betera"
+   ],
+   "foto": "/img/2020/10/instalacion-aire-acondicionado-ribarroja-de-turia.jpg"
+  },
+  "instalacion/aire-acondicionado-puebla-de-valbona": {
+   "lugar": "La Pobla de Vallbona",
+   "zona": "el Camp de Túria",
+   "cerca": [
+    "instalacion/aire-acondicionado-la-eliana",
+    "instalacion/aire-acondicionado-ribarroja-turia",
+    "instalacion/aire-acondicionado-villamarchante",
+    "instalacion/aire-acondicionado-betera"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-PUEBLA-DE-VALBONA-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-alginet": {
+   "lugar": "Alginet",
+   "zona": "la Ribera Alta",
+   "cerca": [
+    "instalacion/aire-acondicionado-benifaio",
+    "instalacion/aire-acondicionado-almussafes",
+    "instalacion/aire-acondicionado-carlet",
+    "instalacion/aire-acondicionado-algemesi"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-ALGINET-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-algemesi": {
+   "lugar": "Algemesí",
+   "zona": "la Ribera Alta",
+   "cerca": [
+    "instalacion/aire-acondicionado-alzira",
+    "instalacion/aire-acondicionado-carlet",
+    "instalacion/aire-acondicionado-alginet",
+    "instalacion/aire-acondicionado-benifaio"
+   ],
+   "foto": "/img/2020/10/aire-acondicionado-algemesi.jpg"
+  },
+  "instalacion/aire-acondicionado-alzira": {
+   "lugar": "Alzira",
+   "zona": "la Ribera Alta",
+   "cerca": [
+    "instalacion/aire-acondicionado-algemesi",
+    "instalacion/aire-acondicionado-carlet",
+    "instalacion/aire-acondicionado-sueca",
+    "instalacion/aire-acondicionado-alginet"
+   ],
+   "foto": "/img/2020/10/instalacion-aire-acondicionado-alzira.jpg"
+  },
+  "instalacion/aire-acondicionado-carlet": {
+   "lugar": "Carlet",
+   "zona": "la Ribera Alta",
+   "cerca": [
+    "instalacion/aire-acondicionado-alginet",
+    "instalacion/aire-acondicionado-algemesi",
+    "instalacion/aire-acondicionado-benifaio",
+    "instalacion/aire-acondicionado-alzira"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-carlet-1-1024x379.jpg",
+   "alt": "Aparatos de aire acondicionado y el cartel «Conoce nuestras ofertas en equipos»: instalación en {L}"
+  },
+  "instalacion/aire-acondicionado-benifaio": {
+   "lugar": "Benifaió",
+   "zona": "la Ribera Alta",
+   "cerca": [
+    "instalacion/aire-acondicionado-almussafes",
+    "instalacion/aire-acondicionado-alginet",
+    "instalacion/aire-acondicionado-silla",
+    "instalacion/aire-acondicionado-picassent"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-BENIFAIO-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-almussafes": {
+   "lugar": "Almussafes",
+   "zona": "la Ribera Baixa",
+   "cerca": [
+    "instalacion/aire-acondicionado-benifaio",
+    "instalacion/aire-acondicionado-alginet",
+    "instalacion/aire-acondicionado-silla",
+    "instalacion/aire-acondicionado-picassent"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-ALMUSSAFES-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-sueca": {
+   "lugar": "Sueca",
+   "zona": "la Ribera Baixa",
+   "cerca": [
+    "instalacion/aire-acondicionado-cullera",
+    "instalacion/aire-acondicionado-algemesi",
+    "instalacion/aire-acondicionado-alzira",
+    "instalacion/aire-acondicionado-almussafes"
+   ],
+   "foto": "/img/2020/10/aire-acondicionado-sueca.jpg"
+  },
+  "instalacion/aire-acondicionado-cullera": {
+   "lugar": "Cullera",
+   "zona": "la Ribera Baixa",
+   "cerca": [
+    "instalacion/aire-acondicionado-sueca",
+    "instalacion/aire-acondicionado-alzira",
+    "instalacion/aire-acondicionado-algemesi",
+    "instalacion/aire-acondicionado-almussafes"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-CULLERA-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-gandia": {
+   "lugar": "Gandia",
+   "zona": "la Safor",
+   "cerca": [
+    "instalacion/aire-acondicionado-cullera",
+    "instalacion/aire-acondicionado-sueca",
+    "instalacion/aire-acondicionado-xativa",
+    "instalacion/aire-acondicionado-alzira"
+   ],
+   "foto": "/img/2020/10/instalacion-aire-acondicionado-Gandia.jpg"
+  },
+  "instalacion/aire-acondicionado-xativa": {
+   "lugar": "Xàtiva",
+   "zona": "la Costera",
+   "cerca": [
+    "instalacion/aire-acondicionado-alzira",
+    "instalacion/aire-acondicionado-ontinyent",
+    "instalacion/aire-acondicionado-algemesi",
+    "instalacion/aire-acondicionado-carlet"
+   ],
+   "foto": "/img/2020/10/aire-acondicionado-jativa-xativa.jpg"
+  },
+  "instalacion/aire-acondicionado-chiva": {
+   "lugar": "Chiva",
+   "zona": "la Hoya de Buñol",
+   "cerca": [
+    "instalacion/aire-acondicionado-villamarchante",
+    "instalacion/aire-acondicionado-ribarroja-turia",
+    "instalacion/aire-acondicionado-puebla-de-valbona",
+    "instalacion/aire-acondicionado-la-eliana"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-CHIVA-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-sagunto": {
+   "lugar": "Sagunto",
+   "zona": "el Camp de Morvedre",
+   "cerca": [
+    "instalacion/aire-acondicionado-puerto-sagunto",
+    "instalacion/aire-acondicionado-puzol",
+    "instalacion/aire-acondicionado-el-puig",
+    "instalacion/aire-acondicionado-rafelbunol"
+   ],
+   "foto": "/img/2020/10/instalacion-aire-acondicionado-sagunto.jpg"
+  },
+  "instalacion/aire-acondicionado-puerto-sagunto": {
+   "lugar": "Puerto de Sagunto",
+   "zona": "el Camp de Morvedre",
+   "cerca": [
+    "instalacion/aire-acondicionado-sagunto",
+    "instalacion/aire-acondicionado-puzol",
+    "instalacion/aire-acondicionado-el-puig",
+    "instalacion/aire-acondicionado-rafelbunol"
+   ],
+   "foto": "/img/2020/10/aire-acondicionado-puerto-sagunto.jpg"
+  },
+  "instalacion/aire-acondicionado-requena": {
+   "lugar": "Requena",
+   "zona": "la Plana de Utiel-Requena",
+   "cerca": [
+    "instalacion/aire-acondicionado-chiva",
+    "instalacion/aire-acondicionado-villamarchante",
+    "instalacion/aire-acondicionado-ribarroja-turia",
+    "instalacion/aire-acondicionado-puebla-de-valbona"
+   ],
+   "foto": "/img/2020/11/instalacion-aire-acondicionado-REQUENA-1024x379.jpg"
+  },
+  "instalacion/aire-acondicionado-ontinyent": {
+   "lugar": "Ontinyent",
+   "zona": "la Vall d'Albaida",
+   "cerca": [
+    "instalacion/aire-acondicionado-xativa",
+    "instalacion/aire-acondicionado-alzira",
+    "instalacion/aire-acondicionado-gandia",
+    "instalacion/aire-acondicionado-algemesi"
+   ],
+   "foto": "/img/2020/10/instalacion-aire-acondicionado-Ontinyent.jpg"
+  }
+ }
+}

@@ -7,13 +7,16 @@ import menuExtra from '../data/menu-extra.json';
 import site from '../data/site.json';
 import diseno from '../data/diseno.json';
 import MenuLista from './MenuLista.astro';
+import { sinFusion } from '../lib/paginas';
 
 interface Props { menu?: string; ruta: string }
 const { menu, ruta } = Astro.props as Props;
 const menus = menusData as Record<string, any[]>;
-// Más entradas (src/data/menu-extra.json): de último hijo de la entrada con su enlace «dentro_de»
-const conExtra = (lista: any[]): any[] => lista.map((i: any) => {
-  const extra = menuExtra.entradas.filter((e) => e.dentro_de === i.url && !(i.children ?? []).some((c: any) => c.url === e.url)).map((e) => ({ label: e.label, url: e.url }));
+// Más entradas (src/data/menu-extra.json): de último hijo de la entrada con su enlace «dentro_de».
+// Un enlace a una página juntada en otra va directo a la de destino (src/lib/paginas.ts → sinFusion).
+const conExtra = (lista: any[]): any[] => lista.map((i0: any) => {
+  const i = { ...i0, url: sinFusion(i0.url) };
+  const extra = menuExtra.entradas.filter((e) => e.dentro_de === i0.url && !(i.children ?? []).some((c: any) => c.url === e.url)).map((e) => ({ label: e.label, url: e.url }));
   const hijos = [...conExtra(i.children ?? []), ...extra];
   return hijos.length ? { ...i, children: hijos } : i;
 });

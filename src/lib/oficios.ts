@@ -1,16 +1,19 @@
 // Páginas de oficio rehechas (Yama, 04-12-2026), todas con src/components/Oficio.astro:
 // - pintor: /pintor-valencia/ («Sí, empieza») y 32 pueblos («lo mismo para todas las poblaciones y
 //   ciudades»), src/data/pintor.json;
-// - electricista: «ahora hazlo para electricista», src/data/electricista.json.
+// - electricista: «ahora hazlo para electricista», src/data/electricista.json;
+// - aire (07-12-2026): «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso
+//   y todas las ciudades», src/data/aire.json (principal, 6 variantes y 49 barrios y pueblos).
 // Cada fichero de datos dice en «oficio» sus interruptores de diseno.json (principal: la página
 // principal y sus variantes; pueblos: las de pueblo) y su grupo de fechas-cambios.json. Aquí se arma
 // el contenido de cada página: la principal tal cual; una variante (p. ej. la de 24 horas), la
 // principal con lo que cambia; un pueblo, la plantilla (plantilla_pueblo) con su nombre y comarca.
 import pintor from '../data/pintor.json';
 import electricista from '../data/electricista.json';
+import aire from '../data/aire.json';
 import diseno from '../data/diseno.json';
 
-const OFICIOS: any[] = [pintor, electricista];
+const OFICIOS: any[] = [pintor, electricista, aire];
 
 // alt: texto de la foto si no es la de siempre; dato: un dato del propio pueblo con su fuente.
 type Pueblo = { lugar: string; zona: string; cerca: string[]; foto: string; alt?: string; dato?: { texto: string; fuente: string } };

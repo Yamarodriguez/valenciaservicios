@@ -425,6 +425,286 @@
     "ruta": "electricista/gandia",
     "interruptor": "electricistas_pueblos",
     "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista»: las 33 páginas de electricista de barrios de Valencia y pueblos de la provincia con la plantilla de /electricista-valencia/ (src/data/electricista.json → plantilla_pueblo y pueblos). /electricista/electricista-ibiza/ (fuera de la provincia) espera su decisión."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-valencia",
+    "interruptor": "aire_nuevo",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras» (después de las de pintor y electricista; informes/aire.md): rehacer /instalacion/aire-acondicionado-valencia/ y sus variantes de precios, split, multisplit, conductos, cassette y servicio técnico con precios propios «desde» de la web de siempre y precios de mercado con su fuente, plazos, normas, servicios, zonas y preguntas frecuentes, y juntar en ellas las 6 páginas que las copian. Textos de las propias páginas y fuentes abiertas (src/data/aire.json)."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-precios-valencia",
+    "interruptor": "aire_nuevo",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras» (después de las de pintor y electricista; informes/aire.md): rehacer /instalacion/aire-acondicionado-valencia/ y sus variantes de precios, split, multisplit, conductos, cassette y servicio técnico con precios propios «desde» de la web de siempre y precios de mercado con su fuente, plazos, normas, servicios, zonas y preguntas frecuentes, y juntar en ellas las 6 páginas que las copian. Textos de las propias páginas y fuentes abiertas (src/data/aire.json)."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-split-valencia",
+    "interruptor": "aire_nuevo",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras» (después de las de pintor y electricista; informes/aire.md): rehacer /instalacion/aire-acondicionado-valencia/ y sus variantes de precios, split, multisplit, conductos, cassette y servicio técnico con precios propios «desde» de la web de siempre y precios de mercado con su fuente, plazos, normas, servicios, zonas y preguntas frecuentes, y juntar en ellas las 6 páginas que las copian. Textos de las propias páginas y fuentes abiertas (src/data/aire.json)."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-multisplit-valencia",
+    "interruptor": "aire_nuevo",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras» (después de las de pintor y electricista; informes/aire.md): rehacer /instalacion/aire-acondicionado-valencia/ y sus variantes de precios, split, multisplit, conductos, cassette y servicio técnico con precios propios «desde» de la web de siempre y precios de mercado con su fuente, plazos, normas, servicios, zonas y preguntas frecuentes, y juntar en ellas las 6 páginas que las copian. Textos de las propias páginas y fuentes abiertas (src/data/aire.json)."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-por-conducto-valencia",
+    "interruptor": "aire_nuevo",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras» (después de las de pintor y electricista; informes/aire.md): rehacer /instalacion/aire-acondicionado-valencia/ y sus variantes de precios, split, multisplit, conductos, cassette y servicio técnico con precios propios «desde» de la web de siempre y precios de mercado con su fuente, plazos, normas, servicios, zonas y preguntas frecuentes, y juntar en ellas las 6 páginas que las copian. Textos de las propias páginas y fuentes abiertas (src/data/aire.json)."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-cassettes-valencia",
+    "interruptor": "aire_nuevo",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras» (después de las de pintor y electricista; informes/aire.md): rehacer /instalacion/aire-acondicionado-valencia/ y sus variantes de precios, split, multisplit, conductos, cassette y servicio técnico con precios propios «desde» de la web de siempre y precios de mercado con su fuente, plazos, normas, servicios, zonas y preguntas frecuentes, y juntar en ellas las 6 páginas que las copian. Textos de las propias páginas y fuentes abiertas (src/data/aire.json)."
+   },
+   {
+    "ruta": "servicio-tecnico/de-aire-acondicionado-valencia",
+    "interruptor": "aire_nuevo",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras» (después de las de pintor y electricista; informes/aire.md): rehacer /instalacion/aire-acondicionado-valencia/ y sus variantes de precios, split, multisplit, conductos, cassette y servicio técnico con precios propios «desde» de la web de siempre y precios de mercado con su fuente, plazos, normas, servicios, zonas y preguntas frecuentes, y juntar en ellas las 6 páginas que las copian. Textos de las propias páginas y fuentes abiertas (src/data/aire.json)."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-el-cabanal",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-ruzafa",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-torrefiel",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-alboraya",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-port-saplaya",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-burjassot",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-rafelbunol",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-el-puig",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-moncada",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-puzol",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-masamagrell",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-tavernes-blanques",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-almassera",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-meliana",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-torrente",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-xirivella",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-aldaia-aldaya",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-mislata",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-manises",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-alaquas",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-paterna",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-picanya",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-catarroja",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-silla",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-benetuser",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-albal",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-alcasser",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-alfafar",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-picassent",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-la-eliana",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-betera",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-villamarchante",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-ribarroja-turia",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-puebla-de-valbona",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-alginet",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-algemesi",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-alzira",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-carlet",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-benifaio",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-almussafes",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-sueca",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-cullera",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-gandia",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-xativa",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-chiva",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-sagunto",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-puerto-sagunto",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-requena",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "instalacion/aire-acondicionado-ontinyent",
+    "interruptor": "aires_pueblos",
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
    }
   ]
  },
@@ -484,6 +764,73 @@
      "electricista/emergencia-valencia"
     ],
     "aprobado": "Yama, 04-12-2026: «ahora hazlo para electricista» (después de las páginas de pintor; informes/electricista.md): rehacer /electricista-valencia/ y su variante /electricista/24-horas-valencia/ con precios de mercado con su fuente, plazos, consejos, servicios, zonas y preguntas frecuentes, y juntar en ellas las 7 páginas que las copian. Textos de las propias páginas y fuentes abiertas (src/data/electricista.json)."
+   },
+   {
+    "interruptor": "aire_nuevo",
+    "destino": "instalacion/aire-acondicionado-valencia",
+    "paginas": [
+     "instalador/de-aires-acondicionados",
+     "aire-acondicionado-en-valencia",
+     "presupuesto/aire-acondicionado",
+     "servicios-electricos/instalador-aire-acondicionado"
+    ],
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras» (después de las de pintor y electricista; informes/aire.md): rehacer /instalacion/aire-acondicionado-valencia/ y sus variantes de precios, split, multisplit, conductos, cassette y servicio técnico con precios propios «desde» de la web de siempre y precios de mercado con su fuente, plazos, normas, servicios, zonas y preguntas frecuentes, y juntar en ellas las 6 páginas que las copian. Textos de las propias páginas y fuentes abiertas (src/data/aire.json)."
+   },
+   {
+    "interruptor": "aire_nuevo",
+    "destino": "instalacion/aire-acondicionado-precios-valencia",
+    "paginas": [
+     "instalacion/aire-acondicionado-ofertas"
+    ],
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras» (después de las de pintor y electricista; informes/aire.md): rehacer /instalacion/aire-acondicionado-valencia/ y sus variantes de precios, split, multisplit, conductos, cassette y servicio técnico con precios propios «desde» de la web de siempre y precios de mercado con su fuente, plazos, normas, servicios, zonas y preguntas frecuentes, y juntar en ellas las 6 páginas que las copian. Textos de las propias páginas y fuentes abiertas (src/data/aire.json)."
+   },
+   {
+    "interruptor": "aire_nuevo",
+    "destino": "instalacion/aire-acondicionado-split-valencia",
+    "paginas": [
+     "aire-acondicionado-split"
+    ],
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras» (después de las de pintor y electricista; informes/aire.md): rehacer /instalacion/aire-acondicionado-valencia/ y sus variantes de precios, split, multisplit, conductos, cassette y servicio técnico con precios propios «desde» de la web de siempre y precios de mercado con su fuente, plazos, normas, servicios, zonas y preguntas frecuentes, y juntar en ellas las 6 páginas que las copian. Textos de las propias páginas y fuentes abiertas (src/data/aire.json)."
+   },
+   {
+    "interruptor": "aires_pueblos",
+    "destino": "instalacion/aire-acondicionado-torrente",
+    "paginas": [
+     "aire-acondicionado-en-torrente"
+    ],
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "interruptor": "aires_pueblos",
+    "destino": "instalacion/aire-acondicionado-gandia",
+    "paginas": [
+     "aire-acondicionado-en-gandia"
+    ],
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "interruptor": "aires_pueblos",
+    "destino": "instalacion/aire-acondicionado-alzira",
+    "paginas": [
+     "aire-acondicionado-en-alzira"
+    ],
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "interruptor": "aires_pueblos",
+    "destino": "instalacion/aire-acondicionado-sagunto",
+    "paginas": [
+     "aire-acondicionado-en-sagunto"
+    ],
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "interruptor": "aires_pueblos",
+    "destino": "instalacion/aire-acondicionado-paterna",
+    "paginas": [
+     "aire-acondicionado-en-paterna"
+    ],
+    "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
    }
   ]
  }

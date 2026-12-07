@@ -10,6 +10,10 @@ import diseno from '../data/diseno.json';
 const fusionadas = new Map<string, string>(((cambios as any).paginas_fusionadas?.grupos ?? [])
   .filter((g: any) => (diseno as any)[g.interruptor])
   .flatMap((g: any) => g.paginas.map((s: string) => [s, `/${g.destino}/`])));
-export const paginas: any[] = Object.values(
+// Enlace del menú o de las migas a una página juntada: va directo a la de destino, sin pasar por la 301
+// (aire acondicionado, 07-12-2026: /aire-acondicionado-en-valencia/ y /presupuesto/aire-acondicionado/
+// están en los menús de WordPress).
+export const sinFusion = (u: string): string => fusionadas.get(u.replace(/^https?:\/\/[^/]+/, '').replace(/^\/|\/$/g, '')) ?? u;
+export const paginas: any[] =Object.values(
   import.meta.glob(['../content/pages/*.json', '../content/nuevas/*.json'], { eager: true }),
 ).map((m: any) => m.default).map((p: any) => { const r = new URL(p.url).pathname.replace(/^\/|\/$/g, ''); return fusionadas.has(r) ? { ...p, redirige_a: fusionadas.get(r) } : p; });

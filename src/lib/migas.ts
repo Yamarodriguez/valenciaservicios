@@ -3,6 +3,7 @@
 // tiene página propia. (Fase 2: solo en los datos; las migas visibles son de la Fase 3.)
 import menus from '../data/menus.json';
 import site from '../data/site.json';
+import { sinFusion } from './paginas';
 
 export type Miga = { nombre: string; url: string };
 const DOMINIO = `https://${site.dominio}`;
@@ -13,7 +14,7 @@ function seccionDe(ruta: string, menu?: string): Miga | undefined {
   const contiene = (i: any): boolean => (i.children ?? []).some((c: any) => rel(c.url) === ruta || contiene(c));
   for (const top of arbol) {
     if (!contiene(top)) continue;
-    const u = rel(top.url);
+    const u = rel(sinFusion(top.url)); // si el apartado es una página juntada, su destino
     if (u === '#' || u === ruta || u === '/' || !u.startsWith('/')) return undefined;
     return { nombre: top.label, url: `${DOMINIO}${u}` };
   }

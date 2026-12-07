@@ -47,7 +47,10 @@ const mapasDe = (html) => [...zona(html).replace(/<noscript\b[\s\S]*?<\/noscript
 const menuDe = (html) => {
   // Original: <nav id="site-navigation"> de OceanWP · diseño nuevo: <nav class="menu-principal">
   const n = html.match(/<nav[^>]*(?:id="site-navigation"|class="menu-principal")[\s\S]*?<\/nav>/)?.[0] || '';
-  return [...n.matchAll(/<a\b[^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)].map((m) => rel(m[1]) + ' | ' + norm(m[2])).filter((e) => !/b[uú]squeda/.test(e));
+  // Un enlace a una página juntada en otra cuenta como enlace a la de destino: la web nueva lo manda
+  // directo, sin pasar por la 301 (src/lib/paginas.ts → sinFusion; aire acondicionado, 07-12-2026).
+  const destino = (u) => { const r = rel(u); const d = fusionadas.get(r.replace(/^\/|\/$/g, '')); return d ? `/${d}/` : r; };
+  return [...n.matchAll(/<a\b[^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)].map((m) => destino(m[1]) + ' | ' + norm(m[2])).filter((e) => !/b[uú]squeda/.test(e));
 };
 const enOrden = (a, b) => { let k = 0; for (const x of a) { const i = b.indexOf(x, k); if (i < 0) return x; k = i + 1; } return null; };
 
