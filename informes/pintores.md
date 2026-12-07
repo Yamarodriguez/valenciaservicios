@@ -353,3 +353,86 @@ Ninguno habla del **seguro de responsabilidad civil**. Si lo tienes, ahí hay un
   - todo, visual y auditar a 0;
   - 33 fichas de servicio y 140 páginas con preguntas para Google.
 - **Ojo:** las 32 páginas siguen siendo muy parecidas entre sí (cambia el pueblo). Lo que las haría únicas son datos tuyos: trabajos hechos en cada pueblo, fotos y opiniones.
+
+## 10. Hecho: las 10 páginas de servicios de pintor (07-12-2026)
+
+**Encargo de Yama:** «ahora para el servicio de pintor o pintores». **Estado:** en local, sin commit ni publicar.
+
+Método: el de la skill SEO Master. Una página para cada cosa que busca la gente, y las que repetían otra se juntan.
+
+### Lo que había
+
+- **18 páginas de servicios de pintor**, casi todas con el mismo texto de plantilla («Realizamos cualquier tipo de trabajo de pintura…») y el mismo precio («de 4,50 a 8 o 9 €/m²»), dijeran lo que dijeran en el título.
+- **Las búsquedas que más salen en Google** (Search Console, 16 meses):
+  - «quitar gotele valencia» (724 impresiones);
+  - «pintores baratos valencia» (581);
+  - «pintores de fachadas en valencia» (541) y «presupuesto pintar fachada» (501);
+  - «lacados de puertas en valencia» (405);
+  - «pintura decorativa en valencia» (294);
+  - «precios de pintura metro cuadrado» (225).
+- **Páginas que repetían otra:**
+  - /pintores-de-pisos/ y /pintar-paredes/ decían lo mismo que /pintor-valencia/;
+  - /pintura-exteriores/ decía lo mismo que /pintores-fachadas/.
+
+### Lo que se ha hecho
+
+Las 10 usan la plantilla de /pintor-valencia/ (src/components/Oficio.astro). Cada una tiene su propio título principal (H1), resumen, tabla de precios, qué incluye o cómo se hace, qué influye en el precio, plazos, preguntas frecuentes (también como datos para Google) y foto de siempre. Textos en src/data/pintor.json → variantes.
+
+| Página | Título principal (H1) | Lo propio |
+|---|---|---|
+| /pintores-baratos-en-valencia/ | Pintores baratos en Valencia: buen precio y presupuesto cerrado | Cómo pagar menos; «respetamos siempre el presupuesto» (de tu web) |
+| /precio-pintar-metro-cuadrado/ | Precio del pintor por metro cuadrado en Valencia (2026) | Precio por m², por habitación y por piso; cómo se miden los metros |
+| /alisar-gotele-valencia/ | Quitar gotelé en Valencia: alisar las paredes y pintar | Temple o plástica; cómo se quita; piso de 90 m² |
+| /pintores-fachadas/ | Pintores de fachadas en Valencia: casas, chalets y comunidades | Andamio y trabajos verticales; **permisos del Ayuntamiento de València** y qué dice la Ley de Propiedad Horizontal |
+| /lacadores-de-puertas/ | Lacadores de puertas en Valencia: precio por puerta y plazos | En casa o en el taller; pasos del lacado |
+| /lacadores-de-muebles/ | Lacadores de muebles en Valencia: precios y presupuesto gratis | Cocina, armario empotrado, puerta de mueble |
+| /pintura-decorativa/ | Pintura decorativa en Valencia: efectos, estuco y papel pintado | Precio de cada efecto (tierras florentinas, óxido, arena…) |
+| /estuco-veneciano-valencia/ | Estuco veneciano en Valencia: precio por m² y presupuesto gratis | Capas, secado y qué sube el precio |
+| /papel-pintado/ | Papel pintado en Valencia: colocación y precio por m² | Por metro o por rollo; quitar el papel viejo |
+| /pintura-antihumedad/ | Pintura antihumedad en Valencia: antimoho y anticondensación | **De dónde viene la humedad** (OCU): condensación, filtración o capilaridad |
+
+- **Precios y plazos:** de guías de precios (Cronoshare, Habitissimo) y de fuentes oficiales (sede del Ayuntamiento de València, BOE, OCU), con su fecha. Consultados el 07-12-2026. No he usado páginas de la competencia como fuente. Cuando una guía se contradice, lo digo y pongo las dos cifras. El estudio completo está en [pintores/servicios-competencia.md](pintores/servicios-competencia.md).
+- **De tu empresa** solo pongo lo que ya dice tu web: visita y presupuesto gratis, garantía en los trabajos, «respetamos siempre el presupuesto», particulares, empresas y comunidades, y qué servicios haces.
+- **Títulos y descripciones de Google:** no cambian en ninguna.
+
+### Páginas juntadas (301)
+
+| Página | Va a | Impresiones | Clics |
+|---|---|---|---|
+| /pintores-de-pisos/ | /pintor-valencia/ | 1.277 | 0 |
+| /pintar-paredes/ | /pintor-valencia/ | 8 | 0 |
+| /pintura-exteriores/ | /pintores-fachadas/ | 79 | 0 |
+
+Las tres salen en el menú de la web: ahora esos enlaces van directos a su destino. El texto del menú no cambia.
+
+### Lo que cambia en /pintor-valencia/ y en sus 32 pueblos
+
+Las tarjetas de servicios llevaban a páginas que ahora se juntan, así que las he cambiado:
+
+- **Fuera:** «Pintores de pisos» y «Pintar paredes y techos» (las dos se juntan en la propia /pintor-valencia/), y el enlace «Pintura de exteriores» de la tarjeta de fachadas.
+- **Dentro:** «Precio del pintor por metro cuadrado» (con enlace a pintores baratos) y «Papel pintado en Valencia». Como papel pintado ya tiene tarjeta, sale de la lista «Más servicios para tu casa».
+
+El resto de /pintor-valencia/ y de los pueblos no cambia.
+
+**Interruptor:** diseno.json → `pintor_servicios`. Si se apaga, las 10 vuelven a ser como en la web de ahora (y hay que quitar las 3 reglas de netlify.toml).
+
+### Sin tocar
+
+- /pintar-coches/ (espera tu decisión), /tienda-de-pinturas/ y /fotos-pintura/.
+- Las de fuera de la provincia y la de Argentina.
+
+### Lo que necesito de ti (cuando puedas)
+
+- **Tus precios propios** de cada servicio, si quieres que salgan al lado de los de mercado (como en aire acondicionado).
+- **Fachadas:** ¿trabajáis con andamio propio o con trabajos verticales? ¿Os encargáis vosotros de la declaración en el Ayuntamiento?
+- **Lacado:** ¿lacáis en casa del cliente, en taller o las dos cosas?
+- **Garantía:** cuánto dura y qué cubre.
+
+### Comprobaciones
+
+- `npm run todo` a 0: validador 488 páginas, 0 fallos; encabezados, contenido, SEO y maquetación, 0 diferencias (145 rehechas no se comparan); 528 URL de Google, 32 redirigen, 0 fallos.
+- `npm run todo:visual`: 0 errores 404, 0 problemas de contraste, 0 desbordes.
+- `npm run auditar`: 0 fallos; 241 páginas con preguntas frecuentes para Google (10 más).
+- **Revisado a ojo en ordenador y en móvil:** fachadas, precio por m², antihumedad, decorativa y /pintor-valencia/. Todas las fotos cargan, la tabla de precios cabe entera en el móvil y el menú va directo a la página de destino.
+
+**Ojo al publicar:** según la otra sesión (07-12-2026), valenciaservicios.com ya sirve esta web, porque los DNS se pasaron a Netlify. Si se sube a main, estos cambios salen también en el dominio, no solo en netlify.app (siguen con noindex).

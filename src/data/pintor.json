@@ -1,10 +1,11 @@
 {
- "_nota": "Página /pintor-valencia/ rehecha (Yama, 04-12-2026: «Sí, empieza», informes/pintores.md, A1 + B5). La pinta src/components/Oficio.astro, con el interruptor diseno.json → pintor_nuevo. Lo que se dice de la empresa sale de la página de siempre (visita y presupuesto gratis, garantía, particulares, empresas y comunidades, diseño 3D, zonas) y de site.json (teléfono, 24 h); los precios y plazos son de mercado, con su fuente y la fecha de consulta (04-12-2026), como en la página de gas. Fotos: las de la página de siempre.",
+ "_nota": "Página /pintor-valencia/ rehecha (Yama, 04-12-2026: «Sí, empieza», informes/pintores.md, A1 + B5). La pinta src/components/Oficio.astro, con el interruptor diseno.json → pintor_nuevo. Lo que se dice de la empresa sale de la página de siempre (visita y presupuesto gratis, garantía, particulares, empresas y comunidades, diseño 3D, zonas) y de site.json (teléfono, 24 h); los precios y plazos son de mercado, con su fuente y la fecha de consulta (04-12-2026), como en la página de gas. Fotos: las de la página de siempre. Servicios (Yama, 07-12-2026: «ahora para el servicio de pintor o pintores»): 10 variantes de la principal (variantes), con el interruptor diseno.json → pintor_servicios; precios y plazos de guías de precios (Cronoshare, Habitissimo) y fuentes oficiales (Ayuntamiento de València, BOE, OCU), consultadas el 07-12-2026.",
  "oficio": {
   "nombre": "pintor",
   "interruptores": {
    "principal": "pintor_nuevo",
-   "pueblos": "pintores_pueblos"
+   "pueblos": "pintores_pueblos",
+   "variantes": "pintor_servicios"
   },
   "fecha": "pintor",
   "servicio": "Pintura de viviendas y locales",
@@ -31,6 +32,116 @@
    "id": "habitissimo-lacar",
    "nombre": "Habitissimo, «Precio de lacar puertas» (16-09-2026)",
    "url": "https://www.habitissimo.es/presupuestos/lacar-puertas"
+  },
+  {
+   "id": "cronoshare-fachada",
+   "nombre": "Cronoshare, guía del precio de pintar una fachada (06-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/pintar-fachada"
+  },
+  {
+   "id": "habitissimo-fachada",
+   "nombre": "Habitissimo, guía del precio de pintar una fachada (10-06-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/pintar-fachada"
+  },
+  {
+   "id": "cronoshare-verticales",
+   "nombre": "Cronoshare, guía del precio de los trabajos verticales (02-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/trabajos-verticales"
+  },
+  {
+   "id": "ayto-fachadas",
+   "nombre": "Ayuntamiento de València, ficha UR.LC.135: obras en fachadas de edificios no protegidos (consultada el 07-12-2026)",
+   "url": "https://sede.valencia.es/sede/registro/procedimiento/UR.LC.135?lang=1"
+  },
+  {
+   "id": "ayto-mantenimiento",
+   "nombre": "Ayuntamiento de València, ficha UR.LC.140: obras de mantenimiento (consultada el 07-12-2026)",
+   "url": "https://sede.valencia.es/sede/registro/procedimiento/UR.LC.140?lang=1"
+  },
+  {
+   "id": "ayto-protegidos",
+   "nombre": "Ayuntamiento de València, ficha de obras en edificios protegidos (06-11-2020)",
+   "url": "https://sede.valencia.es/sede/descarga/doc/DOCUMENT_1_20200001982234"
+  },
+  {
+   "id": "boe-lph",
+   "nombre": "BOE, Ley de Propiedad Horizontal, texto consolidado (03-10-2026)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906"
+  },
+  {
+   "id": "habitissimo-muebles",
+   "nombre": "Habitissimo, guía del precio de lacar muebles (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/lacar-muebles"
+  },
+  {
+   "id": "habitissimo-armario",
+   "nombre": "Habitissimo, guía del precio de lacar un armario empotrado (09-06-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/lacar-armario-empotrado"
+  },
+  {
+   "id": "cronoshare-lacado-valencia",
+   "nombre": "Cronoshare, precio del lacado de muebles en Valencia (consultado el 07-12-2026)",
+   "url": "https://www.cronoshare.com/servicios/lacado-muebles/valencia/valencia"
+  },
+  {
+   "id": "habitissimo-estuco",
+   "nombre": "Habitissimo, guía del precio de estucar paredes (04-06-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/estucar-paredes"
+  },
+  {
+   "id": "cronoshare-estuco",
+   "nombre": "Cronoshare, guía del precio de poner estuco (04-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/poner-estuco"
+  },
+  {
+   "id": "habitissimo-decorativa",
+   "nombre": "Habitissimo, guía del precio de la pintura decorativa (03-11-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/hacer-pintura-decorativa"
+  },
+  {
+   "id": "cronoshare-salon",
+   "nombre": "Cronoshare, guía del precio de pintar un salón comedor (03-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/pintar-salon-comedor"
+  },
+  {
+   "id": "cronoshare-papel",
+   "nombre": "Cronoshare, guía del precio de poner papel pintado (12-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/poner-papel-pintado"
+  },
+  {
+   "id": "habitissimo-empapelar",
+   "nombre": "Habitissimo, guía del precio de empapelar (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/empapelar"
+  },
+  {
+   "id": "habitissimo-quitar-papel",
+   "nombre": "Habitissimo, guía del precio de quitar papel pintado (04-06-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/quitar-papel"
+  },
+  {
+   "id": "habitissimo-humedad",
+   "nombre": "Habitissimo, guía del precio de impermeabilizar paredes (10-06-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/impermeabilizar-paredes"
+  },
+  {
+   "id": "habitissimo-condensacion",
+   "nombre": "Habitissimo, guía del precio de tratar humedades por condensación (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/humedades-condensacion"
+  },
+  {
+   "id": "ocu-humedades",
+   "nombre": "OCU, «Humedades por condensación» (18-12-2020)",
+   "url": "https://www.ocu.org/fincas-y-casas/gestion/urbanismo-y-construccion/analisis/2020/12/humedades-condensacion"
+  },
+  {
+   "id": "ocu-capilaridad",
+   "nombre": "OCU, presupuestos para la humedad por capilaridad (14-10-2025)",
+   "url": "https://www.ocu.org/fincas-y-casas/gestion/urbanismo-y-construccion/analisis/2025/10/presupuestos-capilaridad"
+  },
+  {
+   "id": "gv-condensacion",
+   "nombre": "Gobierno Vasco, humedades por condensación (consultado el 07-12-2026)",
+   "url": "https://www.euskadi.eus/gobierno-vasco/-/inquilino/humedades-por-condensacion/"
   }
  ],
  "hero": {
@@ -265,24 +376,16 @@
   "intro": "Realizamos cualquier tipo de trabajo de pintura, en viviendas, locales y comunidades.",
   "items": [
    {
-    "id": "pisos",
-    "etiqueta": "Pisos",
-    "titulo": "Pintores de pisos en Valencia",
+    "id": "precio",
+    "etiqueta": "Precios",
+    "titulo": "Precio del pintor por metro cuadrado",
     "foto": "/img/2021/08/pintor-de-pisos.jpg",
     "alt": "Piso pintado de blanco con la cocina abierta",
-    "texto": "Pintamos pisos completos o solo una habitación: paredes y techos.",
-    "boton": "Pintar un piso",
-    "url": "/pintores-de-pisos/"
-   },
-   {
-    "id": "paredes",
-    "etiqueta": "Paredes y techos",
-    "titulo": "Pintar paredes y techos",
-    "foto": "/img/2021/08/pintar-paredes-y-techos-1024x1024.png",
-    "alt": "Rodillo de pintura sobre una pared blanca",
-    "texto": "Renovamos la pintura de habitaciones, salones, cocinas y baños.",
-    "boton": "Ver el servicio",
-    "url": "/pintar-paredes/"
+    "texto": "Cuánto cuesta pintar por m², por habitación y por tamaño de piso, con precios de mercado de Valencia.",
+    "boton": "Ver los precios",
+    "url": "/precio-pintar-metro-cuadrado/",
+    "mas": "Pintores baratos",
+    "mas_url": "/pintores-baratos-en-valencia/"
    },
    {
     "id": "gotele",
@@ -302,9 +405,7 @@
     "alt": "Fachada con balcones recién pintada",
     "texto": "Pintamos fachadas de casas, chalets y comunidades de vecinos.",
     "boton": "Pintar una fachada",
-    "url": "/pintores-fachadas/",
-    "mas": "Pintura de exteriores",
-    "mas_url": "/pintura-exteriores/"
+    "url": "/pintores-fachadas/"
    },
    {
     "id": "lacado",
@@ -329,6 +430,16 @@
     "url": "/pintura-decorativa/",
     "mas": "Estuco veneciano",
     "mas_url": "/estuco-veneciano-valencia/"
+   },
+   {
+    "id": "papel",
+    "etiqueta": "Papel pintado",
+    "titulo": "Papel pintado en Valencia",
+    "foto": "/img/2020/10/papel-pintado-valencia.jpg",
+    "alt": "Pared con papel pintado rosa de formas geométricas y una cómoda de madera",
+    "texto": "Colocamos papel pintado decorativo en viviendas y locales.",
+    "boton": "Ver el servicio",
+    "url": "/papel-pintado/"
    },
    {
     "id": "antihumedad",
@@ -427,10 +538,6 @@
  "otros": {
   "titulo": "Más servicios para tu casa",
   "enlaces": [
-   {
-    "texto": "Papel pintado",
-    "url": "/papel-pintado/"
-   },
    {
     "texto": "Escayolista",
     "url": "/escayolistas-valencia/"
@@ -1064,5 +1171,1950 @@
    "cronoshare",
    "habitissimo"
   ]
+ },
+ "variantes": {
+  "pintores-baratos-en-valencia": {
+   "hero": {
+    "h1": "Pintores baratos en Valencia: buen precio y presupuesto cerrado",
+    "entrada": "Pintamos pisos, casas y locales en Valencia a buen precio y con garantía. La visita y el presupuesto son gratis, y el presupuesto se respeta siempre. Pintar un piso de 90 m² cuesta en Valencia de 800 a 1.500 €: aquí tienes los precios de mercado y cómo pagar menos.",
+    "foto": "/img/2020/10/pintores-en-valencia.jpg",
+    "alt": "Escalera, botes de pintura y muestras de colores en una habitación vacía"
+   },
+   "resumen": {
+    "titulo": "Pintores baratos en Valencia: lo esencial",
+    "puntos": [
+     "Pintar un piso de 90 m² en Valencia cuesta de 800 a 1.500 €, con mano de obra y materiales.",
+     "Lo más barato del mercado: de 4 a 5 €/m² con materiales, en una vivienda vacía y con las paredes en buen estado.",
+     "Lo que más sube el precio: quitar el gotelé (de 12 a 20 €/m²), los colores oscuros (una tercera mano, de 1 a 2 €/m² más) y tener la casa amueblada.",
+     "Por habitación: de 120 a 250 € una habitación y de 200 a 400 € un salón.",
+     "Con nosotros, la visita y el presupuesto son gratis, y respetamos siempre el presupuesto."
+    ]
+   },
+   "precios": {
+    "titulo": "Precios de pintores en Valencia en 2026",
+    "enlaces": [
+     {
+      "texto": "Guía completa del precio del pintor por m²",
+      "url": "/precio-pintar-metro-cuadrado/"
+     },
+     {
+      "texto": "Pintor en Valencia",
+      "url": "/pintor-valencia/"
+     }
+    ]
+   },
+   "consejo": {
+    "titulo": "Cómo pagar menos al pintar tu piso",
+    "texto": "Lo que más sube el precio del pintor es la preparación de las paredes, el color y tener la casa amueblada. Para que te salga más barato:",
+    "lista": [
+     "Píntalo vacío o junta los muebles: con muebles hay que proteger y mover más cosas.",
+     "Elige blanco o colores claros: el blanco es lo más barato, y los colores oscuros pueden necesitar una tercera mano (de 1 a 2 €/m² más).",
+     "Piensa si hace falta quitar el gotelé: quitarlo y alisar cuesta de 12 a 20 €/m², más que pintar.",
+     "Compara presupuestos por lo que incluyen: protección, reparaciones, número de manos, tipo de pintura y limpieza.",
+     "Mira si el precio lleva IVA y si es por metro cuadrado de suelo o de pared: no es lo mismo."
+    ],
+    "enlace": {
+     "texto": "Precio del pintor por metro cuadrado",
+     "url": "/precio-pintar-metro-cuadrado/"
+    },
+    "fuentes": [
+     "cronoshare"
+    ]
+   },
+   "preguntas_titulo": "Preguntas frecuentes sobre pintores baratos en Valencia",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto cobra un pintor barato en Valencia?",
+     "respuesta": "Los precios más bajos del mercado en Valencia son de 4 a 5 €/m² con materiales, en una vivienda vacía y con las paredes en buen estado. Lo más habitual es de 5 a 7 €/m² (Cronoshare, 04-01-2026). Te damos un precio cerrado gratis después de ver tu casa."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta pintar un piso de 90 m² en Valencia?",
+     "respuesta": "Pintar un piso de 90 m² en Valencia cuesta de 800 a 1.500 € con mano de obra y materiales (protección, pequeñas reparaciones y dos manos de pintura plástica). Depende del estado de las paredes, del color y de si la casa está vacía o amueblada. Son precios de mercado consultados el 04-12-2026; te damos un precio cerrado gratis después de ver tu casa."
+    },
+    {
+     "pregunta": "¿Cómo puedo pagar menos al pintar mi piso?",
+     "respuesta": "Píntalo vacío o con los muebles juntos, elige blanco o colores claros (los oscuros pueden necesitar una tercera mano, de 1 a 2 €/m² más) y piensa si hace falta quitar el gotelé, que cuesta de 12 a 20 €/m². Y compara presupuestos por lo que incluyen, no solo por el total."
+    },
+    {
+     "pregunta": "¿Un pintor barato hace peor el trabajo?",
+     "respuesta": "No tiene por qué. Lo importante es saber qué incluye el precio: la protección de suelos y muebles, las pequeñas reparaciones, las dos manos de pintura y la limpieza final. Pide un presupuesto detallado y compáralo punto por punto."
+    },
+    {
+     "pregunta": "¿Respetáis el presupuesto?",
+     "respuesta": "Sí. Te damos un presupuesto detallado, gratis y sin compromiso, y lo respetamos siempre. Y los trabajos de pintura tienen garantía."
+    },
+    {
+     "pregunta": "¿Qué incluye el precio del pintor?",
+     "respuesta": "El precio por metro cuadrado suele incluir la protección de suelos y muebles, pequeñas reparaciones, dos manos de pintura plástica mate lavable y la limpieza final. Se cobran aparte la tercera mano para colores oscuros (de 1 a 2 €/m²), la pintura antihumedad (de 1 a 3 €/m²), el gotelé, las puertas y los radiadores."
+    },
+    {
+     "pregunta": "¿La visita y el presupuesto son gratis?",
+     "respuesta": "Sí. Vamos a ver tu casa o tu local sin coste y te damos un presupuesto detallado, gratis y sin compromiso. Llámanos o escríbenos por WhatsApp, de lunes a domingo, las 24 horas."
+    },
+    {
+     "pregunta": "¿Pintáis locales, empresas y comunidades de vecinos?",
+     "respuesta": "Sí. Además de pisos, casas y chalets, pintamos tiendas, locales de todos los sectores, centros comerciales, comunidades de vecinos y fachadas, en Valencia y su provincia."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "Pide tu presupuesto de pintor, gratis"
+   }
+  },
+  "precio-pintar-metro-cuadrado": {
+   "hero": {
+    "h1": "Precio del pintor por metro cuadrado en Valencia (2026)",
+    "entrada": "Pintar paredes en Valencia cuesta de 4 a 8 €/m² con mano de obra y materiales; lo más habitual, de 5 a 7 €/m². Aquí tienes los precios de mercado por metro cuadrado, por habitación y por tamaño de piso, con su fuente. Para tu casa te damos un precio cerrado, gratis, después de verla.",
+    "foto": "/img/2021/08/pintar-paredes-y-techos-1024x1024.png",
+    "alt": "Mano con un rodillo de mango azul pintando una pared blanca"
+   },
+   "resumen": {
+    "titulo": "Precio de pintar por m² en Valencia: lo esencial",
+    "puntos": [
+     "Pintar paredes cuesta de 4 a 8 €/m² con materiales: de 4 a 5 € en una vivienda vacía con las paredes bien, de 5 a 7 € lo más habitual y de 6 a 8 € con más preparación.",
+     "Los techos, de 4 a 6 €/m².",
+     "Una tercera mano para colores oscuros, de 1 a 2 €/m² más; la pintura antihumedad o antimoho, de 1 a 3 €/m² más.",
+     "Quitar el gotelé y alisar, de 12 a 20 €/m².",
+     "Un piso de 90 m² completo, de 800 a 1.500 €."
+    ]
+   },
+   "precios": {
+    "titulo": "Precio del pintor por m² en Valencia en 2026",
+    "intro": "Precios medios de mercado en Valencia por metro cuadrado de pared o de techo, con mano de obra y materiales. No son una tarifa cerrada: para darte un precio final, vamos a ver tu casa, gratis y sin compromiso.",
+    "columnas": [
+     "Trabajo",
+     "Cuándo",
+     "Precio por m²"
+    ],
+    "filas": [
+     {
+      "t": "Básico",
+      "c": "Vivienda vacía y paredes en buen estado",
+      "p": "4 – 5 €/m²"
+     },
+     {
+      "t": "Estándar",
+      "c": "Protección completa y pequeñas reparaciones",
+      "p": "5 – 7 €/m²"
+     },
+     {
+      "t": "Con más preparación",
+      "c": "Más reparaciones o imprimación",
+      "p": "6 – 8 €/m²"
+     },
+     {
+      "t": "Techos",
+      "c": "Pintura plástica en techos",
+      "p": "4 – 6 €/m²"
+     },
+     {
+      "t": "Quitar gotelé",
+      "c": "Quitar y alisar, lista para pintar",
+      "p": "12 – 20 €/m²"
+     }
+    ],
+    "nota_filas": "Habitissimo da para Valencia de 4 a 7 €/m², y una mano de obra de 20 a 40 € la hora.",
+    "listas": [
+     {
+      "titulo": "Precio por tamaño de piso",
+      "filas": [
+       {
+        "concepto": "Estudio o piso pequeño (40 m²)",
+        "precio": "300 – 700 €"
+       },
+       {
+        "concepto": "Piso de 2 habitaciones (70 m²)",
+        "precio": "500 – 1.100 €"
+       },
+       {
+        "concepto": "Piso de 3 habitaciones (90 m²)",
+        "precio": "800 – 1.500 €"
+       },
+       {
+        "concepto": "Piso grande (100 m²)",
+        "precio": "900 – 1.600 €"
+       }
+      ]
+     },
+     {
+      "titulo": "Precio por habitación",
+      "filas": [
+       {
+        "concepto": "Habitación (12 – 15 m²)",
+        "precio": "120 – 250 €"
+       },
+       {
+        "concepto": "Salón (20 – 25 m²)",
+        "precio": "200 – 400 €"
+       },
+       {
+        "concepto": "Cocina (8 – 12 m²)",
+        "precio": "80 – 180 €"
+       },
+       {
+        "concepto": "Baño (6 – 8 m²)",
+        "precio": "60 – 150 €"
+       }
+      ]
+     },
+     {
+      "titulo": "Extras",
+      "filas": [
+       {
+        "concepto": "Tercera mano (colores oscuros)",
+        "precio": "+ 1 – 2 €/m²"
+       },
+       {
+        "concepto": "Pintura antihumedad o antimoho",
+        "precio": "+ 1 – 3 €/m²"
+       },
+       {
+        "concepto": "Pintar o lacar una puerta",
+        "precio": "60 – 200 €"
+       },
+       {
+        "concepto": "Pintar un radiador",
+        "precio": "30 – 60 €"
+       }
+      ]
+     }
+    ],
+    "enlaces": [
+     {
+      "texto": "Pintor en Valencia",
+      "url": "/pintor-valencia/"
+     },
+     {
+      "texto": "Pintores baratos en Valencia",
+      "url": "/pintores-baratos-en-valencia/"
+     }
+    ]
+   },
+   "consejo": {
+    "titulo": "Cómo se miden los metros que se pintan",
+    "texto": "Antes de comparar precios por metro cuadrado, pregunta siempre si son metros de suelo o de pared: un piso tiene bastantes más metros de pared que de suelo.",
+    "lista": [
+     "Paredes: se suma el ancho por el alto de cada pared y se quitan las puertas y las ventanas.",
+     "Techo: el largo por el ancho de la habitación.",
+     "Muchos presupuestos se calculan con los metros de suelo y se ajustan según el perímetro y la altura de las paredes; con techos de más de 2,7 m, de un 10 a un 20 % más."
+    ],
+    "fuentes": [
+     "habitissimo-decorativa",
+     "cronoshare-salon"
+    ]
+   },
+   "preguntas_titulo": "Preguntas frecuentes sobre el precio del pintor por m²",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto cobra un pintor por metro cuadrado en Valencia?",
+     "respuesta": "De 4 a 8 €/m² con materiales: de 4 a 5 € en una vivienda vacía con las paredes en buen estado, de 5 a 7 € lo más habitual (con protección y pequeñas reparaciones) y de 6 a 8 € si hace falta más preparación. Los techos se cobran aparte, de 4 a 6 €/m²."
+    },
+    {
+     "pregunta": "¿Los techos se cobran aparte?",
+     "respuesta": "Normalmente sí: pintar techos cuesta en Valencia de 4 a 6 €/m² (Cronoshare, 04-01-2026). En cualquier habitación se pinta primero el techo y después las paredes."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta pintar una habitación?",
+     "respuesta": "Según Cronoshare, en Valencia: una habitación de 12 a 15 m², de 120 a 250 €; un salón de 20 a 25 m², de 200 a 400 €; una cocina, de 80 a 180 €, y un baño, de 60 a 150 €."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta pintar un piso de 90 m² en Valencia?",
+     "respuesta": "Pintar un piso de 90 m² en Valencia cuesta de 800 a 1.500 € con mano de obra y materiales (protección, pequeñas reparaciones y dos manos de pintura plástica). Depende del estado de las paredes, del color y de si la casa está vacía o amueblada. Son precios de mercado consultados el 04-12-2026; te damos un precio cerrado gratis después de ver tu casa."
+    },
+    {
+     "pregunta": "¿Cuánto cobra un pintor por hora?",
+     "respuesta": "Según Habitissimo (16-09-2026), la mano de obra de un pintor cuesta de 20 a 40 € la hora. Para pintar una casa, lo normal es pedir un precio por metro cuadrado o un precio cerrado por todo el trabajo."
+    },
+    {
+     "pregunta": "¿Qué incluye el precio del pintor?",
+     "respuesta": "El precio por metro cuadrado suele incluir la protección de suelos y muebles, pequeñas reparaciones, dos manos de pintura plástica mate lavable y la limpieza final. Se cobran aparte la tercera mano para colores oscuros (de 1 a 2 €/m²), la pintura antihumedad (de 1 a 3 €/m²), el gotelé, las puertas y los radiadores."
+    },
+    {
+     "pregunta": "¿Cuánto más cuesta pintar con un color oscuro?",
+     "respuesta": "Los colores oscuros, o los que cubren poco, pueden necesitar una tercera mano, que cuesta de 1 a 2 €/m² más. El blanco es lo más barato."
+    },
+    {
+     "pregunta": "¿La visita y el presupuesto son gratis?",
+     "respuesta": "Sí. Vamos a ver tu casa o tu local sin coste y te damos un presupuesto detallado, gratis y sin compromiso. Llámanos o escríbenos por WhatsApp, de lunes a domingo, las 24 horas."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "Pide tu precio por m², gratis"
+   }
+  },
+  "alisar-gotele-valencia": {
+   "hero": {
+    "h1": "Quitar gotelé en Valencia: alisar las paredes y pintar",
+    "entrada": "Quitamos el gotelé, alisamos las paredes y las dejamos pintadas, en pisos, casas y locales de Valencia. Quitar el gotelé y alisar cuesta en Valencia de 12 a 20 €/m², y en un piso entero se tarda de 7 a 10 días. Visita y presupuesto gratis y sin compromiso.",
+    "foto": "/img/2020/10/quitar-gotele-1.jpg",
+    "alt": "Mano con una espátula sobre una pared con gotelé"
+   },
+   "resumen": {
+    "titulo": "Quitar gotelé en Valencia: lo esencial",
+    "puntos": [
+     "Quitar el gotelé y alisar cuesta en Valencia de 12 a 20 €/m² (Cronoshare); Habitissimo da de 12 a 25 €/m².",
+     "Según el tipo: unos 10 €/m² el gotelé de temple, 12 €/m² el de plástica y 14 €/m² en techos; con la pintura incluida, unos 18 €/m².",
+     "Un piso de 90 m², con la preparación y la pintura plástica, ronda los 2.400 €.",
+     "En un piso entero se tarda de 7 a 10 días.",
+     "Con nosotros, la visita y el presupuesto son gratis y sin compromiso."
+    ],
+    "fuentes": [
+     "cronoshare",
+     "habitissimo-gotele"
+    ]
+   },
+   "precios": {
+    "titulo": "Precio de quitar gotelé en Valencia en 2026",
+    "intro": "Precios medios de mercado por metro cuadrado, con mano de obra y materiales. Dependen del tipo de gotelé y del estado de la pared: te damos un precio cerrado después de verla, gratis.",
+    "columnas": [
+     "Trabajo",
+     "Detalle",
+     "Precio medio"
+    ],
+    "filas": [
+     {
+      "t": "Gotelé de temple",
+      "c": "Quitar y alisar paredes",
+      "p": "10 €/m²"
+     },
+     {
+      "t": "Gotelé de plástica",
+      "c": "Quitar y alisar paredes",
+      "p": "12 €/m²"
+     },
+     {
+      "t": "Gotelé en techos",
+      "c": "Quitar y alisar techos",
+      "p": "14 €/m²"
+     },
+     {
+      "t": "Quitar, alisar y pintar",
+      "c": "Con pintura plástica",
+      "p": "18 €/m²"
+     }
+    ],
+    "nota_filas": "Para Valencia, Habitissimo da de 12 a 25 €/m² y Cronoshare, de 12 a 20 €/m², por quitar el gotelé y alisar.",
+    "listas": [
+     {
+      "titulo": "Precio por piso",
+      "filas": [
+       {
+        "concepto": "Piso de 90 m², con preparación y pintura plástica",
+        "precio": "unos 2.400 €"
+       }
+      ]
+     },
+     {
+      "titulo": "Pintar después de alisar",
+      "filas": [
+       {
+        "concepto": "Paredes, lo más habitual",
+        "precio": "5 – 7 €/m²"
+       },
+       {
+        "concepto": "Techos",
+        "precio": "4 – 6 €/m²"
+       },
+       {
+        "concepto": "Tercera mano (colores oscuros)",
+        "precio": "+ 1 – 2 €/m²"
+       }
+      ]
+     }
+    ],
+    "enlaces": [
+     {
+      "texto": "Guía completa del precio del pintor por m²",
+      "url": "/precio-pintar-metro-cuadrado/"
+     },
+     {
+      "texto": "Pintor en Valencia",
+      "url": "/pintor-valencia/"
+     }
+    ],
+    "fuentes": [
+     "habitissimo-gotele",
+     "cronoshare"
+    ]
+   },
+   "incluye": {
+    "titulo": "Cómo se quita el gotelé",
+    "intro": "Depende del tipo de gotelé. En nuestro presupuesto verás todo detallado.",
+    "si_titulo": "Los pasos",
+    "si": [
+     "Se mira de qué tipo es: de temple, lo más habitual, o de pintura plástica, más duro.",
+     "El de temple se moja con un producto humectante y se rasca.",
+     "El de plástica no suele arrancarse: se tapa con una pasta especial o se lija con lijadora.",
+     "Se alisa la pared, se da una imprimación y dos manos de pintura plástica."
+    ],
+    "no_titulo": "Se presupuesta aparte",
+    "no": [
+     "Los techos, que cuestan más (unos 14 €/m²).",
+     "Una tercera mano para colores oscuros (de 1 a 2 €/m²).",
+     "Pintura antihumedad o antimoho (de 1 a 3 €/m²)."
+    ],
+    "fuentes": [
+     "habitissimo-gotele",
+     "cronoshare"
+    ]
+   },
+   "factores": {
+    "titulo": "¿Qué influye en el precio de quitar el gotelé?",
+    "lista": [
+     {
+      "titulo": "El tipo de gotelé",
+      "texto": "El de temple sale más barato de quitar que el de pintura plástica."
+     },
+     {
+      "titulo": "Paredes o techos",
+      "texto": "Quitarlo del techo cuesta más que de las paredes."
+     },
+     {
+      "titulo": "El estado de la pared",
+      "texto": "Grietas, desconchones o un grano grueso piden más alisado."
+     },
+     {
+      "titulo": "Los metros",
+      "texto": "El tamaño de la vivienda y de cada habitación."
+     },
+     {
+      "titulo": "Si se pinta después",
+      "texto": "Con la pintura plástica incluida, el precio por metro sube."
+     }
+    ],
+    "fuentes": [
+     "habitissimo-gotele",
+     "cronoshare"
+    ]
+   },
+   "plazos": {
+    "titulo": "¿Cuánto se tarda en quitar el gotelé?",
+    "filas": [
+     {
+      "que": "Quitar el gotelé de un piso",
+      "plazo": "7 a 10 días"
+     },
+     {
+      "que": "Pintar después un piso de 70 a 100 m²",
+      "plazo": "2 a 4 días, con dos pintores"
+     }
+    ],
+    "nota": "Son plazos de mercado. Te decimos los tuyos en el presupuesto, después de ver la casa.",
+    "fuentes": [
+     "habitissimo-gotele",
+     "cronoshare"
+    ]
+   },
+   "consejo": null,
+   "preguntas_titulo": "Preguntas frecuentes sobre quitar el gotelé",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto cuesta quitar el gotelé en Valencia?",
+     "respuesta": "Quitar el gotelé y alisar cuesta de 12 a 20 €/m², según el grano del gotelé y el estado de la pared. Quitarlo, imprimar y dar dos manos de pintura plástica en un piso de 90 m² ronda los 2.400 €. Después, pintar la pared lisa se cobra como una pintura normal."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta quitar el gotelé de un piso de 90 m²?",
+     "respuesta": "Según Habitissimo (03-11-2026), quitar el gotelé de un piso de 90 m², con la preparación y la pintura plástica, ronda los 2.400 €. Depende del tipo de gotelé, de si se hacen también los techos y del estado de las paredes."
+    },
+    {
+     "pregunta": "¿Cuánto se tarda en quitar el gotelé?",
+     "respuesta": "En un piso entero, de 7 a 10 días (Habitissimo). Después, pintar un piso de 70 a 100 m² lleva de 2 a 4 días con dos pintores."
+    },
+    {
+     "pregunta": "¿Es más caro quitar el gotelé de plástica que el de temple?",
+     "respuesta": "Sí. Según Habitissimo, quitar el gotelé de temple cuesta unos 10 €/m² y el de pintura plástica, unos 12 €/m². En techos, unos 14 €/m²."
+    },
+    {
+     "pregunta": "¿Cómo se quita el gotelé?",
+     "respuesta": "Depende del tipo. El de temple, el más habitual, se moja con un producto humectante y se rasca. El de pintura plástica es más duro: no suele arrancarse, sino que se tapa con una pasta especial o se lija. Después se alisa la pared, se da una imprimación y dos manos de pintura plástica (Habitissimo)."
+    },
+    {
+     "pregunta": "¿Se puede quitar el gotelé del techo?",
+     "respuesta": "Sí. Es algo más caro que en las paredes: unos 14 €/m² de media, según Habitissimo."
+    },
+    {
+     "pregunta": "¿La visita y el presupuesto son gratis?",
+     "respuesta": "Sí. Vamos a ver tu casa o tu local sin coste y te damos un presupuesto detallado, gratis y sin compromiso. Llámanos o escríbenos por WhatsApp, de lunes a domingo, las 24 horas."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "Presupuesto para quitar el gotelé, gratis"
+   }
+  },
+  "lacadores-de-puertas": {
+   "hero": {
+    "h1": "Lacadores de puertas en Valencia: precio por puerta y plazos",
+    "entrada": "Lacamos puertas de interior y de entrada para dejarlas como nuevas, en pisos, casas y locales de Valencia. Lacar una puerta cuesta de media unos 180 € según Habitissimo, y una puerta de interior sencilla, unos 90 €. Visita y presupuesto gratis y sin compromiso.",
+    "foto": "/img/2021/08/Lacadores-de-Puertas.png",
+    "alt": "Puerta de madera con la manilla y la cerradura de acero"
+   },
+   "resumen": {
+    "titulo": "Lacar puertas en Valencia: lo esencial",
+    "puntos": [
+     "Lacar una puerta cuesta de media unos 180 €, de 80 a 250 € según la puerta (Habitissimo).",
+     "Una puerta de interior sencilla, unos 90 €; con cuarterones, unos 110 €, y una de entrada, unos 250 €.",
+     "Lacada en tu casa, unos 100 €; en el taller, unos 180 €.",
+     "En Valencia, pintar o lacar una puerta cuesta de 60 a 200 € (Cronoshare).",
+     "Con nosotros, la visita y el presupuesto son gratis y sin compromiso."
+    ],
+    "fuentes": [
+     "habitissimo-lacar",
+     "cronoshare"
+    ]
+   },
+   "precios": {
+    "titulo": "Precio de lacar puertas en Valencia en 2026",
+    "intro": "Precios medios de mercado por puerta, con mano de obra y materiales. Dependen del tipo de puerta, de su estado y de si se laca en casa o en el taller: te damos un precio cerrado después de verlas, gratis.",
+    "columnas": [
+     "Puerta",
+     "Detalle",
+     "Precio medio"
+    ],
+    "filas": [
+     {
+      "t": "De interior sencilla",
+      "c": "Lisa, por una puerta",
+      "p": "90 €"
+     },
+     {
+      "t": "Con cuarterones",
+      "c": "Con relieves, por una puerta",
+      "p": "110 €"
+     },
+     {
+      "t": "De entrada",
+      "c": "Puerta de la calle o del piso",
+      "p": "250 €"
+     },
+     {
+      "t": "Lacada en casa",
+      "c": "Sin desmontar la puerta",
+      "p": "100 €"
+     },
+     {
+      "t": "Lacada en el taller",
+      "c": "Se desmonta y se lleva al taller",
+      "p": "180 €"
+     }
+    ],
+    "nota_filas": "Media de lacar una puerta: unos 180 €, de 80 a 250 € (Habitissimo, 16-09-2026). Para Valencia, Cronoshare da de 60 a 200 € por pintar o lacar una puerta.",
+    "listas": [
+     {
+      "titulo": "En la misma obra",
+      "filas": [
+       {
+        "concepto": "Pintar un radiador",
+        "precio": "30 – 60 €"
+       },
+       {
+        "concepto": "Pintar paredes, lo más habitual",
+        "precio": "5 – 7 €/m²"
+       },
+       {
+        "concepto": "Pintar techos",
+        "precio": "4 – 6 €/m²"
+       }
+      ]
+     }
+    ],
+    "enlaces": [
+     {
+      "texto": "Lacadores de muebles en Valencia",
+      "url": "/lacadores-de-muebles/"
+     },
+     {
+      "texto": "Pintor en Valencia",
+      "url": "/pintor-valencia/"
+     }
+    ],
+    "fuentes": [
+     "habitissimo-lacar",
+     "cronoshare"
+    ]
+   },
+   "incluye": {
+    "titulo": "Cómo se laca una puerta",
+    "intro": "En casa es más rápido y barato, y se usa laca acrílica. En el taller se usa laca nitro, de secado rápido, y el acabado es mejor, sobre todo en puertas con molduras o de exterior.",
+    "si_titulo": "Los pasos",
+    "si": [
+     "Se lija la puerta y se tapan los golpes con masilla.",
+     "Primera mano de laca.",
+     "Segundo lijado.",
+     "Segunda mano y secado, con acabado mate, satinado o brillo."
+    ],
+    "no_titulo": "Se presupuesta aparte",
+    "no": [
+     "Lacarla en el taller: unos 40 € más por puerta.",
+     "La imprimación de las puertas de exterior.",
+     "Reparar golpes grandes o grietas."
+    ],
+    "fuentes": [
+     "habitissimo-lacar"
+    ]
+   },
+   "factores": {
+    "titulo": "¿Qué influye en el precio de lacar una puerta?",
+    "lista": [
+     {
+      "titulo": "El tipo de puerta",
+      "texto": "Una lisa de interior es lo más barato; con cuarterones o de entrada, cuesta más."
+     },
+     {
+      "titulo": "En casa o en el taller",
+      "texto": "Lacarla en casa sale más barato que desmontarla y llevarla al taller."
+     },
+     {
+      "titulo": "El número de puertas",
+      "texto": "No es lo mismo una puerta que todas las de la casa."
+     },
+     {
+      "titulo": "El estado de la puerta",
+      "texto": "Golpes, grietas o barniz viejo piden más preparación."
+     }
+    ],
+    "fuentes": [
+     "habitissimo-lacar"
+    ]
+   },
+   "plazos": {
+    "titulo": "¿Cuánto se tarda en lacar una puerta?",
+    "filas": [
+     {
+      "que": "Lacar una puerta",
+      "plazo": "1 día"
+     }
+    ],
+    "nota": "Es un plazo de mercado. Te decimos el tuyo en el presupuesto, después de ver las puertas.",
+    "fuentes": [
+     "habitissimo-lacar"
+    ]
+   },
+   "consejo": null,
+   "diseno": null,
+   "preguntas_titulo": "Preguntas frecuentes sobre el lacado de puertas",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto cuesta lacar una puerta en Valencia?",
+     "respuesta": "De media, unos 180 €, de 80 a 250 € según la puerta (Habitissimo, 16-09-2026). Para Valencia, Cronoshare da de 60 a 200 € por pintar o lacar una puerta. Te damos un precio cerrado gratis después de verlas."
+    },
+    {
+     "pregunta": "¿Es más barato lacar la puerta en casa o en el taller?",
+     "respuesta": "En casa: unos 100 € de media, frente a unos 180 € en el taller, según Habitissimo."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta lacar una puerta de entrada?",
+     "respuesta": "Unos 250 € de media, según Habitissimo. Una puerta de interior sencilla cuesta unos 90 €, y una con cuarterones, unos 110 €."
+    },
+    {
+     "pregunta": "¿Cuánto se tarda en lacar una puerta?",
+     "respuesta": "Un día por puerta, según Habitissimo. Si son todas las puertas de la casa, te decimos el plazo en el presupuesto."
+    },
+    {
+     "pregunta": "¿Lacáis también muebles?",
+     "respuesta": "Sí, también lacamos muebles. Tienes los precios en nuestra página de lacadores de muebles en Valencia."
+    },
+    {
+     "pregunta": "¿La visita y el presupuesto son gratis?",
+     "respuesta": "Sí. Vamos a ver tu casa o tu local sin coste y te damos un presupuesto detallado, gratis y sin compromiso. Llámanos o escríbenos por WhatsApp, de lunes a domingo, las 24 horas."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "Presupuesto de lacado de puertas, gratis"
+   }
+  },
+  "pintores-fachadas": {
+   "hero": {
+    "h1": "Pintores de fachadas en Valencia: casas, chalets y comunidades",
+    "entrada": "Pintamos fachadas de casas, chalets y comunidades de vecinos en Valencia y su provincia. Pintar una fachada cuesta en Valencia de 8 a 25 €/m² según Habitissimo, sin contar el andamio. Te damos el presupuesto gratis y sin compromiso, con garantía en el trabajo.",
+    "foto": "/img/2020/10/fachada-con-piscina.jpg",
+    "alt": "Chalet moderno de fachada blanca con piscina, iluminado al anochecer"
+   },
+   "resumen": {
+    "titulo": "Pintar una fachada en Valencia: lo esencial",
+    "puntos": [
+     "Pintar una fachada cuesta en Valencia de 8 a 25 €/m² (Habitissimo); en toda España, de 12 a 35 €/m² (Cronoshare).",
+     "Un chalet de 80 m² de fachada sale por 820 a 1.830 €, y un edificio de 5 alturas, por 8.640 a 11.520 €.",
+     "El andamio va aparte: montar y desmontar uno de 250 m² y hasta 10 m de alto ronda los 1.800 €. Con trabajos verticales, sin andamio, en Valencia de 10 a 18 €/m².",
+     "Una casa se pinta en 2 o 3 días; un edificio, en varias semanas.",
+     "En una comunidad, las obras necesarias de mantenimiento no necesitan acuerdo previo de la junta (Ley de Propiedad Horizontal, art. 10.1)."
+    ],
+    "nota": "Precios de mercado consultados el 07-12-2026. Tu precio final depende de tu fachada: te lo damos cerrado después de verla.",
+    "fuentes": [
+     "habitissimo-fachada",
+     "cronoshare-fachada",
+     "cronoshare-verticales",
+     "boe-lph"
+    ]
+   },
+   "precios": {
+    "titulo": "Precio de pintar una fachada en Valencia en 2026",
+    "intro": "Ejemplos de precios de mercado, con mano de obra y materiales. Dependen de los metros, de la altura, del estado de la fachada y de si hace falta andamio: te damos un precio cerrado después de verla, gratis.",
+    "columnas": [
+     "Fachada",
+     "Metros",
+     "Precio"
+    ],
+    "filas": [
+     {
+      "t": "Local",
+      "m": "30 m²",
+      "p": "600 – 810 €"
+     },
+     {
+      "t": "Casa adosada",
+      "m": "40 m²",
+      "p": "480 – 1.400 €"
+     },
+     {
+      "t": "Chalet",
+      "m": "80 m²",
+      "p": "820 – 1.830 €"
+     },
+     {
+      "t": "Edificio de 5 alturas",
+      "m": "288 m²",
+      "p": "8.640 – 11.520 €"
+     }
+    ],
+    "nota_filas": "Ejemplos de Cronoshare (06-01-2026), con precios de España de 12 a 35 €/m². Para Valencia, Habitissimo da de 8 a 25 €/m².",
+    "listas": [
+     {
+      "titulo": "Precio medio por m²",
+      "filas": [
+       {
+        "concepto": "Chalet",
+        "precio": "13 €/m²"
+       },
+       {
+        "concepto": "Casa unifamiliar",
+        "precio": "14 €/m²"
+       },
+       {
+        "concepto": "Edificio",
+        "precio": "15 €/m²"
+       },
+       {
+        "concepto": "Lijar y pintar",
+        "precio": "18 €/m²"
+       }
+      ]
+     },
+     {
+      "titulo": "Andamio y medios",
+      "filas": [
+       {
+        "concepto": "Montar y desmontar andamio (250 m², hasta 10 m)",
+        "precio": "unos 1.800 €"
+       },
+       {
+        "concepto": "Alquiler del andamio",
+        "precio": "30 – 40 €/día"
+       },
+       {
+        "concepto": "Trabajos verticales en Valencia",
+        "precio": "10 – 18 €/m²"
+       }
+      ]
+     },
+     {
+      "titulo": "Extras",
+      "filas": [
+       {
+        "concepto": "Limpieza con agua a presión",
+        "precio": "unos 15 €/m²"
+       },
+       {
+        "concepto": "Reparar grietas y humedades",
+        "precio": "+ unos 35 €/m²"
+       },
+       {
+        "concepto": "Revestimiento monocapa",
+        "precio": "unos 45 €/m²"
+       }
+      ]
+     }
+    ],
+    "enlaces": [
+     {
+      "texto": "Pintor en Valencia",
+      "url": "/pintor-valencia/"
+     },
+     {
+      "texto": "Precio del pintor por m²",
+      "url": "/precio-pintar-metro-cuadrado/"
+     }
+    ],
+    "fuentes": [
+     "cronoshare-fachada",
+     "habitissimo-fachada",
+     "cronoshare-verticales"
+    ]
+   },
+   "incluye": {
+    "titulo": "Qué mirar en el presupuesto de una fachada",
+    "intro": "En las fachadas, buena parte del precio está en los medios y en la preparación. En nuestro presupuesto lo verás todo detallado.",
+    "si_titulo": "Que el presupuesto diga",
+    "si": [
+     "Los metros de fachada y el precio por m².",
+     "Si se hace con andamio o con trabajos verticales, y quién monta el andamio.",
+     "Las reparaciones previas: grietas y humedades.",
+     "El tipo de pintura y el número de manos."
+    ],
+    "no_titulo": "Suele ir aparte",
+    "no": [
+     "El andamio o la plataforma elevadora.",
+     "La limpieza con agua a presión.",
+     "Reparar grietas y humedades.",
+     "La licencia y las tasas del ayuntamiento."
+    ],
+    "fuentes": [
+     "habitissimo-fachada",
+     "cronoshare-verticales"
+    ]
+   },
+   "factores": {
+    "titulo": "¿Qué influye en el precio de pintar una fachada?",
+    "lista": [
+     {
+      "titulo": "Los metros y la altura",
+      "texto": "Cuantas más plantas, más medios hacen falta; el precio por metro cambia con la altura."
+     },
+     {
+      "titulo": "Andamio o trabajos verticales",
+      "texto": "El andamio se monta, se desmonta y se alquila por días; los trabajos verticales lo evitan."
+     },
+     {
+      "titulo": "El estado de la fachada",
+      "texto": "Grietas, humedades o pintura vieja piden limpieza y reparaciones antes de pintar."
+     },
+     {
+      "titulo": "El acabado",
+      "texto": "Una pintura de fachada no cuesta lo mismo que un revestimiento monocapa."
+     }
+    ],
+    "fuentes": [
+     "habitissimo-fachada",
+     "cronoshare-verticales"
+    ]
+   },
+   "plazos": {
+    "titulo": "¿Cuánto se tarda en pintar una fachada?",
+    "filas": [
+     {
+      "que": "Fachada de una casa",
+      "plazo": "2 a 3 días"
+     },
+     {
+      "que": "Edificio, con andamio y reparaciones",
+      "plazo": "Varias semanas"
+     }
+    ],
+    "nota": "Son plazos de mercado. Te decimos los tuyos en el presupuesto, después de ver la fachada.",
+    "fuentes": [
+     "habitissimo-fachada"
+    ]
+   },
+   "consejo": {
+    "titulo": "Permisos para pintar una fachada en la ciudad de València",
+    "texto": "Según las fichas del Ayuntamiento de València (consultadas el 07-12-2026), pintar la fachada de un edificio se tramita así. En otros municipios, pregunta en tu ayuntamiento.",
+    "lista": [
+     "Edificio no protegido, con andamio o con riesgo de caída de más de 2 m: declaración de obras en fachadas (ficha UR.LC.135), con memoria de un técnico. Si el andamio ocupa la calle, hace falta además la licencia de ocupación de la vía pública.",
+     "Sin riesgo de caída de más de 2 m: declaración de obras de mantenimiento (ficha UR.LC.140), con una memoria y el presupuesto.",
+     "Se paga una tasa (140,90 € en obras de hasta 6.010,12 €) y el ICIO, el 4 % del presupuesto de ejecución material.",
+     "Edificio protegido con andamio en la calle: hace falta licencia.",
+     "En una comunidad de vecinos, las obras necesarias para el mantenimiento del edificio no necesitan acuerdo previo de la junta y se pagan entre todos (Ley de Propiedad Horizontal, art. 10)."
+    ],
+    "fuentes": [
+     "ayto-fachadas",
+     "ayto-mantenimiento",
+     "ayto-protegidos",
+     "boe-lph"
+    ]
+   },
+   "diseno": null,
+   "preguntas_titulo": "Preguntas frecuentes sobre pintar fachadas",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto cuesta pintar una fachada en Valencia?",
+     "respuesta": "De 8 a 25 €/m² según Habitissimo (10-06-2026); en toda España, de 12 a 35 €/m² (Cronoshare). Un chalet de 80 m² de fachada sale por 820 a 1.830 €. El andamio, la limpieza a presión y las reparaciones suelen ir aparte. Te damos un precio cerrado gratis después de verla."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta el andamio para pintar una fachada?",
+     "respuesta": "Según Habitissimo, montar y desmontar un andamio de 250 m² y hasta 10 m de alto ronda los 1.800 €, y alquilarlo, de 30 a 40 € al día. Con trabajos verticales no hace falta andamio: en Valencia cuestan de 10 a 18 €/m² (Cronoshare)."
+    },
+    {
+     "pregunta": "¿Cuánto se tarda en pintar una fachada?",
+     "respuesta": "La de una casa, de 2 a 3 días; la de un edificio, varias semanas si hay que montar andamio y hacer reparaciones (Habitissimo)."
+    },
+    {
+     "pregunta": "¿Hace falta permiso para pintar la fachada en València?",
+     "respuesta": "Sí. En la ciudad de València se presenta una declaración en el Ayuntamiento: la de obras en fachadas (UR.LC.135) si hay andamio o riesgo de caída de más de 2 m, o la de mantenimiento (UR.LC.140) si no lo hay. Si el andamio ocupa la calle, hace falta además la licencia de ocupación de la vía pública. Se paga una tasa (140,90 € en obras de hasta 6.010,12 €) y el ICIO del 4 %."
+    },
+    {
+     "pregunta": "¿La comunidad de vecinos tiene que votar para pintar la fachada?",
+     "respuesta": "Las obras necesarias para el mantenimiento del edificio son obligatorias y no necesitan acuerdo previo de la junta; se pagan entre todos los propietarios (art. 10 de la Ley de Propiedad Horizontal). Para los demás acuerdos basta, en general, la mayoría de los propietarios que sumen la mayoría de las cuotas (art. 17.7)."
+    },
+    {
+     "pregunta": "¿Mejor andamio o trabajos verticales?",
+     "respuesta": "Los trabajos verticales evitan montar el andamio y en Valencia cuestan de 10 a 18 €/m², pero suelen tener un mínimo de 200 a 400 € y no incluir los materiales, las licencias ni los escombros (Cronoshare). Te decimos qué conviene después de ver la fachada."
+    },
+    {
+     "pregunta": "¿La visita y el presupuesto son gratis?",
+     "respuesta": "Sí. Vamos a ver tu casa o tu local sin coste y te damos un presupuesto detallado, gratis y sin compromiso. Llámanos o escríbenos por WhatsApp, de lunes a domingo, las 24 horas."
+    },
+    {
+     "pregunta": "¿Pintáis locales, empresas y comunidades de vecinos?",
+     "respuesta": "Sí. Además de pisos, casas y chalets, pintamos tiendas, locales de todos los sectores, centros comerciales, comunidades de vecinos y fachadas, en Valencia y su provincia."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "Presupuesto para pintar tu fachada, gratis"
+   }
+  },
+  "lacadores-de-muebles": {
+   "hero": {
+    "h1": "Lacadores de muebles en Valencia: precios y presupuesto gratis",
+    "entrada": "Lacamos muebles para dejarlos como nuevos, en casas y locales de Valencia. En Valencia, lacar una puerta de mueble cuesta de 101 a 142 € (Cronoshare), y una cocina, de 1.500 a 2.000 € (Habitissimo). Visita y presupuesto gratis y sin compromiso.",
+    "foto": "/img/2021/08/Lacadores-de-muebles.png",
+    "alt": "Salón con un mueble de televisión de madera y frentes oscuros"
+   },
+   "resumen": {
+    "titulo": "Lacar muebles en Valencia: lo esencial",
+    "puntos": [
+     "En Valencia, lacar una puerta de mueble cuesta de 101 a 142 €, unos 121 € de media (Cronoshare).",
+     "Por pieza, la media es de unos 300 € (de 120 a 900 €); en Valencia, de 100 a 700 € las piezas pequeñas y más de 2.500 € varios muebles grandes (Habitissimo).",
+     "Una cocina, de 1.500 a 2.000 €: se lacan las puertas y los laterales, no el armazón.",
+     "Un armario empotrado, unos 300 € de media (de 180 a 500 €).",
+     "Cada capa de laca necesita al menos 8 horas de secado."
+    ],
+    "nota": "Precios de mercado consultados el 07-12-2026. Tu precio final depende de tus muebles: te lo damos cerrado después de verlos.",
+    "fuentes": [
+     "cronoshare-lacado-valencia",
+     "habitissimo-muebles",
+     "habitissimo-armario"
+    ]
+   },
+   "precios": {
+    "titulo": "Precio de lacar muebles en Valencia en 2026",
+    "intro": "Precios medios de mercado, con mano de obra y materiales. Dependen del tamaño, del número de piezas, del color y de si se laca en casa o en el taller: te damos un precio cerrado después de verlos, gratis.",
+    "columnas": [
+     "Mueble",
+     "Detalle",
+     "Precio medio"
+    ],
+    "filas": [
+     {
+      "t": "Puerta de mueble",
+      "d": "En Valencia, de 101 a 142 €",
+      "p": "121 €"
+     },
+     {
+      "t": "Mueble de baño",
+      "d": "De 90 × 60 cm",
+      "p": "125 €"
+     },
+     {
+      "t": "Armario empotrado",
+      "d": "De 180 a 500 €",
+      "p": "300 €"
+     },
+     {
+      "t": "Cocina",
+      "d": "5 muebles, puertas y laterales",
+      "p": "1.500 €"
+     }
+    ],
+    "nota_filas": "Cronoshare para la puerta en Valencia; Habitissimo para el resto. En otro apartado de la misma guía, Habitissimo da unos 2.000 € para una cocina mediana.",
+    "listas": [
+     {
+      "titulo": "Por puerta de armario",
+      "filas": [
+       {
+        "concepto": "Laca acrílica a rodillo",
+        "precio": "unos 70 €"
+       },
+       {
+        "concepto": "Laca epoxi a pistola",
+        "precio": "hasta 90 €"
+       },
+       {
+        "concepto": "En color",
+        "precio": "unos 100 €"
+       },
+       {
+        "concepto": "En la cabina del taller",
+        "precio": "150 – 200 €"
+       }
+      ]
+     },
+     {
+      "titulo": "Extras",
+      "filas": [
+       {
+        "concepto": "Desmontar el mueble",
+        "precio": "desde 50 €"
+       },
+       {
+        "concepto": "Color distinto del blanco o el negro",
+        "precio": "+ unos 4 %"
+       },
+       {
+        "concepto": "Mano de obra",
+        "precio": "unos 20 €/h"
+       }
+      ]
+     }
+    ],
+    "enlaces": [
+     {
+      "texto": "Lacadores de puertas en Valencia",
+      "url": "/lacadores-de-puertas/"
+     },
+     {
+      "texto": "Pintor en Valencia",
+      "url": "/pintor-valencia/"
+     }
+    ],
+    "fuentes": [
+     "cronoshare-lacado-valencia",
+     "habitissimo-muebles",
+     "habitissimo-armario"
+    ]
+   },
+   "incluye": {
+    "titulo": "Cómo se laca un mueble",
+    "intro": "Así se laca, en tu casa o en el taller. En el taller el acabado es mejor, pero sale más caro.",
+    "si_titulo": "Los pasos",
+    "si": [
+     "Se lija la pieza y se tapan los golpes con masilla.",
+     "Primera mano de laca.",
+     "Segundo lijado.",
+     "Segunda mano, con acabado mate, satinado o brillo. Cada capa seca al menos 8 horas."
+    ],
+    "no_titulo": "Se presupuesta aparte",
+    "no": [
+     "Desmontar el mueble (desde 50 €).",
+     "Llevar las puertas a la cabina del taller.",
+     "Colores distintos del blanco o el negro."
+    ],
+    "fuentes": [
+     "habitissimo-lacar",
+     "habitissimo-muebles",
+     "habitissimo-armario"
+    ]
+   },
+   "factores": {
+    "titulo": "¿Qué influye en el precio de lacar un mueble?",
+    "lista": [
+     {
+      "titulo": "El tamaño y el número de piezas",
+      "texto": "No es lo mismo un mueble de baño que una cocina entera."
+     },
+     {
+      "titulo": "En casa o en el taller",
+      "texto": "En el taller, con cabina, el acabado es mejor pero cuesta más."
+     },
+     {
+      "titulo": "La laca y el color",
+      "texto": "Acrílica, epoxi o nitro; y los colores distintos del blanco o el negro suben algo el precio."
+     },
+     {
+      "titulo": "Desmontar",
+      "texto": "Si hay que desmontar el mueble, se cobra aparte."
+     }
+    ],
+    "fuentes": [
+     "habitissimo-muebles",
+     "habitissimo-armario"
+    ]
+   },
+   "plazos": {
+    "titulo": "¿Cuánto se tarda en lacar un mueble?",
+    "filas": [
+     {
+      "que": "Secado de cada capa de laca",
+      "plazo": "Al menos 8 horas"
+     },
+     {
+      "que": "Lacar una puerta",
+      "plazo": "1 día"
+     },
+     {
+      "que": "Lacar un armario empotrado",
+      "plazo": "Una semana"
+     }
+    ],
+    "nota": "Son plazos de mercado. Te decimos los tuyos en el presupuesto, después de ver los muebles.",
+    "fuentes": [
+     "habitissimo-muebles",
+     "habitissimo-lacar",
+     "habitissimo-armario"
+    ]
+   },
+   "consejo": null,
+   "diseno": null,
+   "preguntas_titulo": "Preguntas frecuentes sobre el lacado de muebles",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto cuesta lacar un mueble en Valencia?",
+     "respuesta": "Una puerta de mueble, de 101 a 142 € en Valencia (Cronoshare). Por pieza, la media de España es de unos 300 € (de 120 a 900 €); en Valencia, de 100 a 700 € las piezas pequeñas (Habitissimo). Te damos un precio cerrado gratis después de verlos."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta lacar una cocina?",
+     "respuesta": "De 1.500 a 2.000 € según Habitissimo, que da las dos cifras en la misma guía. Se lacan las puertas y los laterales de los muebles, no el armazón."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta lacar un armario empotrado?",
+     "respuesta": "Unos 300 € de media, de 180 a 500 € (Habitissimo, 09-06-2026). Por puerta, unos 70 € con laca acrílica a rodillo y de 150 a 200 € si se lleva a la cabina del taller."
+    },
+    {
+     "pregunta": "¿Es mejor lacar en casa o en el taller?",
+     "respuesta": "En el taller, con cabina, el acabado es mejor, pero cuesta más. En casa es más rápido y barato. Te decimos qué conviene después de ver los muebles."
+    },
+    {
+     "pregunta": "¿Cuánto se tarda en lacar un mueble?",
+     "respuesta": "Cada capa de laca necesita al menos 8 horas de secado (Habitissimo). Un armario empotrado lleva una semana, y una puerta, un día."
+    },
+    {
+     "pregunta": "¿Lacáis también puertas?",
+     "respuesta": "Sí, también lacamos puertas de interior y de entrada. Tienes los precios en nuestra página de lacadores de puertas en Valencia."
+    },
+    {
+     "pregunta": "¿La visita y el presupuesto son gratis?",
+     "respuesta": "Sí. Vamos a ver tu casa o tu local sin coste y te damos un presupuesto detallado, gratis y sin compromiso. Llámanos o escríbenos por WhatsApp, de lunes a domingo, las 24 horas."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "Presupuesto de lacado de muebles, gratis"
+   }
+  },
+  "estuco-veneciano-valencia": {
+   "hero": {
+    "h1": "Estuco veneciano en Valencia: precio por m² y presupuesto gratis",
+    "entrada": "Aplicamos estuco veneciano en paredes de viviendas y locales de Valencia. Según Habitissimo, cuesta de 35 a 60 €/m², y una pared se hace en unos 2 días. Visita y presupuesto gratis y sin compromiso.",
+    "foto": "/img/2021/08/estuco-veneciano-1024x1024.png",
+    "alt": "Pared con estuco veneciano oscuro y brillante"
+   },
+   "resumen": {
+    "titulo": "Estuco veneciano en Valencia: lo esencial",
+    "puntos": [
+     "El estuco veneciano cuesta de 35 a 60 €/m², sintético o mineral (Habitissimo); su tabla da 34 €/m² de media.",
+     "Otros estucos, de 20 a 45 €/m² (Cronoshare).",
+     "Un salón de 30 m² de pared, de 600 a 2.300 €.",
+     "Preparar la pared puede sumar hasta un 30 %, y los pigmentos, hasta un 20 %.",
+     "Se hace en unos 2 días: la primera capa seca en unas 6 horas y la segunda, en 24 horas."
+    ],
+    "nota": "Precios de mercado consultados el 07-12-2026. Tu precio final depende de tus paredes: te lo damos cerrado después de verlas.",
+    "fuentes": [
+     "habitissimo-estuco",
+     "cronoshare-estuco"
+    ]
+   },
+   "precios": {
+    "titulo": "Precio del estuco veneciano en Valencia en 2026",
+    "intro": "Precios medios de mercado, con mano de obra y materiales. Dependen del estuco, del color y del estado de la pared: te damos un precio cerrado después de verla, gratis.",
+    "columnas": [
+     "Trabajo",
+     "Detalle",
+     "Precio"
+    ],
+    "filas": [
+     {
+      "t": "Estuco veneciano",
+      "d": "Sintético o mineral",
+      "p": "35 – 60 €/m²"
+     },
+     {
+      "t": "Otros estucos",
+      "d": "Precio general del estuco",
+      "p": "20 – 45 €/m²"
+     },
+     {
+      "t": "Salón",
+      "d": "30 m² de pared, estuco veneciano",
+      "p": "600 – 2.300 €"
+     },
+     {
+      "t": "Pared de 20 m²",
+      "d": "Estuco, en general",
+      "p": "400 – 900 €"
+     },
+     {
+      "t": "Pared de 40 m²",
+      "d": "Estuco, en general",
+      "p": "800 – 1.800 €"
+     }
+    ],
+    "nota_filas": "Habitissimo (04-06-2026) para el veneciano; Cronoshare (04-01-2026, con IVA) para el estuco en general.",
+    "listas": [
+     {
+      "titulo": "Lo que sube el precio",
+      "filas": [
+       {
+        "concepto": "Preparar la pared",
+        "precio": "hasta + 30 %"
+       },
+       {
+        "concepto": "Pigmentos",
+        "precio": "hasta + 20 %"
+       },
+       {
+        "concepto": "Mano de obra",
+        "precio": "25 – 60 €/m²"
+       }
+      ]
+     },
+     {
+      "titulo": "Otros acabados decorativos",
+      "filas": [
+       {
+        "concepto": "Tierras florentinas",
+        "precio": "15 €/m²"
+       },
+       {
+        "concepto": "Efecto óxido",
+        "precio": "16 €/m²"
+       },
+       {
+        "concepto": "Efecto arena",
+        "precio": "18 €/m²"
+       }
+      ]
+     }
+    ],
+    "enlaces": [
+     {
+      "texto": "Pintura decorativa en Valencia",
+      "url": "/pintura-decorativa/"
+     },
+     {
+      "texto": "Pintor en Valencia",
+      "url": "/pintor-valencia/"
+     }
+    ],
+    "fuentes": [
+     "habitissimo-estuco",
+     "cronoshare-estuco",
+     "habitissimo-decorativa"
+    ]
+   },
+   "incluye": {
+    "titulo": "Cómo se hace el estuco veneciano",
+    "intro": "El estuco veneciano se aplica en capas sobre una pared bien preparada. En nuestro presupuesto verás todo detallado.",
+    "si_titulo": "Los pasos",
+    "si": [
+     "Se prepara la pared.",
+     "Se aplica la primera capa, que seca en unas 6 horas.",
+     "Se aplica la segunda capa, que seca en 24 horas.",
+     "En total, unos 2 días."
+    ],
+    "no_titulo": "Lo que sube el precio",
+    "no": [
+     "Una pared en mal estado: prepararla puede sumar hasta un 30 %.",
+     "Pigmentos y colores: hasta un 20 % más.",
+     "El estuco mineral, de polvo de mármol, frente al sintético."
+    ],
+    "fuentes": [
+     "habitissimo-estuco"
+    ]
+   },
+   "factores": {
+    "titulo": "¿Qué influye en el precio del estuco veneciano?",
+    "lista": [
+     {
+      "titulo": "Los metros",
+      "texto": "Los metros de pared que se estucan."
+     },
+     {
+      "titulo": "Sintético o mineral",
+      "texto": "El estuco de polvo mineral sale más caro."
+     },
+     {
+      "titulo": "El color",
+      "texto": "Los pigmentos pueden subir el precio hasta un 20 %."
+     },
+     {
+      "titulo": "El estado de la pared",
+      "texto": "Prepararla puede sumar hasta un 30 %."
+     }
+    ],
+    "fuentes": [
+     "habitissimo-estuco"
+    ]
+   },
+   "plazos": {
+    "titulo": "¿Cuánto se tarda en hacer el estuco veneciano?",
+    "filas": [
+     {
+      "que": "Secado de la primera capa",
+      "plazo": "Unas 6 horas"
+     },
+     {
+      "que": "Secado de la segunda capa",
+      "plazo": "24 horas"
+     },
+     {
+      "que": "Una pared, en total",
+      "plazo": "Unos 2 días"
+     }
+    ],
+    "nota": "Son plazos de mercado. Te decimos los tuyos en el presupuesto, después de ver las paredes.",
+    "fuentes": [
+     "habitissimo-estuco"
+    ]
+   },
+   "consejo": null,
+   "preguntas_titulo": "Preguntas frecuentes sobre el estuco veneciano",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto cuesta el estuco veneciano por m²?",
+     "respuesta": "De 35 a 60 €/m² según Habitissimo (04-06-2026), que en su tabla da una media de 34 €/m². Depende de si es sintético o mineral, del color y del estado de la pared. Te damos un precio cerrado gratis después de verla."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta hacer el estuco veneciano en un salón?",
+     "respuesta": "Un salón de 30 m² de pared, de 600 a 2.300 € según Habitissimo; con estuco de polvo mineral, una pared de 40 m² puede llegar a unos 2.000 €."
+    },
+    {
+     "pregunta": "¿Es más caro que pintar?",
+     "respuesta": "Sí: el estuco veneciano cuesta de 35 a 60 €/m², y pintar una pared, de 4 a 8 €/m² en Valencia."
+    },
+    {
+     "pregunta": "¿Cuánto se tarda?",
+     "respuesta": "Unos 2 días: la primera capa seca en unas 6 horas y la segunda, en 24 horas (Habitissimo)."
+    },
+    {
+     "pregunta": "¿Cuánto dura el estuco veneciano?",
+     "respuesta": "Según Habitissimo, unos 50 años."
+    },
+    {
+     "pregunta": "¿La visita y el presupuesto son gratis?",
+     "respuesta": "Sí. Vamos a ver tu casa o tu local sin coste y te damos un presupuesto detallado, gratis y sin compromiso. Llámanos o escríbenos por WhatsApp, de lunes a domingo, las 24 horas."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "Presupuesto de estuco veneciano, gratis"
+   }
+  },
+  "pintura-decorativa": {
+   "hero": {
+    "h1": "Pintura decorativa en Valencia: efectos, estuco y papel pintado",
+    "entrada": "Damos otro aire a tus paredes con pintura decorativa, estuco veneciano y papel pintado, en viviendas y locales de Valencia. Los efectos decorativos más pedidos cuestan de 15 a 18 €/m² de media, según Habitissimo. Visita y presupuesto gratis y sin compromiso.",
+    "foto": "/img/2021/08/pintura-decorativa-1024x1024.jpg",
+    "alt": "Pared de salón con pintura decorativa de triángulos grises y blancos, y un mueble de televisión"
+   },
+   "resumen": {
+    "titulo": "Pintura decorativa en Valencia: lo esencial",
+    "puntos": [
+     "Tierras florentinas, unos 15 €/m²; efecto óxido, 16 €/m², y efecto arena, 18 €/m² (Habitissimo).",
+     "Craquelado, de 14 a 15 €/m², y acuarela, de 10 a 12 €/m².",
+     "El estuco veneciano, de 35 a 60 €/m².",
+     "Poner papel pintado sencillo en Valencia, unos 15 €/m² con el papel.",
+     "La mano de obra de un pintor cuesta de 20 a 40 € la hora."
+    ],
+    "nota": "Precios de mercado consultados el 07-12-2026. Tu precio final depende del acabado y de tus paredes: te lo damos cerrado después de verlas.",
+    "fuentes": [
+     "habitissimo-decorativa",
+     "habitissimo-estuco",
+     "habitissimo-empapelar"
+    ]
+   },
+   "precios": {
+    "titulo": "Precio de la pintura decorativa en Valencia en 2026",
+    "intro": "Precios medios de mercado por metro cuadrado, con mano de obra y materiales. Dependen del acabado y del estado de la pared: te damos un precio cerrado después de verla, gratis.",
+    "columnas": [
+     "Acabado",
+     "Precio medio"
+    ],
+    "filas": [
+     {
+      "t": "Acuarela",
+      "p": "10 – 12 €/m²"
+     },
+     {
+      "t": "Craquelado",
+      "p": "14 – 15 €/m²"
+     },
+     {
+      "t": "Tierras florentinas",
+      "p": "15 €/m²"
+     },
+     {
+      "t": "Efecto óxido",
+      "p": "16 €/m²"
+     },
+     {
+      "t": "Efecto arena",
+      "p": "18 €/m²"
+     },
+     {
+      "t": "Estuco veneciano",
+      "p": "33 €/m²"
+     }
+    ],
+    "nota_filas": "Habitissimo (03-11-2026). En otro apartado, la misma guía da el efecto óxido a 14 €/m², y el esponjado y el trapeado, de 10 a 15 €/m² (25 €/m² en su tabla).",
+    "listas": [
+     {
+      "titulo": "Papel pintado en Valencia",
+      "filas": [
+       {
+        "concepto": "Papel sencillo, con mano de obra",
+        "precio": "unos 15 €/m²"
+       },
+       {
+        "concepto": "Solo la mano de obra",
+        "precio": "desde 10 €/m²"
+       },
+       {
+        "concepto": "Papel vinílico o de base textil",
+        "precio": "más de 25 €/m²"
+       }
+      ]
+     },
+     {
+      "titulo": "Otros precios",
+      "filas": [
+       {
+        "concepto": "Mano de obra del pintor",
+        "precio": "20 – 40 €/h"
+       },
+       {
+        "concepto": "Desplazamiento",
+        "precio": "30 – 100 €"
+       }
+      ]
+     }
+    ],
+    "enlaces": [
+     {
+      "texto": "Estuco veneciano en Valencia",
+      "url": "/estuco-veneciano-valencia/"
+     },
+     {
+      "texto": "Papel pintado en Valencia",
+      "url": "/papel-pintado/"
+     }
+    ],
+    "fuentes": [
+     "habitissimo-decorativa",
+     "habitissimo-empapelar"
+    ]
+   },
+   "incluye": {
+    "titulo": "Antes de elegir un acabado decorativo",
+    "intro": "Cada efecto tiene su precio por metro. Para comparar presupuestos, fíjate en esto:",
+    "si_titulo": "Que el presupuesto diga",
+    "si": [
+     "El acabado elegido y su precio por m².",
+     "Los metros de pared: ancho por alto de cada pared, quitando puertas y ventanas.",
+     "Si incluye preparar la pared.",
+     "El plazo."
+    ],
+    "no_titulo": "Suele ir aparte",
+    "no": [
+     "El desplazamiento (de 30 a 100 €).",
+     "Arreglar paredes en mal estado.",
+     "Pintar el resto de la casa."
+    ],
+    "fuentes": [
+     "habitissimo-decorativa"
+    ]
+   },
+   "factores": {
+    "titulo": "¿Qué influye en el precio de la pintura decorativa?",
+    "lista": [
+     {
+      "titulo": "El acabado",
+      "texto": "De la acuarela, lo más barato, al estuco veneciano, lo más caro."
+     },
+     {
+      "titulo": "Los metros",
+      "texto": "Los metros de pared que se decoran."
+     },
+     {
+      "titulo": "El estado de la pared",
+      "texto": "Si hay que prepararla antes, sube el precio."
+     },
+     {
+      "titulo": "Las horas de trabajo",
+      "texto": "La mano de obra de un pintor cuesta de 20 a 40 € la hora."
+     }
+    ],
+    "fuentes": [
+     "habitissimo-decorativa",
+     "habitissimo-estuco"
+    ]
+   },
+   "plazos": {
+    "titulo": "¿Cuánto se tarda?",
+    "filas": [
+     {
+      "que": "Un trabajo de pintura decorativa",
+      "plazo": "Unos 4 días"
+     },
+     {
+      "que": "Estuco veneciano en una pared",
+      "plazo": "Unos 2 días"
+     },
+     {
+      "que": "Papel pintado, con la pared lista",
+      "plazo": "1 día"
+     }
+    ],
+    "nota": "Son plazos de mercado. Te decimos los tuyos en el presupuesto, después de ver las paredes.",
+    "fuentes": [
+     "habitissimo-decorativa",
+     "habitissimo-estuco",
+     "habitissimo-empapelar"
+    ]
+   },
+   "consejo": null,
+   "preguntas_titulo": "Preguntas frecuentes sobre la pintura decorativa",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto cuesta la pintura decorativa por m²?",
+     "respuesta": "Depende del acabado: según Habitissimo (03-11-2026), unos 15 €/m² las tierras florentinas, 16 €/m² el efecto óxido, 18 €/m² el efecto arena y de 10 a 12 €/m² la acuarela. Te damos un precio cerrado gratis después de ver tus paredes."
+    },
+    {
+     "pregunta": "¿Qué efectos decorativos hay?",
+     "respuesta": "Entre los más pedidos: tierras florentinas, efecto óxido, efecto arena, craquelado, acuarela, esponjado y trapeado, además del estuco veneciano y el papel pintado."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta el estuco veneciano?",
+     "respuesta": "De 35 a 60 €/m² según Habitissimo (04-06-2026). Tienes todos los precios en nuestra página de estuco veneciano en Valencia."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta poner papel pintado?",
+     "respuesta": "En Valencia, unos 15 €/m² con mano de obra y papel sencillo, y la mano de obra sola, desde 10 €/m² (Habitissimo, 16-09-2026)."
+    },
+    {
+     "pregunta": "¿Cuánto se tarda?",
+     "respuesta": "Un trabajo de pintura decorativa lleva unos 4 días; el estuco veneciano de una pared, unos 2 días, y el papel pintado, un día con la pared lista (Habitissimo)."
+    },
+    {
+     "pregunta": "¿La visita y el presupuesto son gratis?",
+     "respuesta": "Sí. Vamos a ver tu casa o tu local sin coste y te damos un presupuesto detallado, gratis y sin compromiso. Llámanos o escríbenos por WhatsApp, de lunes a domingo, las 24 horas."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "Presupuesto de pintura decorativa, gratis"
+   }
+  },
+  "papel-pintado": {
+   "hero": {
+    "h1": "Papel pintado en Valencia: colocación y precio por m²",
+    "entrada": "Colocamos papel pintado decorativo en viviendas y locales de Valencia. Según Habitissimo, en Valencia poner papel sencillo cuesta unos 15 €/m² con el papel y la mano de obra, y con la pared lista se hace en un día. Visita y presupuesto gratis y sin compromiso.",
+    "foto": "/img/2021/08/papel-pintados-2.jpg",
+    "alt": "Pared con papel pintado rosa de formas geométricas y una cómoda de madera"
+   },
+   "resumen": {
+    "titulo": "Papel pintado en Valencia: lo esencial",
+    "puntos": [
+     "En Valencia, unos 15 €/m² con papel sencillo y mano de obra; la mano de obra sola, desde 10 €/m² (Habitissimo).",
+     "El papel vinílico o de base textil, más de 25 €/m².",
+     "En España, de 15 a 35 €/m² con papel y colocación, y de 10 a 25 €/m² solo la colocación (Cronoshare).",
+     "Quitar el papel viejo, de 7 a 20 €/m²; nivelar o reparar la pared, de 8 a 15 €/m² más.",
+     "Con la pared lista se pone en un día; si hay que sanearla, casi una semana."
+    ],
+    "nota": "Precios de mercado consultados el 07-12-2026. Tu precio final depende del papel y de tus paredes: te lo damos cerrado después de verlas.",
+    "fuentes": [
+     "habitissimo-empapelar",
+     "cronoshare-papel",
+     "habitissimo-quitar-papel"
+    ]
+   },
+   "precios": {
+    "titulo": "Precio de poner papel pintado en Valencia en 2026",
+    "intro": "Precios medios de mercado por metro cuadrado. Dependen del papel y del estado de la pared: te damos un precio cerrado después de verla, gratis.",
+    "columnas": [
+     "Trabajo",
+     "Detalle",
+     "Precio"
+    ],
+    "filas": [
+     {
+      "t": "Papel sencillo",
+      "d": "Con el papel y la mano de obra",
+      "p": "unos 15 €/m²"
+     },
+     {
+      "t": "Solo la colocación",
+      "d": "Si el papel lo pones tú",
+      "p": "desde 10 €/m²"
+     },
+     {
+      "t": "Papel vinílico o de base textil",
+      "d": "Con el papel y la mano de obra",
+      "p": "más de 25 €/m²"
+     },
+     {
+      "t": "Quitar el papel viejo",
+      "d": "Según el papel",
+      "p": "7 – 20 €/m²"
+     },
+     {
+      "t": "Nivelar o reparar la pared",
+      "d": "Antes de empapelar",
+      "p": "+ 8 – 15 €/m²"
+     }
+    ],
+    "nota_filas": "Precios de Valencia de Habitissimo (16-09-2026). Cronoshare (12-01-2026) da para España de 15 a 35 €/m² con papel y colocación, y de 10 a 25 €/m² solo la colocación.",
+    "listas": [
+     {
+      "titulo": "Ejemplos",
+      "filas": [
+       {
+        "concepto": "Una pared de 10 m²",
+        "precio": "unos 200 €"
+       },
+       {
+        "concepto": "Un dormitorio",
+        "precio": "unos 540 €"
+       },
+       {
+        "concepto": "Un salón",
+        "precio": "unos 900 €"
+       },
+       {
+        "concepto": "Un rollo de papel (unos 5 m²)",
+        "precio": "20 – 25 €"
+       }
+      ]
+     },
+     {
+      "titulo": "Quitar el papel viejo",
+      "filas": [
+       {
+        "concepto": "Papel vinílico",
+        "precio": "8 €/m²"
+       },
+       {
+        "concepto": "Papel TNT",
+        "precio": "9 €/m²"
+       },
+       {
+        "concepto": "Papel encolado",
+        "precio": "10 €/m²"
+       },
+       {
+        "concepto": "Papel de base textil",
+        "precio": "15 €/m²"
+       },
+       {
+        "concepto": "Quitar el papel y pintar",
+        "precio": "20 €/m²"
+       }
+      ]
+     }
+    ],
+    "enlaces": [
+     {
+      "texto": "Pintura decorativa en Valencia",
+      "url": "/pintura-decorativa/"
+     },
+     {
+      "texto": "Pintor en Valencia",
+      "url": "/pintor-valencia/"
+     }
+    ],
+    "fuentes": [
+     "habitissimo-empapelar",
+     "cronoshare-papel",
+     "habitissimo-quitar-papel"
+    ]
+   },
+   "incluye": {
+    "titulo": "Antes de poner papel pintado",
+    "intro": "El papel pintado necesita una pared lisa y sana. En nuestro presupuesto verás todo detallado.",
+    "si_titulo": "Cómo se hace",
+    "si": [
+     "Si hay papel viejo, se quita antes.",
+     "Se nivela o se repara la pared, si hace falta.",
+     "Se coloca el papel: en un día, con la pared lista."
+    ],
+    "no_titulo": "Se presupuesta aparte",
+    "no": [
+     "El papel, si lo eliges tú: un rollo de unos 5 m² cuesta de 20 a 25 € lo más común.",
+     "Quitar el papel viejo (de 7 a 20 €/m²).",
+     "Nivelar o reparar la pared (de 8 a 15 €/m²)."
+    ],
+    "fuentes": [
+     "habitissimo-empapelar",
+     "cronoshare-papel",
+     "habitissimo-quitar-papel"
+    ]
+   },
+   "factores": {
+    "titulo": "¿Qué influye en el precio del papel pintado?",
+    "lista": [
+     {
+      "titulo": "El papel",
+      "texto": "El sencillo es lo más barato; el vinílico o el de base textil, más caro."
+     },
+     {
+      "titulo": "Los metros",
+      "texto": "Los metros de pared que se empapelan."
+     },
+     {
+      "titulo": "El estado de la pared",
+      "texto": "Si hay que nivelarla o repararla, de 8 a 15 €/m² más."
+     },
+     {
+      "titulo": "El papel viejo",
+      "texto": "Si hay que quitarlo antes, de 7 a 20 €/m²."
+     }
+    ],
+    "fuentes": [
+     "habitissimo-empapelar",
+     "habitissimo-quitar-papel"
+    ]
+   },
+   "plazos": {
+    "titulo": "¿Cuánto se tarda en poner papel pintado?",
+    "filas": [
+     {
+      "que": "Con la pared lista",
+      "plazo": "1 día"
+     },
+     {
+      "que": "Si hay que sanear la pared",
+      "plazo": "Casi una semana"
+     },
+     {
+      "que": "Quitar el papel viejo",
+      "plazo": "El mismo día"
+     }
+    ],
+    "nota": "Son plazos de mercado. Te decimos los tuyos en el presupuesto, después de ver las paredes.",
+    "fuentes": [
+     "habitissimo-empapelar",
+     "habitissimo-quitar-papel"
+    ]
+   },
+   "consejo": null,
+   "diseno": null,
+   "preguntas_titulo": "Preguntas frecuentes sobre el papel pintado",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto cuesta poner papel pintado en Valencia?",
+     "respuesta": "Unos 15 €/m² con papel sencillo y mano de obra, según Habitissimo (16-09-2026); la mano de obra sola, desde 10 €/m², y con papel vinílico o de base textil, más de 25 €/m². Te damos un precio cerrado gratis después de ver tus paredes."
+    },
+    {
+     "pregunta": "¿Se cobra por metro o por rollo?",
+     "respuesta": "La colocación se cobra por metro cuadrado de pared: de 10 a 25 €/m² en España (Cronoshare). El papel se compra por rollos, de unos 5 m², que cuestan de 20 a 25 € lo más común."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta quitar el papel pintado viejo?",
+     "respuesta": "De 7 a 20 €/m², unos 12 €/m² de media según Habitissimo (04-06-2026): unos 8 €/m² el vinílico, 10 €/m² el encolado y 15 €/m² el de base textil. Quitarlo y pintar la pared, unos 20 €/m²."
+    },
+    {
+     "pregunta": "¿Cuánto se tarda en poner papel pintado?",
+     "respuesta": "Con la pared lista, un día. Si hay que sanear la pared, casi una semana (Habitissimo)."
+    },
+    {
+     "pregunta": "¿Hay que preparar la pared?",
+     "respuesta": "Sí: tiene que estar lisa y sana. Nivelarla o repararla cuesta de 8 a 15 €/m² más, según Habitissimo."
+    },
+    {
+     "pregunta": "¿La visita y el presupuesto son gratis?",
+     "respuesta": "Sí. Vamos a ver tu casa o tu local sin coste y te damos un presupuesto detallado, gratis y sin compromiso. Llámanos o escríbenos por WhatsApp, de lunes a domingo, las 24 horas."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "Presupuesto de papel pintado, gratis"
+   }
+  },
+  "pintura-antihumedad": {
+   "hero": {
+    "h1": "Pintura antihumedad en Valencia: antimoho y anticondensación",
+    "entrada": "Pintamos con pintura antihumedad y antimoho baños, cocinas y paredes con condensación, en Valencia y su provincia. Según Habitissimo, cuesta de 8 a 15 €/m², y un baño, unos 700 €. Visita y presupuesto gratis y sin compromiso.",
+    "foto": "/img/2021/08/pintura-antihumedad-1024x1024.png",
+    "alt": "Pintura abombada por la humedad en una pared blanca"
+   },
+   "resumen": {
+    "titulo": "Pintura antihumedad en Valencia: lo esencial",
+    "puntos": [
+     "La pintura antihumedad, anticondensación o antimoho cuesta de 8 a 15 €/m² (Habitissimo).",
+     "Emplastecer y dar pintura anticondensación, unos 10 €/m²; lijar, emplastecer y pintar, unos 15 €/m².",
+     "Un baño, con las manchas quitadas y pintura anticondensación, unos 700 €.",
+     "Al pintar un piso, añadir antimoho a la pintura cuesta en Valencia de 1 a 3 €/m² más (Cronoshare).",
+     "Antes, conviene saber de dónde viene la humedad: condensación, filtración o capilaridad (OCU)."
+    ],
+    "nota": "Precios de mercado consultados el 07-12-2026. Tu precio final depende de tus paredes: te lo damos cerrado después de verlas.",
+    "fuentes": [
+     "habitissimo-humedad",
+     "habitissimo-condensacion",
+     "cronoshare",
+     "ocu-humedades"
+    ]
+   },
+   "precios": {
+    "titulo": "Precio de la pintura antihumedad en Valencia en 2026",
+    "intro": "Precios medios de mercado, con mano de obra y materiales. Dependen del tipo de humedad y del estado de la pared: te damos un precio cerrado después de verla, gratis.",
+    "columnas": [
+     "Trabajo",
+     "Detalle",
+     "Precio"
+    ],
+    "filas": [
+     {
+      "t": "Pintura antihumedad o antimoho",
+      "d": "Pintura especial",
+      "p": "8 – 15 €/m²"
+     },
+     {
+      "t": "Emplaste y pintura anticondensación",
+      "d": "Pared con condensación",
+      "p": "unos 10 €/m²"
+     },
+     {
+      "t": "Lijar, emplastecer y pintar",
+      "d": "Pared con más daños",
+      "p": "unos 15 €/m²"
+     },
+     {
+      "t": "Quitar el moho o lijar",
+      "d": "Antes de pintar",
+      "p": "unos 7 €/m²"
+     },
+     {
+      "t": "Baño",
+      "d": "Quitar manchas y pintura anticondensación",
+      "p": "unos 700 €"
+     }
+    ],
+    "nota_filas": "Habitissimo da de 8 a 12 €/m² en un apartado de su guía y de 10 a 15 €/m² en otro. Al pintar un piso, añadir antimoho a la pintura cuesta en Valencia de 1 a 3 €/m² más (Cronoshare).",
+    "listas": [
+     {
+      "titulo": "Arreglar la causa",
+      "filas": [
+       {
+        "concepto": "Picar y reparar la pared",
+        "precio": "7 – 10 €/m²"
+       },
+       {
+        "concepto": "Instalar ventilación",
+        "precio": "2.000 – 5.000 €"
+       }
+      ]
+     }
+    ],
+    "enlaces": [
+     {
+      "texto": "Impermeabilizaciones",
+      "url": "/impermeabilizaciones/"
+     },
+     {
+      "texto": "Pintor en Valencia",
+      "url": "/pintor-valencia/"
+     }
+    ],
+    "fuentes": [
+     "habitissimo-humedad",
+     "habitissimo-condensacion",
+     "cronoshare"
+    ]
+   },
+   "incluye": {
+    "titulo": "Qué incluye pintar con pintura antihumedad",
+    "intro": "La pintura protege la pared, pero si la humedad viene de una filtración o del suelo, primero hay que arreglar la causa.",
+    "si_titulo": "Cómo se hace",
+    "si": [
+     "Se limpia el moho con agua y lejía.",
+     "Se lija o se quita el moho y, si hace falta, se emplastece.",
+     "Se pinta con pintura antihumedad, anticondensación o antimoho."
+    ],
+    "no_titulo": "Se presupuesta aparte",
+    "no": [
+     "Arreglar la causa: filtraciones, capilaridad o falta de ventilación.",
+     "Picar y reparar paredes dañadas (de 7 a 10 €/m²).",
+     "Instalar ventilación (de 2.000 a 5.000 €)."
+    ],
+    "fuentes": [
+     "habitissimo-humedad",
+     "habitissimo-condensacion",
+     "ocu-humedades",
+     "gv-condensacion"
+    ]
+   },
+   "factores": {
+    "titulo": "¿Qué influye en el precio?",
+    "lista": [
+     {
+      "titulo": "El tipo de humedad",
+      "texto": "La condensación se trata con pintura y ventilación; la filtración y la capilaridad piden arreglar la causa antes."
+     },
+     {
+      "titulo": "El estado de la pared",
+      "texto": "Con moho, desconchones o pintura abombada hay que lijar, quitar el moho o emplastecer."
+     },
+     {
+      "titulo": "Los metros",
+      "texto": "Los metros de pared y de techo que se pintan."
+     },
+     {
+      "titulo": "La pintura",
+      "texto": "Antihumedad, anticondensación o antimoho."
+     }
+    ],
+    "fuentes": [
+     "habitissimo-humedad",
+     "habitissimo-condensacion",
+     "ocu-humedades"
+    ]
+   },
+   "consejo": {
+    "titulo": "Antes de pintar: ¿de dónde viene la humedad?",
+    "texto": "La OCU pone por delante ventilar, deshumidificar y aislar, y distingue tres tipos de humedad. Así las reconoces:",
+    "lista": [
+     "Condensación: manchas de borde poco definido, con moho, sobre todo en invierno y en las paredes que dan al norte. Viene de cocinar, ducharse o tender dentro de casa.",
+     "Filtración: una aureola de borde más marcado; el agua entra desde fuera.",
+     "Capilaridad: la humedad sube del suelo, en bajos y sótanos. Se trata picando, secando e inyectando resina en la base del muro.",
+     "Una prueba: pega un trozo de papel de aluminio en la pared unos días. Si salen gotas por fuera, es condensación.",
+     "El moho se limpia con agua y lejía antes de pintar."
+    ],
+    "enlace": {
+     "texto": "Impermeabilizaciones en Valencia",
+     "url": "/impermeabilizaciones/"
+    },
+    "fuentes": [
+     "ocu-humedades",
+     "ocu-capilaridad"
+    ]
+   },
+   "diseno": null,
+   "preguntas_titulo": "Preguntas frecuentes sobre la pintura antihumedad",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto cuesta la pintura antihumedad por m²?",
+     "respuesta": "De 8 a 15 €/m² según Habitissimo (10-06-2026), que da de 8 a 12 € en un apartado y de 10 a 15 € en otro. Emplastecer y dar pintura anticondensación cuesta unos 10 €/m². Te damos un precio cerrado gratis después de ver la pared."
+    },
+    {
+     "pregunta": "¿Cuánto cuesta tratar la humedad de un baño?",
+     "respuesta": "Quitar las manchas y pintar un baño con pintura anticondensación cuesta unos 700 €, según Habitissimo."
+    },
+    {
+     "pregunta": "¿La pintura antihumedad quita la humedad?",
+     "respuesta": "Ayuda con la condensación, pero no quita la causa. La OCU pone por delante ventilar, deshumidificar y aislar; y si la humedad es de filtración o sube del suelo (capilaridad), hay que arreglar eso antes de pintar."
+    },
+    {
+     "pregunta": "¿Cómo sé si la humedad es de condensación?",
+     "respuesta": "Según la OCU, la condensación deja manchas de borde poco definido con moho, sobre todo en invierno. Una prueba: pega un trozo de papel de aluminio unos días; si salen gotas por fuera, es condensación."
+    },
+    {
+     "pregunta": "¿Qué hago con el moho antes de pintar?",
+     "respuesta": "Limpiarlo con agua y lejía. Después, el Gobierno Vasco recomienda una pintura antimoho y antihongos."
+    },
+    {
+     "pregunta": "¿Qué pintura se usa en cocinas y baños con la humedad de Valencia?",
+     "respuesta": "En cocinas, baños y bajos cerca de la costa se recomienda pintura plástica lavable con antimoho o una pintura antihumedad específica, que cuesta de 1 a 3 €/m² más. Así se evita que salgan hongos con la condensación."
+    },
+    {
+     "pregunta": "¿La visita y el presupuesto son gratis?",
+     "respuesta": "Sí. Vamos a ver tu casa o tu local sin coste y te damos un presupuesto detallado, gratis y sin compromiso. Llámanos o escríbenos por WhatsApp, de lunes a domingo, las 24 horas."
+    }
+   ],
+   "presupuesto": {
+    "titulo": "Presupuesto de pintura antihumedad, gratis"
+   }
+  }
  }
 }

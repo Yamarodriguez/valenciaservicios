@@ -705,6 +705,56 @@
     "ruta": "instalacion/aire-acondicionado-ontinyent",
     "interruptor": "aires_pueblos",
     "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "ruta": "pintores-baratos-en-valencia",
+    "interruptor": "pintor_servicios",
+    "aprobado": "Yama, 07-12-2026: «ahora para el servicio de pintor o pintores» (después de rehacer /pintor-valencia/, sus pueblos y las de aire con la skill SEO Master). Cada servicio de pintor rehecho como variante de /pintor-valencia/ (src/data/pintor.json → variantes), con lo que dice su página de siempre y precios de mercado con su fuente; las páginas que repetían otra, juntadas con 301 (informes/pintores.md, «Servicios de pintor»)."
+   },
+   {
+    "ruta": "precio-pintar-metro-cuadrado",
+    "interruptor": "pintor_servicios",
+    "aprobado": "Yama, 07-12-2026: «ahora para el servicio de pintor o pintores» (después de rehacer /pintor-valencia/, sus pueblos y las de aire con la skill SEO Master). Cada servicio de pintor rehecho como variante de /pintor-valencia/ (src/data/pintor.json → variantes), con lo que dice su página de siempre y precios de mercado con su fuente; las páginas que repetían otra, juntadas con 301 (informes/pintores.md, «Servicios de pintor»)."
+   },
+   {
+    "ruta": "alisar-gotele-valencia",
+    "interruptor": "pintor_servicios",
+    "aprobado": "Yama, 07-12-2026: «ahora para el servicio de pintor o pintores» (después de rehacer /pintor-valencia/, sus pueblos y las de aire con la skill SEO Master). Cada servicio de pintor rehecho como variante de /pintor-valencia/ (src/data/pintor.json → variantes), con lo que dice su página de siempre y precios de mercado con su fuente; las páginas que repetían otra, juntadas con 301 (informes/pintores.md, «Servicios de pintor»)."
+   },
+   {
+    "ruta": "pintores-fachadas",
+    "interruptor": "pintor_servicios",
+    "aprobado": "Yama, 07-12-2026: «ahora para el servicio de pintor o pintores» (después de rehacer /pintor-valencia/, sus pueblos y las de aire con la skill SEO Master). Cada servicio de pintor rehecho como variante de /pintor-valencia/ (src/data/pintor.json → variantes), con lo que dice su página de siempre y precios de mercado con su fuente; las páginas que repetían otra, juntadas con 301 (informes/pintores.md, «Servicios de pintor»)."
+   },
+   {
+    "ruta": "lacadores-de-puertas",
+    "interruptor": "pintor_servicios",
+    "aprobado": "Yama, 07-12-2026: «ahora para el servicio de pintor o pintores» (después de rehacer /pintor-valencia/, sus pueblos y las de aire con la skill SEO Master). Cada servicio de pintor rehecho como variante de /pintor-valencia/ (src/data/pintor.json → variantes), con lo que dice su página de siempre y precios de mercado con su fuente; las páginas que repetían otra, juntadas con 301 (informes/pintores.md, «Servicios de pintor»)."
+   },
+   {
+    "ruta": "lacadores-de-muebles",
+    "interruptor": "pintor_servicios",
+    "aprobado": "Yama, 07-12-2026: «ahora para el servicio de pintor o pintores» (después de rehacer /pintor-valencia/, sus pueblos y las de aire con la skill SEO Master). Cada servicio de pintor rehecho como variante de /pintor-valencia/ (src/data/pintor.json → variantes), con lo que dice su página de siempre y precios de mercado con su fuente; las páginas que repetían otra, juntadas con 301 (informes/pintores.md, «Servicios de pintor»)."
+   },
+   {
+    "ruta": "pintura-decorativa",
+    "interruptor": "pintor_servicios",
+    "aprobado": "Yama, 07-12-2026: «ahora para el servicio de pintor o pintores» (después de rehacer /pintor-valencia/, sus pueblos y las de aire con la skill SEO Master). Cada servicio de pintor rehecho como variante de /pintor-valencia/ (src/data/pintor.json → variantes), con lo que dice su página de siempre y precios de mercado con su fuente; las páginas que repetían otra, juntadas con 301 (informes/pintores.md, «Servicios de pintor»)."
+   },
+   {
+    "ruta": "estuco-veneciano-valencia",
+    "interruptor": "pintor_servicios",
+    "aprobado": "Yama, 07-12-2026: «ahora para el servicio de pintor o pintores» (después de rehacer /pintor-valencia/, sus pueblos y las de aire con la skill SEO Master). Cada servicio de pintor rehecho como variante de /pintor-valencia/ (src/data/pintor.json → variantes), con lo que dice su página de siempre y precios de mercado con su fuente; las páginas que repetían otra, juntadas con 301 (informes/pintores.md, «Servicios de pintor»)."
+   },
+   {
+    "ruta": "papel-pintado",
+    "interruptor": "pintor_servicios",
+    "aprobado": "Yama, 07-12-2026: «ahora para el servicio de pintor o pintores» (después de rehacer /pintor-valencia/, sus pueblos y las de aire con la skill SEO Master). Cada servicio de pintor rehecho como variante de /pintor-valencia/ (src/data/pintor.json → variantes), con lo que dice su página de siempre y precios de mercado con su fuente; las páginas que repetían otra, juntadas con 301 (informes/pintores.md, «Servicios de pintor»)."
+   },
+   {
+    "ruta": "pintura-antihumedad",
+    "interruptor": "pintor_servicios",
+    "aprobado": "Yama, 07-12-2026: «ahora para el servicio de pintor o pintores» (después de rehacer /pintor-valencia/, sus pueblos y las de aire con la skill SEO Master). Cada servicio de pintor rehecho como variante de /pintor-valencia/ (src/data/pintor.json → variantes), con lo que dice su página de siempre y precios de mercado con su fuente; las páginas que repetían otra, juntadas con 301 (informes/pintores.md, «Servicios de pintor»)."
    }
   ]
  },
@@ -831,6 +881,23 @@
      "aire-acondicionado-en-paterna"
     ],
     "aprobado": "Yama, 07-12-2026: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras»: las 49 páginas de aire acondicionado de barrios de Valencia y pueblos de la provincia con la plantilla de /instalacion/aire-acondicionado-valencia/ (src/data/aire.json → plantilla_pueblo y pueblos), y las 5 repetidas juntadas en la de su pueblo. Las de fuera de la provincia y las de Argentina no se tocan."
+   },
+   {
+    "interruptor": "pintor_servicios",
+    "destino": "pintor-valencia",
+    "paginas": [
+     "pintores-de-pisos",
+     "pintar-paredes"
+    ],
+    "aprobado": "Yama, 07-12-2026: «ahora para el servicio de pintor o pintores» (después de rehacer /pintor-valencia/, sus pueblos y las de aire con la skill SEO Master). Cada servicio de pintor rehecho como variante de /pintor-valencia/ (src/data/pintor.json → variantes), con lo que dice su página de siempre y precios de mercado con su fuente; las páginas que repetían otra, juntadas con 301 (informes/pintores.md, «Servicios de pintor»). /pintores-de-pisos/ y /pintar-paredes/ repetían la principal (pintar pisos, paredes y techos)."
+   },
+   {
+    "interruptor": "pintor_servicios",
+    "destino": "pintores-fachadas",
+    "paginas": [
+     "pintura-exteriores"
+    ],
+    "aprobado": "Yama, 07-12-2026: «ahora para el servicio de pintor o pintores» (después de rehacer /pintor-valencia/, sus pueblos y las de aire con la skill SEO Master). Cada servicio de pintor rehecho como variante de /pintor-valencia/ (src/data/pintor.json → variantes), con lo que dice su página de siempre y precios de mercado con su fuente; las páginas que repetían otra, juntadas con 301 (informes/pintores.md, «Servicios de pintor»). /pintura-exteriores/ repetía la de fachadas."
    }
   ]
  }

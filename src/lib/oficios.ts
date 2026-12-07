@@ -4,8 +4,12 @@
 // - electricista: «ahora hazlo para electricista», src/data/electricista.json;
 // - aire (07-12-2026): «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso
 //   y todas las ciudades», src/data/aire.json (principal, 6 variantes y 49 barrios y pueblos).
+// - pintor, servicios (07-12-2026): «ahora para el servicio de pintor o pintores», 10 variantes de
+//   /pintor-valencia/ (baratos, precio por m², gotelé, fachadas, lacado, decorativa, estuco, papel
+//   pintado y antihumedad), con su interruptor pintor_servicios.
 // Cada fichero de datos dice en «oficio» sus interruptores de diseno.json (principal: la página
-// principal y sus variantes; pueblos: las de pueblo) y su grupo de fechas-cambios.json. Aquí se arma
+// principal y sus variantes; variantes, si lo trae: además, el de sus variantes; pueblos: las de
+// pueblo) y su grupo de fechas-cambios.json. Aquí se arma
 // el contenido de cada página: la principal tal cual; una variante (p. ej. la de 24 horas), la
 // principal con lo que cambia; un pueblo, la plantilla (plantilla_pueblo) con su nombre y comarca.
 import pintor from '../data/pintor.json';
@@ -76,10 +80,10 @@ export function oficioDe(slug: string): { c: Contenido; oficio: any; lugar: stri
   const d = diseno as any;
   const r = ruta(slug);
   for (const O of OFICIOS) {
-    const { principal: ip, pueblos: iq } = O.oficio.interruptores;
+    const { principal: ip, pueblos: iq, variantes: iv = ip } = O.oficio.interruptores;
     if (r === O.slug) return d[ip] ? { c: principal(O), oficio: O.oficio, lugar: 'Valencia' } : undefined;
     const v = O.variantes?.[r];
-    if (v) return d[ip] ? { c: variante(O, v), oficio: O.oficio, lugar: 'Valencia' } : undefined;
+    if (v) return d[ip] && d[iv] ? { c: variante(O, v), oficio: O.oficio, lugar: 'Valencia' } : undefined;
     const p = r !== '_nota' ? O.pueblos?.[r] : undefined;
     if (p) return d[iq] ? { c: pueblo(O, p), oficio: O.oficio, lugar: p.lugar } : undefined;
   }

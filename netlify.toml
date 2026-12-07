@@ -224,6 +224,21 @@
   to = "/instalacion/aire-acondicionado-paterna/"
   status = 301
   force = true
+[[redirects]]
+  from = "/pintores-de-pisos/"
+  to = "/pintor-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pintar-paredes/"
+  to = "/pintor-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pintura-exteriores/"
+  to = "/pintores-fachadas/"
+  status = 301
+  force = true
 
 # --- Enlaces del contenido que solo funcionaban porque WordPress redirige (generado) ---
 [[redirects]]
