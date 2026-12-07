@@ -1,7 +1,7 @@
 # Páginas de aire acondicionado (07-12-2026)
 
 Pedido por Yama: «ahora para instalación de aire acondicionado y todo lo que tenga que ver con eso y todas las ciudades; utiliza la skill master seo y luego las otras».
-**Estado: en local, sin commit ni publicar.** Para subirlo hace falta tu «Sí, súbelo».
+**Estado: commit 9e94fb9 en main, publicado en netlify.app (noindex) el 07-12-2026** (Yama: «Sí, súbelo»).
 
 Método: el de la skill SEO Master. Primero, qué busca la gente y qué página lo recoge. Después, una página por intención: si dos páginas dicen lo mismo, se juntan. Luego los títulos, el contenido y los enlaces entre páginas.
 

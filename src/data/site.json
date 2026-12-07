@@ -22,7 +22,8 @@
  "titular": { "nombre": "", "nif": "", "direccion": "", "_origen": "Los datos del titular están en /aviso-legal/ y /privacidad/, que se publican tal cual (texto de la web viva). La dirección no cuadra (Finestrat con el código postal 46004 de Valencia): pendiente de Yama. No se usan en los datos de Google." },
  "analytics": {
   "ga4": "",
-  "adsense": "",
+  "adsense": "ca-pub-7333712322602518",
+  "_adsense": "Encendido el 07-12-2026 (Yama: «actívame los anuncios»), porque el dominio ya sirve la web nueva desde el 04-12. Misma etiqueta de anuncios automáticos que el WordPress (una sola, sin huecos puestos a mano).",
   "confirmados": { "ga4": "", "adsense": "ca-pub-7333712322602518" },
   "_pendiente": "GA4 sin confirmar (hoy GTM-PRRF4KT + UA-146268786-1). Se activan en la Fase 7, antes de indexar. El aviso de privacidad para Europa lo pone el propio código de AdSense cuando Yama lo activa en AdSense → Privacidad y mensajes."
  },
