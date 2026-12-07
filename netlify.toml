@@ -16,12 +16,12 @@
     Cache-Control = "public, max-age=2592000"
 
 # --- La copia en netlify.app redirige al dominio para que Google no la vea como duplicada.
-# APAGADA hasta la Fase 7 (se enciende con el dominio ya publicado; poner el nombre del sitio).
-# [[redirects]]
-#   from = "https://valenciaservicios.netlify.app/*"
-#   to = "https://www.valenciaservicios.com/:splat"
-#   status = 301
-#   force = true
+# Encendida el 07-12-2026 (Yama: «Lanzar la nueva ya»; el dominio sirve esta web desde el 04-12).
+[[redirects]]
+  from = "https://valenciaservicios.netlify.app/*"
+  to = "https://www.valenciaservicios.com/:splat"
+  status = 301
+  force = true
 
 # --- Direcciones de la web antigua en WordPress ---
 # Las fotos tenían la ruta /wp-content/uploads/AAAA/MM/foto.jpg y ahora están en /img/AAAA/MM/.

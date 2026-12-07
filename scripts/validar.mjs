@@ -97,7 +97,8 @@ if (site.indexar && !conMapa) fallos.push('robots.txt sin la línea del sitemap'
 if (!site.indexar && conMapa) fallos.push('robots.txt anuncia el sitemap antes del lanzamiento');
 const portada = fs.readFileSync('dist/index.html', 'utf8');
 if (site.indexar) {
-  if (!portada.includes(`gtag/js?id=${site.analytics.confirmados.ga4}`)) fallos.push('se indexa sin GA4 (pasar analytics.confirmados.ga4 a analytics.ga4)');
+  // lanzar_sin_ga4: excepción aprobada y escrita en site.json (la web vieja tampoco medía nada)
+  if (!site.analytics.lanzar_sin_ga4 && !portada.includes(`gtag/js?id=${site.analytics.confirmados.ga4}`)) fallos.push('se indexa sin GA4 (pasar analytics.confirmados.ga4 a analytics.ga4)');
   if (!portada.includes(`client=${site.analytics.confirmados.adsense}`)) fallos.push('se indexa sin AdSense (pasar analytics.confirmados.adsense a analytics.adsense)');
 }
 const adsTxt = fs.existsSync('dist/ads.txt') ? fs.readFileSync('dist/ads.txt', 'utf8') : '';

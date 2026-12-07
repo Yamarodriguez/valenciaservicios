@@ -24,12 +24,13 @@
   "ga4": "",
   "adsense": "ca-pub-7333712322602518",
   "_adsense": "Encendido el 07-12-2026 (Yama: «actívame los anuncios»), porque el dominio ya sirve la web nueva desde el 04-12. Misma etiqueta de anuncios automáticos que el WordPress (una sola, sin huecos puestos a mano).",
+  "lanzar_sin_ga4": "07-12-2026, Yama: «Lanzar la nueva ya». No hay GA4 que copiar: la web vieja solo llevaba GTM-PRRF4KT, y ese contenedor solo tiene el UA-146268786-1 (Universal Analytics, apagado por Google en 2023). No se pierde ninguna medición. Cuando Yama cree o dé el G-…, va en ga4 y se quita esta línea.",
   "confirmados": { "ga4": "", "adsense": "ca-pub-7333712322602518" },
   "_pendiente": "GA4 sin confirmar (hoy GTM-PRRF4KT + UA-146268786-1). Se activan en la Fase 7, antes de indexar. El aviso de privacidad para Europa lo pone el propio código de AdSense cuando Yama lo activa en AdSense → Privacidad y mensajes."
  },
  "google_verificacion": "zdP9y3TGjCzD-JXGiS8LiMLhERF7dDiIiGcl48r0n1A",
- "indexar": false,
- "_indexar": "Interruptor de Google: apagado hasta la Fase 7 (todas las páginas llevan noindex). npm run auditar compila aparte una copia con él encendido.",
+ "indexar": true,
+ "_indexar": "Interruptor de Google: ENCENDIDO el 07-12-2026 (Yama: «Lanzar la nueva ya»). npm run auditar compila aparte una copia con él encendido.",
  "bing": "",
  "_bing": "No se ve ninguna verificación de Bing en la web viva (ni en la portada ni en los DNS): no hay nada que copiar. En la Fase 7, Bing Webmaster se puede dar de alta importando Search Console."
 }
