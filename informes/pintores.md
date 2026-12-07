@@ -356,7 +356,7 @@ Ninguno habla del **seguro de responsabilidad civil**. Si lo tienes, ahí hay un
 
 ## 10. Hecho: las 10 páginas de servicios de pintor (07-12-2026)
 
-**Encargo de Yama:** «ahora para el servicio de pintor o pintores». **Estado:** en local, sin commit ni publicar.
+**Encargo de Yama:** «ahora para el servicio de pintor o pintores». **Estado:** commit 7c267a5 en main, publicado en valenciaservicios.com el 07-12-2026 (Yama: «Sí, súbelo»; subió junto con el lanzamiento, commit c12ec84). Comprobado en el dominio: las 10 páginas con su título nuevo y las 3 redirecciones.
 
 Método: el de la skill SEO Master. Una página para cada cosa que busca la gente, y las que repetían otra se juntan.
 
