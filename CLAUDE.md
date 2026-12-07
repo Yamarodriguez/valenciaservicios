@@ -69,12 +69,10 @@ Auditoría SEO completa (04-12-2026, Yama: «analiza todo en profundidad»): inf
 Pintor y electricista (Yama, 04-12-2026): /pintor-valencia/ + 32 pueblos y /electricista-valencia/ + /electricista/24-horas-valencia/ + 33 barrios y pueblos, rehechas con src/components/Oficio.astro (src/lib/oficios.ts; datos en src/data/pintor.json y electricista.json; interruptores pintor_nuevo, pintores_pueblos, electricista_nuevo, electricistas_pueblos); 15 copias juntadas con 301 (cambios-aprobados.json → paginas_fusionadas, validar las comprueba). Commit 426bb82, publicado en netlify.app (noindex). informes/pintores.md y electricista.md.
 Aire acondicionado (Yama, 07-12-2026, con la skill seo-master): /instalacion/aire-acondicionado-valencia/ + 6 variantes (precios, split, multisplit, conductos, cassette, servicio técnico) + 49 barrios y pueblos con Oficio.astro (src/data/aire.json; interruptores aire_nuevo y aires_pueblos); 11 copias juntadas con 301; los enlaces del menú y las migas a una juntada van a su destino (src/lib/paginas.ts → sinFusion). todo, visual y auditar a 0. Commit 9e94fb9, publicado en netlify.app (noindex). informes/aire.md (precios propios que no cuadran: espera a Yama).
 Servicios de pintor (Yama, 07-12-2026: «ahora para el servicio de pintor o pintores», skill seo-master): 10 variantes de /pintor-valencia/ (baratos, precio m², gotelé, fachadas con permisos del Ayuntamiento, lacado de puertas y de muebles, decorativa, estuco, papel pintado, antihumedad) en src/data/pintor.json → variantes, interruptor pintor_servicios (oficio.interruptores.variantes); /pintores-de-pisos/ y /pintar-paredes/ → /pintor-valencia/ y /pintura-exteriores/ → /pintores-fachadas/ (301); tarjetas de servicios de la principal y los pueblos cambiadas. todo, visual y auditar a 0. Commit 7c267a5, publicado en valenciaservicios.com (subió con el lanzamiento, c12ec84). informes/pintores.md § 10.
-URGENTE (visto el 07-12-2026, Yama: «no aparecen los anuncios»): los servidores DNS del dominio se cambiaron de OVH a Netlify
-(nsone, hacia el 04-12-2026 17:38 UTC). valenciaservicios.com sirve ya la web nueva: con noindex, sin AdSense, sin www (301 a sin www)
-y SIN MX ni SPF (el correo no llega). El WordPress (37.59.203.111, con AdSense) y la zona de OVH (con MX) siguen intactos:
-volver a poner dns11.ovh.net + ns11.ovh.net en OVH lo deja todo como antes. Lo hace Yama en OVH.
-AdSense encendido en la web nueva (Yama: «actívame los anuncios», 07-12-2026): site.json → analytics.adsense, misma etiqueta
-automática que el WordPress, en las 490 páginas. Siguen pendientes: noindex, correo (MX) y www.
+LANZADA (Fase 7 adelantada, 07-12-2026, Yama: «Lanzar la nueva ya»): los DNS pasaron a Netlify el 04-12 sin el correo.
+AdSense (31b6a62) y Google encendido + netlify.app → dominio (c12ec84), publicados en valenciaservicios.com; sin GA4 (no había).
+URGENTE, lo hace Yama en Netlify: los registros de correo y www como principal (lista en informes/lanzamiento.md); luego
+comprobar-lanzamiento a 0, comprobar:web, correo de prueba, Search Console. 44 páginas con formulario que no envía (Fase 5).
 Siguiente: Fase 5 (formulario), en sesión nueva.
 Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), formulario, lista de redirecciones del plugin, captura DNS, logo,
 dirección del titular, mensaje de privacidad UE en AdSense.
