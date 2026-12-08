@@ -2,7 +2,7 @@
 
 **Fecha:** 08-12-2026.
 **Encargo de Yama:** «ahora hagamos el mismo estudio con casas contendores».
-**Estado:** estudio hecho. En local, sin commit: A1, la frase falsa de los permisos (apartado 9), y los H2 nuevos (apartado 10). Lo demás espera el «sí» de Yama y los datos del apartado 8 C.
+**Estado:** estudio hecho. A1, la frase falsa de los permisos (apartado 9), y los H2 nuevos (apartado 10): commit f51f447, publicado en valenciaservicios.com el 08-12-2026. Lo demás espera el «sí» de Yama y los datos del apartado 8 C.
 
 **Fuentes:**
 - las 47 páginas del grupo en la web nueva (dist-auditoria/) y su copia del WordPress (referencia/);
@@ -305,7 +305,7 @@ Merece un estudio aparte, si Yama lo quiere.
 ## 9. Hecho: la frase falsa de los permisos (08-12-2026)
 
 **Encargo de Yama:** «Sí, empieza por ahí».
-**Estado:** en local, sin commit.
+**Estado:** commit f51f447, publicado en valenciaservicios.com.
 
 **Qué se ha cambiado (en las 26 páginas de casas contenedor):**
 - **La frase «no requieren autorizaciones o permisos adicionales… al ser portátiles…»** (25 páginas) se cambia por:
@@ -327,7 +327,7 @@ El resto del texto de las páginas sigue igual que el original.
 ## 10. Hecho: H2 pensados para Google (08-12-2026)
 
 **Encargo de Yama:** «hagamos un estudio y agreguemos h2 seoptimizados».
-**Estado:** en local, sin commit.
+**Estado:** commit f51f447, publicado en valenciaservicios.com.
 
 ### 10.1 Qué pasaba con los H2
 
