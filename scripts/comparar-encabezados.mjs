@@ -3,7 +3,7 @@
 // Elementor, el H1 es el título de la página.
 import fs from 'node:fs';
 import path from 'node:path';
-import { rediseñadas, fusionadas } from './erratas.mjs';
+import { rediseñadas, fusionadas, titulosCambiados } from './erratas.mjs';
 let rehechas = 0;
 
 const viva = JSON.parse(fs.readFileSync('estructura-viva.json', 'utf8'));
@@ -21,7 +21,9 @@ for (const p of Object.values(viva)) {
   if (!fs.existsSync(f)) { diferencias.push(`${p.url}: no existe en dist`); continue; }
   const html = fs.readFileSync(f, 'utf8');
   const nuevos = [...html.matchAll(/<(h[1-3])\b[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => [m[1], limpia(m[2])]);
-  let originales = p.headings.filter((h) => /^h[1-3]$/.test(h.tag)).map((h) => [h.tag, limpia(h.text)]);
+  // Títulos cambiados a petición de Yama (cambios-aprobados.json → cambiar_titulos): se espera el nuevo
+  const tc = Object.fromEntries(Object.entries(titulosCambiados(ruta)).map(([de, a]) => [limpia(de), limpia(a)]));
+  let originales = p.headings.filter((h) => /^h[1-3]$/.test(h.tag)).map((h) => [h.tag, tc[limpia(h.text)] ?? limpia(h.text)]);
   if (!originales.some(([t]) => t === 'h1')) originales = [['h1', limpia(p.title)], ...originales];
   comparadas++;
   let k = 0;

@@ -23,11 +23,21 @@ export const aplicarCambios = (html, slug) => {
   for (const [de, a] of rotos) h = h.split(`valenciaservicios.com${de}"`).join(`valenciaservicios.com${a}"`);
   for (const [de, a] of Object.entries(CAMBIOS.enlaces_externos?.cambios ?? {})) h = h.split(`"${de}`).join(`"${a}`);
   for (const e of CAMBIOS.quitar_enlaces?.enlaces ?? []) h = h.replace(new RegExp(`<a\\b[^>]*href="(?:https?://[^/"]+)?${escapar(e)}"[^>]*>([\\s\\S]*?)</a>`, 'g'), '<span>$1</span>');
+  for (const c of (CAMBIOS.cambiar_textos?.cambios ?? []).filter((x) => !x.paginas || x.paginas.includes(slug))) h = h.split(c.de).join(c.a);
+  const titulos = CAMBIOS.cambiar_titulos?.paginas?.[slug];
+  // (el título puede llevar etiquetas dentro, como <span> o <br>: se compara su texto)
+  if (titulos) h = h.replace(/(<h[1-6]\b[^>]*>)([\s\S]*?)(<\/h[1-6]>)/g, (m, i, dentro, f) => {
+    const t = dentro.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+    return titulos[t] ? i + titulos[t] + f : m;
+  });
   for (const q of quitados.filter((x) => x.pagina === slug)) h = h.replace(new RegExp(`<h1>\\s*${escapar(q.empieza)}\\s*</h1>`, 'g'), '');
   return h;
 };
 
 // Páginas que en el original tienen más de un H1 y se dejan así hasta que Yama decida.
+// Títulos cambiados a petición de Yama (cambios-aprobados.json → cambiar_titulos): ruta → {viejo: nuevo}.
+export const titulosCambiados = (ruta) => CAMBIOS.cambiar_titulos?.paginas?.[ruta] ?? {};
+
 export const variosH1Permitidos = new Set(Object.keys(fallos.varios_h1?.paginas ?? {}));
 
 // Páginas que dan error en la web viva: no hay HTML con el que comparar.

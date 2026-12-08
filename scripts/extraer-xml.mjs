@@ -77,6 +77,11 @@ const aplicarCambios = (slug, lista) => {
   const rotos = CAMBIOS.enlaces_rotos?.cambios ?? {};
   const porTexto = CAMBIOS.botones_sin_destino?.por_texto ?? {};
   const quitar = (CAMBIOS.quitar_textos?.bloques ?? []).filter((q) => q.pagina === slug);
+  // Frases cambiadas (cambiar_textos): la frase exacta, en el texto y en el HTML del bloque
+  const frases = (CAMBIOS.cambiar_textos?.cambios ?? []).filter((c) => !c.paginas || c.paginas.includes(slug));
+  const cambiar = (t) => frases.reduce((s, c) => s.split(c.de).join(c.a), t);
+  // Títulos cambiados (cambiar_titulos): el texto exacto del título de esta página → el nuevo
+  const titulos = CAMBIOS.cambiar_titulos?.paginas?.[slug] ?? {};
   // Solo el enlace exacto (con la comilla de cierre): «/arquitectos» no debe cambiar «/arquitectos-famosos/»
   // Enlaces a otras webs (WhatsApp sin el 34): se cambia el principio de la dirección
   const externos = Object.entries(CAMBIOS.enlaces_externos?.cambios ?? {});
@@ -87,8 +92,10 @@ const aplicarCambios = (slug, lista) => {
     const ext = b.href && externos.find(([de]) => b.href === de || b.href.startsWith(`${de}?`) || b.href.startsWith(`${de}/`));
     if (ext) { b.href_original = b.href; b.href = ext[1] + b.href.slice(ext[0].length); b.cambio = 'enlace_externo'; }
     if (b.type === 'button' && !b.href && porTexto[b.text]) { b.href = porTexto[b.text]; b.cambio = 'boton_sin_destino'; }
-    if (b.html) b.html = enHtml(b.html);
-    if (b.items) b.items.forEach((it) => { it.html = enHtml(it.html); });
+    if (b.html) b.html = cambiar(enHtml(b.html));
+    if (b.items) b.items.forEach((it) => { it.html = cambiar(enHtml(it.html)); });
+    if (b.type === 'heading' && !b.href && titulos[(b.text || '').trim()]) { b.text = titulos[b.text.trim()]; delete b.html; b.cambio = 'titulo_cambiado'; } // sin el HTML viejo (estilos en línea), que pintaría el título de antes
+    if (b.text && cambiar(b.text) !== b.text) { b.text = cambiar(b.text); b.cambio = 'texto_cambiado'; }
     if (b.type === 'text' && quitar.some((q) => (b.text || '').startsWith(q.empieza))) { b.oculto = true; b.cambio = 'texto_quitado'; }
     return b;
   });

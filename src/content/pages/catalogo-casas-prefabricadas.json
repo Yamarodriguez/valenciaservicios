@@ -32,8 +32,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CATALOGOS DE CASAS PREFABRICADAS, PRECIOS Y MODELOS",
-   "s": 2
+   "text": "Catálogo de casas prefabricadas: precios y modelos",
+   "s": 2,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "heading",
@@ -59,8 +60,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Modelos de casas prefabricadas",
-   "s": 6
+   "text": "Modelos de casas prefabricadas: hormigón, madera, acero y modulares",
+   "s": 6,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -300,7 +302,8 @@
    "type": "heading",
    "tag": "h2",
    "text": "Casas prefabricadas llave en mano",
-   "s": 17
+   "s": 17,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -320,8 +323,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Venta de casas prefabricadas",
-   "s": 19
+   "text": "Venta de casas prefabricadas, con o sin terreno",
+   "s": 19,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -341,8 +345,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Planos de casas prefabricadas",
-   "s": 19
+   "text": "Planos de casas prefabricadas y modulares",
+   "s": 19,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -361,8 +366,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Ventajas de las casas prefabricadas",
-   "s": 21
+   "text": "Ventajas de una casa prefabricada o modular",
+   "s": 21,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -450,8 +456,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "¿Pensando en Comprar casas prefabricadas?, te contamos su construcción y diseños",
-   "s": 26
+   "text": "Comprar una casa prefabricada: cómo se construye y qué diseños hay",
+   "s": 26,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",

@@ -39,8 +39,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Casas con Contenedores en Barcelona",
-   "s": 2
+   "text": "Casas contenedor en Barcelona: de contenedor marítimo a vivienda",
+   "s": 2,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -102,8 +103,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Casas prefabricadas de contenedores",
-   "s": 6
+   "text": "Casas prefabricadas de contenedores en Barcelona",
+   "s": 6,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -123,8 +125,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Modelos",
-   "s": 8
+   "text": "Modelos de casas contenedor en Barcelona: de 1 a 4 contenedores",
+   "s": 8,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "heading",
@@ -245,8 +248,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Casas con contenedores PRECIOS!",
-   "s": 15
+   "text": "Precios de casas contenedor en Barcelona",
+   "s": 15,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -257,14 +261,16 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Casas contenedores PERMISOS para su construcción",
-   "s": 17
+   "text": "Permisos para construir una casa contenedor en Barcelona",
+   "s": 17,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
-   "text": "Permisos de casas con contenedores: Aunque se trata de una construcción prefabricada, se debe pedir permiso de obra mayor, entregando el proyecto que se pondrá en marcha, y que se certifique la adecuación de la vivienda según las normativas de edificación existentes. El Código técnico de edificación señala las directrices que se tienen que llevar a cabo y son de carácter obligatorio. Por lo que, se necesitara una licencia para su debida construcción y ubicación, y ademas, también se tienen que cumplir las condiciones por la LOE (Ley de Ordenación de Edificios). En conclusión, necesitara todos los permisos, tramites y leyes como si se tratara de una construcción tradicional. De todas formas, es importante saber que si, la construcción es prefabricada, pero no estará sujetada en el propio espacio o tierra, es decir, tiene sus propios medios de suministro, por lo que seria un bien mueble y no requeriría de algunas de las obligaciones citadas. En definitiva, la construcción de una vivienda prefabricada requiere de ciertos pasos que habrás de seguir, y con los profesionales adecuados, será un proceso sencillo para ti.",
-   "html": "<p><strong>Permisos de casas con contenedores: </strong>Aunque se trata de una construcción prefabricada, se debe pedir permiso de obra mayor, entregando el proyecto que se pondrá en marcha, y que se certifique la adecuación de la vivienda según las normativas de edificación existentes.</p><p>El Código técnico de edificación señala las directrices que se tienen que llevar a cabo y son de carácter obligatorio. Por lo que, se necesitara una licencia para su debida construcción y ubicación, y ademas, también se tienen que cumplir las condiciones por la LOE (Ley de Ordenación de Edificios). En conclusión, necesitara todos los permisos, tramites y leyes como si se tratara de una construcción tradicional.</p><p>De todas formas, es importante saber que si, la construcción es prefabricada, pero no estará sujetada en el propio espacio o tierra, es decir, tiene sus propios medios de suministro, por lo que seria un bien mueble y no requeriría de algunas de las obligaciones citadas.</p><p>En definitiva, la construcción de una vivienda prefabricada requiere de ciertos pasos que habrás de seguir, y con los profesionales adecuados, será un proceso sencillo para ti.</p>",
-   "s": 17
+   "text": "Permisos de casas con contenedores: Aunque se trata de una construcción prefabricada, se debe pedir permiso de obra mayor, entregando el proyecto que se pondrá en marcha, y que se certifique la adecuación de la vivienda según las normativas de edificación existentes. El Código técnico de edificación señala las directrices que se tienen que llevar a cabo y son de carácter obligatorio. Por lo que, se necesitara una licencia para su debida construcción y ubicación, y ademas, también se tienen que cumplir las condiciones por la LOE (Ley de Ordenación de Edificios). En conclusión, necesitara todos los permisos, tramites y leyes como si se tratara de una construcción tradicional. Tampoco se libra de la licencia si no lleva cimentación o tiene sus propios suministros: la ley pide licencia para colocar casas prefabricadas, sean provisionales o permanentes, y el Tribunal Supremo lo confirmó en diciembre de 2024 para casas móviles sin cimentar. Que sea un bien mueble o inmueble importa para el Registro y la hipoteca, no para los permisos. En definitiva, la construcción de una vivienda prefabricada requiere de ciertos pasos que habrás de seguir, y con los profesionales adecuados, será un proceso sencillo para ti.",
+   "html": "<p><strong>Permisos de casas con contenedores: </strong>Aunque se trata de una construcción prefabricada, se debe pedir permiso de obra mayor, entregando el proyecto que se pondrá en marcha, y que se certifique la adecuación de la vivienda según las normativas de edificación existentes.</p><p>El Código técnico de edificación señala las directrices que se tienen que llevar a cabo y son de carácter obligatorio. Por lo que, se necesitara una licencia para su debida construcción y ubicación, y ademas, también se tienen que cumplir las condiciones por la LOE (Ley de Ordenación de Edificios). En conclusión, necesitara todos los permisos, tramites y leyes como si se tratara de una construcción tradicional.</p><p>Tampoco se libra de la licencia si no lleva cimentación o tiene sus propios suministros: la ley pide licencia para colocar casas prefabricadas, sean provisionales o permanentes, y el Tribunal Supremo lo confirmó en diciembre de 2024 para casas móviles sin cimentar. Que sea un bien mueble o inmueble importa para el Registro y la hipoteca, no para los permisos.</p><p>En definitiva, la construcción de una vivienda prefabricada requiere de ciertos pasos que habrás de seguir, y con los profesionales adecuados, será un proceso sencillo para ti.</p>",
+   "s": 17,
+   "cambio": "texto_cambiado"
   },
   {
    "type": "image",
@@ -278,8 +284,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Ventajas de las casas de Contenedores en Barcelona",
-   "s": 19
+   "text": "Ventajas de una casa contenedor en Barcelona",
+   "s": 19,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -308,8 +315,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Pasos para construir una casa con contenedores",
-   "s": 21
+   "text": "Pasos para construir una casa contenedor en Barcelona",
+   "s": 21,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -320,8 +328,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Fotos de casas contenedores en Barcelona",
-   "s": 23
+   "text": "Fotos y modelos de casas contenedor en Barcelona",
+   "s": 23,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -346,8 +355,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Presupuesto de tu casa de contenedores Barcelona",
-   "s": 25
+   "text": "Presupuesto de casa contenedor en Barcelona, gratis y sin compromiso",
+   "s": 25,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -365,8 +375,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "¿Qué servicios de contenedores en Barcelona estas buscando?",
-   "s": 27
+   "text": "Servicios de contenedores en Barcelona: casas, oficinas, compra y venta",
+   "s": 27,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "heading",
@@ -518,8 +529,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Donde trabajamos en casas de contenedores Barcelona",
-   "s": 31
+   "text": "Dónde trabajamos con casas contenedor en Barcelona",
+   "s": 31,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "map",

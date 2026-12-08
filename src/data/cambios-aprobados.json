@@ -12,6 +12,424 @@
   "descripcion": "Textos que se quitan. Ninguno aprobado.",
   "bloques": []
  },
+ "cambiar_textos": {
+  "descripcion": "Frases del original que se cambian por otras (Yama, 08-12-2026: «Sí, empieza por ahí»). Las casas contenedor decían que no necesitan permisos y la ley dice lo contrario: TRLSRU art. 11.4 c, TRLOTUP art. 232 c y Tribunal Supremo 05-12-2024, rec. 7459/2022 (informes/casas-contenedores.md, apartado 4). Se cambia la frase exacta en el texto y en el HTML; «a» vacío la quita. Los aplica scripts/extraer-xml.mjs al contenido y scripts/erratas.mjs al original antes de comparar.",
+  "cambios": [
+   {
+    "paginas": [
+     "casas-de-contenedores-valencia"
+    ],
+    "de": " Otro dato importante es que las casas de contenedores no requieren autorizaciones o permisos adicionales de muchas de las autoridades locales, además las casas containers, al ser portátiles, te ofrecen la posibilidad de reubicarlos, por lo que siempre tendrás la opción de continuar en tu misma casa, en una ciudad diferente, sin abandonarla.",
+    "a": " Eso sí, una casa de contenedores necesita los mismos permisos que cualquier vivienda: licencia de obras del ayuntamiento y proyecto firmado por un arquitecto. Que se pueda trasladar no la libra de la licencia: la ley valenciana (TRLOTUP, art. 232) y la estatal (Ley de Suelo, art. 11.4) la piden para colocar casas prefabricadas, sean provisionales o permanentes."
+   },
+   {
+    "paginas": [
+     "casas-contenedores-donostia-san-sebastian-guipuzcoa",
+     "casas-contenedores-vizcaya",
+     "casas-de-contenedores-alava",
+     "casas-de-contenedores-bilbao",
+     "casas-de-contenedores-cordoba",
+     "casas-de-contenedores-figueres",
+     "casas-de-contenedores-girona",
+     "casas-de-contenedores-huesca",
+     "casas-de-contenedores-lleida",
+     "casas-de-contenedores-madrid",
+     "casas-de-contenedores-manresa",
+     "casas-de-contenedores-murcia",
+     "casas-de-contenedores-navarra",
+     "casas-de-contenedores-pamplona",
+     "casas-de-contenedores-tarragona",
+     "casas-de-contenedores-terrassa",
+     "casas-de-contenedores-zaragoza"
+    ],
+    "de": " Otro dato importante es que las casas de contenedores no requieren autorizaciones o permisos adicionales de muchas de las autoridades locales, además las casas containers, al ser portátiles, te ofrecen la posibilidad de reubicarlos, por lo que siempre tendrás la opción de continuar en tu misma casa, en una ciudad diferente, sin abandonarla.",
+    "a": " Eso sí, una casa de contenedores necesita los mismos permisos que cualquier vivienda: licencia de obras del ayuntamiento y proyecto firmado por un arquitecto. Que se pueda trasladar no la libra de la licencia: la Ley de Suelo estatal (art. 11.4) la pide para colocar casas prefabricadas, sean provisionales o permanentes."
+   },
+   {
+    "paginas": [
+     "casas-contenedores-argentina",
+     "casas-de-contenedores-andorra"
+    ],
+    "de": " Otro dato importante es que las casas de contenedores no requieren autorizaciones o permisos adicionales de muchas de las autoridades locales, además las casas containers, al ser portátiles, te ofrecen la posibilidad de reubicarlos, por lo que siempre tendrás la opción de continuar en tu misma casa, en una ciudad diferente, sin abandonarla.",
+    "a": "",
+    "nota": "Fuera de España: se quita sin poner otra, porque las leyes citadas son españolas."
+   },
+   {
+    "paginas": [
+     "casas-contenedores-alicante"
+    ],
+    "de": " Otro dato importante es que las casas de contenedores no requieren autorizaciones o permisos adicionales de muchas de las autoridades locales, además las casas conteiner, al ser portátiles, te ofrecen la posibilidad de reubicarlos, por lo que siempre tendrás la opción de continuar en tu misma casa, en una ciudad diferente, sin abandonarla.",
+    "a": " Eso sí, una casa de contenedores necesita los mismos permisos que cualquier vivienda: licencia de obras del ayuntamiento y proyecto firmado por un arquitecto. Que se pueda trasladar no la libra de la licencia: la ley valenciana (TRLOTUP, art. 232) y la estatal (Ley de Suelo, art. 11.4) la piden para colocar casas prefabricadas, sean provisionales o permanentes."
+   },
+   {
+    "paginas": [
+     "casas-de-contenedores-canarias",
+     "casas-de-contenedores-espana",
+     "casas-de-contenedores-galicia",
+     "casas-de-contenedores"
+    ],
+    "de": " Otro dato importante es que las casas de contenedores no requieren autorizaciones o permisos adicionales de muchas de las autoridades locales, además las casas conteiner, al ser portátiles, te ofrecen la posibilidad de reubicarlos, por lo que siempre tendrás la opción de continuar en tu misma casa, en una ciudad diferente, sin abandonarla.",
+    "a": " Eso sí, una casa de contenedores necesita los mismos permisos que cualquier vivienda: licencia de obras del ayuntamiento y proyecto firmado por un arquitecto. Que se pueda trasladar no la libra de la licencia: la Ley de Suelo estatal (art. 11.4) la pide para colocar casas prefabricadas, sean provisionales o permanentes."
+   },
+   {
+    "paginas": [
+     "casas-contenedores-alicante",
+     "casas-contenedores-barcelona",
+     "casas-de-contenedores-canarias",
+     "casas-de-contenedores-espana",
+     "casas-de-contenedores-galicia",
+     "casas-de-contenedores"
+    ],
+    "de": "De todas formas, es importante saber que si, la construcción es prefabricada, pero no estará sujetada en el propio espacio o tierra, es decir, tiene sus propios medios de suministro, por lo que seria un bien mueble y no requeriría de algunas de las obligaciones citadas.",
+    "a": "Tampoco se libra de la licencia si no lleva cimentación o tiene sus propios suministros: la ley pide licencia para colocar casas prefabricadas, sean provisionales o permanentes, y el Tribunal Supremo lo confirmó en diciembre de 2024 para casas móviles sin cimentar. Que sea un bien mueble o inmueble importa para el Registro y la hipoteca, no para los permisos."
+   }
+  ]
+ },
+ "cambiar_titulos": {
+  "descripcion": "Títulos H2 cambiados por otros pensados para Google (Yama, 08-12-2026: «hagamos un estudio y agreguemos h2 seoptimizados»), con las búsquedas de Search Console (informes/casas-contenedores.md, apartado 10). Solo los H2 de la propia página (no los de las tarjetas que llevan a otras); el texto de debajo no cambia. Página → {título exacto de antes: título nuevo}. Los aplica scripts/extraer-xml.mjs; scripts/erratas.mjs y comparar-encabezados.mjs los aplican al original antes de comparar.",
+  "paginas": {
+   "casas-de-contenedores-valencia": {
+    "CASAS DE CONTENEDORES EN VALENCIA": "Casas contenedor en Valencia: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en valencia!": "Casas prefabricadas de contenedores en Valencia",
+    "Ventajas de las casas de contenedores VALENCIA": "Ventajas de una casa contenedor en Valencia",
+    "¿Que servicios de contenedores en valencia estas buscando?": "Servicios de contenedores en Valencia: casas, oficinas, compra y venta",
+    "Solicita presupuesto de tu casa de contenedores VALENCIA": "Presupuesto de casa contenedor en Valencia, gratis y sin compromiso",
+    "Fotos de casas de contenedores VALENCIA": "Fotos y modelos de casas contenedor en Valencia",
+    "Donde trabajamos en casas de contenedores VALENCIA": "Dónde trabajamos con casas contenedor en Valencia",
+    "Mas servicios para tu casas de contenedores VALENCIA": "Más servicios para tu casa contenedor en Valencia"
+   },
+   "casas-contenedores-alicante": {
+    "CASAS DE CONTENEDORES EN ALICANTE": "Casas contenedor en Alicante: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en Alicante!": "Casas prefabricadas de contenedores en Alicante",
+    "Ventajas de las casas de contenedores Alicante": "Ventajas de una casa contenedor en Alicante",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor en Alicante",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor en Alicante",
+    "¿Cuál es la normativa que debe cumplir una casa con Contenedores?": "Permisos y normativa de una casa contenedor en Alicante",
+    "Fotos y modelos de casas de contenedores Alicante": "Fotos y modelos de casas contenedor en Alicante",
+    "¿Qué servicios de contenedores en Alicante estas buscando?": "Servicios de contenedores en Alicante: casas, oficinas, compra y venta",
+    "Solicita presupuesto de tu casa de contenedores Alicante": "Presupuesto de casa contenedor en Alicante, gratis y sin compromiso",
+    "Donde trabajamos en casas de contenedores Alicante": "Dónde trabajamos con casas contenedor en Alicante",
+    "Mas servicios para tu casas de contenedores Alicante": "Más servicios para tu casa contenedor en Alicante"
+   },
+   "casas-de-contenedores-madrid": {
+    "CASAS DE CONTENEDORES EN MADRID": "Casas contenedor en Madrid: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en Madrid!": "Casas prefabricadas de contenedores en Madrid",
+    "Ventajas de las casas de contenedores MADRID": "Ventajas de una casa contenedor en Madrid",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor en Madrid",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor en Madrid",
+    "¿Que servicios de contenedores en Madrid estas buscando?": "Servicios de contenedores en Madrid: casas, oficinas, compra y venta",
+    "Presupuesto de tu casa de contenedores MADRID": "Presupuesto de casa contenedor en Madrid, gratis y sin compromiso",
+    "Fotos de casas de contenedores Madrid": "Fotos y modelos de casas contenedor en Madrid",
+    "Donde trabajamos en casas de contenedores Madrid": "Dónde trabajamos con casas contenedor en Madrid",
+    "Mas servicios para tu casas de contenedores madrid": "Más servicios para tu casa contenedor en Madrid"
+   },
+   "casas-de-contenedores-murcia": {
+    "CASAS DE CONTENEDORES EN MURCIA": "Casas contenedor en Murcia: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en MURCIA!": "Casas prefabricadas de contenedores en Murcia",
+    "Ventajas de las casas de contenedores MURCIA": "Ventajas de una casa contenedor en Murcia",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor en Murcia",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor en Murcia",
+    "¿Que servicios de contenedores en MURCIA estas buscando?": "Servicios de contenedores en Murcia: casas, oficinas, compra y venta",
+    "Presupuesto de tu casa de contenedores MURCIA": "Presupuesto de casa contenedor en Murcia, gratis y sin compromiso",
+    "Fotos de casas de contenedores MURCIA": "Fotos y modelos de casas contenedor en Murcia",
+    "Donde trabajamos en casas de contenedores MURCIA": "Dónde trabajamos con casas contenedor en Murcia",
+    "Mas servicios para tu casas de contenedores MURCIA": "Más servicios para tu casa contenedor en Murcia"
+   },
+   "casas-de-contenedores-tarragona": {
+    "CASAS DE CONTENEDORES EN TARRAGONA": "Casas contenedor en Tarragona: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en Tarragona!": "Casas prefabricadas de contenedores en Tarragona",
+    "Ventajas de las casas de contenedores Tarragona": "Ventajas de una casa contenedor en Tarragona",
+    "¿Que servicios de contenedores en Tarragona estas buscando?": "Servicios de contenedores en Tarragona: casas, oficinas, compra y venta",
+    "Solicita presupuesto de tu casa de contenedores Tarragona": "Presupuesto de casa contenedor en Tarragona, gratis y sin compromiso",
+    "Fotos de casas de contenedores Tarragona": "Fotos y modelos de casas contenedor en Tarragona",
+    "Donde trabajamos en casas de contenedores Tarragona": "Dónde trabajamos con casas contenedor en Tarragona",
+    "Mas servicios para tu casas de contenedores Tarragona": "Más servicios para tu casa contenedor en Tarragona"
+   },
+   "casas-de-contenedores-canarias": {
+    "CASAS DE CONTENEDORES EN CANARIAS": "Casas contenedor en Canarias: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en CANARIAS!": "Casas prefabricadas de contenedores en Canarias",
+    "Ventajas de las casas de contenedores CANARIAS": "Ventajas de una casa contenedor en Canarias",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor en Canarias",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor en Canarias",
+    "¿Cuál es la normativa que debe cumplir una casa con Contenedores?": "Permisos y normativa de una casa contenedor en Canarias",
+    "¿Que servicios de contenedores en CANARIAS estas buscando?": "Servicios de contenedores en Canarias: casas, oficinas, compra y venta",
+    "Presupuesto casas de contenedores CANARIAS": "Presupuesto de casa contenedor en Canarias, gratis y sin compromiso",
+    "Fotos de casas de contenedores CANARIAS": "Fotos y modelos de casas contenedor en Canarias",
+    "Donde trabajamos en casas de contenedores CANARIAS": "Dónde trabajamos con casas contenedor en Canarias",
+    "Mas servicios para tu casas de contenedores CANARIAS": "Más servicios para tu casa contenedor en Canarias"
+   },
+   "casas-de-contenedores-cordoba": {
+    "CASAS DE CONTENEDORES CORDOBA": "Casas contenedor en Córdoba: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en Cordoba!": "Casas prefabricadas de contenedores en Córdoba",
+    "Ventajas de las casas de contenedores Cordoba": "Ventajas de una casa contenedor en Córdoba",
+    "¿Que servicios de contenedores en Cordoba estas buscando?": "Servicios de contenedores en Córdoba: casas, oficinas, compra y venta",
+    "Presupuesto de tu casa de contenedores Cordoba": "Presupuesto de casa contenedor en Córdoba, gratis y sin compromiso",
+    "Fotos de casas de contenedores Cordoba": "Fotos y modelos de casas contenedor en Córdoba",
+    "Donde trabajamos en casas de contenedores Cordoba": "Dónde trabajamos con casas contenedor en Córdoba",
+    "Mas servicios para tu casas de contenedores Cordoba": "Más servicios para tu casa contenedor en Córdoba"
+   },
+   "casas-de-contenedores-espana": {
+    "CASAS DE CONTENEDORES EN ESPAÑA": "Casas contenedor en España: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en ESPAÑA!": "Casas prefabricadas de contenedores en España",
+    "Ventajas de las casas de contenedores ESPAÑA": "Ventajas de una casa contenedor en España",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor en España",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor en España",
+    "¿Cuál es la normativa que debe cumplir una casa con Contenedores?": "Permisos y normativa de una casa contenedor en España",
+    "¿Que servicios de contenedores en ESPAÑA estas buscando?": "Servicios de contenedores en España: casas, oficinas, compra y venta",
+    "Presupuesto casas de contenedores ESPAÑA": "Presupuesto de casa contenedor en España, gratis y sin compromiso",
+    "Fotos de casas de contenedores ESPAÑA": "Fotos y modelos de casas contenedor en España",
+    "Donde trabajamos en casas de contenedores ESPAÑA": "Dónde trabajamos con casas contenedor en España",
+    "Mas servicios para tu casas de contenedores ESPAÑA": "Más servicios para tu casa contenedor en España"
+   },
+   "casas-contenedores-barcelona": {
+    "Casas con Contenedores en Barcelona": "Casas contenedor en Barcelona: de contenedor marítimo a vivienda",
+    "Casas prefabricadas de contenedores": "Casas prefabricadas de contenedores en Barcelona",
+    "Modelos": "Modelos de casas contenedor en Barcelona: de 1 a 4 contenedores",
+    "Casas con contenedores PRECIOS!": "Precios de casas contenedor en Barcelona",
+    "Casas contenedores PERMISOS para su construcción": "Permisos para construir una casa contenedor en Barcelona",
+    "Ventajas de las casas de Contenedores en Barcelona": "Ventajas de una casa contenedor en Barcelona",
+    "Pasos para construir una casa con contenedores": "Pasos para construir una casa contenedor en Barcelona",
+    "Fotos de casas contenedores en Barcelona": "Fotos y modelos de casas contenedor en Barcelona",
+    "Presupuesto de tu casa de contenedores Barcelona": "Presupuesto de casa contenedor en Barcelona, gratis y sin compromiso",
+    "¿Qué servicios de contenedores en Barcelona estas buscando?": "Servicios de contenedores en Barcelona: casas, oficinas, compra y venta",
+    "Donde trabajamos en casas de contenedores Barcelona": "Dónde trabajamos con casas contenedor en Barcelona"
+   },
+   "casas-contenedores-donostia-san-sebastian-guipuzcoa": {
+    "CASAS DE CONTENEDORES EN DONOSTIA - SAN SEBASTIAN (Guipúzcoa)": "Casas contenedor en Donostia-San Sebastián: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en Donostia - San Sebastián (Guipúzcoa)!": "Casas prefabricadas de contenedores en Donostia-San Sebastián",
+    "Ventajas de las casas de contenedores Donostia - San Sebastián (Guipúzcoa)": "Ventajas de una casa contenedor en Donostia-San Sebastián",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor en Donostia-San Sebastián",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor en Donostia-San Sebastián",
+    "¿Que servicios de contenedores en Donostia - San Sebastián (Guipúzcoa) estas buscando?": "Servicios de contenedores en Donostia-San Sebastián: casas, oficinas, compra y venta",
+    "Presupuesto de tu casa de contenedores Donostia - San Sebastián (Guipúzcoa)": "Presupuesto de casa contenedor en Donostia-San Sebastián, gratis y sin compromiso",
+    "Fotos de casas de contenedores Donostia - San Sebastián (Guipúzcoa)": "Fotos y modelos de casas contenedor en Donostia-San Sebastián",
+    "Donde trabajamos en casas de contenedores Donostia - San Sebastián (Guipúzcoa)": "Dónde trabajamos con casas contenedor en Donostia-San Sebastián",
+    "Mas servicios para tu casas de contenedores Donostia - San Sebastián (Guipúzcoa)": "Más servicios para tu casa contenedor en Donostia-San Sebastián"
+   },
+   "casas-de-contenedores-galicia": {
+    "CASAS DE CONTENEDORES EN GALICIA": "Casas contenedor en Galicia: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en GALICIA!": "Casas prefabricadas de contenedores en Galicia",
+    "Ventajas de las casas de contenedores GALICIA": "Ventajas de una casa contenedor en Galicia",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor en Galicia",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor en Galicia",
+    "¿Cuál es la normativa que debe cumplir una casa con Contenedores?": "Permisos y normativa de una casa contenedor en Galicia",
+    "¿Que servicios de contenedores en GALICIA estas buscando?": "Servicios de contenedores en Galicia: casas, oficinas, compra y venta",
+    "Presupuesto de tu casa de contenedores GALICIA": "Presupuesto de casa contenedor en Galicia, gratis y sin compromiso",
+    "Fotos de casas de contenedores GALICIA": "Fotos y modelos de casas contenedor en Galicia",
+    "Donde trabajamos en casas de contenedores GALICIA": "Dónde trabajamos con casas contenedor en Galicia",
+    "Mas servicios para tu casas de contenedores GALICIA": "Más servicios para tu casa contenedor en Galicia"
+   },
+   "casas-de-contenedores": {
+    "CASAS DE CONTENEDORES MARITIMOS": "Casas contenedor: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores!": "Casas prefabricadas de contenedores",
+    "Ventajas de las casas de contenedores": "Ventajas de una casa contenedor",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor",
+    "¿Cuál es la normativa que debe cumplir una casa con Contenedores?": "Permisos y normativa de una casa contenedor",
+    "¿Que servicios de contenedores estas buscando?": "Servicios de contenedores: casas, oficinas, compra y venta",
+    "Solicita presupuesto de tu casa de contenedores": "Presupuesto de casa contenedor, gratis y sin compromiso",
+    "Fotos de casas de contenedores": "Fotos y modelos de casas contenedor",
+    "Mas servicios para tu casas de contenedores": "Más servicios para tu casa contenedor"
+   },
+   "casas-de-contenedores-bilbao": {
+    "CASAS DE CONTENEDORES EN BILBAO": "Casas contenedor en Bilbao: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en Bilbao!": "Casas prefabricadas de contenedores en Bilbao",
+    "Ventajas de las casas de contenedores Bilbao": "Ventajas de una casa contenedor en Bilbao",
+    "¿Que servicios de contenedores en Bilbao estas buscando?": "Servicios de contenedores en Bilbao: casas, oficinas, compra y venta",
+    "Presupuesto de tu casa de contenedores Bilbao": "Presupuesto de casa contenedor en Bilbao, gratis y sin compromiso",
+    "Fotos de casas de contenedores Bilbao": "Fotos y modelos de casas contenedor en Bilbao",
+    "Donde trabajamos en casas de contenedores Bilbao": "Dónde trabajamos con casas contenedor en Bilbao",
+    "Mas servicios para tu casas de contenedores Bilbao": "Más servicios para tu casa contenedor en Bilbao"
+   },
+   "casas-de-contenedores-navarra": {
+    "CASAS DE CONTENEDORES EN NAVARRA": "Casas contenedor en Navarra: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en Navarra!": "Casas prefabricadas de contenedores en Navarra",
+    "Ventajas de las casas de contenedores Navarra": "Ventajas de una casa contenedor en Navarra",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor en Navarra",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor en Navarra",
+    "¿Que servicios de contenedores en Navarra estas buscando?": "Servicios de contenedores en Navarra: casas, oficinas, compra y venta",
+    "Presupuesto de tu casa de contenedores Navarra": "Presupuesto de casa contenedor en Navarra, gratis y sin compromiso",
+    "Fotos de casas de contenedores Navarra": "Fotos y modelos de casas contenedor en Navarra",
+    "Donde trabajamos en casas de contenedores Navarra": "Dónde trabajamos con casas contenedor en Navarra",
+    "Mas servicios para tu casas de contenedores Navarra": "Más servicios para tu casa contenedor en Navarra"
+   },
+   "casas-de-contenedores-terrassa": {
+    "CASAS DE CONTENEDORES EN TERRASSA": "Casas contenedor en Terrassa: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en Terrassa!": "Casas prefabricadas de contenedores en Terrassa",
+    "Ventajas de las casas de contenedores Terrassa": "Ventajas de una casa contenedor en Terrassa",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor en Terrassa",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor en Terrassa",
+    "¿Que servicios de contenedores en Terrassa estas buscando?": "Servicios de contenedores en Terrassa: casas, oficinas, compra y venta",
+    "Presupuesto de tu casa de contenedores Terrassa": "Presupuesto de casa contenedor en Terrassa, gratis y sin compromiso",
+    "Fotos de casas de contenedores Terrassa": "Fotos y modelos de casas contenedor en Terrassa",
+    "Donde trabajamos en casas de contenedores Terrassa": "Dónde trabajamos con casas contenedor en Terrassa",
+    "Mas servicios para tu casas de contenedores Terrassa": "Más servicios para tu casa contenedor en Terrassa"
+   },
+   "casas-de-contenedores-zaragoza": {
+    "CASAS DE CONTENEDORES EN ZARAGOZA": "Casas contenedor en Zaragoza: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en ZARAGOZA!": "Casas prefabricadas de contenedores en Zaragoza",
+    "Ventajas de las casas de contenedores ZARAGOZA": "Ventajas de una casa contenedor en Zaragoza",
+    "Solicita presupuesto de tu casa de contenedores ZARAGOZA": "Presupuesto de casa contenedor en Zaragoza, gratis y sin compromiso",
+    "¿Que servicios de contenedores en ZARAGOZA estas buscando?": "Servicios de contenedores en Zaragoza: casas, oficinas, compra y venta",
+    "Fotos de casas de contenedores ZARAGOZA": "Fotos y modelos de casas contenedor en Zaragoza",
+    "Donde trabajamos en casas de contenedores ZARAGOZA": "Dónde trabajamos con casas contenedor en Zaragoza",
+    "Mas servicios para tu casas de contenedores ZARAGOZA": "Más servicios para tu casa contenedor en Zaragoza"
+   },
+   "casas-contenedores-vizcaya": {
+    "CASAS DE CONTENEDORES EN VIZCAYA, BIZKAIA": "Casas contenedor en Vizcaya (Bizkaia): de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en VIZCAYA!": "Casas prefabricadas de contenedores en Vizcaya",
+    "Ventajas de las casas de contenedores VIZCAYA": "Ventajas de una casa contenedor en Vizcaya",
+    "Solicita presupuesto de tu casa de contenedores VIZCAYA": "Presupuesto de casa contenedor en Vizcaya, gratis y sin compromiso",
+    "¿Que servicios de contenedores en VIZCAYA estas buscando?": "Servicios de contenedores en Vizcaya: casas, oficinas, compra y venta",
+    "Fotos de casas de contenedores VIZCAYA": "Fotos y modelos de casas contenedor en Vizcaya",
+    "Donde trabajamos en casas de contenedores VIZCAYA": "Dónde trabajamos con casas contenedor en Vizcaya",
+    "Mas servicios para tu casas de contenedores VIZCAYA": "Más servicios para tu casa contenedor en Vizcaya"
+   },
+   "casas-de-contenedores-girona": {
+    "CASAS DE CONTENEDORES EN GIRONA": "Casas contenedor en Girona: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en Girona!": "Casas prefabricadas de contenedores en Girona",
+    "Ventajas de las casas de contenedores Girona": "Ventajas de una casa contenedor en Girona",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor en Girona",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor en Girona",
+    "¿Que servicios de contenedores en Girona estas buscando?": "Servicios de contenedores en Girona: casas, oficinas, compra y venta",
+    "Presupuesto de tu casa de contenedores Girona": "Presupuesto de casa contenedor en Girona, gratis y sin compromiso",
+    "Fotos de casas de contenedores Girona": "Fotos y modelos de casas contenedor en Girona",
+    "Donde trabajamos en casas de contenedores Girona": "Dónde trabajamos con casas contenedor en Girona"
+   },
+   "casas-de-contenedores-alava": {
+    "CASAS DE CONTENEDORES EN ALAVA": "Casas contenedor en Álava: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en Álava!": "Casas prefabricadas de contenedores en Álava",
+    "Ventajas de las casas de contenedores Álava": "Ventajas de una casa contenedor en Álava",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor en Álava",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor en Álava",
+    "¿Que servicios de contenedores en Álava estas buscando?": "Servicios de contenedores en Álava: casas, oficinas, compra y venta",
+    "Presupuesto de tu casa de contenedores Álava": "Presupuesto de casa contenedor en Álava, gratis y sin compromiso",
+    "Fotos de casas de contenedores Álava": "Fotos y modelos de casas contenedor en Álava",
+    "Donde trabajamos en casas de contenedores Álava": "Dónde trabajamos con casas contenedor en Álava",
+    "Mas servicios para tu casas de contenedores Álava": "Más servicios para tu casa contenedor en Álava"
+   },
+   "casas-de-contenedores-lleida": {
+    "CASAS DE CONTENEDORES EN LLEIDA": "Casas contenedor en Lleida: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en Lleida!": "Casas prefabricadas de contenedores en Lleida",
+    "Ventajas de las casas de contenedores Lleida": "Ventajas de una casa contenedor en Lleida",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor en Lleida",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor en Lleida",
+    "¿Que servicios de contenedores en Lleida estas buscando?": "Servicios de contenedores en Lleida: casas, oficinas, compra y venta",
+    "Presupuesto de tu casa de contenedores Lleida": "Presupuesto de casa contenedor en Lleida, gratis y sin compromiso",
+    "Fotos de casas de contenedores Lleida": "Fotos y modelos de casas contenedor en Lleida",
+    "Donde trabajamos en casas de contenedores Lleida": "Dónde trabajamos con casas contenedor en Lleida",
+    "Mas servicios para tu casas de contenedores Lleida": "Más servicios para tu casa contenedor en Lleida"
+   },
+   "casas-de-contenedores-andorra": {
+    "CASAS DE CONTENEDORES EN ANDORRA": "Casas contenedor en Andorra: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en Andorra!": "Casas prefabricadas de contenedores en Andorra",
+    "Ventajas de las casas de contenedores Andorra": "Ventajas de una casa contenedor en Andorra",
+    "Presupuesto de tu casa de contenedores ANDORRA": "Presupuesto de casa contenedor en Andorra, gratis y sin compromiso",
+    "¿Que servicios de contenedores en Andorra estas buscando?": "Servicios de contenedores en Andorra: casas, oficinas, compra y venta",
+    "Fotos de casas de contenedores Andorra": "Fotos y modelos de casas contenedor en Andorra",
+    "Donde trabajamos en casas de contenedores Andorra": "Dónde trabajamos con casas contenedor en Andorra",
+    "Mas servicios para tu casas de contenedores Andorra": "Más servicios para tu casa contenedor en Andorra"
+   },
+   "casas-de-contenedores-manresa": {
+    "CASAS DE CONTENEDORES EN MANRESA": "Casas contenedor en Manresa: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en Manresa!": "Casas prefabricadas de contenedores en Manresa",
+    "Ventajas de las casas de contenedores Manresa": "Ventajas de una casa contenedor en Manresa",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor en Manresa",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor en Manresa",
+    "¿Que servicios de contenedores en Manresa estas buscando?": "Servicios de contenedores en Manresa: casas, oficinas, compra y venta",
+    "Presupuesto de tu casa de contenedores Manresa": "Presupuesto de casa contenedor en Manresa, gratis y sin compromiso",
+    "Fotos de casas de contenedores Manresa": "Fotos y modelos de casas contenedor en Manresa",
+    "Donde trabajamos en casas de contenedores Manresa": "Dónde trabajamos con casas contenedor en Manresa",
+    "Mas servicios para tu casas de contenedores Manresa": "Más servicios para tu casa contenedor en Manresa"
+   },
+   "casas-de-contenedores-huesca": {
+    "CASAS DE CONTENEDORES EN HUESCA": "Casas contenedor en Huesca: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en Huesca!": "Casas prefabricadas de contenedores en Huesca",
+    "Ventajas de las casas de contenedores Huesca": "Ventajas de una casa contenedor en Huesca",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor en Huesca",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor en Huesca",
+    "¿Que servicios de contenedores en Huesca estas buscando?": "Servicios de contenedores en Huesca: casas, oficinas, compra y venta",
+    "Presupuesto de tu casa de contenedores Huesca": "Presupuesto de casa contenedor en Huesca, gratis y sin compromiso",
+    "Fotos de casas de contenedores Huesca": "Fotos y modelos de casas contenedor en Huesca",
+    "Donde trabajamos en casas de contenedores Huesca": "Dónde trabajamos con casas contenedor en Huesca",
+    "Mas servicios para tu casas de contenedores Huesca": "Más servicios para tu casa contenedor en Huesca"
+   },
+   "casas-de-contenedores-figueres": {
+    "CASAS DE CONTENEDORES EN FIGUERES": "Casas contenedor en Figueres: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en Figueres!": "Casas prefabricadas de contenedores en Figueres",
+    "Ventajas de las casas de contenedores Figueres": "Ventajas de una casa contenedor en Figueres",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor en Figueres",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor en Figueres",
+    "¿Que servicios de contenedores en Figueres estas buscando?": "Servicios de contenedores en Figueres: casas, oficinas, compra y venta",
+    "Presupuesto de tu casa de contenedores Figueres": "Presupuesto de casa contenedor en Figueres, gratis y sin compromiso",
+    "Fotos de casas de contenedores Figueres": "Fotos y modelos de casas contenedor en Figueres",
+    "Donde trabajamos en casas de contenedores Figueres": "Dónde trabajamos con casas contenedor en Figueres",
+    "Mas servicios para tu casas de contenedores Figueres": "Más servicios para tu casa contenedor en Figueres"
+   },
+   "casas-de-contenedores-pamplona": {
+    "CASAS DE CONTENEDORES EN PAMPLONA": "Casas contenedor en Pamplona: de contenedor marítimo a vivienda",
+    "¡Tu casa prefabricada de contenedores en Pamplona!": "Casas prefabricadas de contenedores en Pamplona",
+    "Ventajas de las casas de contenedores Pamplona": "Ventajas de una casa contenedor en Pamplona",
+    "Casas hechas con contenedores precios": "Precios de casas contenedor en Pamplona",
+    "Pasos para construir una casa de contendores": "Pasos para construir una casa contenedor en Pamplona",
+    "¿Que servicios de contenedores en Pamplona estas buscando?": "Servicios de contenedores en Pamplona: casas, oficinas, compra y venta",
+    "Presupuesto de tu casa de contenedores Pamplona": "Presupuesto de casa contenedor en Pamplona, gratis y sin compromiso",
+    "Fotos de casas de contenedores Pamplona": "Fotos y modelos de casas contenedor en Pamplona",
+    "Donde trabajamos en casas de contenedores Pamplona": "Dónde trabajamos con casas contenedor en Pamplona",
+    "Mas servicios para tu casas de contenedores Pamplona": "Más servicios para tu casa contenedor en Pamplona"
+   },
+   "casas-prefabricadas-valencia": {
+    "CASAS PREFABRICADAS EN VALENCIA, CONSTRUCCION Y ARQUITECTURA MODULAR": "Casas prefabricadas y modulares en Valencia",
+    "Modelos de casas prefabricadas": "Modelos de casas prefabricadas en Valencia: hormigón, madera, acero y modulares",
+    "Casas prefabricadas Precios Valencia": "Precios de casas prefabricadas en Valencia",
+    "Casas prefabricadas Baratas Ofertas! En Valencia": "Casas prefabricadas baratas en Valencia",
+    "Casas prefabricadas llave en mano": "Casas prefabricadas llave en mano en Valencia",
+    "Venta de casas prefabricadas": "Venta de casas prefabricadas en Valencia, con o sin terreno",
+    "Planos de casas prefabricadas": "Planos de casas prefabricadas y modulares en Valencia",
+    "Ventajas de las casas prefabricadas": "Ventajas de una casa prefabricada o modular en Valencia",
+    "Fotos de casas prefabricadas VALENCIA": "Fotos de casas prefabricadas en Valencia",
+    "¿Pensando en Comprar casas prefabricadas?, te contamos su construcción y diseños": "Comprar una casa prefabricada en Valencia: cómo se construye y qué diseños hay",
+    "presupuesto casas Prefabricada en VALENCIA": "Presupuesto de casa prefabricada en Valencia",
+    "Donde trabajamos en casas prefabricadas VALENCIA": "Dónde trabajamos con casas prefabricadas en Valencia"
+   },
+   "casas-prefabricadas-alicante": {
+    "CASAS PREFABRICADAS EN ALICANTE, CONSTRUCCION Y ARQUITECTURA MODULAR": "Casas prefabricadas y modulares en Alicante",
+    "Modelos de casas prefabricadas": "Modelos de casas prefabricadas en Alicante: hormigón, madera, acero y modulares",
+    "Casas prefabricadas Precios Alicante": "Precios de casas prefabricadas en Alicante",
+    "Casas prefabricadas Baratas Ofertas! En Alicante": "Casas prefabricadas baratas en Alicante",
+    "Casas prefabricadas llave en mano": "Casas prefabricadas llave en mano en Alicante",
+    "Venta de casas prefabricadas Alicante": "Venta de casas prefabricadas en Alicante, con o sin terreno",
+    "Planos de casas prefabricadas": "Planos de casas prefabricadas y modulares en Alicante",
+    "Ventajas de las casas prefabricadas": "Ventajas de una casa prefabricada o modular en Alicante",
+    "Fotos de casas prefabricadas Alicante": "Fotos de casas prefabricadas en Alicante",
+    "presupuesto casas Prefabricada en Alicante": "Presupuesto de casa prefabricada en Alicante",
+    "Donde trabajamos en casas prefabricadas Alicante": "Dónde trabajamos con casas prefabricadas en Alicante"
+   },
+   "casas-prefabricadas-castellon": {
+    "CASAS PREFABRICADAS EN Castellón, CONSTRUCCION Y ARQUITECTURA MODULAR": "Casas prefabricadas y modulares en Castellón",
+    "Modelos de casas prefabricadas": "Modelos de casas prefabricadas en Castellón: hormigón, madera, acero y modulares",
+    "Casas prefabricadas Precios Castellón": "Precios de casas prefabricadas en Castellón",
+    "Casas prefabricadas Baratas Ofertas! En Castellón": "Casas prefabricadas baratas en Castellón",
+    "Casas prefabricadas llave en mano": "Casas prefabricadas llave en mano en Castellón",
+    "Venta de casas prefabricadas Castellón": "Venta de casas prefabricadas en Castellón, con o sin terreno",
+    "Planos de casas prefabricadas": "Planos de casas prefabricadas y modulares en Castellón",
+    "Ventajas de las casas prefabricadas": "Ventajas de una casa prefabricada o modular en Castellón",
+    "Fotos de casas prefabricadas Castellón": "Fotos de casas prefabricadas en Castellón",
+    "¿Pensando en Comprar casas prefabricadas?, te contamos su construcción y diseños": "Comprar una casa prefabricada en Castellón: cómo se construye y qué diseños hay",
+    "presupuesto casas Prefabricada en Castellón": "Presupuesto de casa prefabricada en Castellón",
+    "Donde trabajamos en casas prefabricadas Castellón": "Dónde trabajamos con casas prefabricadas en Castellón"
+   },
+   "catalogo-casas-prefabricadas": {
+    "CATALOGOS DE CASAS PREFABRICADAS, PRECIOS Y MODELOS": "Catálogo de casas prefabricadas: precios y modelos",
+    "Modelos de casas prefabricadas": "Modelos de casas prefabricadas: hormigón, madera, acero y modulares",
+    "Casas prefabricadas llave en mano": "Casas prefabricadas llave en mano",
+    "Venta de casas prefabricadas": "Venta de casas prefabricadas, con o sin terreno",
+    "Planos de casas prefabricadas": "Planos de casas prefabricadas y modulares",
+    "Ventajas de las casas prefabricadas": "Ventajas de una casa prefabricada o modular",
+    "¿Pensando en Comprar casas prefabricadas?, te contamos su construcción y diseños": "Comprar una casa prefabricada: cómo se construye y qué diseños hay"
+   }
+  }
+ },
  "tarjetas_sin_enlace": {
   "descripcion": "Tarjetas sin enlace → destino. Ninguna aprobada.",
   "por_titulo": {}
