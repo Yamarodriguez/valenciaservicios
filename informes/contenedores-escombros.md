@@ -2,7 +2,7 @@
 
 **Fecha:** 10-12-2026.
 **Encargo de Yama:** «Sí, escombros».
-**Estado:** estudio hecho. A1 y A2 (botones y página de precios, 11-12-2026) y A3 (H2, 15-12-2026) hechos, en local y sin commit: apartados 8 y 9. Lo demás espera a Yama.
+**Estado:** estudio hecho. A1 y A2 (botones y página de precios, 11-12-2026) y A3 (H2, 15-12-2026) hechos, commit 78625e8, publicado en valenciaservicios.com el 15-12-2026: apartados 8 y 9. Lo demás espera a Yama.
 
 **Fuentes:**
 - las 50 páginas de España (src/content/pages y dist/). Hay 2 más de Santa Fe (Argentina), que no se tocan sin decisión de Yama;
@@ -152,7 +152,7 @@ En Xàtiva, Puçol, Paterna y Gandia hace falta permiso, pero no se ha encontrad
 ## 8. Hecho: botones y página de precios (11-12-2026)
 
 **Encargo de Yama:** «Sí, empieza».
-**Estado:** en local, sin commit. `todo`, `todo:visual` y `auditar`, a 0. Vistas en ordenador y móvil.
+**Estado:** commit 78625e8, publicado en valenciaservicios.com el 15-12-2026. `todo`, `todo:visual` y `auditar`, a 0. Vistas en ordenador y móvil.
 
 ### A1. Botones y enlaces (50 páginas de escombros de España y /transporte-de-contendores/)
 
@@ -187,7 +187,7 @@ Los cambios están en src/data/cambios-aprobados.json → arreglos_enlaces, quit
 ## 9. Hecho: H2 pensados para Google (15-12-2026)
 
 **Encargo de Yama:** «H2 de escombros».
-**Estado:** en local, sin commit. `todo`, `todo:visual` y `auditar`, a 0. Visto en ordenador y móvil.
+**Estado:** commit 78625e8, publicado en valenciaservicios.com el 15-12-2026. `todo`, `todo:visual` y `auditar`, a 0. Visto en ordenador y móvil.
 
 590 títulos en 50 páginas: 49 de escombros de España y /transporte-de-contendores/. La de precios ya los llevaba (apartado 8).
 

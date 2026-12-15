@@ -2,7 +2,7 @@
 
 **Fecha:** 09-12-2026.
 **Encargo de Yama:** «Contenedores marítimos» (el siguiente servicio, después de las casas contenedor).
-**Estado:** estudio hecho. A1 y A2 (datos falsos y H2) hechos el 10-12-2026, en local y sin commit: apartado 8. Lo demás espera a Yama.
+**Estado:** estudio hecho. A1 y A2 (datos falsos y H2) hechos el 10-12-2026, commit 78625e8, publicado en valenciaservicios.com el 15-12-2026: apartado 8. Lo demás espera a Yama.
 
 **Fuentes:**
 - las 12 páginas de contenedores marítimos de la web (src/content/pages y dist/);
@@ -252,7 +252,7 @@ También hay medidas de los open top, los frigoríficos y el 10 pies (este, solo
 ## 8. Hecho: datos falsos y H2 (10-12-2026)
 
 **Encargo de Yama:** «Sí, empieza».
-**Estado:** en local, sin commit. `todo`, `todo:visual` y `auditar`, a 0.
+**Estado:** commit 78625e8, publicado en valenciaservicios.com el 15-12-2026. `todo`, `todo:visual` y `auditar`, a 0.
 
 **Datos corregidos en las 12 páginas:**
 - **Precios.** La frase vieja (usado de 800 a 2.000 €, nuevo de 1.500 a 2.000 €) ahora dice:
