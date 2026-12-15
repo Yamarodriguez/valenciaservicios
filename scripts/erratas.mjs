@@ -33,6 +33,8 @@ export const aplicarCambios = (html, slug) => {
   for (const g of (CAMBIOS.arreglos_enlaces?.grupos ?? []).filter((x) => x.paginas.includes(slug))) for (const [de, a] of Object.entries(g.enlaces ?? {})) {
     h = h.split(`valenciaservicios.com${de}"`).join(`valenciaservicios.com${a}"`);
   }
+  // fotos cambiadas por otra (cambiar_fotos)
+  for (const f of (CAMBIOS.cambiar_fotos?.cambios ?? []).filter((x) => x.pagina === slug)) h = h.replace(/<img\b[^>]*>/gi, (m) => (nombre((m.match(/\ssrc="([^"]+)"/i) || [])[1] || '') === nombre(f.de) ? `<img src="${f.a}" alt="${f.alt}">` : m));
   // párrafos quitados (quitar_textos con «vivo»): de su principio hasta el final del párrafo
   for (const q of quitados.filter((x) => x.pagina === slug && x.vivo)) h = h.replace(new RegExp(`${escapar(q.vivo)}[\\s\\S]*?</p>`, 'g'), '');
   for (const q of quitados.filter((x) => x.pagina === slug)) h = h.replace(new RegExp(`<h1>\\s*${escapar(q.empieza)}\\s*</h1>`, 'g'), '');

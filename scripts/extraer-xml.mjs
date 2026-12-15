@@ -88,8 +88,12 @@ const aplicarCambios = (slug, lista) => {
   const enHtml = (h = '') => externos.reduce((t, [de, a]) => t.split(`"${de}`).join(`"${a}`), Object.entries(rotos).reduce((t, [de, a]) => t.split(`valenciaservicios.com${de}"`).join(`valenciaservicios.com${a}"`), h));
   // Enlaces y botones arreglados en un grupo de páginas (arreglos_enlaces)
   const arreglos = (CAMBIOS.arreglos_enlaces?.grupos ?? []).filter((g) => g.paginas.includes(slug));
+  const nuevas = (CAMBIOS.cambiar_fotos?.cambios ?? []).filter((f) => f.pagina === slug);
   return lista.map((b0) => {
     const b = structuredClone(b0);
+    // Fotos cambiadas por otra (cambiar_fotos)
+    const nueva = b.type === 'image' && nuevas.find((f) => f.de === b.src);
+    if (nueva) { b.src = nueva.a; b.alt = nueva.alt; b.cambio = 'foto_cambiada'; }
     for (const g of arreglos) {
       if (b.href && g.enlaces?.[b.href]) { b.href_original = b.href; b.href = g.enlaces[b.href]; b.cambio = 'enlace_arreglado'; }
       if (b.type === 'button' && !b.href && g.botones?.[b.text]) { b.href = g.botones[b.text]; b.cambio = 'boton_sin_destino'; }
@@ -216,6 +220,8 @@ for (const it of items) {
     fecha: tag(it, 'wp:post_date'), modificada: tag(it, 'wp:post_modified'),
     fecha_gmt: tag(it, 'wp:post_date_gmt'), modificada_gmt: tag(it, 'wp:post_modified_gmt'), // en hora UTC, para los datos estructurados
   };
+  const otraDestacada = (CAMBIOS?.cambiar_fotos?.cambios ?? []).find((f) => f.pagina === slug && f.de === base.foto_destacada)?.destacada;
+  if (otraDestacada) base.foto_destacada = otraDestacada;
   if (base.foto_destacada) fotos.add(base.foto_destacada);
   if (base.logo) fotos.add(base.logo);
 

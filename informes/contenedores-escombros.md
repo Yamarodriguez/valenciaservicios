@@ -215,3 +215,15 @@ Los cambios están en src/data/cambios-aprobados.json → arreglos_enlaces, quit
 La lista completa está en src/data/cambios-aprobados.json → cambiar_titulos.
 
 **Al publicar:** si se sube otro día, hay que poner esa fecha en src/data/fechas-cambios.json (escombros y sin_efecto); si no, la comprobación lo avisa.
+
+---
+
+## 10. Hecho: la foto «WEB EN ALQUILER» (15-12-2026)
+
+**Encargo de Yama:** «Sí, cámbiala».
+**Estado:** publicado en valenciaservicios.com el 15-12-2026. `todo`, `todo:visual` y `auditar`, a 0. Visto en ordenador y móvil.
+
+- /contenedores-escombros-valencia/ lleva ahora la misma foto de los contenedores azules, sin el texto rojo (public/img/2021/01/precio-contenedor-escombros-valencia.jpg).
+- También cambia la imagen que sale al compartir la página y la de los datos para Google.
+- La foto vieja ya no sale en ninguna página. El archivo se queda porque Google conoce su dirección.
+- El cambio está en src/data/cambios-aprobados.json → cambiar_fotos.

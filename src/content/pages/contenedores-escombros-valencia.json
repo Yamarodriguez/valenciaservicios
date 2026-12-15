@@ -10,7 +10,7 @@
  "palabra_clave": "Contenedores escombros valencia",
  "menu": "menu-434",
  "logo": "/img/2021/01/CONTENEDORES-ESCOMBROS.jpg",
- "foto_destacada": "/img/2021/08/Contenedores-escombros-valencia.jpg",
+ "foto_destacada": "/img/2021/01/precio-contenedor-escombros-valencia.jpg",
  "fecha": "2021-01-09 15:05:05",
  "modificada": "2023-03-03 10:01:09",
  "fecha_gmt": "2021-01-09 14:05:05",
@@ -22,11 +22,12 @@
  "blocks": [
   {
    "type": "image",
-   "src": "/img/2021/08/Contenedores-escombros-valencia.jpg",
-   "alt": "Contenedores-escombros-valencia",
+   "src": "/img/2021/01/precio-contenedor-escombros-valencia-1024x379.jpg",
+   "alt": "Cuatro contenedores de escombros azules de distinto tamaño",
    "size": "large",
    "wpid": 19043,
-   "s": 0
+   "s": 0,
+   "cambio": "foto_cambiada"
   },
   {
    "type": "heading",

@@ -2315,5 +2315,18 @@
     "aprobado": "Yama, 07-12-2026: «ahora para el servicio de pintor o pintores» (después de rehacer /pintor-valencia/, sus pueblos y las de aire con la skill SEO Master). Cada servicio de pintor rehecho como variante de /pintor-valencia/ (src/data/pintor.json → variantes), con lo que dice su página de siempre y precios de mercado con su fuente; las páginas que repetían otra, juntadas con 301 (informes/pintores.md, «Servicios de pintor»). /pintura-exteriores/ repetía la de fachadas."
    }
   ]
+ },
+ "cambiar_fotos": {
+  "descripcion": "Fotos cambiadas por otra a petición de Yama. «de» es la foto de siempre; «a», la nueva en la página, con su texto alternativo; «destacada», la que sale al compartir la página y en los datos para Google. Las aplica scripts/extraer-xml.mjs; scripts/erratas.mjs las aplica al original antes de comparar. La foto vieja sigue en public/img (Google conoce su dirección).",
+  "cambios": [
+   {
+    "pagina": "contenedores-escombros-valencia",
+    "de": "/img/2021/08/Contenedores-escombros-valencia.jpg",
+    "a": "/img/2021/01/precio-contenedor-escombros-valencia-1024x379.jpg",
+    "destacada": "/img/2021/01/precio-contenedor-escombros-valencia.jpg",
+    "alt": "Cuatro contenedores de escombros azules de distinto tamaño",
+    "aprobado": "Yama, 15-12-2026: «Sí, cámbiala» (la de siempre llevaba «WEB EN ALQUILER» escrito en rojo encima)."
+   }
+  ]
  }
 }
