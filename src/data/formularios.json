@@ -1,0 +1,14 @@
+{
+  "_fuente": "Fase 5 (Yama, 09-12-2026: «Sí, todas»). Los 8 formularios de Contact Form 7 se mantienen como estaban (mismos campos y aspecto) y envían con Netlify Forms; cada uno con su nombre de Contact Form 7. Los ids salen del XML de WordPress (wpcf7_contact_form) y de data-wpcf7-id en referencia/.",
+  "aviso": "El Hotmail de Yama (el de los 8 formularios en WordPress; no se escribe aquí porque el repositorio es público). Se pone en Netlify → Forms → Form notifications → Any form; no va en el código.",
+  "formularios": {
+    "2331": { "nombre": "formulario-de-contacto-1", "titulo_cf7": "Formulario de contacto 1" },
+    "2334": { "nombre": "formularooooo", "titulo_cf7": "FORMULAROOOOO" },
+    "2519": { "nombre": "cupon", "titulo_cf7": "cupon" },
+    "5336": { "nombre": "presupuesto", "titulo_cf7": "presupuesto" },
+    "17091": { "nombre": "casas-contenedores-llamar", "titulo_cf7": "casas contendores llamar" },
+    "17382": { "nombre": "casas-contenedores-descargar-pdf", "titulo_cf7": "casas contendores descargar pdf" },
+    "19430": { "nombre": "contenedores-maritimos", "titulo_cf7": "Contenedores maritimos" },
+    "21049": { "nombre": "argentina-casas-prefabricadas", "titulo_cf7": "Argentina-casas-prefabricadas" }
+  }
+}

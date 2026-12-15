@@ -12,6 +12,7 @@ import { seoDe } from '../lib/seo';
 import { migasDe } from '../lib/migas';
 import { sinIndexar } from '../lib/indexar';
 import { htmlVivo, htmlElementor } from '../lib/elementor';
+import { formularioNetlify } from '../lib/formularios';
 import cambios from '../data/cambios-aprobados.json';
 import paises from '../data/paises.json';
 import site from '../data/site.json';
@@ -114,7 +115,7 @@ const rehecha = portadaNueva || !!termo || esGas || esOficio;
   ) : data.archivo ? (
     <div class="archivo contenedor" set:html={sinAutor(htmlVivo(data.archivo_html, true))} />
   ) : data.sin_elementor ? (
-    <article class="entry contenedor" set:html={data.html_vivo !== undefined ? htmlVivo(data.html_vivo, true) : htmlElementor(data.html)} />
+    <article class="entry contenedor" set:html={data.html_vivo !== undefined ? formularioNetlify(htmlVivo(data.html_vivo, true)) : htmlElementor(data.html)} />
   ) : (
     <div data-elementor-type={tipoElementor} data-elementor-id={data.id} class={`elementor elementor-${data.id}`}>
       {data.elementor.map((n: any) => <Nodo n={n} blocks={data.blocks} primeraFoto={primeraFoto} pagina={data.slug} />)}

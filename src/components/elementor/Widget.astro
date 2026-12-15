@@ -8,6 +8,7 @@
 import Foto from '../Foto.astro';
 import { fotoDisponible } from '../../lib/fotos';
 import { htmlElementor, htmlTitular, htmlVivo, enlaceInterno } from '../../lib/elementor';
+import { formularioNetlify } from '../../lib/formularios';
 
 interface Props { n: any; clase: string; b?: any; prioridad?: boolean }
 const { n, clase, b, prioridad = false } = Astro.props as Props;
@@ -19,8 +20,8 @@ const claseFoto = (x: any) => `attachment-${x.size || 'large'} size-${x.size || 
 const idTab = (i: number) => `${n.id}${i + 1}`;
 const existe = (src: string) => !!fotoDisponible(src);
 const fotosGaleria = (b?.images ?? []).filter((g: any) => existe(g.src));
-// Formularios de Contact Form 7 copiados de la web viva: hasta la Fase 5 no envían a ningún sitio
-const vivo = b?.vivo_html !== undefined ? htmlVivo(b.vivo_html).replace(/(<form\b[^>]*?)\saction="[^"]*"/gi, '$1 action="" data-pendiente="fase-5"') : undefined;
+// Formularios de Contact Form 7 copiados de la web viva: envían con Netlify Forms (Fase 5, src/lib/formularios.ts)
+const vivo = b?.vivo_html !== undefined ? formularioNetlify(htmlVivo(b.vivo_html)) : undefined;
 ---
 <div class={clase} data-id={n.id} data-element_type="widget" data-widget_type={`${n.wt}.default`}>
   <div class="elementor-widget-container">

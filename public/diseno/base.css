@@ -286,7 +286,15 @@ blockquote { margin: 1.4em 0; padding: 4px 0 4px 20px; border-left: 3px solid va
 @media (max-width: 600px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
 .aligncenter { display: block; margin-inline: auto; } .alignleft { float: left; margin-right: 1em; } .alignright { float: right; margin-left: 1em; }
 
-/* ---------- Formularios copiados de la web viva (la Fase 5 los hará funcionar) ---------- */
+/* ---------- Formularios copiados de la web viva (envían con Netlify Forms desde la Fase 5) ---------- */
+.wpcf7 .campo-trampa { display: none; }
+.wpcf7-not-valid-tip { display: block; color: #b42318; font-size: 14px; font-weight: 500; margin-top: 4px; }
+.wpcf7 .wpcf7-not-valid { border-color: #b42318 !important; }
+form[data-formulario] .wpcf7-response-output { margin: 16px 0 0; padding: 10px 14px; border: 2px solid var(--acento); border-radius: 6px; background: #fff; font-weight: 600; }
+form[data-formulario].sent .wpcf7-response-output { border-color: #2e7d32; color: #1b5e20; }
+form[data-formulario].failed .wpcf7-response-output { border-color: #b42318; color: #b42318; }
+form[data-formulario].invalid .wpcf7-response-output, form[data-formulario].unaccepted .wpcf7-response-output { border-color: #b7791f; color: #7a4d0b; }
+form[data-formulario].submitting [type=submit] { opacity: .6; cursor: wait; }
 .wpcf7 { background: var(--claro); border: 1px solid var(--linea); border-radius: calc(var(--radio) + 4px); padding: clamp(18px, 3vw, 28px); }
 .wpcf7 label { font-weight: 600; color: var(--tinta); font-size: 15px; }
 .wpcf7 input:not([type=submit]):not([type=checkbox]):not([type=radio]), .wpcf7 textarea, .wpcf7 select {
