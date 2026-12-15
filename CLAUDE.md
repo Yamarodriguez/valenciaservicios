@@ -14,7 +14,7 @@ AEO: llms.txt + datos + robots, sin reescribir textos (eso, después del lanzami
 ## Datos
 GA4 [? hoy GTM-PRRF4KT + UA-146268786-1] · AdSense ca-pub-7333712322602518 (ads.txt ya lo tiene) · mensaje de privacidad UE: lo activa Yama en AdSense
 Verificación Google: meta zdP9y3TGjCzD-JXGiS8LiMLhERF7dDiIiGcl48r0n1A · Bing: no tenía (en la Fase 7, importar de Search Console)
-Formulario avisa a: el Hotmail de los 8 formularios de CF7 (confirmar)
+Formulario avisa a: el Hotmail de Yama (Yama, 09-12-2026; se pone en Netlify; la dirección no se escribe aquí: repositorio público)
 Titular: el de las legales vivas, que se publican tal cual (la dirección no cuadra: Finestrat con CP 46004, pendiente de Yama)
 Teléfono +34 666 171 391 · WhatsApp el mismo · correo administracion@valenciaservicios.com · 24 h (site.json, con su fuente)
 Servicios sí: gas (instaladores autorizados), cambiar gas por termo eléctrico, instalación en el mismo día; marcas Junkers/Bosch, Cointra, Ariston/Fleck (Yama, 04-12-2026) / no [?] · Palabras prohibidas [?] · Con clics en 16 meses: 225 de 507 URL (2.521 clics)
@@ -73,7 +73,10 @@ Casas contenedor (Yama, 08-12-2026: «el mismo estudio con casas contendores»):
 LANZADA (Fase 7 adelantada, 07-12-2026, Yama: «Lanzar la nueva ya»): los DNS pasaron a Netlify el 04-12 sin el correo.
 AdSense (31b6a62) y Google encendido + netlify.app → dominio (c12ec84), publicados en valenciaservicios.com; sin GA4 (no había).
 URGENTE, lo hace Yama en Netlify: los registros de correo y www como principal (lista en informes/lanzamiento.md); luego
-comprobar-lanzamiento a 0, comprobar:web, correo de prueba, Search Console. 44 páginas con formulario que no envía (Fase 5).
-Siguiente: Fase 5 (formulario), en sesión nueva.
-Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), formulario, lista de redirecciones del plugin, captura DNS, logo,
+comprobar-lanzamiento a 0, comprobar:web, correo de prueba, Search Console.
+Fase 5 (formulario, 09-12-2026, Yama: «Sí, todas»): los 45 formularios envían con Netlify Forms, cada uno con el nombre de su CF7
+(src/lib/formularios.ts, src/data/formularios.json, web.js), /gracias/ con noindex; todo a 0. Commit a87742a,
+publicado en valenciaservicios.com (15-12-2026); Netlify ya los reconoce. Falta: Yama pone el aviso por correo en Netlify y, con su
+permiso, envío de prueba real. El 15-12-2026 seguían sin estar los MX, y www manda a la dirección sin www (al revés). informes/fase5.md.
+Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), lista de redirecciones del plugin, captura DNS, logo,
 dirección del titular, mensaje de privacidad UE en AdSense.
