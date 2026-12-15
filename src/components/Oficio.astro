@@ -4,7 +4,8 @@
 // Misma estructura y estilos que las páginas de termo y gas (public/diseno/termo.css). Lo que se dice
 // de la empresa sale de sus páginas de siempre y de site.json; precios y plazos de mercado, con su
 // fuente. Los bloques que un oficio no trae (diseño 3D, clientes, consejo…) no se pintan. Si un
-// enlace no lleva a una página publicada, la compilación se para.
+// enlace no lleva a una página publicada, la compilación se para. «tablas» y «cajas» (sí y no) solo
+// las trae la de contenedores de escombros (11-12-2026).
 import Foto from './Foto.astro';
 import type { Contenido } from '../lib/oficios';
 import site from '../data/site.json';
@@ -77,6 +78,22 @@ const otros = P.otros.enlaces.map((e) => ({ ...e, url: ok(e.url) }));
     <p class="tn-fuente">Fuentes: {cita(P.precios.fuentes)}.</p>
   </section>
 
+  {(P.tablas ?? []).map((t: any) => (
+    <section class:list={['tn-bloque', t.claro && 'tn-claro']} id={t.id}>
+      <h2>{t.titulo}</h2>
+      <p class="tn-intro">{t.intro}</p>
+      <div class="tn-tabla-envoltura">
+        <table class="tn-tabla">
+          <thead><tr>{t.columnas.map((c: string) => <th scope="col">{c}</th>)}</tr></thead>
+          <tbody>{t.filas.map((f: string[]) => <tr><th scope="row">{f[0]}</th>{f.slice(1).map((x) => <td>{x}</td>)}</tr>)}</tbody>
+        </table>
+      </div>
+      <p class="tn-nota">{t.nota}</p>
+      {t.enlace && <a class="tn-mas" href={ok(t.enlace.url)}>{t.enlace.texto}</a>}
+      {t.fuentes.length > 0 && <p class="tn-fuente">Fuentes: {cita(t.fuentes)}.</p>}
+    </section>
+  ))}
+
   <section class="tn-bloque tn-claro">
     <h2>{P.incluye.titulo}</h2>
     <p class="tn-intro">{P.incluye.intro}</p>
@@ -102,6 +119,18 @@ const otros = P.otros.enlaces.map((e) => ({ ...e, url: ok(e.url) }));
       </div>
     </div>
   </section>
+
+  {(P.cajas ?? []).map((b: any) => (
+    <section class:list={['tn-bloque', b.claro && 'tn-claro']} id={b.id}>
+      <h2>{b.titulo}</h2>
+      <p class="tn-intro">{b.intro}</p>
+      <div class="tn-dos">
+        <div class="tn-caja"><h3>{b.si_titulo}</h3><ul class="tn-lista">{b.si.map((t: string) => <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d={icono} /></svg>{t}</li>)}</ul></div>
+        <div class="tn-caja"><h3>{b.no_titulo}</h3><ul class="tn-lista tn-no">{b.no.map((t: string) => <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d={cruz} /></svg>{t}</li>)}</ul></div>
+      </div>
+      <p class="tn-fuente">Fuentes: {cita(b.fuentes)}.</p>
+    </section>
+  ))}
 
   {P.consejo && <section class="tn-bloque tn-claro">
     <h2>{P.consejo.titulo}</h2>

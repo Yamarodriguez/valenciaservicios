@@ -236,7 +236,9 @@
    "type": "button",
    "text": "Recogida de escombros",
    "size": "sm",
-   "s": 9
+   "s": 9,
+   "href": "/recogida-escombros/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -263,8 +265,10 @@
    "type": "button",
    "text": "Medidas",
    "size": "sm",
-   "href": "/medidas-de-contenedor/",
-   "s": 11
+   "href": "/medidas-de-contenedores-escombros/",
+   "s": 11,
+   "href_original": "/medidas-de-contenedor/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
@@ -352,9 +356,10 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 15,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "heading",
@@ -377,16 +382,19 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 17,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "button",
    "text": "Por WhatsApp",
    "size": "sm",
-   "href": "whatsapp://send/?phone=34666171391&text",
-   "s": 17
+   "href": "https://wa.me/34666171391",
+   "s": 17,
+   "href_original": "whatsapp://send/?phone=34666171391&text",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
@@ -404,7 +412,9 @@
    "type": "button",
    "text": "Haz click Aqui!",
    "size": "sm",
-   "s": 18
+   "s": 18,
+   "href": "/habilitacion-de-contenedores-de-escombros-en-la-via-publica-valencia/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "image",

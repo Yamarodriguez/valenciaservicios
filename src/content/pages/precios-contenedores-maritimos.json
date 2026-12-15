@@ -31,14 +31,16 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Precios de contenedores marítimos",
-   "s": 1
+   "text": "Precios de contenedores marítimos de 20 y 40 pies",
+   "s": 1,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
-   "text": "El precio de contenedores marítimos dependerá de su uso y tamaño. Un contendores marítimo usado de 20 pies puede oscilar entre 800 y 1400 euros. Y entre 1800 y 2000 si es de 40 pies. Por otro lado, uno contenedor nuevo ronda entre los 1500 y 2000 euros. Nuevos... En nuestra empresa contamos con una amplia experiencia en los servicios de gestión de Contenedores marítimos usados y nuevos, contando con una gran gama de tipos de contenedores Marítimos junto con el servicio de transporte y recogida. Así que si estas buscando alquilar, comprar o vender un contenedor marítimo, No dudes en consultar nuestros precios de contenedores y todos nuestros modelos de containers marítimos.",
-   "html": "<p>El <b>precio de contenedores marítimos dependerá de su uso y tamaño. </b>Un contendores marítimo usado de 20 pies puede oscilar entre 800 y 1400 euros. Y entre 1800 y 2000 si  es de 40 pies.   Por otro lado, uno contenedor nuevo ronda entre los  1500 y 2000 euros. Nuevos...</p><p>En nuestra empresa contamos con una amplia experiencia en los servicios de <strong>gestión de Contenedores marítimos usados y nuevos</strong>, contando con una gran gama de tipos de <b>contenedores Marítimos </b>junto co<b>n </b>el servicio de transporte y recogida.</p><p>Así que si estas buscando alquilar, comprar o vender un contenedor marítimo, No dudes en consultar nuestros <strong>precios de contenedores</strong> y todos nuestros <strong>modelos de containers marítimos.</strong></p>",
-   "s": 1
+   "text": "El precio de contenedores marítimos dependerá de su uso y tamaño. Precios orientativos en España, sin IVA ni transporte: un contenedor marítimo usado de 20 pies cuesta entre 1.500 y 2.100 euros, y uno usado de 40 pies, entre 2.200 y 3.050 euros. Uno nuevo de 20 pies se anunciaba por 3.350 euros. Fuente: barómetro de precios de ContainerEU, 27 de octubre de 2026. En nuestra empresa contamos con una amplia experiencia en los servicios de gestión de Contenedores marítimos usados y nuevos, contando con una gran gama de tipos de contenedores Marítimos junto con el servicio de transporte y recogida. Así que si estas buscando alquilar, comprar o vender un contenedor marítimo, No dudes en consultar nuestros precios de contenedores y todos nuestros modelos de containers marítimos.",
+   "html": "<p>El <b>precio de contenedores marítimos dependerá de su uso y tamaño. </b>Precios orientativos en España, sin IVA ni transporte: un contenedor marítimo usado de 20 pies cuesta entre 1.500 y 2.100 euros, y uno usado de 40 pies, entre 2.200 y 3.050 euros. Uno nuevo de 20 pies se anunciaba por 3.350 euros. Fuente: barómetro de precios de ContainerEU, 27 de octubre de 2026.</p><p>En nuestra empresa contamos con una amplia experiencia en los servicios de <strong>gestión de Contenedores marítimos usados y nuevos</strong>, contando con una gran gama de tipos de <b>contenedores Marítimos </b>junto co<b>n </b>el servicio de transporte y recogida.</p><p>Así que si estas buscando alquilar, comprar o vender un contenedor marítimo, No dudes en consultar nuestros <strong>precios de contenedores</strong> y todos nuestros <strong>modelos de containers marítimos.</strong></p>",
+   "s": 1,
+   "cambio": "texto_cambiado"
   },
   {
    "type": "heading",
@@ -72,8 +74,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CONTENEDORES MARITIMOS",
-   "s": 2
+   "text": "Modelos de contenedores marítimos: de 20 y 40 pies a refrigerados",
+   "s": 2,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -106,8 +109,9 @@
   {
    "type": "heading",
    "tag": "h3",
-   "text": "Contenedores 40 pies (60 m3)",
-   "s": 3
+   "text": "Contenedores 40 pies (67 m3)",
+   "s": 3,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "image",
@@ -270,8 +274,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Contenedores marítimos de segunda manos",
-   "s": 10
+   "text": "Contenedores marítimos baratos de segunda mano",
+   "s": 10,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -299,8 +304,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Venta de contenedores",
-   "s": 10
+   "text": "Vender tu contenedor marítimo",
+   "s": 10,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -327,8 +333,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Alquiler de contenedores Marítimos",
-   "s": 12
+   "text": "Alquiler de contenedores marítimos y gestión del transporte",
+   "s": 12,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -355,8 +362,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Transporte para contenedores Marítimos",
-   "s": 12
+   "text": "Cómo te llega el contenedor: transporte y retirada",
+   "s": 12,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -383,8 +391,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Medidas de los contenedores Marítimos",
-   "s": 14
+   "text": "Medidas de contenedores marítimos para comparar precios",
+   "s": 14,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -412,8 +421,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Presupuesto Contenedores Marítimos en valencia",
-   "s": 16
+   "text": "Presupuesto de contenedores marítimos en Valencia",
+   "s": 16,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",

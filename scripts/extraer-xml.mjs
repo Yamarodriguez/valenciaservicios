@@ -86,8 +86,15 @@ const aplicarCambios = (slug, lista) => {
   // Enlaces a otras webs (WhatsApp sin el 34): se cambia el principio de la dirección
   const externos = Object.entries(CAMBIOS.enlaces_externos?.cambios ?? {});
   const enHtml = (h = '') => externos.reduce((t, [de, a]) => t.split(`"${de}`).join(`"${a}`), Object.entries(rotos).reduce((t, [de, a]) => t.split(`valenciaservicios.com${de}"`).join(`valenciaservicios.com${a}"`), h));
+  // Enlaces y botones arreglados en un grupo de páginas (arreglos_enlaces)
+  const arreglos = (CAMBIOS.arreglos_enlaces?.grupos ?? []).filter((g) => g.paginas.includes(slug));
   return lista.map((b0) => {
     const b = structuredClone(b0);
+    for (const g of arreglos) {
+      if (b.href && g.enlaces?.[b.href]) { b.href_original = b.href; b.href = g.enlaces[b.href]; b.cambio = 'enlace_arreglado'; }
+      if (b.type === 'button' && !b.href && g.botones?.[b.text]) { b.href = g.botones[b.text]; b.cambio = 'boton_sin_destino'; }
+      if (b.type === 'heading' && g.emergente && b.text === g.emergente.codigo) { b.text = g.emergente.texto; b.href = g.emergente.href; delete b.html; delete b.vivo_html; b.cambio = 'emergente'; }
+    }
     if (b.href && rotos[b.href]) { b.href_original = b.href; b.href = rotos[b.href]; b.cambio = 'enlace_roto'; }
     const ext = b.href && externos.find(([de]) => b.href === de || b.href.startsWith(`${de}?`) || b.href.startsWith(`${de}/`));
     if (ext) { b.href_original = b.href; b.href = ext[1] + b.href.slice(ext[0].length); b.cambio = 'enlace_externo'; }
@@ -96,7 +103,7 @@ const aplicarCambios = (slug, lista) => {
     if (b.items) b.items.forEach((it) => { it.html = cambiar(enHtml(it.html)); });
     if (b.type === 'heading' && !b.href && titulos[(b.text || '').trim()]) { b.text = titulos[b.text.trim()]; delete b.html; b.cambio = 'titulo_cambiado'; } // sin el HTML viejo (estilos en línea), que pintaría el título de antes
     if (b.text && cambiar(b.text) !== b.text) { b.text = cambiar(b.text); b.cambio = 'texto_cambiado'; }
-    if (b.type === 'text' && quitar.some((q) => (b.text || '').startsWith(q.empieza))) { b.oculto = true; b.cambio = 'texto_quitado'; }
+    if (b.type === 'text' && quitar.some((q) => (b.text || '').startsWith(q.empieza))) { b.oculto = true; b.vivo_html = ''; b.cambio = 'texto_quitado'; }
     return b;
   });
 };

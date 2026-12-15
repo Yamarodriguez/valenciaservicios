@@ -32,8 +32,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CONTENEDORES DE ESCOMBROS EN Almassera - Almácera",
-   "s": 1
+   "text": "Contenedores de escombros en Almàssera (Almácera): alquiler, transporte y recogida",
+   "s": 1,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -67,14 +68,17 @@
    "type": "button",
    "text": "PRESUPUESTO",
    "size": "sm",
-   "href": "/presupuesto/",
-   "s": 1
+   "href": "/contacto/",
+   "s": 1,
+   "href_original": "/presupuesto/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CONTENEDORES DE ESCOMBROS",
-   "s": 3
+   "text": "Contenedores de escombros de 3 a 30 m³, abiertos o con llave",
+   "s": 3,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -190,8 +194,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Alquiler de contenedores de Escombros en Almassera",
-   "s": 8
+   "text": "Alquiler de contenedores de obra y escombros en Almàssera",
+   "s": 8,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -218,8 +223,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Precio contenedor escombros Almassera",
-   "s": 8
+   "text": "Precio de un contenedor de escombros en Almàssera",
+   "s": 8,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -246,8 +252,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Recogida de escombros en Almassera",
-   "s": 10
+   "text": "Recogida y retirada de escombros en Almàssera",
+   "s": 10,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -274,8 +281,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Medidas de los contenedores de escombros en Almassera",
-   "s": 12
+   "text": "Medidas de los contenedores de escombros: elige el tuyo",
+   "s": 12,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -302,8 +310,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Transporte de contenedores de escombros Almassera",
-   "s": 12
+   "text": "Transporte de contenedores de escombros: entrega y retirada",
+   "s": 12,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -373,8 +382,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Presupuesto Contenedores escombros en Almassera",
-   "s": 16
+   "text": "Presupuesto de contenedor de escombros en Almàssera, gratis y sin compromiso",
+   "s": 16,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -386,8 +396,10 @@
    "type": "heading",
    "tag": "p",
    "text": "PRESUPUESTO",
-   "href": "/presupuesto/",
-   "s": 16
+   "href": "/contacto/",
+   "s": 16,
+   "href_original": "/presupuesto/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
@@ -411,8 +423,10 @@
    "type": "heading",
    "tag": "p",
    "text": "Presupuesto",
-   "href": "/presupuesto/",
-   "s": 18
+   "href": "/contacto/",
+   "s": 18,
+   "href_original": "/presupuesto/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "button",
@@ -426,8 +440,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Habilitacion de contenedores de escombros en la via publica Almassera",
-   "s": 20
+   "text": "Permiso en Almàssera para poner un contenedor en la calle",
+   "s": 20,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -453,8 +468,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Otros servicios de contenedores en Almassera",
-   "s": 22
+   "text": "Otros servicios de contenedores en Almàssera: casas, oficinas, compra y venta",
+   "s": 22,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "heading",
@@ -579,8 +595,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Donde estamos en Contenedores de escombros Almassera",
-   "s": 25
+   "text": "Dónde trabajamos: contenedores de escombros en Almàssera",
+   "s": 25,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "map",
@@ -590,8 +607,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Contenedores de escombros valencia",
-   "s": 26
+   "text": "Contenedores de escombros en Valencia",
+   "s": 26,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",

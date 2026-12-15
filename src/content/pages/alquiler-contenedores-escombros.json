@@ -32,8 +32,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "ALQUILER DE CONTENEDORES PARA ESCOMBROS",
-   "s": 1
+   "text": "Alquiler de contenedores de obra y escombros, con transporte y recogida",
+   "s": 1,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -73,14 +74,17 @@
    "type": "button",
    "text": "PRESUPUESTO",
    "size": "sm",
-   "href": "/presupuesto/",
-   "s": 1
+   "href": "/contacto/",
+   "s": 1,
+   "href_original": "/presupuesto/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CONTENEDORES DE ESCOMBRO",
-   "s": 3
+   "text": "Contenedores de escombros de 3 a 30 m³, abiertos o con llave",
+   "s": 3,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -196,8 +200,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Recogida de escombros",
-   "s": 8
+   "text": "Recogida y retirada de escombros",
+   "s": 8,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -218,13 +223,16 @@
    "type": "button",
    "text": "Recogida de escombros",
    "size": "sm",
-   "s": 8
+   "s": 8,
+   "href": "/recogida-escombros/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Precio de contenedor de escombros",
-   "s": 8
+   "text": "Precio de un contenedor de escombros",
+   "s": 8,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -251,8 +259,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Medidas de los contenedores de escombros",
-   "s": 9
+   "text": "Medidas de los contenedores de escombros: elige el tuyo",
+   "s": 9,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -279,8 +288,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Transporte de contenedores de escombros",
-   "s": 9
+   "text": "Transporte de contenedores de escombros: entrega y retirada",
+   "s": 9,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -350,8 +360,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Presupuesto Alquiler de Contenedores escombros",
-   "s": 13
+   "text": "Presupuesto de alquiler de contenedor de escombros, gratis y sin compromiso",
+   "s": 13,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -363,8 +374,10 @@
    "type": "heading",
    "tag": "p",
    "text": "PRESUPUESTO",
-   "href": "/presupuesto/",
-   "s": 13
+   "href": "/contacto/",
+   "s": 13,
+   "href_original": "/presupuesto/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
@@ -388,8 +401,10 @@
    "type": "heading",
    "tag": "p",
    "text": "Presupuesto",
-   "href": "/presupuesto/",
-   "s": 15
+   "href": "/contacto/",
+   "s": 15,
+   "href_original": "/presupuesto/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "button",
@@ -403,8 +418,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Habilitacion de contenedores de escombros en la via publica",
-   "s": 17
+   "text": "Permiso para poner un contenedor en la calle",
+   "s": 17,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -416,7 +432,9 @@
    "type": "button",
    "text": "Haz click Aqui!",
    "size": "sm",
-   "s": 17
+   "s": 17,
+   "href": "/habilitacion-de-contenedores-de-escombros-en-la-via-publica-valencia/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "image",
@@ -429,8 +447,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Otros servicios de contenedores",
-   "s": 19
+   "text": "Otros servicios de contenedores: casas, oficinas, compra y venta",
+   "s": 19,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "heading",
@@ -543,8 +562,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Donde estamos en alquiler de Contenedores de escombros",
-   "s": 21
+   "text": "Dónde trabajamos: alquiler de contenedores de escombros",
+   "s": 21,
+   "cambio": "titulo_cambiado"
   }
  ],
  "elementor": [

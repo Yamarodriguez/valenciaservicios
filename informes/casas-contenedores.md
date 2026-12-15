@@ -243,7 +243,7 @@ Casi ninguna dice si el precio lleva IVA ni qué queda fuera. Solo casascontened
 ## 7. Fuera de este estudio: los contenedores marítimos
 
 Son 12 páginas, con 212.966 apariciones y 116 clics.
-- Muchas de sus apariciones vienen de búsquedas de **contenedores de escombros** («precio contenedor escombros», 4.117 apariciones; «alquiler de contenedores», 3.904). Es otro negocio.
+- Entre las búsquedas de la web hay muchas de **contenedores de escombros** y genéricas («precio contenedor escombros», 4.117 apariciones; «alquiler de contenedores», 3.904). Google no dice a qué página van, así que no se puede saber cuántas son de estas páginas (corregido el 09-12-2026: ver informes/contenedores-maritimos.md).
 - La de Madrid sola suma 68.170 apariciones y 3 clics.
 
 Merece un estudio aparte, si Yama lo quiere.

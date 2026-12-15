@@ -142,10 +142,15 @@ if (fs.existsSync('src/data/nuevas')) for (const f of fs.readdirSync('src/data/n
 {
   const hoy = new Date().toLocaleDateString('sv-SE'); // AAAA-MM-DD, hora de aquí
   const git = (args) => { const r = spawnSync('git', args, { encoding: 'utf8' }); return r.status === 0 ? r.stdout.trim() : null; };
-  const cambios = JSON.parse(fs.readFileSync('src/data/fechas-cambios.json', 'utf8')).grupos;
+  const fc = JSON.parse(fs.readFileSync('src/data/fechas-cambios.json', 'utf8'));
+  const cambios = fc.grupos;
+  // sin_efecto: cambios de un fichero común que no cambian lo que pintan esos grupos (grupo → fichero → fecha)
   for (const [grupo, { fecha, vigila }] of Object.entries(cambios)) {
-    const sinCommit = git(['status', '--porcelain', '--', ...vigila]);
-    const ultimo = sinCommit ? hoy : git(['log', '-1', '--format=%cs', '--', ...vigila]);
+    const deFichero = vigila.map((v) => {
+      const u = git(['status', '--porcelain', '--', v]) ? hoy : git(['log', '-1', '--format=%cs', '--', v]);
+      return u && u <= (fc.sin_efecto?.[grupo]?.[v] ?? '') ? '' : u;
+    });
+    const ultimo = deFichero.includes(null) ? null : deFichero.sort().at(-1);
     if (ultimo == null) { avisos.push('fechas-cambios: no se ha podido preguntar a git'); break; }
     if (ultimo && ultimo > fecha) fallos.push(`src/data/fechas-cambios.json → ${grupo}: dice ${fecha} pero sus ficheros cambiaron el ${ultimo}: pon esa fecha`);
   }

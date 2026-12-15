@@ -31,8 +31,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CONTENEDORES MARITIMOS DE SEGUNDA MANO",
-   "s": 1
+   "text": "Contenedores marítimos usados y de segunda mano",
+   "s": 1,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -72,8 +73,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CONTENEDORES MARITIMOS",
-   "s": 2
+   "text": "Tipos de contenedores marítimos de segunda mano",
+   "s": 2,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -106,8 +108,9 @@
   {
    "type": "heading",
    "tag": "h3",
-   "text": "Contenedores 40 pies (60 m3)",
-   "s": 3
+   "text": "Contenedores 40 pies (67 m3)",
+   "s": 3,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "image",
@@ -270,14 +273,16 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Precios contenedores Marítimos",
-   "s": 9
+   "text": "Precios de contenedores marítimos usados y nuevos",
+   "s": 9,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
-   "text": "El precio de contenedores maritimos dependera de su uso y tamaño. Un contendores marítimo usado de 20 pies puede oscilar entre 800 y 1400 euros. Y entre 1800 y 2000 si es de 40 pies. Por otro lado, uno contenedor nuevo ronda entre los 1500 y 2000 euros. Nuevos...",
-   "html": "<p>El <strong>precio de contenedores maritimos dependera de su uso y tamaño.</strong></p><p>Un contendores marítimo usado de 20 pies puede oscilar entre 800 y 1400 euros. Y entre 1800 y 2000 si  es de 40 pies.   Por otro lado, uno contenedor nuevo ronda entre los  1500 y 2000 euros. Nuevos...</p><p> </p>",
-   "s": 9
+   "text": "El precio de contenedores maritimos dependera de su uso y tamaño. Precios orientativos en España, sin IVA ni transporte: un contenedor marítimo usado de 20 pies cuesta entre 1.500 y 2.100 euros, y uno usado de 40 pies, entre 2.200 y 3.050 euros. Uno nuevo de 20 pies se anunciaba por 3.350 euros. Fuente: barómetro de precios de ContainerEU, 27 de octubre de 2026.",
+   "html": "<p>El <strong>precio de contenedores maritimos dependera de su uso y tamaño.</strong></p><p>Precios orientativos en España, sin IVA ni transporte: un contenedor marítimo usado de 20 pies cuesta entre 1.500 y 2.100 euros, y uno usado de 40 pies, entre 2.200 y 3.050 euros. Uno nuevo de 20 pies se anunciaba por 3.350 euros. Fuente: barómetro de precios de ContainerEU, 27 de octubre de 2026.</p><p> </p>",
+   "s": 9,
+   "cambio": "texto_cambiado"
   },
   {
    "type": "image",
@@ -298,8 +303,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Medidas de los contenedores Marítimos",
-   "s": 9
+   "text": "Medidas de los contenedores marítimos usados",
+   "s": 9,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -327,8 +333,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Venta de contenedores",
-   "s": 11
+   "text": "Vender un contenedor marítimo usado",
+   "s": 11,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -355,8 +362,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Alquiler de contenedores Marítimos",
-   "s": 13
+   "text": "Alquilar en vez de comprar un contenedor usado",
+   "s": 13,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -383,8 +391,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Transporte para contenedores Marítimos",
-   "s": 13
+   "text": "Transporte de contenedores marítimos de segunda mano",
+   "s": 13,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -411,8 +420,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Presupuesto Contenedores Marítimos de segunda mano",
-   "s": 15
+   "text": "Presupuesto de contenedores marítimos de segunda mano",
+   "s": 15,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",

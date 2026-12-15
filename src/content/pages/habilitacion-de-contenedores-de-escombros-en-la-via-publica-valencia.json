@@ -32,8 +32,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Habilitacion de contendores para escombros en valencia",
-   "s": 1
+   "text": "Permiso para poner un contenedor de escombros en la calle en Valencia",
+   "s": 1,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -63,8 +64,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CONTENEDORES DE ESCOMBROS",
-   "s": 3
+   "text": "Contenedores de escombros de 3 a 30 m³, abiertos o con llave",
+   "s": 3,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -180,8 +182,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Alquiler de contenedores de Escombros en valencia",
-   "s": 8
+   "text": "Alquiler de contenedores de obra y escombros en Valencia",
+   "s": 8,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -208,8 +211,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Precio contenedor escombros valencia",
-   "s": 8
+   "text": "Precio de un contenedor de escombros en Valencia",
+   "s": 8,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -236,8 +240,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Recogida de escombros en valencia",
-   "s": 10
+   "text": "Recogida y retirada de escombros en Valencia",
+   "s": 10,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -264,8 +269,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Medidas de los contenedores de escombros en valencia",
-   "s": 12
+   "text": "Medidas de los contenedores de escombros: elige el tuyo",
+   "s": 12,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -286,14 +292,17 @@
    "type": "button",
    "text": "Medidas de contendores",
    "size": "sm",
-   "href": "/medidas-de-contenedor",
-   "s": 12
+   "href": "/medidas-de-contenedores-escombros/",
+   "s": 12,
+   "href_original": "/medidas-de-contenedor",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Transporte de contenedores de escombros valencia",
-   "s": 12
+   "text": "Transporte de contenedores de escombros: entrega y retirada",
+   "s": 12,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -363,8 +372,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Presupuesto Contenedores escombros en valencia",
-   "s": 16
+   "text": "Presupuesto de contenedor de escombros en Valencia, gratis y sin compromiso",
+   "s": 16,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -375,9 +385,10 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 16,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "heading",
@@ -400,22 +411,26 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 18,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "button",
    "text": "Por WhatsApp",
    "size": "sm",
-   "href": "whatsapp://send/?phone=34666171391&text",
-   "s": 18
+   "href": "https://wa.me/34666171391",
+   "s": 18,
+   "href_original": "whatsapp://send/?phone=34666171391&text",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Otros servicios de contenedores en valencia",
-   "s": 20
+   "text": "Otros servicios de contenedores en Valencia: casas, oficinas, compra y venta",
+   "s": 20,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "heading",
@@ -505,8 +520,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Donde estamos en Contenedores de escombros valencia",
-   "s": 22
+   "text": "Dónde trabajamos: contenedores de escombros en Valencia",
+   "s": 22,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "map",

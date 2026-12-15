@@ -32,8 +32,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CONTENEDORES DE OBRA EN VALENCIA",
-   "s": 1
+   "text": "Contenedores de obra en Valencia: alquiler, transporte y recogida",
+   "s": 1,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -67,14 +68,17 @@
    "type": "button",
    "text": "PRESUPUESTO",
    "size": "sm",
-   "href": "/presupuesto/",
-   "s": 1
+   "href": "/contacto/",
+   "s": 1,
+   "href_original": "/presupuesto/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CONTENEDORES DE OBRA",
-   "s": 3
+   "text": "Contenedores de obra de 3 a 30 m³, abiertos o con llave",
+   "s": 3,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -190,8 +194,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Alquiler de contenedores de Obra en valencia",
-   "s": 8
+   "text": "Alquiler de contenedores de obra en Valencia",
+   "s": 8,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -212,13 +217,16 @@
    "type": "button",
    "text": "Alquiler contenedor obra",
    "size": "sm",
-   "s": 8
+   "s": 8,
+   "href": "/alquiler-contenedores-escombros/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Precio de contenedor de Obra valencia",
-   "s": 8
+   "text": "Precio de un contenedor de obra en Valencia",
+   "s": 8,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -239,13 +247,16 @@
    "type": "button",
    "text": "Precios de contenedores",
    "size": "sm",
-   "s": 8
+   "s": 8,
+   "href": "/precio-contenedor-escombros-valencia/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Medidas de los contenedores de Obra en valencia",
-   "s": 9
+   "text": "Medidas de los contenedores de obra: elige el tuyo",
+   "s": 9,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -272,8 +283,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Transporte de contenedores de Obra valencia",
-   "s": 9
+   "text": "Transporte de contenedores de obra: entrega y retirada",
+   "s": 9,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -294,13 +306,16 @@
    "type": "button",
    "text": "Transporte",
    "size": "sm",
-   "s": 9
+   "s": 9,
+   "href": "/transporte-de-contendores/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Recogida de escombros en valencia",
-   "s": 10
+   "text": "Recogida y retirada de escombros en Valencia",
+   "s": 10,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -370,8 +385,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Presupuesto Contenedores Obra en valencia",
-   "s": 14
+   "text": "Presupuesto de contenedor de obra en Valencia, gratis y sin compromiso",
+   "s": 14,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -383,8 +399,10 @@
    "type": "heading",
    "tag": "p",
    "text": "PRESUPUESTO",
-   "href": "/presupuesto/",
-   "s": 14
+   "href": "/contacto/",
+   "s": 14,
+   "href_original": "/presupuesto/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
@@ -408,8 +426,10 @@
    "type": "heading",
    "tag": "p",
    "text": "Presupuesto",
-   "href": "/presupuesto/",
-   "s": 16
+   "href": "/contacto/",
+   "s": 16,
+   "href_original": "/presupuesto/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "button",
@@ -423,8 +443,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Habilitacion de contenedores de Obra en la via publica valencia",
-   "s": 18
+   "text": "Permiso en Valencia para poner un contenedor en la calle",
+   "s": 18,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -436,7 +457,9 @@
    "type": "button",
    "text": "Haz click Aqui!",
    "size": "sm",
-   "s": 18
+   "s": 18,
+   "href": "/habilitacion-de-contenedores-de-escombros-en-la-via-publica-valencia/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "image",
@@ -449,8 +472,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Otros servicios de contenedores en valencia",
-   "s": 20
+   "text": "Otros servicios de contenedores en Valencia: casas, oficinas, compra y venta",
+   "s": 20,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "heading",
@@ -540,8 +564,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Donde estamos en Contenedores de Obra valencia",
-   "s": 22
+   "text": "Dónde trabajamos: contenedores de obra en Valencia",
+   "s": 22,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "map",

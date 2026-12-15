@@ -31,8 +31,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CONTENEDORES DE ESCOMBROS EN VALENCIA",
-   "s": 1
+   "text": "Contenedores de escombros en Valencia: alquiler, transporte y recogida",
+   "s": 1,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -66,14 +67,17 @@
    "type": "button",
    "text": "PRESUPUESTO",
    "size": "sm",
-   "href": "/presupuesto/",
-   "s": 1
+   "href": "/contacto/",
+   "s": 1,
+   "href_original": "/presupuesto/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CONTENEDORES DE ESCOMBROS",
-   "s": 2
+   "text": "Contenedores de escombros de 3 a 30 m³, abiertos o con llave",
+   "s": 2,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -205,8 +209,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Alquiler de contenedores para Escombros",
-   "s": 7
+   "text": "Alquiler de contenedores de obra y escombros en Valencia",
+   "s": 7,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -233,8 +238,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Precio contenedor escombros",
-   "s": 7
+   "text": "Precio de un contenedor de escombros en Valencia",
+   "s": 7,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -261,8 +267,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Recogida de escombros",
-   "s": 9
+   "text": "Recogida y retirada de escombros en Valencia",
+   "s": 9,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -289,8 +296,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Medidas de los contenedores de escombros",
-   "s": 11
+   "text": "Medidas de los contenedores de escombros: elige el tuyo",
+   "s": 11,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -317,8 +325,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Transporte para contenedores de escombros",
-   "s": 11
+   "text": "Transporte de contenedores de escombros: entrega y retirada",
+   "s": 11,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -388,8 +397,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Presupuesto Contenedores escombros en valencia",
-   "s": 15
+   "text": "Presupuesto de contenedor de escombros en Valencia, gratis y sin compromiso",
+   "s": 15,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -401,8 +411,10 @@
    "type": "heading",
    "tag": "p",
    "text": "PRESUPUESTO",
-   "href": "/presupuesto/",
-   "s": 15
+   "href": "/contacto/",
+   "s": 15,
+   "href_original": "/presupuesto/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
@@ -426,8 +438,10 @@
    "type": "heading",
    "tag": "p",
    "text": "Presupuesto",
-   "href": "/presupuesto/",
-   "s": 17
+   "href": "/contacto/",
+   "s": 17,
+   "href_original": "/presupuesto/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "button",
@@ -441,8 +455,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Habilitación de contenedores de escombros en la via publica",
-   "s": 19
+   "text": "Permiso en Valencia para poner un contenedor en la calle",
+   "s": 19,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -468,8 +483,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Otros servicios de contenedores en valencia",
-   "s": 21
+   "text": "Otros servicios de contenedores en Valencia: casas, oficinas, compra y venta",
+   "s": 21,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "heading",
@@ -581,8 +597,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Contenedores de obra",
-   "s": 23
+   "text": "Contenedores de obra en Valencia",
+   "s": 23,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -593,8 +610,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Donde estamos en Contenedores VALENCIA escombros",
-   "s": 24
+   "text": "Dónde trabajamos: contenedores de escombros en Valencia",
+   "s": 24,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "map",

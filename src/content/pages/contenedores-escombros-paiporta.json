@@ -32,8 +32,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CONTENEDORES DE ESCOMBROS EN Paiporta",
-   "s": 1
+   "text": "Contenedores de escombros en Paiporta: alquiler, transporte y recogida",
+   "s": 1,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -57,8 +58,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CONTENEDORES DE ESCOMBROS",
-   "s": 3
+   "text": "Contenedores de escombros de 3 a 30 m³, abiertos o con llave",
+   "s": 3,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -174,8 +176,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Alquiler de contenedores de Escombros en Paiporta",
-   "s": 8
+   "text": "Alquiler de contenedores de obra y escombros en Paiporta",
+   "s": 8,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -202,8 +205,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Precio contenedor escombros Paiporta",
-   "s": 8
+   "text": "Precio de un contenedor de escombros en Paiporta",
+   "s": 8,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -230,8 +234,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Recogida de escombros en Paiporta",
-   "s": 10
+   "text": "Recogida y retirada de escombros en Paiporta",
+   "s": 10,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -258,8 +263,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Medidas de los contenedores de escombros en Paiporta",
-   "s": 12
+   "text": "Medidas de los contenedores de escombros: elige el tuyo",
+   "s": 12,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -280,14 +286,17 @@
    "type": "button",
    "text": "Medidas de contendores",
    "size": "sm",
-   "href": "/medidas-de-contenedor",
-   "s": 12
+   "href": "/medidas-de-contenedores-escombros/",
+   "s": 12,
+   "href_original": "/medidas-de-contenedor",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Transporte de contenedores de escombros Paiporta",
-   "s": 12
+   "text": "Transporte de contenedores de escombros: entrega y retirada",
+   "s": 12,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -357,8 +366,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Presupuesto Contenedores escombros en Paiporta",
-   "s": 16
+   "text": "Presupuesto de contenedor de escombros en Paiporta, gratis y sin compromiso",
+   "s": 16,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -369,9 +379,10 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 16,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "heading",
@@ -394,22 +405,26 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 18,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "button",
    "text": "Por WhatsApp",
    "size": "sm",
-   "href": "whatsapp://send/?phone=34666171391&text",
-   "s": 18
+   "href": "https://wa.me/34666171391",
+   "s": 18,
+   "href_original": "whatsapp://send/?phone=34666171391&text",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Habilitacion de contenedores de escombros en la via publica Paiporta",
-   "s": 19
+   "text": "Permiso en Paiporta para poner un contenedor en la calle",
+   "s": 19,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -435,8 +450,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Otros servicios de contenedores en Paiporta",
-   "s": 21
+   "text": "Otros servicios de contenedores en Paiporta: casas, oficinas, compra y venta",
+   "s": 21,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "heading",
@@ -561,8 +577,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Donde estamos en Contenedores de escombros Paiporta",
-   "s": 24
+   "text": "Dónde trabajamos: contenedores de escombros en Paiporta",
+   "s": 24,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "map",
@@ -572,8 +589,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Contenedores de escombro en valencia",
-   "s": 25
+   "text": "Contenedores de escombros en Valencia",
+   "s": 25,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",

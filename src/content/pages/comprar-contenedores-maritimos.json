@@ -31,8 +31,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "¿ Quieres comprar un contenedor marítimo ?",
-   "s": 1
+   "text": "Comprar un contenedor marítimo nuevo o usado",
+   "s": 1,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -77,8 +78,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CONTENEDORES MARITIMOS",
-   "s": 2
+   "text": "Tipos de contenedores marítimos que puedes comprar",
+   "s": 2,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -111,8 +113,9 @@
   {
    "type": "heading",
    "tag": "h3",
-   "text": "Contenedores 40 pies (60 m3)",
-   "s": 3
+   "text": "Contenedores 40 pies (67 m3)",
+   "s": 3,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "image",
@@ -275,14 +278,16 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Precios contenedores Marítimos",
-   "s": 9
+   "text": "Cuánto cuesta comprar un contenedor marítimo",
+   "s": 9,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
-   "text": "El precio de contenedores maritimos dependera de su uso y tamaño. Un contendores marítimo usado de 20 pies puede oscilar entre 800 y 1400 euros. Y entre 1800 y 2000 si es de 40 pies. Por otro lado, uno contenedor nuevo ronda entre los 1500 y 2000 euros. Nuevos...",
-   "html": "<p>El <strong>precio de contenedores maritimos dependera de su uso y tamaño.</strong></p><p>Un contendores marítimo usado de 20 pies puede oscilar entre 800 y 1400 euros. Y entre 1800 y 2000 si  es de 40 pies.   Por otro lado, uno contenedor nuevo ronda entre los  1500 y 2000 euros. Nuevos...</p><p> </p>",
-   "s": 9
+   "text": "El precio de contenedores maritimos dependera de su uso y tamaño. Precios orientativos en España, sin IVA ni transporte: un contenedor marítimo usado de 20 pies cuesta entre 1.500 y 2.100 euros, y uno usado de 40 pies, entre 2.200 y 3.050 euros. Uno nuevo de 20 pies se anunciaba por 3.350 euros. Fuente: barómetro de precios de ContainerEU, 27 de octubre de 2026.",
+   "html": "<p>El <strong>precio de contenedores maritimos dependera de su uso y tamaño.</strong></p><p>Precios orientativos en España, sin IVA ni transporte: un contenedor marítimo usado de 20 pies cuesta entre 1.500 y 2.100 euros, y uno usado de 40 pies, entre 2.200 y 3.050 euros. Uno nuevo de 20 pies se anunciaba por 3.350 euros. Fuente: barómetro de precios de ContainerEU, 27 de octubre de 2026.</p><p> </p>",
+   "s": 9,
+   "cambio": "texto_cambiado"
   },
   {
    "type": "image",
@@ -303,8 +308,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Medidas de los contenedores Marítimos",
-   "s": 9
+   "text": "Qué medida de contenedor marítimo comprar",
+   "s": 9,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -331,8 +337,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Contenedores marítimos de segunda manos",
-   "s": 11
+   "text": "Comprar un contenedor marítimo de segunda mano",
+   "s": 11,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -360,8 +367,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Venta de contenedores",
-   "s": 11
+   "text": "¿Y si lo que quieres es vender tu contenedor?",
+   "s": 11,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -388,8 +396,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Alquiler de contenedores Marítimos",
-   "s": 13
+   "text": "Alquilar un contenedor marítimo en vez de comprarlo",
+   "s": 13,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -416,8 +425,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Transporte para contenedores Marítimos",
-   "s": 13
+   "text": "Transporte del contenedor marítimo que compres",
+   "s": 13,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -444,8 +454,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Presupuesto Contenedores Marítimos en valencia",
-   "s": 15
+   "text": "Presupuesto para comprar un contenedor marítimo en Valencia",
+   "s": 15,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",

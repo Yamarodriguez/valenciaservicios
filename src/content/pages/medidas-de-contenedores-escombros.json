@@ -32,8 +32,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "MEDIDAS DE CONTENEDORES DE ESCOMBROS",
-   "s": 1
+   "text": "Medidas de los contenedores de escombros, de 3 a 30 m³",
+   "s": 1,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -63,8 +64,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CONTENEDORES DE ESCOMBRO",
-   "s": 3
+   "text": "Cuánto mide cada contenedor de escombros",
+   "s": 3,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -180,8 +182,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Alquiler de contenedores de Escombros en valencia",
-   "s": 8
+   "text": "Alquiler de contenedores de obra y escombros en Valencia",
+   "s": 8,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -208,8 +211,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Precio de contenedor de escombros valencia",
-   "s": 8
+   "text": "Precio de un contenedor de escombros en Valencia",
+   "s": 8,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -236,8 +240,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Recogida de escombros en valencia",
-   "s": 9
+   "text": "Recogida y retirada de escombros en Valencia",
+   "s": 9,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -258,13 +263,16 @@
    "type": "button",
    "text": "Recogida de escombros",
    "size": "sm",
-   "s": 9
+   "s": 9,
+   "href": "/recogida-escombros/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Transporte de contenedores de escombros valencia",
-   "s": 9
+   "text": "Transporte de contenedores de escombros: entrega y retirada",
+   "s": 9,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -334,8 +342,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Presupuesto Contenedores escombros en valencia",
-   "s": 13
+   "text": "Presupuesto de contenedor de escombros en Valencia, gratis y sin compromiso",
+   "s": 13,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -346,9 +355,10 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 13,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "heading",
@@ -371,22 +381,26 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 15,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "button",
    "text": "Por WhatsApp",
    "size": "sm",
-   "href": "whatsapp://send/?phone=34666171391&text",
-   "s": 15
+   "href": "https://wa.me/34666171391",
+   "s": 15,
+   "href_original": "whatsapp://send/?phone=34666171391&text",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Habilitacion de contenedores de escombros en la via publica valencia",
-   "s": 16
+   "text": "Permiso en Valencia para poner un contenedor en la calle",
+   "s": 16,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -398,7 +412,9 @@
    "type": "button",
    "text": "Haz click Aqui!",
    "size": "sm",
-   "s": 16
+   "s": 16,
+   "href": "/habilitacion-de-contenedores-de-escombros-en-la-via-publica-valencia/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "image",
@@ -411,8 +427,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Otros servicios de contenedores en valencia",
-   "s": 18
+   "text": "Otros servicios de contenedores en Valencia: casas, oficinas, compra y venta",
+   "s": 18,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "heading",
@@ -502,8 +519,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Donde estamos en Contenedores de escombros valencia",
-   "s": 20
+   "text": "Dónde trabajamos: contenedores de escombros en Valencia",
+   "s": 20,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "map",

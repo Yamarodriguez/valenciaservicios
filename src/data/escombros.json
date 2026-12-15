@@ -1,0 +1,722 @@
+{
+ "_nota": "Página /precio-contenedor-escombros-valencia/ rehecha (Yama, 11-12-2026: «Sí, empieza», informes/contenedores-escombros.md, A2). La pinta src/components/Oficio.astro (src/lib/oficios.ts) con el interruptor diseno.json → escombros_precio. Lo que se dice de la empresa sale de sus páginas de siempre (tamaños de 3 a 30 m³ y con llave, entrega y retirada del contenedor, recogida de escombros, asesoramiento y presupuesto gratis y sin compromiso; el largo y el alto de cada contenedor, de sus dibujos: public/img/2021/01/contenedor-escombros-*-m3.jpg) y de site.json. Precios de mercado, tasas y normas, con su fuente y su fecha. Fotos: las de las páginas de siempre. Nuestros precios y plazos: pendientes de Yama.",
+ "oficio": {
+  "nombre": "escombros",
+  "interruptores": {
+   "principal": "escombros_precio"
+  },
+  "fecha": "escombros",
+  "servicio": "Alquiler de contenedores de escombros",
+  "zona_enlace": "Contenedores de escombros en"
+ },
+ "slug": "precio-contenedor-escombros-valencia",
+ "fuentes": [
+  {
+   "id": "cronoshare",
+   "nombre": "Cronoshare, precio de poner un contenedor de obra (08-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/poner-contenedor-obra"
+  },
+  {
+   "id": "habitissimo",
+   "nombre": "Habitissimo, precio de retirar escombros (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/retirar-escombros"
+  },
+  {
+   "id": "valencia-tasa",
+   "nombre": "Ayuntamiento de Valencia, comunicación para ocupar la calle con un contenedor de escombros (trámite VP.OC.30, consultado el 10-12-2026)",
+   "url": "https://sede.valencia.es/sede/registro/procedimiento/VP.OC.30?lang=1"
+  },
+  {
+   "id": "valencia-limpieza",
+   "nombre": "Ordenanza de Limpieza de Valencia (BOP de 22-05-2026, arts. 9, 51 a 54, 57 y 58)",
+   "url": "https://www.upv.es/entidades/amapuoc/download/21967"
+  },
+  {
+   "id": "sagunto-tasa",
+   "nombre": "Ayuntamiento de Sagunto, ordenanza de la tasa de ocupación de la vía pública (2026)",
+   "url": "https://aytosagunto.es/media/xijidjyt/ordenanza-fiscal-tasa-odpl-mesas-y-sillas-etc_texto-consolidado-a-01-01-2026.pdf"
+  },
+  {
+   "id": "sagunto-obra",
+   "nombre": "Ordenanza de residuos de escombros de Sagunto (art. 12)",
+   "url": "https://pre.aytosagunto.es/media/ujsnywce/ord_gestion_residuos_de_escombros_restos_obras.pdf"
+  },
+  {
+   "id": "torrent-tasa",
+   "nombre": "Ayuntamiento de Torrent, ordenanza de la tasa de vuelo, suelo y subsuelo (2023)",
+   "url": "https://torrent.es/wp-content/uploads/2023/01/Ordenanza-Fiscal-C-2023-Tasa-Vuelo-suelo-i-subsuelo.pdf"
+  },
+  {
+   "id": "boe-residuos",
+   "nombre": "BOE, Ley 7/2022 de residuos (arts. 20 y 30)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809"
+  },
+  {
+   "id": "boe-amianto",
+   "nombre": "BOE, Real Decreto 396/2006 sobre el amianto (art. 17)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-6474"
+  },
+  {
+   "id": "emtre",
+   "nombre": "EMTRE, residuos que admiten los ecoparques del área de Valencia (consultado el 11-12-2026)",
+   "url": "https://emtre.es/es/ecoparques/residuos-admitidos"
+  }
+ ],
+ "hero": {
+  "h1": "Precio contenedor escombros Valencia",
+  "entrada": "Un contenedor de escombros de 5 o 6 m³ cuesta entre 240 y 300 € en España, con el transporte, la recogida y una semana de alquiler. Aquí tienes el precio de cada tamaño, qué lo encarece y qué se paga al ayuntamiento. El tuyo te lo damos gratis y sin compromiso.",
+  "foto": "/img/2021/08/contenedores-para-obras-y-escombros.jpg",
+  "alt": "Contenedor metálico gris para escombros de obra, abierto por arriba"
+ },
+ "sellos": [
+  {
+   "fuerte": "3 a 30 m³",
+   "texto": "contenedores de todos los tamaños"
+  },
+  {
+   "fuerte": "240 – 300 €",
+   "texto": "el de 5 – 6 m³, con todo (precio de mercado)"
+  },
+  {
+   "fuerte": "Te lo llevamos",
+   "texto": "y lo retiramos"
+  },
+  {
+   "fuerte": "Gratis",
+   "texto": "presupuesto sin compromiso"
+  }
+ ],
+ "resumen": {
+  "titulo": "¿Cuánto cuesta un contenedor de escombros?",
+  "puntos": [
+   "Lo más pedido es el de 5 – 6 m³: de 240 a 300 € con transporte, recogida y una semana de alquiler.",
+   "El más pequeño, de 3 m³, sale por 160 a 230 €; el de 9 – 10 m³, por 300 a 420 €.",
+   "Solo el alquiler, sin llevarlo ni recogerlo, cuesta de 80 a 170 € por semana en el de 5 – 6 m³.",
+   "Si va en la calle, se suma la tasa del ayuntamiento: en la ciudad de Valencia, 0,31 € por metro cuadrado y día.",
+   "El escombro limpio (ladrillo, teja, hormigón, azulejo) sale más barato que el mezclado."
+  ],
+  "nota": "Son precios orientativos de España, consultados el 11-12-2026: las guías no dan precios de Valencia ni dicen si sus tablas llevan el IVA. El tuyo depende del tamaño, del sitio y de lo que eches.",
+  "fuentes": [
+   "cronoshare",
+   "habitissimo",
+   "valencia-tasa"
+  ]
+ },
+ "precios": {
+  "titulo": "Alquiler de contenedor de escombros: precio por tamaño",
+  "intro": "Precios de una semana. «Con todo» es lo que suele pagarse por llevarlo, tenerlo esa semana y recogerlo.",
+  "columnas": [
+   "Tamaño",
+   "Para qué obra",
+   "Solo alquiler",
+   "Con todo"
+  ],
+  "filas": [
+   {
+    "t": "3 m³",
+    "u": "Un baño o una reforma pequeña",
+    "a": "70 – 120 €",
+    "p": "160 – 230 €"
+   },
+   {
+    "t": "5 – 6 m³",
+    "u": "Reforma de parte de un piso",
+    "a": "80 – 170 €",
+    "p": "240 – 300 €"
+   },
+   {
+    "t": "9 – 10 m³",
+    "u": "Obras medianas",
+    "a": "140 – 220 €",
+    "p": "300 – 420 €"
+   },
+   {
+    "t": "15 m³",
+    "u": "Obras grandes",
+    "a": "180 – 300 €",
+    "p": "420 – 650 €"
+   },
+   {
+    "t": "25 – 30 m³",
+    "u": "Grandes cantidades",
+    "a": "260 – 420 €",
+    "p": "650 – 900 €"
+   }
+  ],
+  "nota_filas": "Contenedor de escombros y contenedor de obra son lo mismo. Pregunta siempre si el precio lleva el IVA, el vertido y la tasa de la calle: así comparas presupuestos iguales.",
+  "listas": [
+   {
+    "titulo": "Lo que puede subir el precio",
+    "filas": [
+     {
+      "concepto": "Cada día de más",
+      "precio": "5 – 15 €"
+     },
+     {
+      "concepto": "Cada km de más (desde 15 – 20 km)",
+      "precio": "1 – 2 €"
+     },
+     {
+      "concepto": "Escombro mezclado, por tonelada",
+      "precio": "20 – 60 €"
+     }
+    ]
+   },
+   {
+    "titulo": "Si te pasas",
+    "filas": [
+     {
+      "concepto": "Exceso de peso, por tonelada",
+      "precio": "30 – 80 €"
+     },
+     {
+      "concepto": "Espera del camión, por hora",
+      "precio": "20 – 40 €"
+     }
+    ]
+   },
+   {
+    "titulo": "En la calle",
+    "filas": [
+     {
+      "concepto": "Tasa del ayuntamiento (1 – 7 días)",
+      "precio": "20 – 150 €"
+     },
+     {
+      "concepto": "En la ciudad de Valencia",
+      "precio": "0,31 €/m² y día"
+     }
+    ]
+   }
+  ],
+  "enlaces": [
+   {
+    "texto": "Medidas de los contenedores",
+    "url": "/medidas-de-contenedores-escombros/"
+   },
+   {
+    "texto": "Permiso para ponerlo en la calle",
+    "url": "/habilitacion-de-contenedores-de-escombros-en-la-via-publica-valencia/"
+   }
+  ],
+  "fuentes": [
+   "cronoshare",
+   "habitissimo",
+   "valencia-tasa"
+  ]
+ },
+ "incluye": {
+  "titulo": "¿Qué incluye el precio de un contenedor de obra?",
+  "intro": "Casi siempre se contrata con todo. Antes de aceptar un presupuesto, comprueba qué entra y qué no.",
+  "si": [
+   "Llevar el contenedor y recogerlo.",
+   "El alquiler de una semana.",
+   "La descarga en un centro autorizado."
+  ],
+  "no": [
+   "La tasa del ayuntamiento, si va en la calle.",
+   "Los días de más.",
+   "El exceso de peso o el escombro mezclado.",
+   "Los kilómetros, si la obra queda lejos."
+  ],
+  "fuentes": [
+   "cronoshare"
+  ]
+ },
+ "factores": {
+  "titulo": "¿Qué influye en el precio?",
+  "lista": [
+   {
+    "titulo": "El tamaño",
+    "texto": "Lo que más cuenta. Si dudas entre dos, dinos qué obra haces y te aconsejamos."
+   },
+   {
+    "titulo": "Lo que eches",
+    "texto": "Ladrillo, teja, hormigón y azulejo es lo más barato. Si va mezclado con plástico, yeso, madera o vidrio, suma de 20 a 60 € por tonelada."
+   },
+   {
+    "titulo": "El peso",
+    "texto": "El escombro pesa mucho: un contenedor grande lleno puede pasarse del peso permitido."
+   },
+   {
+    "titulo": "La distancia",
+    "texto": "Fuera de los primeros 15 – 20 km suele cobrarse de 1 a 2 € por kilómetro."
+   },
+   {
+    "titulo": "Los días",
+    "texto": "El precio suele cubrir una semana; cada día de más cuesta de 5 a 15 €."
+   }
+  ],
+  "fuentes": [
+   "cronoshare"
+  ]
+ },
+ "plazos": {
+  "titulo": "¿Cuánto tiempo puedes tenerlo?",
+  "filas": [
+   {
+    "que": "Lo que suele entrar en el precio",
+    "plazo": "Una semana"
+   },
+   {
+    "que": "En Valencia, cuando se llena",
+    "plazo": "Se retira ese mismo día"
+   },
+   {
+    "que": "En Valencia, al acabar la obra",
+    "plazo": "24 horas como mucho"
+   },
+   {
+    "que": "En Valencia, al acabar la jornada",
+    "plazo": "Cerrado o tapado"
+   }
+  ],
+  "nota": "Los plazos de Valencia son para los que están en la calle.",
+  "fuentes": [
+   "cronoshare",
+   "valencia-limpieza"
+  ]
+ },
+ "tablas": [
+  {
+   "id": "tamanos",
+   "claro": true,
+   "titulo": "¿Qué contenedor de escombros necesitas?",
+   "intro": "El largo y el alto de cada contenedor, para que veas si te cabe. Uno de 5 m³ cabe en una plaza de aparcamiento.",
+   "columnas": [
+    "Tamaño",
+    "Largo",
+    "Alto",
+    "Va bien para"
+   ],
+   "filas": [
+    [
+     "3 m³",
+     "2,80 m",
+     "1,00 m",
+     "Cambiar un baño, tierra, calles con poco sitio"
+    ],
+    [
+     "5 m³",
+     "3,40 m",
+     "1,00 m",
+     "Una cocina o un baño con tabiques; también con llave"
+    ],
+    [
+     "9 m³",
+     "3,40 m",
+     "1,60 m",
+     "Varias habitaciones, materiales ligeros, poda"
+    ],
+    [
+     "12 m³",
+     "6,00 m",
+     "1,15 m",
+     "Reformas grandes"
+    ],
+    [
+     "20 m³",
+     "6,18 m",
+     "1,80 m",
+     "Derribos y locales"
+    ],
+    [
+     "30 m³",
+     "6,70 m",
+     "2,35 m",
+     "Muebles, madera, cartón y mucho volumen"
+    ]
+   ],
+   "nota": "Medidas aproximadas. Para qué sirve cada uno es una orientación: cuéntanos tu obra y lo vemos.",
+   "fuentes": []
+  },
+  {
+   "id": "permiso",
+   "titulo": "Permiso y tasa para poner el contenedor en la calle",
+   "intro": "Si el contenedor va en la calle hay que avisar antes al ayuntamiento y pagar una tasa. Dentro de una obra cerrada no suele hacer falta: en Sagunto, por ejemplo, lo dice su ordenanza.",
+   "columnas": [
+    "Municipio",
+    "Tasa",
+    "Un contenedor de 7 m², una semana"
+   ],
+   "filas": [
+    [
+     "Valencia",
+     "0,31 € por m² y día",
+     "15,19 €"
+    ],
+    [
+     "Sagunto",
+     "0,133 € por m² y día",
+     "6,52 €"
+    ],
+    [
+     "Torrent",
+     "1,08 a 1,61 € por m² y día",
+     "52,92 a 78,89 €"
+    ]
+   ],
+   "nota": "La última columna la hemos calculado con su tasa; la de Torrent es de su ordenanza de 2023. En otros pueblos, pregunta en tu ayuntamiento: cada uno tiene la suya. En la ciudad de Valencia, un saco de escombros en la calle también cuenta como contenedor y necesita permiso.",
+   "fuentes": [
+    "valencia-tasa",
+    "valencia-limpieza",
+    "sagunto-tasa",
+    "sagunto-obra",
+    "torrent-tasa"
+   ],
+   "enlace": {
+    "texto": "Cómo pedir el permiso",
+    "url": "/habilitacion-de-contenedores-de-escombros-en-la-via-publica-valencia/"
+   }
+  }
+ ],
+ "cajas": [
+  {
+   "id": "que-echar",
+   "claro": true,
+   "titulo": "¿Qué se puede echar en un contenedor de escombros?",
+   "intro": "Echar lo que no toca encarece la recogida y puede costar una multa.",
+   "si_titulo": "Sí",
+   "si": [
+    "Ladrillos, tejas, azulejos y cerámica.",
+    "Hormigón, cemento y piedra.",
+    "Madera, metal, vidrio, plástico y yeso de la obra, mejor separados: la ley pide clasificarlos."
+   ],
+   "no_titulo": "No",
+   "no": [
+    "Uralita y amianto: los retira una empresa autorizada, inscrita en el registro de amianto (RERA).",
+    "Pinturas, disolventes y otros productos peligrosos.",
+    "Basura de casa y restos de comida.",
+    "Muebles y electrodomésticos: en la ciudad de Valencia, el contenedor de la calle es solo para restos de obra."
+   ],
+   "fuentes": [
+    "boe-residuos",
+    "boe-amianto",
+    "valencia-limpieza"
+   ]
+  }
+ ],
+ "consejo": {
+  "titulo": "Contenedor de escombros barato: cómo pagar menos",
+  "texto": "Cuatro cosas que bajan la factura:",
+  "lista": [
+   "Pide el tamaño justo: uno de 3 m³ cuesta 70 u 80 € menos que uno de 5 – 6 m³.",
+   "Separa los materiales: el escombro limpio es el más barato de gestionar.",
+   "Ponlo dentro de tu parcela o de la obra, si cabe: te ahorras la tasa de la calle.",
+   "Si es muy poco, llévalo tú: los ecoparques del área de Valencia admiten de los vecinos hasta 300 kg de escombro al día y 900 kg al mes."
+  ],
+  "fuentes": [
+   "cronoshare",
+   "sagunto-obra",
+   "emtre"
+  ]
+ },
+ "servicios": {
+  "titulo": "Contenedores de escombros en Valencia: servicios",
+  "intro": "Tú eliges el contenedor y nosotros nos ocupamos del resto: te lo llevamos y lo retiramos cuando toque.",
+  "items": [
+   {
+    "id": "alquiler",
+    "etiqueta": "Alquiler",
+    "titulo": "Alquiler de contenedores de escombros en Valencia",
+    "foto": "/img/2021/01/alquiler-de-contenedores-escombros-1024x1024.jpg",
+    "alt": "Tres contenedores de escombros verdes apilados",
+    "texto": "De 3 a 30 m³, abiertos o con llave, para casas, locales y obras.",
+    "boton": "Ver contenedores",
+    "url": "/contenedores-escombros-valencia/"
+   },
+   {
+    "id": "recogida",
+    "etiqueta": "Recogida",
+    "titulo": "Recogida de escombros",
+    "foto": "/img/2021/01/recogida-de-escombros-1024x1024.jpg",
+    "alt": "Saco blanco de obra lleno de escombros",
+    "texto": "Te asesoramos sobre la recogida de tus escombros, la disponibilidad y el precio.",
+    "boton": "Ver recogida",
+    "url": "/recogida-escombros/"
+   },
+   {
+    "id": "sacos",
+    "etiqueta": "Sacos",
+    "titulo": "Sacos para escombros",
+    "foto": "/img/2021/06/sacos-para-escombros.jpg",
+    "alt": "Saco grande de tela blanca con asas para escombros",
+    "texto": "Cuando hay poco escombro o el contenedor no cabe en la calle.",
+    "boton": "Ver sacos",
+    "url": "/sacos-escombros/"
+   },
+   {
+    "id": "transporte",
+    "etiqueta": "Transporte",
+    "titulo": "Transporte de contenedores",
+    "foto": "/img/2021/01/transporte-contenedores-de-escombros-1024x1024.jpg",
+    "alt": "Camión blanco con un contenedor de obra cargado",
+    "texto": "Lo llevamos y lo recogemos las veces que haga falta durante la obra.",
+    "boton": "Ver transporte",
+    "url": "/transporte-de-contendores/"
+   }
+  ]
+ },
+ "pasos": {
+  "titulo": "Cómo pedir tu contenedor de escombros",
+  "lista": [
+   {
+    "titulo": "Cuéntanos la obra",
+    "texto": "Qué vas a tirar, cuánto, en qué pueblo y si el contenedor va en la calle o dentro."
+   },
+   {
+    "titulo": "Te damos el precio",
+    "texto": "Con el tamaño que te conviene. Gratis y sin compromiso."
+   },
+   {
+    "titulo": "Te lo llevamos",
+    "texto": "Lo dejamos en el sitio acordado."
+   },
+   {
+    "titulo": "Lo retiramos",
+    "texto": "Nos avisas cuando esté lleno y lo recogemos."
+   }
+  ]
+ },
+ "zonas": {
+  "titulo": "Contenedores de escombros en Valencia y sus pueblos",
+  "intro": "El precio cambia con la distancia y con la tasa de cada ayuntamiento. Busca tu pueblo:",
+  "grupos": [
+   {
+    "titulo": "Valencia ciudad y l'Horta",
+    "paginas": [
+     {
+      "slug": "contenedores-escombros-valencia",
+      "nombre": "Valencia"
+     },
+     {
+      "slug": "contenedores-escombros-benicalap",
+      "nombre": "Benicalap"
+     },
+     {
+      "slug": "contenedores-escombros-patraix",
+      "nombre": "Patraix"
+     },
+     {
+      "slug": "contenedores-escombros-rascanya",
+      "nombre": "Rascanya"
+     },
+     {
+      "slug": "contenedores-escombros-alaquas",
+      "nombre": "Alaquàs"
+     },
+     {
+      "slug": "contenedores-escombros-alboraya",
+      "nombre": "Alboraya"
+     },
+     {
+      "slug": "contenedores-escombros-aldaia",
+      "nombre": "Aldaia"
+     },
+     {
+      "slug": "contenedores-escombros-alfafar",
+      "nombre": "Alfafar"
+     },
+     {
+      "slug": "contenedores-escombros-almassera",
+      "nombre": "Almàssera"
+     },
+     {
+      "slug": "contenedores-escombros-burjassot",
+      "nombre": "Burjassot"
+     },
+     {
+      "slug": "contenedores-escombros-catarroja",
+      "nombre": "Catarroja"
+     },
+     {
+      "slug": "contenedores-escombros-manises",
+      "nombre": "Manises"
+     },
+     {
+      "slug": "contenedores-escombros-masamagrell",
+      "nombre": "Massamagrell"
+     },
+     {
+      "slug": "contenedores-escombros-mislata",
+      "nombre": "Mislata"
+     },
+     {
+      "slug": "contenedores-escombros-moncada",
+      "nombre": "Moncada"
+     },
+     {
+      "slug": "contenedores-escombros-paiporta",
+      "nombre": "Paiporta"
+     },
+     {
+      "slug": "contenedores-escombros-paterna",
+      "nombre": "Paterna"
+     },
+     {
+      "slug": "contenedores-escombros-picassent",
+      "nombre": "Picassent"
+     },
+     {
+      "slug": "contenedores-escombros-playa-puebla-de-farnals",
+      "nombre": "la playa de La Pobla de Farnals"
+     },
+     {
+      "slug": "contenedores-escombros-pucol",
+      "nombre": "Puçol"
+     },
+     {
+      "slug": "contenedores-escombros-quart-de-poblet",
+      "nombre": "Quart de Poblet"
+     },
+     {
+      "slug": "contenedores-escombros-tabernes-blanques",
+      "nombre": "Tavernes Blanques"
+     },
+     {
+      "slug": "contenedores-escombros-torrent",
+      "nombre": "Torrent"
+     },
+     {
+      "slug": "contenedores-escombros-xirivella-chirivella",
+      "nombre": "Xirivella"
+     }
+    ]
+   },
+   {
+    "titulo": "Camp de Túria, Sagunto y Requena",
+    "paginas": [
+     {
+      "slug": "contenedores-escombros-betera",
+      "nombre": "Bétera"
+     },
+     {
+      "slug": "contenedores-escombros-la-pobla-de-vallbona",
+      "nombre": "La Pobla de Vallbona"
+     },
+     {
+      "slug": "contenedores-escombros-lliria",
+      "nombre": "Llíria"
+     },
+     {
+      "slug": "contenedores-escombros-ribarroja-del-turia",
+      "nombre": "Riba-roja de Túria"
+     },
+     {
+      "slug": "contenedores-escombros-sagunto",
+      "nombre": "Sagunto"
+     },
+     {
+      "slug": "contenedores-escombros-puerto-de-sagunto",
+      "nombre": "Puerto de Sagunto"
+     },
+     {
+      "slug": "contenedores-escombros-requena",
+      "nombre": "Requena"
+     }
+    ]
+   },
+   {
+    "titulo": "La Ribera, la Safor, Xàtiva y Ontinyent",
+    "paginas": [
+     {
+      "slug": "contenedores-escombros-algemesi",
+      "nombre": "Algemesí"
+     },
+     {
+      "slug": "contenedores-escombros-alzira",
+      "nombre": "Alzira"
+     },
+     {
+      "slug": "contenedores-escombros-benifayo",
+      "nombre": "Benifaió"
+     },
+     {
+      "slug": "contenedores-escombros-carcaixent",
+      "nombre": "Carcaixent"
+     },
+     {
+      "slug": "contenedores-escombros-cullera",
+      "nombre": "Cullera"
+     },
+     {
+      "slug": "contenedores-escombros-sueca",
+      "nombre": "Sueca"
+     },
+     {
+      "slug": "contenedores-escombros-gandia",
+      "nombre": "Gandia"
+     },
+     {
+      "slug": "contenedores-escombros-oliva",
+      "nombre": "Oliva"
+     },
+     {
+      "slug": "contenedores-escombros-xativa",
+      "nombre": "Xàtiva"
+     },
+     {
+      "slug": "contenedores-escombros-ontinyent",
+      "nombre": "Ontinyent"
+     }
+    ]
+   }
+  ]
+ },
+ "otros": {
+  "titulo": "También te puede interesar",
+  "enlaces": [
+   {
+    "texto": "Contenedores de obra en Valencia",
+    "url": "/contenedores-de-obra-valencia/"
+   },
+   {
+    "texto": "Reformas integrales en Valencia",
+    "url": "/reformas/integrales-valencia/"
+   },
+   {
+    "texto": "Reformas de baño en Valencia",
+    "url": "/reformas/de-bano-valencia/"
+   }
+  ]
+ },
+ "preguntas_titulo": "Preguntas frecuentes sobre el precio de un contenedor de escombros",
+ "preguntas": [
+  {
+   "pregunta": "¿Cuánto cuesta alquilar un contenedor de escombros?",
+   "respuesta": "En España, uno de 5 – 6 m³ cuesta entre 240 y 300 € con el transporte, la recogida y una semana de alquiler. Uno de 3 m³, de 160 a 230 €. Pídenos precio para el tuyo: es gratis y sin compromiso."
+  },
+  {
+   "pregunta": "¿Cuánto vale un contenedor de escombros de 5 m³?",
+   "respuesta": "Con todo incluido, unos 250 a 300 €. Solo el alquiler de una semana, sin transporte, de 80 a 170 €."
+  },
+  {
+   "pregunta": "¿Necesito permiso para poner el contenedor en la calle?",
+   "respuesta": "Sí. Hay que pedirlo al ayuntamiento y pagar su tasa. Si lo pones dentro de una obra cerrada, normalmente no; pregúntalo en tu ayuntamiento."
+  },
+  {
+   "pregunta": "¿Cuánto cuesta el permiso en Valencia?",
+   "respuesta": "La tasa es de 0,31 € por metro cuadrado y día. Un contenedor que ocupe 7 m² durante una semana paga 15,19 €."
+  },
+  {
+   "pregunta": "¿Qué no puedo echar en el contenedor?",
+   "respuesta": "Uralita o amianto, pinturas y productos peligrosos, basura de casa, muebles ni electrodomésticos. La uralita la tiene que retirar una empresa autorizada."
+  },
+  {
+   "pregunta": "¿Cuánto cuesta un contenedor para restos de poda?",
+   "respuesta": "Depende de los metros cúbicos y de la distancia, igual que el de escombros. No mezcles la poda con los escombros, que sale más caro. Dinos cuánto tienes y te damos precio."
+  },
+  {
+   "pregunta": "¿Es mejor un saco o un contenedor?",
+   "respuesta": "El saco, para poco escombro o calles estrechas. A partir de un metro cúbico, en la ciudad de Valencia es obligatorio usar contenedor. Y el saco en la calle también necesita permiso."
+  },
+  {
+   "pregunta": "¿Puedo llevar los escombros yo al ecoparque?",
+   "respuesta": "Sí, si es poco y de tu casa. Los del área de Valencia admiten hasta 300 kg al día y 900 kg al mes; los ecoparques móviles no recogen escombro."
+  }
+ ],
+ "presupuesto": {
+  "titulo": "¿Cuánto te costaría tu contenedor?",
+  "texto": "Dinos qué obra haces y en qué pueblo, y te damos precio gratis y sin compromiso."
+ }
+}

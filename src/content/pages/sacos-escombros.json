@@ -32,41 +32,50 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "SACOS PARA ESCOMBROS",
-   "s": 1
+   "text": "Sacos de escombros para obra, jardín y otros residuos",
+   "s": 1,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
-   "text": "Aquí podrás optar por diferentes sacos de escombros para jardines para obra o diferentes tipos de residuos los mas valorados de Amazon. Que los disfrutes!",
-   "html": "<p>Aquí podrás optar por diferentes <strong>sacos de escombros</strong> para jardines para obra o diferentes tipos de residuos los mas valorados de Amazon. Que los disfrutes!</p>",
-   "s": 2
+   "text": "¿Necesitas sacos de escombros para una obra, el jardín u otros residuos? Llámanos o escríbenos por WhatsApp y te asesoramos.",
+   "html": "<p>¿Necesitas <strong>sacos de escombros</strong> para una obra, el jardín u otros residuos? Llámanos o escríbenos por WhatsApp y te asesoramos.</p>",
+   "s": 2,
+   "cambio": "texto_cambiado"
   },
   {
    "type": "text",
    "text": "[raptienda asin='B08NTGMGZV, B08MQHFB9N, B014Q97A5S, B07WMT9BJD, B00ITVXCJ8, B08DHL8SB3, B0088VNXUW, B08QDTHLN1, B07FCP9R6Z, B07XC373HM, B0917M6R4K, B01M98VUQU, B0831FKRY8, B00PELIBSS, B01LJRB9XE, B08X18LR51, B0788GGVJ2']",
    "html": "<p>[raptienda asin='B08NTGMGZV, B08MQHFB9N, B014Q97A5S, B07WMT9BJD, B00ITVXCJ8, B08DHL8SB3, B0088VNXUW, B08QDTHLN1, B07FCP9R6Z, B07XC373HM, B0917M6R4K, B01M98VUQU, B0831FKRY8, B00PELIBSS, B01LJRB9XE, B08X18LR51, B0788GGVJ2']</p>",
    "s": 3,
-   "vivo_html": "<p>[raptienda asin=&#8217;B08NTGMGZV, B08MQHFB9N, B014Q97A5S, B07WMT9BJD, B00ITVXCJ8, B08DHL8SB3, B0088VNXUW, B08QDTHLN1, B07FCP9R6Z, B07XC373HM, B0917M6R4K, B01M98VUQU, B0831FKRY8, B00PELIBSS, B01LJRB9XE, B08X18LR51, B0788GGVJ2&#8242;]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "texto_quitado"
   },
   {
    "type": "text",
    "text": "[rap asin='B08RY61R2S']",
    "html": "<p>[rap asin='B08RY61R2S']</p>",
    "s": 4,
-   "vivo_html": "<p>[rap asin=&#8217;B08RY61R2S&#8217;]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "texto_quitado"
   },
   {
    "type": "text",
    "text": "[rap asin='B08H8T9PSD']",
    "html": "<p>[rap asin='B08H8T9PSD']</p>",
    "s": 4,
-   "vivo_html": "<p>[rap asin=&#8217;B08H8T9PSD&#8217;]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "texto_quitado"
   },
   {
    "type": "heading",
    "tag": "h2",
-   "text": "CONTENEDORES DE ESCOMBROS",
-   "s": 5
+   "text": "Contenedores de escombros de 3 a 30 m³, abiertos o con llave",
+   "s": 5,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -182,8 +191,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Alquiler de contenedores de Escombro",
-   "s": 10
+   "text": "Alquiler de contenedores de obra y escombros",
+   "s": 10,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -210,8 +220,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Precio contenedor escombros",
-   "s": 10
+   "text": "Precio de un contenedor de escombros",
+   "s": 10,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -238,8 +249,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Recogida de escombros",
-   "s": 12
+   "text": "Recogida y retirada de escombros",
+   "s": 12,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -266,8 +278,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Medidas de los contenedores de escombros",
-   "s": 14
+   "text": "Medidas de los contenedores de escombros: elige el tuyo",
+   "s": 14,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -294,8 +307,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Transporte de contenedores de escombros",
-   "s": 14
+   "text": "Transporte de contenedores de escombros: entrega y retirada",
+   "s": 14,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -365,8 +379,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Presupuesto Contenedores escombros",
-   "s": 18
+   "text": "Presupuesto de contenedor de escombros, gratis y sin compromiso",
+   "s": 18,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -378,8 +393,10 @@
    "type": "heading",
    "tag": "p",
    "text": "PRESUPUESTO",
-   "href": "/presupuesto/",
-   "s": 18
+   "href": "/contacto/",
+   "s": 18,
+   "href_original": "/presupuesto/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
@@ -403,8 +420,10 @@
    "type": "heading",
    "tag": "p",
    "text": "Presupuesto",
-   "href": "/presupuesto/",
-   "s": 20
+   "href": "/contacto/",
+   "s": 20,
+   "href_original": "/presupuesto/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "button",
@@ -418,8 +437,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Habilitacion de contenedores de escombros en la via publica",
-   "s": 22
+   "text": "Permiso para poner un contenedor en la calle",
+   "s": 22,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -445,8 +465,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Otros servicios de contenedores",
-   "s": 24
+   "text": "Otros servicios de contenedores: casas, oficinas, compra y venta",
+   "s": 24,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "heading",
@@ -536,8 +557,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Contenedores escombros en valencia",
-   "s": 26
+   "text": "Contenedores de escombros en Valencia",
+   "s": 26,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
