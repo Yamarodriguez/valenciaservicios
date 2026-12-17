@@ -93,6 +93,10 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
     {articulo && iso(fechas?.publicada) && <meta property="article:published_time" content={iso(fechas?.publicada)} />}
     {articulo && iso(fechas?.modificada) && <meta property="article:modified_time" content={iso(fechas?.modificada)} />}
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/img/2020/04/cropped-hogar-768x480-1-1-32x32.png" sizes="32x32" />
+    <link rel="icon" href="/img/2020/04/cropped-hogar-768x480-1-1-192x192.png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/img/2020/04/cropped-hogar-768x480-1-1-180x180.png" />
+    <meta name="msapplication-TileImage" content="/img/2020/04/cropped-hogar-768x480-1-1-270x270.png" />
     <link rel="stylesheet" href={version('/diseno/base.css')} />
     {colocacion && <link rel="stylesheet" href={version(colocacion)} />}
     {estilos && <link rel="stylesheet" href={version(estilos)} />}
