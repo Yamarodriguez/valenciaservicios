@@ -1,7 +1,7 @@
 # Todos los servicios: qué está optimizado y qué falta (16-12-2026)
 
 **Encargo de Yama:** «mirar todos los servicios y analizar cuál falta optimizar».
-**Estado:** el estudio y el punto 1 (los fallos del apartado 3), hechos en local y sin commit. Nada publicado todavía.
+**Estado:** el estudio y el punto 1 (los fallos del apartado 3), publicados en valenciaservicios.com el 17-12-2026 (commit 3d2e965).
 
 **De dónde salen los datos:** las 477 páginas de la web (compiladas el 16-12-2026, sin contar las páginas 2, 3… de los listados) y Search Console, 16 meses hasta el 29-11-2026. Esas visitas son de antes de los cambios: todavía no dicen si lo rehecho funciona. «Apariciones» es cuántas veces ha salido la web en Google.
 
@@ -101,13 +101,13 @@ Los 7 que quedan son una entrada del menú propio de páginas sueltas (contacto,
 
 **Textos cambiados:** los de «los más vendidos de Amazon» en 6 páginas, que presentaban una lista que no salía, y el de calentadores sin tanque en 5. Con los códigos se van los títulos que quedaban sin nada debajo («Nuestros Servicios»).
 
-**Falta decidir:** /instalacion-aire-acondicionado/equipos/ solo tenía un código de Amazon y se queda vacía. Recomiendo mandarla a /instalacion/aire-acondicionado-valencia/.
+**Falta decidir:** el botón que lleva a /presupuesto/de-pintura/ (8 páginas) da error desde WordPress; recomiendo mandarlo a /pintor-valencia/. Y /instalacion-aire-acondicionado/equipos/ solo tenía un código de Amazon y se queda vacía. Recomiendo mandarla a /instalacion/aire-acondicionado-valencia/.
 
 Está en cambios-aprobados.json → arreglos_enlaces, quitar_codigos y cambiar_textos. todo, todo:visual y auditar a 0.
 
 ## 4. Orden que recomiendo
 
-1. **Los fallos del apartado 3, de una vez.** Hecho, en local.
+1. **Los fallos del apartado 3, de una vez.** Hecho y publicado.
 2. **Pladur y escayola.** Dos páginas, mucha búsqueda y un texto que habla de pintura.
 3. **Boletín eléctrico:** Valencia, precio y pueblos. Las de fuera, según digas.
 4. **Reformas:** baño, integrales, piso y cocina.

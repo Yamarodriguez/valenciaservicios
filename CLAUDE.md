@@ -78,5 +78,8 @@ Fase 5 (formulario, 09-12-2026, Yama: «Sí, todas»): los 45 formularios envía
 (src/lib/formularios.ts, src/data/formularios.json, web.js), /gracias/ con noindex; todo a 0. Commit a87742a,
 publicado en valenciaservicios.com (15-12-2026); Netlify ya los reconoce. Falta: Yama pone el aviso por correo en Netlify y, con su
 permiso, envío de prueba real. El 15-12-2026 seguían sin estar los MX, y www manda a la dirección sin www (al revés). informes/fase5.md.
+Estudio de todos los servicios (Yama, 16-12-2026): informes/servicios.md, con el orden recomendado (sigue: pladur y escayola). Botones sin destino, huecos de presupuesto,
+whatsapp://, teléfonos y códigos de plugins arreglados en 249 páginas de España (cambios-aprobados.json → arreglos_enlaces y quitar_codigos; las de Argentina, igual):
+commit 3d2e965, publicado en valenciaservicios.com (17-12-2026).
 Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), lista de redirecciones del plugin, captura DNS, logo,
 dirección del titular, mensaje de privacidad UE en AdSense.
