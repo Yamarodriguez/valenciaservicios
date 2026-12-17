@@ -44,22 +44,28 @@
    "type": "button",
    "text": "LLAMENOS AQUI!",
    "size": "sm",
-   "href": "tel: 666171391",
-   "s": 3
+   "href": "tel:+34666171391",
+   "s": 3,
+   "href_original": "tel: 666171391",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "button",
    "text": "WHATSAPP",
    "size": "sm",
-   "href": "whatsapp://send/?phone=34666171391&text=Envia%20tu%20foto%20o%20video%20y%20sepa%20cuanto%20le%20va%20a%20costar%20QUEREMOS%20BRINDARTE%20EL%20MEJOR%20SERVICIO%20",
-   "s": 3
+   "href": "https://wa.me/34666171391?text=Envia%20tu%20foto%20o%20video%20y%20sepa%20cuanto%20le%20va%20a%20costar%20QUEREMOS%20BRINDARTE%20EL%20MEJOR%20SERVICIO%20",
+   "s": 3,
+   "href_original": "whatsapp://send/?phone=34666171391&text=Envia%20tu%20foto%20o%20video%20y%20sepa%20cuanto%20le%20va%20a%20costar%20QUEREMOS%20BRINDARTE%20EL%20MEJOR%20SERVICIO%20",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "button",
    "text": "PRESUPUESTO",
    "size": "sm",
-   "href": "/presupuesto/",
-   "s": 3
+   "href": "/contacto/",
+   "s": 3,
+   "href_original": "/presupuesto/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
@@ -498,7 +504,9 @@
    "type": "button",
    "text": "Consultas",
    "size": "sm",
-   "s": 19
+   "s": 19,
+   "href": "/contacto/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -516,7 +524,9 @@
    "type": "button",
    "text": "Herramientas",
    "size": "sm",
-   "s": 20
+   "s": 20,
+   "href": "/contacto/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "image",

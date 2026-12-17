@@ -222,9 +222,10 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 7,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "heading",

@@ -93,14 +93,19 @@
    "type": "heading",
    "tag": "h2",
    "text": "OTROS SERVICIOS DE ELECTRICISTA",
-   "s": 0
+   "s": 0,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "codigo_quitado"
   },
   {
    "type": "text",
    "text": "[pt_view id=\"66df471wyj\"]",
    "html": "<p>[pt_view id=\"66df471wyj\"]</p>",
    "s": 0,
-   "vivo_html": "<p>[pt_view id=»66df471wyj»]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "codigo_quitado"
   },
   {
    "type": "heading",

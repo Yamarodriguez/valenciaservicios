@@ -49,7 +49,9 @@
    "text": "[pt_view id=\"66df471wyj\"]",
    "html": "<p>[pt_view id=\"66df471wyj\"]</p>",
    "s": 1,
-   "vivo_html": "<p>[pt_view id=»66df471wyj»]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "codigo_quitado"
   },
   {
    "type": "heading",
@@ -80,7 +82,9 @@
    "text": "[pt_view id=\"f28349880a\"]",
    "html": "<p>[pt_view id=\"f28349880a\"]</p>",
    "s": 1,
-   "vivo_html": "<p>[pt_view id=»f28349880a»]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "codigo_quitado"
   },
   {
    "type": "heading",

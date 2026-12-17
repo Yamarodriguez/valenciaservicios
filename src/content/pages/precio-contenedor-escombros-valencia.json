@@ -51,8 +51,10 @@
    "type": "button",
    "text": "CONTACTAR",
    "size": "sm",
-   "href": "tel: 666171391",
-   "s": 3
+   "href": "tel:+34666171391",
+   "s": 3,
+   "href_original": "tel: 666171391",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",

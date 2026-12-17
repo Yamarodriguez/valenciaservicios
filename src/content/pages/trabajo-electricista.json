@@ -535,7 +535,9 @@
    "type": "button",
    "text": "Consultas",
    "size": "sm",
-   "s": 21
+   "s": 21,
+   "href": "/contacto/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",

@@ -72,6 +72,23 @@ const alt = (img = {}) => (img.id && altDe[img.id] !== undefined ? altDe[img.id]
 // al contenido que se publica (src/content/pages). estructura-viva.json y
 // contenido-vivo.json siguen siendo el original, para poder comparar.
 const CAMBIOS = fs.existsSync('src/data/cambios-aprobados.json') ? JSON.parse(fs.readFileSync('src/data/cambios-aprobados.json', 'utf8')) : null;
+// Códigos de plugins que se veían escritos en la página (quitar_codigos): se quitan, y con
+// ellos el título que iba justo encima y se quedaría sin nada debajo.
+const CODIGO = /\[(?:pt_view|raptienda|rap|wpas_products|amazon)\b[^\]]*\]\u200b?/g;
+const sinCodigos = (slug, html) => (CAMBIOS?.quitar_codigos?.paginas?.[slug] ? html.replace(CODIGO, '') : html);
+const quitarCodigos = (slug, lista) => {
+  const titulos = CAMBIOS?.quitar_codigos?.paginas?.[slug];
+  if (!titulos) return lista;
+  const solo = (b) => { const t = (b.html || b.text || '').replace(/<[^>]+>/g, '').trim(); return t.startsWith('[') && !t.replace(CODIGO, '').trim(); };
+  const ocultar = (b) => { b.oculto = true; b.vivo_html = ''; b.cambio = 'codigo_quitado'; };
+  lista.forEach((b, i) => {
+    if (b.no_vivo || b.oculto || !['heading', 'text', 'html', 'shortcode'].includes(b.type) || !solo(b)) return;
+    const antes = lista.slice(0, i).reverse().find((x) => !x.no_vivo && x.type !== 'image');
+    ocultar(b);
+    if (antes?.type === 'heading' && titulos.includes(antes.text)) ocultar(antes);
+  });
+  return lista;
+};
 const aplicarCambios = (slug, lista) => {
   if (!CAMBIOS) return lista;
   const rotos = CAMBIOS.enlaces_rotos?.cambios ?? {};
@@ -89,7 +106,7 @@ const aplicarCambios = (slug, lista) => {
   // Enlaces y botones arreglados en un grupo de páginas (arreglos_enlaces)
   const arreglos = (CAMBIOS.arreglos_enlaces?.grupos ?? []).filter((g) => g.paginas.includes(slug));
   const nuevas = (CAMBIOS.cambiar_fotos?.cambios ?? []).filter((f) => f.pagina === slug);
-  return lista.map((b0) => {
+  return quitarCodigos(slug, lista.map((b0) => {
     const b = structuredClone(b0);
     // Fotos cambiadas por otra (cambiar_fotos)
     const nueva = b.type === 'image' && nuevas.find((f) => f.de === b.src);
@@ -109,7 +126,7 @@ const aplicarCambios = (slug, lista) => {
     if (b.text && cambiar(b.text) !== b.text) { b.text = cambiar(b.text); b.cambio = 'texto_cambiado'; }
     if (b.type === 'text' && quitar.some((q) => (b.text || '').startsWith(q.empieza))) { b.oculto = true; b.vivo_html = ''; b.cambio = 'texto_quitado'; }
     return b;
-  });
+  }));
 };
 
 // Tarjetas sin enlace (pedido por Yama el 20-11-2026: «arreglar en todas las páginas esto»):
@@ -376,7 +393,8 @@ for (const it of items) {
   let elementor = vivoHtml ? arbol.map((e, i) => walk(e, i)) : arbol.map((e, i) => walk(e, i)).filter((n) => !vacio(n)).map(podar);
   // La URL enseña en vivo el listado de entradas de la categoría del mismo nombre (no la página):
   // se publica ese listado tal cual, y el contenido de Elementor se guarda sin pintar.
-  const archivo_html = vivoHtml ? listadoVivo(vivoHtml) : undefined;
+  const listado = vivoHtml ? listadoVivo(vivoHtml) : undefined;
+  const archivo_html = listado === undefined ? undefined : sinCodigos(slug, listado);
   if (archivo_html !== undefined) {
     archivos.push(slug);
     const pag = { ...base, ...plantilla, menu: '', archivo: true, h1_es_titulo: true, archivo_html, fondos: [], blocks, elementor: [], elementor_sin_pintar: elementor };
@@ -452,7 +470,7 @@ for (const slug of archivos) {
     const n = f.match(/__page__(\d+)\.html$/)[1];
     const s2 = `${slug}__page__${n}`;
     const url = p1.url + `page/${n}/`;
-    const pag = { slug: s2, id: p1.id, tipo: 'archivo', title: p1.title, url, menu: p1.menu, archivo: true, pagina_de: slug, h1_es_titulo: true, archivo_html: listadoVivo(fs.readFileSync(path.join('referencia', f), 'utf8')), fondos: [], blocks: [], elementor: [] };
+    const pag = { slug: s2, id: p1.id, tipo: 'archivo', title: p1.title, url, menu: p1.menu, archivo: true, pagina_de: slug, h1_es_titulo: true, archivo_html: sinCodigos(s2, listadoVivo(fs.readFileSync(path.join('referencia', f), 'utf8'))), fondos: [], blocks: [], elementor: [] };
     fs.writeFileSync(path.join(outDir, s2 + '.json'), JSON.stringify(pag, null, 1) + '\n');
     estructura[s2] = { title: p1.title, url, headings: [] };
     contenido[s2] = { title: p1.title, url, blocks: [] };

@@ -406,4 +406,11 @@ h1, h2, h3, h4, h5, h6 { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: no
 /* Secciones de Elementor que solo llevan espaciadores (sin texto, fotos ni botones): no se pintan.
    Cada una sumaba unos 90 px de blanco, a veces dos o tres seguidas. Siguen en el HTML. */
 :where(.elementor > .elementor-section):not(:has(.elementor-widget:not(.elementor-widget-spacer))) { display: none; }
+/* Textos y códigos quitados (cambios-aprobados.json → quitar_textos y quitar_codigos): ni su caja, ni la columna
+   o la sección que se quedan sin nada; la columna de al lado pasa a ocupar todo el ancho. */
+.elementor-widget[data-quitado] { display: none; }
+.elementor-column:has([data-quitado]):not(:has(.elementor-widget:not([data-quitado], .elementor-widget-spacer))) { display: none; }
+.elementor-column:has([data-quitado]):not(:has(.elementor-widget:not([data-quitado], .elementor-widget-spacer))) + .elementor-column:last-child { width: 100%; }
+.elementor-container:has(> .elementor-column:nth-child(2):last-child > .elementor-widget-wrap > [data-quitado]:only-child) > .elementor-column:first-child { width: 100%; }
+.elementor > .elementor-section:has([data-quitado]):not(:has(.elementor-widget:not([data-quitado], .elementor-widget-spacer))) { display: none; }
 /* (las que tienen foto de fondo sí se pintan, con sus espaciadores enteros: lo pone estilos-diseno.mjs en post-<id>.css) */

@@ -18,7 +18,10 @@ const CAMBIOS = JSON.parse(fs.readFileSync('src/data/cambios-aprobados.json', 'u
 const rotos = Object.entries(CAMBIOS.enlaces_rotos?.cambios ?? {});
 const quitados = CAMBIOS.quitar_textos?.bloques ?? [];
 const escapar = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-export const aplicarCambios = (html, slug) => {
+// Las páginas se nombran como sus ficheros de src/content/pages: /reformas/de-bano/ → reformas__de-bano
+const fichero = (ruta) => ruta.replace(/\//g, '__') || 'index';
+export const aplicarCambios = (html, ruta) => {
+  const slug = fichero(ruta);
   let h = html;
   for (const [de, a] of rotos) h = h.split(`valenciaservicios.com${de}"`).join(`valenciaservicios.com${a}"`);
   for (const [de, a] of Object.entries(CAMBIOS.enlaces_externos?.cambios ?? {})) h = h.split(`"${de}`).join(`"${a}`);
@@ -32,9 +35,17 @@ export const aplicarCambios = (html, slug) => {
   });
   for (const g of (CAMBIOS.arreglos_enlaces?.grupos ?? []).filter((x) => x.paginas.includes(slug))) for (const [de, a] of Object.entries(g.enlaces ?? {})) {
     h = h.split(`valenciaservicios.com${de}"`).join(`valenciaservicios.com${a}"`);
+    // teléfonos y otros enlaces que no son páginas: la dirección entera (WordPress escribe el espacio como %20)
+    if (!de.startsWith('/')) h = h.split(`href="${de.replace(/ /g, '%20')}"`).join(`href="${a}"`);
   }
   // fotos cambiadas por otra (cambiar_fotos)
   for (const f of (CAMBIOS.cambiar_fotos?.cambios ?? []).filter((x) => x.pagina === slug)) h = h.replace(/<img\b[^>]*>/gi, (m) => (nombre((m.match(/\ssrc="([^"]+)"/i) || [])[1] || '') === nombre(f.de) ? `<img src="${f.a}" alt="${f.alt}">` : m));
+  // códigos de plugins a la vista (quitar_codigos), con el título que iba justo encima
+  const deCodigo = CAMBIOS.quitar_codigos?.paginas?.[slug];
+  if (deCodigo) {
+    for (const t of new Set(deCodigo)) h = h.replace(new RegExp(`<(h[1-6]|p)\\b[^>]*>\\s*(?:<span\\b[^>]*>)?\\s*${escapar(t)}\\s*(?:</span>)?\\s*</\\1>(?=(?:\\s*</?(?:div|section)\\b[^>]*>)*\\s*(?:<(?:p|h[1-6])\\b[^>]*>)?\\s*\\[pt_view)`, 'g'), '');
+    h = h.replace(/\[(?:pt_view|raptienda|rap|wpas_products|amazon)\b[^\]]*\]\u200b?/g, '');
+  }
   // párrafos quitados (quitar_textos con «vivo»): de su principio hasta el final del párrafo
   for (const q of quitados.filter((x) => x.pagina === slug && x.vivo)) h = h.replace(new RegExp(`${escapar(q.vivo)}[\\s\\S]*?</p>`, 'g'), '');
   for (const q of quitados.filter((x) => x.pagina === slug)) h = h.replace(new RegExp(`<h1>\\s*${escapar(q.empieza)}\\s*</h1>`, 'g'), '');
@@ -43,7 +54,10 @@ export const aplicarCambios = (html, slug) => {
 
 // Páginas que en el original tienen más de un H1 y se dejan así hasta que Yama decida.
 // Títulos cambiados a petición de Yama (cambios-aprobados.json → cambiar_titulos): ruta → {viejo: nuevo}.
-export const titulosCambiados = (ruta) => CAMBIOS.cambiar_titulos?.paginas?.[ruta] ?? {};
+export const titulosCambiados = (ruta) => CAMBIOS.cambiar_titulos?.paginas?.[fichero(ruta)] ?? {};
+
+// Títulos que iban encima de un código quitado (quitar_codigos): ruta → [títulos].
+export const titulosDeCodigo = (ruta) => [...(CAMBIOS.quitar_codigos?.paginas?.[fichero(ruta)] ?? [])];
 
 export const variosH1Permitidos = new Set(Object.keys(fallos.varios_h1?.paginas ?? {}));
 

@@ -44,22 +44,28 @@
    "type": "button",
    "text": "LLAMENOS AQUI!",
    "size": "sm",
-   "href": "tel: 666171391",
-   "s": 3
+   "href": "tel:+34666171391",
+   "s": 3,
+   "href_original": "tel: 666171391",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "button",
    "text": "WHATSAPP",
    "size": "sm",
-   "href": "whatsapp://send/?phone=34666171391&text=Envia%20tu%20foto%20o%20video%20y%20sepa%20cuanto%20le%20va%20a%20costar%20QUEREMOS%20BRINDARTE%20EL%20MEJOR%20SERVICIO%20",
-   "s": 3
+   "href": "https://wa.me/34666171391?text=Envia%20tu%20foto%20o%20video%20y%20sepa%20cuanto%20le%20va%20a%20costar%20QUEREMOS%20BRINDARTE%20EL%20MEJOR%20SERVICIO%20",
+   "s": 3,
+   "href_original": "whatsapp://send/?phone=34666171391&text=Envia%20tu%20foto%20o%20video%20y%20sepa%20cuanto%20le%20va%20a%20costar%20QUEREMOS%20BRINDARTE%20EL%20MEJOR%20SERVICIO%20",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "button",
    "text": "PRESUPUESTO",
    "size": "sm",
-   "href": "/presupuesto/",
-   "s": 3
+   "href": "/contacto/",
+   "s": 3,
+   "href_original": "/presupuesto/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
@@ -480,7 +486,9 @@
    "type": "button",
    "text": "Consultas",
    "size": "sm",
-   "s": 19
+   "s": 19,
+   "href": "/contacto/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -498,7 +506,9 @@
    "type": "button",
    "text": "Herramientas",
    "size": "sm",
-   "s": 20
+   "s": 20,
+   "href": "/herramientas-electricas/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "image",
@@ -548,7 +558,7 @@
   {
    "type": "text",
    "text": "¿Que precios tienen los servicios electricistas en valencia? Cualquier proyecto de instalación eléctrica, tanto particular , industrial o comercial requiere sin duda de un minucioso trabajo llevado a cabo por profesionales del area, con su adecuado mantenimiento que nos brinden seguridad. PRECIOS ELECTRICISTA",
-   "html": "<p style=\"text-align: center;\"><strong><span id=\"Que_precios_tienen_los_servicios_electricistas_en_valencia\">¿Que precios tienen los servicios electricistas en valencia?</span></strong></p><p style=\"text-align: center;\">Cualquier <strong>proyecto de instalación eléctrica</strong>, tanto particular , industrial o comercial requiere sin duda de un minucioso <strong>trabajo llevado a cabo por profesionales</strong> del area, con su adecuado mantenimiento que nos brinden <strong>seguridad</strong>.</p><p style=\"text-align: center;\"> <a href=\"https://www.valenciaservicios.com/presupuesto/\"><span style=\"color: #008000;\"><strong>PRECIOS ELECTRICISTA</strong></span></a></p>",
+   "html": "<p style=\"text-align: center;\"><strong><span id=\"Que_precios_tienen_los_servicios_electricistas_en_valencia\">¿Que precios tienen los servicios electricistas en valencia?</span></strong></p><p style=\"text-align: center;\">Cualquier <strong>proyecto de instalación eléctrica</strong>, tanto particular , industrial o comercial requiere sin duda de un minucioso <strong>trabajo llevado a cabo por profesionales</strong> del area, con su adecuado mantenimiento que nos brinden <strong>seguridad</strong>.</p><p style=\"text-align: center;\"> <a href=\"https://www.valenciaservicios.com/electricista-valencia/\"><span style=\"color: #008000;\"><strong>PRECIOS ELECTRICISTA</strong></span></a></p>",
    "s": 24
   },
   {

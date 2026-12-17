@@ -102,8 +102,10 @@
    "type": "button",
    "text": "LLAMAR AL INSTALADOR",
    "size": "sm",
-   "href": "tel: 666171391",
-   "s": 3
+   "href": "tel:+34666171391",
+   "s": 3,
+   "href_original": "tel: 666171391",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "image",
@@ -242,9 +244,10 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 10,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "heading",
@@ -267,16 +270,19 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 12,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "button",
    "text": "Por WhatsApp",
    "size": "sm",
-   "href": "whatsapp://send/?phone=34666171391&text",
-   "s": 12
+   "href": "https://wa.me/34666171391",
+   "s": 12,
+   "href_original": "whatsapp://send/?phone=34666171391&text",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
@@ -303,7 +309,9 @@
    "type": "button",
    "text": "Servicio tecnico contactar",
    "size": "sm",
-   "s": 14
+   "s": 14,
+   "href": "/contacto/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -330,7 +338,9 @@
    "type": "button",
    "text": "Mantenimiento Contactar",
    "size": "sm",
-   "s": 14
+   "s": 14,
+   "href": "/contacto/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -357,7 +367,9 @@
    "type": "button",
    "text": "Reparacion Contactar",
    "size": "sm",
-   "s": 16
+   "s": 16,
+   "href": "/contacto/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -507,14 +519,19 @@
    "type": "heading",
    "tag": "p",
    "text": "Nuestros Servicios",
-   "s": 20
+   "s": 20,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "codigo_quitado"
   },
   {
    "type": "heading",
    "tag": "p",
    "text": "[pt_view id=\"e0a0e749ti\"]",
    "s": 21,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">[pt_view id=\"e0a0e749ti\"]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "codigo_quitado"
   },
   {
    "type": "heading",

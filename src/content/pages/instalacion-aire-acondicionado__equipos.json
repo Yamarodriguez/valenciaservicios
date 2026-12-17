@@ -29,7 +29,9 @@
    "text": "[amazon bestseller=\"aire acondicionado\" items=\"8\" gred= \"4\" order=\"asc\"]",
    "html": "<p>[amazon bestseller=\"aire acondicionado\" items=\"8\" gred= \"4\" order=\"asc\"]</p>",
    "s": 0,
-   "vivo_html": "<p>[amazon bestseller=»aire acondicionado» items=»8&#8243; gred= «4» order=»asc»]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "codigo_quitado"
   }
  ],
  "elementor": [

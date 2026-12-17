@@ -69,8 +69,10 @@
    "type": "button",
    "text": "CONTACTAR",
    "size": "sm",
-   "href": "tel: 666171391",
-   "s": 3
+   "href": "tel:+34666171391",
+   "s": 3,
+   "href_original": "tel: 666171391",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "image",
@@ -89,16 +91,19 @@
   },
   {
    "type": "text",
-   "text": "Aquí te mostramos los equipos de termos eléctricos de 50 litros mas vendidos y con mejores reseñas de Amazon, para que tengas diferentes ofertas, si quieres conocer nuestros precios comunícate y te asesoramos en equipos e instalación.",
-   "html": "<p>Aquí te mostramos los equipos de termos eléctricos de 50 litros  mas vendidos y con mejores reseñas de Amazon, para que tengas diferentes ofertas, si quieres conocer nuestros precios comunícate y te asesoramos en equipos e instalación.</p>",
-   "s": 4
+   "text": "Si quieres conocer nuestros precios comunícate y te asesoramos en equipos e instalación.",
+   "html": "<p>Si quieres conocer nuestros precios comunícate y te asesoramos en equipos e instalación.</p>",
+   "s": 4,
+   "cambio": "texto_cambiado"
   },
   {
    "type": "text",
    "text": "[raptienda asin=\"termo eléctrico 50, B01EMZWDTY, B07RRYMDFZ, B01N02XQ9G, B07FMX5RPV, B08DCCDDS7, B00M0F0RII, B007PS6ZBS, B011BXYM80, B06XKNN9V3, B08GYMXK39, B06ZYRFH3D, B06XTKS79X, B0799RFJVL, B06XNK4ZN5, B07L34Z55V, B01LX38DTX, B010FOAEJM\"]",
    "html": "<p>[raptienda asin=\"termo eléctrico 50, B01EMZWDTY, B07RRYMDFZ, B01N02XQ9G, B07FMX5RPV, B08DCCDDS7, B00M0F0RII, B007PS6ZBS, B011BXYM80, B06XKNN9V3, B08GYMXK39, B06ZYRFH3D, B06XTKS79X, B0799RFJVL, B06XNK4ZN5, B07L34Z55V, B01LX38DTX, B010FOAEJM\"]</p>",
    "s": 4,
-   "vivo_html": "<p>[raptienda asin=»termo eléctrico 50, B01EMZWDTY, B07RRYMDFZ, B01N02XQ9G, B07FMX5RPV, B08DCCDDS7, B00M0F0RII, B007PS6ZBS, B011BXYM80, B06XKNN9V3, B08GYMXK39, B06ZYRFH3D, B06XTKS79X, B0799RFJVL, B06XNK4ZN5, B07L34Z55V, B01LX38DTX, B010FOAEJM»]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "codigo_quitado"
   },
   {
    "type": "heading",
@@ -108,23 +113,28 @@
   },
   {
    "type": "text",
-   "text": "Si no quieres instalar un termo eléctrico, conoce estas novedades de calentadores eléctricos sin tanques",
-   "html": "<p>Si no quieres instalar un termo eléctrico, conoce estas novedades de calentadores eléctricos sin tanques</p>",
-   "s": 5
+   "text": "Si no quieres instalar un termo eléctrico, también hay calentadores eléctricos sin tanque. Llámanos o escríbenos por WhatsApp y te asesoramos.",
+   "html": "<p>Si no quieres instalar un termo eléctrico, también hay calentadores eléctricos sin tanque. Llámanos o escríbenos por WhatsApp y te asesoramos.</p>",
+   "s": 5,
+   "cambio": "texto_cambiado"
   },
   {
    "type": "text",
    "text": "[rap asin='B07K1C7CRG']",
    "html": "<p>[rap asin='B07K1C7CRG']</p>",
    "s": 6,
-   "vivo_html": "<p>[rap asin=&#8217;B07K1C7CRG&#8217;]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "codigo_quitado"
   },
   {
    "type": "text",
    "text": "[rap asin='B07MKHWLPK']",
    "html": "<p>[rap asin='B07MKHWLPK']</p>",
    "s": 6,
-   "vivo_html": "<p>[rap asin=&#8217;B07MKHWLPK&#8217;]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "codigo_quitado"
   },
   {
    "type": "heading",
@@ -341,7 +351,9 @@
    "type": "button",
    "text": "Reparacion Contactar",
    "size": "sm",
-   "s": 12
+   "s": 12,
+   "href": "/contacto/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -368,7 +380,9 @@
    "type": "button",
    "text": "Servicio tecnico contactar",
    "size": "sm",
-   "s": 13
+   "s": 13,
+   "href": "/contacto/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -395,7 +409,9 @@
    "type": "button",
    "text": "Mantenimiento Contactar",
    "size": "sm",
-   "s": 13
+   "s": 13,
+   "href": "/contacto/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -412,9 +428,10 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 15,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "heading",
@@ -437,16 +454,19 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 16,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "button",
    "text": "Por WhatsApp",
    "size": "sm",
-   "href": "whatsapp://send/?phone=34666171391&text",
-   "s": 16
+   "href": "https://wa.me/34666171391",
+   "s": 16,
+   "href_original": "whatsapp://send/?phone=34666171391&text",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
@@ -471,8 +491,10 @@
    "type": "button",
    "text": "LLAMAR AL INSTALADOR",
    "size": "sm",
-   "href": "tel: 666171391",
-   "s": 18
+   "href": "tel:+34666171391",
+   "s": 18,
+   "href_original": "tel: 666171391",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "image",

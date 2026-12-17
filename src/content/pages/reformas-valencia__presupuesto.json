@@ -61,9 +61,10 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 3,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "heading",
@@ -86,16 +87,19 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 4,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "button",
    "text": "Por WhatsApp",
    "size": "sm",
-   "href": "whatsapp://send/?phone=34666171391&text",
-   "s": 4
+   "href": "https://wa.me/34666171391",
+   "s": 4,
+   "href_original": "whatsapp://send/?phone=34666171391&text",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",

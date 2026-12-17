@@ -63,14 +63,17 @@
    "type": "button",
    "text": "Ver mas proyectos",
    "size": "sm",
-   "s": 3
+   "s": 3,
+   "href": "/proyectos/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 3,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "video",
@@ -198,14 +201,17 @@
    "type": "button",
    "text": "Ver mas proyectos",
    "size": "sm",
-   "s": 4
+   "s": 4,
+   "href": "/proyectos/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 4,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\"></p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "heading",
@@ -232,7 +238,9 @@
    "type": "button",
    "text": "Ver reforma integral",
    "size": "sm",
-   "s": 7
+   "s": 7,
+   "href": "/reformas/integrales-valencia/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -259,7 +267,9 @@
    "type": "button",
    "text": "Ver diseño y Proyectos",
    "size": "sm",
-   "s": 7
+   "s": 7,
+   "href": "/proyectos/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -284,9 +294,11 @@
   },
   {
    "type": "button",
-   "text": "Ver reforma de cocina",
+   "text": "Consultar reforma de cocina",
    "size": "sm",
-   "s": 7
+   "s": 7,
+   "href": "/contacto/",
+   "cambio": "texto_cambiado"
   },
   {
    "type": "heading",
@@ -365,9 +377,11 @@
   },
   {
    "type": "button",
-   "text": "Ver reforma de jardin",
+   "text": "Consultar reforma de jardín",
    "size": "sm",
-   "s": 8
+   "s": 8,
+   "href": "/contacto/",
+   "cambio": "texto_cambiado"
   },
   {
    "type": "heading",
@@ -474,9 +488,10 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 13,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "heading",
@@ -499,16 +514,19 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 14,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "button",
    "text": "Por WhatsApp",
    "size": "sm",
-   "href": "whatsapp://send/?phone=34666171391&text",
-   "s": 14
+   "href": "https://wa.me/34666171391",
+   "s": 14,
+   "href_original": "whatsapp://send/?phone=34666171391&text",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",

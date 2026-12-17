@@ -64,8 +64,10 @@
    "type": "button",
    "text": "LLAMAR AL INSTALADOR",
    "size": "sm",
-   "href": "tel: 666171391",
-   "s": 1
+   "href": "tel:+34666171391",
+   "s": 1,
+   "href_original": "tel: 666171391",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
@@ -195,30 +197,37 @@
   },
   {
    "type": "text",
-   "text": "Aquí te mostramos los equipos de aire acondicionado mas vendidos y con mejores reseñas de Amazon.. para que tengas diferentes ofertas de aire si quieres conocer nuestros precios comunícate y te asesoramos en equipos e instalación",
-   "html": "<p>Aquí te mostramos los equipos de aire acondicionado mas vendidos y con mejores reseñas de Amazon.. para que tengas diferentes ofertas de aire si quieres conocer nuestros precios comunícate y te asesoramos en equipos e instalación </p>",
-   "s": 5
+   "text": "Si quieres conocer nuestros precios comunícate y te asesoramos en equipos e instalación",
+   "html": "<p>Si quieres conocer nuestros precios comunícate y te asesoramos en equipos e instalación </p>",
+   "s": 5,
+   "cambio": "texto_cambiado"
   },
   {
    "type": "text",
    "text": "[raptienda asin='B07PDZSYCM, B08XQ7HLN8, B07992DBG3, B07QCQTFTS, B07YWV2N2N, B07M6RNYYS, B07L6CBRN5, B07SKHL5BZ, B086GXSRZD, B086GZX6XP, B084DRZK7Z, B01HS32ZHM, B08NPJ9Y3R, B08S783WBQ ']",
    "html": "<p>[raptienda asin='B07PDZSYCM, B08XQ7HLN8, B07992DBG3, B07QCQTFTS, B07YWV2N2N, B07M6RNYYS, B07L6CBRN5, B07SKHL5BZ, B086GXSRZD, B086GZX6XP, B084DRZK7Z, B01HS32ZHM, B08NPJ9Y3R, B08S783WBQ ']</p>",
    "s": 5,
-   "vivo_html": "<p>[raptienda asin=&#8217;B07PDZSYCM, B08XQ7HLN8, B07992DBG3, B07QCQTFTS, B07YWV2N2N, B07M6RNYYS, B07L6CBRN5, B07SKHL5BZ, B086GXSRZD, B086GZX6XP, B084DRZK7Z, B01HS32ZHM, B08NPJ9Y3R, B08S783WBQ &#8216;]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "codigo_quitado"
   },
   {
    "type": "text",
    "text": "[rap asin='B07CSTPZ6B']",
    "html": "<p>[rap asin='B07CSTPZ6B']</p>",
    "s": 6,
-   "vivo_html": "<p>[rap asin=&#8217;B07CSTPZ6B&#8217;]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "codigo_quitado"
   },
   {
    "type": "text",
    "text": "[rap asin='B085C38F6X']",
    "html": "<p>[rap asin='B085C38F6X']</p>",
    "s": 6,
-   "vivo_html": "<p>[rap asin=&#8217;B085C38F6X&#8217;]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "codigo_quitado"
   },
   {
    "type": "heading",
@@ -314,9 +323,10 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 13,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "heading",
@@ -339,16 +349,19 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 15,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "button",
    "text": "Por WhatsApp",
    "size": "sm",
-   "href": "whatsapp://send/?phone=34666171391&text",
-   "s": 15
+   "href": "https://wa.me/34666171391",
+   "s": 15,
+   "href_original": "whatsapp://send/?phone=34666171391&text",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
@@ -409,7 +422,9 @@
    "type": "button",
    "text": "Mantenimiento Contactar",
    "size": "sm",
-   "s": 18
+   "s": 18,
+   "href": "/servicio-tecnico/de-aire-acondicionado-valencia/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -436,7 +451,9 @@
    "type": "button",
    "text": "Reparacion Contactar",
    "size": "sm",
-   "s": 20
+   "s": 20,
+   "href": "/servicio-tecnico/de-aire-acondicionado-valencia/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -469,14 +486,19 @@
    "type": "heading",
    "tag": "p",
    "text": "Nuestros ServicioS",
-   "s": 21
+   "s": 21,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "codigo_quitado"
   },
   {
    "type": "heading",
    "tag": "p",
    "text": "[pt_view id=\"e0a0e749ti\"]",
    "s": 22,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">[pt_view id=\"e0a0e749ti\"]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "codigo_quitado"
   },
   {
    "type": "heading",
@@ -514,14 +536,19 @@
    "type": "heading",
    "tag": "p",
    "text": "Nuestros Servicios",
-   "s": 24
+   "s": 24,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "codigo_quitado"
   },
   {
    "type": "heading",
    "tag": "p",
    "text": "[pt_view id=\"e0a0e749ti\"]",
    "s": 25,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">[pt_view id=\"e0a0e749ti\"]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "codigo_quitado"
   },
   {
    "type": "heading",

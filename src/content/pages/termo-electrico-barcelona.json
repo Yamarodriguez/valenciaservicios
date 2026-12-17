@@ -272,7 +272,9 @@
    "type": "button",
    "text": "Reparacion Contactar",
    "size": "sm",
-   "s": 7
+   "s": 7,
+   "href": "/contacto/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -299,7 +301,9 @@
    "type": "button",
    "text": "Servicio tecnico contactar",
    "size": "sm",
-   "s": 8
+   "s": 8,
+   "href": "/contacto/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -326,7 +330,9 @@
    "type": "button",
    "text": "Mantenimiento Contactar",
    "size": "sm",
-   "s": 8
+   "s": 8,
+   "href": "/contacto/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -343,9 +349,10 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 9,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "heading",
@@ -368,16 +375,19 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 10,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "button",
    "text": "Por WhatsApp",
    "size": "sm",
-   "href": "whatsapp://send/?phone=34666171391&text",
-   "s": 10
+   "href": "https://wa.me/34666171391",
+   "s": 10,
+   "href_original": "whatsapp://send/?phone=34666171391&text",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
@@ -402,8 +412,10 @@
    "type": "button",
    "text": "LLAMAR AL INSTALADOR",
    "size": "sm",
-   "href": "tel: 666171391",
-   "s": 12
+   "href": "tel:+34666171391",
+   "s": 12,
+   "href_original": "tel: 666171391",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "image",

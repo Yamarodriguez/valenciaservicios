@@ -23,7 +23,7 @@ const fotosGaleria = (b?.images ?? []).filter((g: any) => existe(g.src));
 // Formularios de Contact Form 7 copiados de la web viva: envían con Netlify Forms (Fase 5, src/lib/formularios.ts)
 const vivo = b?.vivo_html !== undefined ? formularioNetlify(htmlVivo(b.vivo_html)) : undefined;
 ---
-<div class={clase} data-id={n.id} data-element_type="widget" data-widget_type={`${n.wt}.default`}>
+<div class={clase} data-id={n.id} data-element_type="widget" data-widget_type={`${n.wt}.default`} data-quitado={b?.oculto ? '' : undefined}>
   <div class="elementor-widget-container">
     {vivo !== undefined ? <Fragment set:html={vivo} /> : (
       <>

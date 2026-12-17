@@ -181,8 +181,10 @@
    "type": "button",
    "text": "LLAMAR AL INSTALADOR",
    "size": "sm",
-   "href": "tel: 666171391",
-   "s": 5
+   "href": "tel:+34666171391",
+   "s": 5,
+   "href_original": "tel: 666171391",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "toggle",
@@ -264,9 +266,10 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 11,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "heading",
@@ -289,16 +292,19 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 13,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "button",
    "text": "Por WhatsApp",
    "size": "sm",
-   "href": "whatsapp://send/?phone=34666171391&text",
-   "s": 13
+   "href": "https://wa.me/34666171391",
+   "s": 13,
+   "href_original": "whatsapp://send/?phone=34666171391&text",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",
@@ -421,14 +427,19 @@
    "type": "heading",
    "tag": "p",
    "text": "Nuestros ServicioS",
-   "s": 19
+   "s": 19,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "codigo_quitado"
   },
   {
    "type": "heading",
    "tag": "p",
    "text": "[pt_view id=\"e0a0e749ti\"]",
    "s": 20,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">[pt_view id=\"e0a0e749ti\"]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "codigo_quitado"
   },
   {
    "type": "heading",
@@ -466,14 +477,19 @@
    "type": "heading",
    "tag": "p",
    "text": "Nuestros Servicios",
-   "s": 22
+   "s": 22,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "codigo_quitado"
   },
   {
    "type": "heading",
    "tag": "p",
    "text": "[pt_view id=\"e0a0e749ti\"]",
    "s": 23,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">[pt_view id=\"e0a0e749ti\"]</p>"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "codigo_quitado"
   },
   {
    "type": "heading",

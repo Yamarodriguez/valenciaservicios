@@ -39,8 +39,10 @@
    "type": "button",
    "text": "LLAMAR ASESOR",
    "size": "sm",
-   "href": "tel: 666171391",
-   "s": 1
+   "href": "tel:+34666171391",
+   "s": 1,
+   "href_original": "tel: 666171391",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "button",
@@ -65,7 +67,9 @@
    "type": "html",
    "html": "[wpas_products keywords=kits-placas-solares]",
    "s": 4,
-   "vivo_html": "[wpas_products keywords=kits-placas-solares]"
+   "vivo_html": "",
+   "oculto": true,
+   "cambio": "codigo_quitado"
   },
   {
    "type": "image",
@@ -193,7 +197,9 @@
    "type": "button",
    "text": "Instalacion aire acondicionado",
    "size": "sm",
-   "s": 9
+   "s": 9,
+   "href": "/instalacion/aire-acondicionado-valencia/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -220,7 +226,9 @@
    "type": "button",
    "text": "Reparacion Contactar",
    "size": "sm",
-   "s": 9
+   "s": 9,
+   "href": "/contacto/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -247,7 +255,9 @@
    "type": "button",
    "text": "Servicio tecnico contactar",
    "size": "sm",
-   "s": 10
+   "s": 10,
+   "href": "/contacto/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -274,7 +284,9 @@
    "type": "button",
    "text": "Mantenimiento Contactar",
    "size": "sm",
-   "s": 10
+   "s": 10,
+   "href": "/contacto/",
+   "cambio": "boton_sin_destino"
   },
   {
    "type": "heading",
@@ -321,9 +333,10 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 14,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "heading",
@@ -346,16 +359,19 @@
   {
    "type": "heading",
    "tag": "p",
-   "text": "[popup_anything id=\"5448\"]",
+   "text": "Contacta con nosotros",
    "s": 16,
-   "vivo_html": "<p class=\"elementor-heading-title elementor-size-default\">\t</p>"
+   "href": "/contacto/",
+   "cambio": "emergente"
   },
   {
    "type": "button",
    "text": "Por WhatsApp",
    "size": "sm",
-   "href": "whatsapp://send/?phone=34666171391&text",
-   "s": 16
+   "href": "https://wa.me/34666171391",
+   "s": 16,
+   "href_original": "whatsapp://send/?phone=34666171391&text",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",

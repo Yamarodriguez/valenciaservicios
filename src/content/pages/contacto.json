@@ -34,8 +34,10 @@
    "type": "button",
    "text": "ASESORAMIENTO TELEFÓNICO AQUÍ!",
    "size": "sm",
-   "href": "tel: 666171391",
-   "s": 1
+   "href": "tel:+34666171391",
+   "s": 1,
+   "href_original": "tel: 666171391",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",

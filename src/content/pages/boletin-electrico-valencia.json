@@ -66,8 +66,10 @@
    "type": "button",
    "text": "LLAMAR ASESOR",
    "size": "sm",
-   "href": "tel: 666171391",
-   "s": 4
+   "href": "tel:+34666171391",
+   "s": 4,
+   "href_original": "tel: 666171391",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "button",
