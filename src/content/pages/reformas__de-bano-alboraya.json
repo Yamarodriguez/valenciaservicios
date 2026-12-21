@@ -42,9 +42,10 @@
   },
   {
    "type": "text",
-   "text": "El confort del baño es importante para disfrutar de tu lugar. Por ello, las reformas de baños en alboraya suponen una gran decisión, que no solo se dirige a mejorar la estética del espacio, sino de la calidad, durabilidad y de las propias necesidades de la vivienda. Las fachadas ventiladas que aíslan térmica y acusticamente, suelo antideslizante, un revestimiento que perdure el color son ventajas que se cuentan con una reforma inteligente y eficaz. Rehabilitar la casa con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma integral lo haria entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
-   "html": "<p><strong>El confort del baño es importante</strong> para disfrutar de tu lugar. Por ello, las <strong>reformas de baños en alboraya</strong> suponen una gran decisión, que no solo se dirige a<strong> mejorar la estética</strong> del espacio, sino de la<strong> calidad, durabilidad</strong> y de las propias necesidades de la vivienda. Las fachadas ventiladas que aíslan térmica y acusticamente, suelo antideslizante, un revestimiento que perdure el color son <strong>ventajas</strong> que se cuentan con una <strong>reforma inteligente y eficaz</strong>. </p><p><strong>Rehabilitar</strong> la casa con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una <strong>reforma integral lo haria entre un 15% y un 30%</strong>, tomando en cuenta los diferentes casos.</p>",
-   "s": 2
+   "text": "El confort del baño es importante para disfrutar de tu lugar. Por ello, las reformas de baños en alboraya suponen una gran decisión, que no solo se dirige a mejorar la estética del espacio, sino de la calidad, durabilidad y de las propias necesidades de la vivienda. Las fachadas ventiladas que aíslan térmica y acusticamente, suelo antideslizante, un revestimiento que perdure el color son ventajas que se cuentan con una reforma inteligente y eficaz.",
+   "html": "<p><strong>El confort del baño es importante</strong> para disfrutar de tu lugar. Por ello, las <strong>reformas de baños en alboraya</strong> suponen una gran decisión, que no solo se dirige a<strong> mejorar la estética</strong> del espacio, sino de la<strong> calidad, durabilidad</strong> y de las propias necesidades de la vivienda. Las fachadas ventiladas que aíslan térmica y acusticamente, suelo antideslizante, un revestimiento que perdure el color son <strong>ventajas</strong> que se cuentan con una <strong>reforma inteligente y eficaz</strong>. </p>",
+   "s": 2,
+   "cambio": "texto_cambiado"
   },
   {
    "type": "image",

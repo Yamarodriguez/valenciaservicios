@@ -348,8 +348,10 @@
    "type": "button",
    "text": "Presupuestos Pintura",
    "size": "sm",
-   "href": "/presupuesto/de-pintura/",
-   "s": 11
+   "href": "/pintor-valencia/",
+   "s": 11,
+   "href_original": "/presupuesto/de-pintura/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "heading",

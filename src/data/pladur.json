@@ -1,0 +1,642 @@
+{
+ "_nota": "Página /pladur-valencia/ rehecha (Yama, 17-12-2026: «Sí, empieza», informes/pladur-escayola.md, 6 A). La pinta src/components/Oficio.astro, con el interruptor diseno.json → pladur_nuevo. Lo que se dice de la empresa sale de la página de siempre (servicios, visita y presupuesto gratis, garantía, diseño 3D, clientes, zona) y de site.json; los precios y plazos son de mercado, con su fuente, y el permiso, del Ayuntamiento de València, consultados el 17-12-2026. Quitado «Ahorre hasta un 40 %»: nada lo respalda. Fotos: de la propia web; el texto de cada una dice lo que se ve, no que sea un trabajo nuestro.",
+ "oficio": {
+  "nombre": "pladur",
+  "interruptores": {
+   "principal": "pladur_nuevo"
+  },
+  "fecha": "pladur",
+  "servicio": "Instalación de pladur",
+  "zona_enlace": "Pladur en"
+ },
+ "slug": "pladur-valencia",
+ "fuentes": [
+  {
+   "id": "habitissimo-pladur",
+   "nombre": "Habitissimo, guía de precios del pladur, con Valencia (19-11-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/pladur"
+  },
+  {
+   "id": "habitissimo-tabique",
+   "nombre": "Habitissimo, «¿Cuánto cuesta hacer una pared o tabique de yeso laminado?» (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/pared-pladur"
+  },
+  {
+   "id": "habitissimo-techo",
+   "nombre": "Habitissimo, «¿Cuánto cuesta poner un falso techo de cartón yeso?» (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/falso-techo-pladur"
+  },
+  {
+   "id": "cronoshare-tabique",
+   "nombre": "Cronoshare, «¿Cuánto cuesta hacer una pared o tabique con pladur?» (10-01-2026)",
+   "url": "https://www.cronoshare.com/blog/cuanto-cuesta-dividir-con-pladur/"
+  },
+  {
+   "id": "cronoshare-trasdosado",
+   "nombre": "Cronoshare, «¿Cuánto cuesta poner trasdosados?» (08-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/poner-trasdosados"
+  },
+  {
+   "id": "ayto-obras",
+   "nombre": "Ayuntamiento de València, ficha UR.LC.140: declaración responsable de obras (consultada el 17-12-2026)",
+   "url": "https://sede.valencia.es/sede/registro/procedimiento/UR.LC.140?lang=1"
+  }
+ ],
+ "hero": {
+  "h1": "Pladur en Valencia: techos, tabiques y paredes",
+  "entrada": "Somos instaladores de pladur en Valencia. Hacemos tabiques, falsos techos, forrado de paredes con aislamiento, estanterías y muebles de pladur en viviendas, oficinas y locales. Visita y presupuesto gratis y sin compromiso, con garantía en los trabajos de pladur.",
+  "foto": "/img/2021/08/Pladur.jpg",
+  "alt": "Salón en obras con falso techo de focos empotrados, medio tabique y una pared con huecos"
+ },
+ "sellos": [
+  {
+   "fuerte": "Gratis",
+   "texto": "la visita y el presupuesto"
+  },
+  {
+   "fuerte": "Garantía",
+   "texto": "en los trabajos de pladur"
+  },
+  {
+   "fuerte": "Diseño 3D",
+   "texto": "antes de empezar"
+  },
+  {
+   "fuerte": "24 h",
+   "texto": "de lunes a domingo"
+  }
+ ],
+ "resumen": {
+  "titulo": "Pladur en Valencia: lo esencial",
+  "puntos": [
+   "En Valencia, un tabique de pladur cuesta desde 25 €/m²; con lana de roca o placa antihumedad, más de 40 €/m².",
+   "Un techo de pladur en Valencia, de 30 a 50 €/m², según la iluminación.",
+   "Forrar una pared con pladur, de 16 a 30 €/m²; con lana de roca, de 25 a 40 €/m².",
+   "Un tabique se monta en 1 o 2 días.",
+   "Con nosotros, la visita y el presupuesto son gratis y sin compromiso."
+  ],
+  "nota": "Precios de mercado consultados el 17-12-2026. Tu precio final depende del trabajo: te lo damos después de verlo.",
+  "fuentes": [
+   "habitissimo-pladur",
+   "habitissimo-tabique",
+   "cronoshare-trasdosado"
+  ]
+ },
+ "precios": {
+  "titulo": "Precio del pladur en Valencia por m²",
+  "intro": "Precios medios de mercado, ya instalado. No son una tarifa cerrada: para darte un precio final vamos a ver el trabajo, gratis y sin compromiso.",
+  "columnas": [
+   "Trabajo",
+   "Detalle",
+   "Precio"
+  ],
+  "filas": [
+   {
+    "t": "Tabique de pladur en Valencia",
+    "d": "Sencillo",
+    "p": "desde 25 €/m²"
+   },
+   {
+    "t": "Tabique con aislamiento",
+    "d": "Con lana de roca o placa antihumedad",
+    "p": "más de 40 €/m²"
+   },
+   {
+    "t": "Techo de pladur en Valencia",
+    "d": "Según la iluminación",
+    "p": "30 – 50 €/m²"
+   },
+   {
+    "t": "Forrar una pared (trasdosado)",
+    "d": "Sin aislante",
+    "p": "16 – 30 €/m²"
+   },
+   {
+    "t": "Forrar una pared con lana de roca",
+    "d": "Para aislar",
+    "p": "25 – 40 €/m²"
+   },
+   {
+    "t": "Techo desmontable",
+    "d": "Con placas que se quitan",
+    "p": "20 – 45 €/m²"
+   }
+  ],
+  "nota_filas": "En Valencia, los trabajos de pladur suelen costar entre 300 y 3.000 € (Habitissimo, 19-11-2026). En el resto de España, un tabique va de 25 a 40 €/m² (Cronoshare). Al comparar presupuestos, pregunta siempre si llevan el IVA.",
+  "listas": [
+   {
+    "titulo": "Precio de un tabique de pladur",
+    "filas": [
+     {
+      "concepto": "5 m²",
+      "precio": "110 €"
+     },
+     {
+      "concepto": "10 m²",
+      "precio": "210 €"
+     },
+     {
+      "concepto": "9 m² con aislamiento",
+      "precio": "300 €"
+     },
+     {
+      "concepto": "11 m² con placa antihumedad",
+      "precio": "385 €"
+     },
+     {
+      "concepto": "5,5 × 3 m con puerta corredera",
+      "precio": "700 €"
+     },
+     {
+      "concepto": "Pared para un vestidor (2,7 × 2,4 m)",
+      "precio": "300 €"
+     }
+    ]
+   },
+   {
+    "titulo": "Precio de un techo de pladur",
+    "filas": [
+     {
+      "concepto": "Baño pequeño",
+      "precio": "450 €"
+     },
+     {
+      "concepto": "Salón de 35 m² con focos",
+      "precio": "1.000 €"
+     },
+     {
+      "concepto": "Piso de 70 m², sin aislante",
+      "precio": "2.500 €"
+     },
+     {
+      "concepto": "Piso de 70 m², con aislante",
+      "precio": "3.000 €"
+     },
+     {
+      "concepto": "Local de 80 m², desmontable",
+      "precio": "1.500 €"
+     }
+    ]
+   },
+   {
+    "titulo": "Puertas, muebles y extras",
+    "filas": [
+     {
+      "concepto": "Poner una puerta en el tabique",
+      "precio": "120 – 300 €"
+     },
+     {
+      "concepto": "Ventana interior",
+      "precio": "200 – 240 €"
+     },
+     {
+      "concepto": "Baldas en Valencia, por metro",
+      "precio": "35 – 40 €"
+     },
+     {
+      "concepto": "Estantería de 1 × 2 m",
+      "precio": "unos 500 €"
+     },
+     {
+      "concepto": "Armario a medida",
+      "precio": "600 – 1.000 €"
+     },
+     {
+      "concepto": "Mueble de televisión con estantería",
+      "precio": "600 – 800 €"
+     }
+    ]
+   }
+  ],
+  "enlaces": [
+   {
+    "texto": "Escayola en Valencia: precio por m²",
+    "url": "/escayolistas-valencia/"
+   },
+   {
+    "texto": "Precio de pintar por m²",
+    "url": "/precio-pintar-metro-cuadrado/"
+   }
+  ],
+  "fuentes": [
+   "habitissimo-pladur",
+   "habitissimo-tabique",
+   "habitissimo-techo",
+   "cronoshare-tabique",
+   "cronoshare-trasdosado"
+  ]
+ },
+ "tablas": [
+  {
+   "id": "placas",
+   "titulo": "Qué placa de pladur necesitas: baño, cocina, ruido o peso",
+   "intro": "No todas las placas son iguales, y se distinguen por el color. En cada habitación conviene una.",
+   "columnas": [
+    "Placa",
+    "Color",
+    "Para qué sirve",
+    "Precio de la pared"
+   ],
+   "filas": [
+    [
+     "Normal",
+     "Gris o blanca",
+     "Tabiques interiores y decoración",
+     "unos 20 €/m²"
+    ],
+    [
+     "Antihumedad",
+     "Verde",
+     "Baños, cocinas y vestuarios",
+     "unos 40 €/m²"
+    ],
+    [
+     "Contra el fuego",
+     "Rosa",
+     "Cocinas y paredes de chimeneas",
+     "unos 40 €/m²"
+    ],
+    [
+     "Contra el ruido",
+     "Azul",
+     "Dormitorios, zonas de estudio y restaurantes",
+     "unos 50 €/m²"
+    ],
+    [
+     "Reforzada",
+     "Amarilla",
+     "Sitios con mucho paso, locales y paredes donde se cuelga peso",
+     "50 – 60 €/m²"
+    ]
+   ],
+   "nota": "Precios medios según Habitissimo. En la visita te decimos qué placa pide cada habitación.",
+   "fuentes": [
+    "habitissimo-tabique",
+    "habitissimo-pladur"
+   ],
+   "claro": true
+  },
+  {
+   "id": "pladur-o-ladrillo",
+   "titulo": "Tabique de pladur o de ladrillo: cuál conviene",
+   "intro": "Para dividir una habitación, el pladur es más rápido y limpio. El ladrillo es más resistente y el material cuesta menos.",
+   "columnas": [
+    "",
+    "Pladur",
+    "Ladrillo"
+   ],
+   "filas": [
+    [
+     "Tiempo",
+     "Rápido: 1 o 2 días",
+     "Más lento"
+    ],
+    [
+     "Suciedad",
+     "Poca",
+     "Más escombros y suciedad"
+    ],
+    [
+     "Acabado",
+     "Liso",
+     "Hay que cubrirlo de yeso después"
+    ],
+    [
+     "Cables y tuberías",
+     "Van por dentro del tabique",
+     "Hay que abrir rozas"
+    ],
+    [
+     "Resistencia",
+     "Menor; para colgar peso, placa reforzada",
+     "Mayor"
+    ],
+    [
+     "Precio",
+     "El material es más caro, pero lleva menos horas",
+     "El material es más barato, pero lleva más horas"
+    ]
+   ],
+   "nota": "Para un techo, la duda suele ser otra: escayola o pladur.",
+   "enlace": {
+    "texto": "Comparar escayola y pladur",
+    "url": "/escayolistas-valencia/"
+   },
+   "fuentes": [
+    "cronoshare-tabique",
+    "habitissimo-tabique"
+   ]
+  }
+ ],
+ "incluye": {
+  "titulo": "Presupuesto de pladur: qué mirar",
+  "intro": "Dos presupuestos de pladur con los mismos metros pueden ser muy distintos. Mira estas cosas antes de comparar el precio.",
+  "si_titulo": "Qué tiene que decir",
+  "si": [
+   "El tipo de placa y su grosor (13, 15 o 18 mm).",
+   "La estructura metálica.",
+   "El aislamiento, si lo lleva.",
+   "El acabado: con pintura o sin ella.",
+   "Las puertas, ventanas o estanterías."
+  ],
+  "no_titulo": "Lo que sube el precio",
+  "no": [
+   "Una puerta o una ventana: de un 10 a un 30 % más.",
+   "La placa contra el agua o el fuego: alrededor de un 50 % más que la normal.",
+   "El aislamiento: alrededor de un 30 % más de material.",
+   "Una placa más gruesa: de un 5 a un 10 % más.",
+   "La pintura."
+  ],
+  "fuentes": [
+   "habitissimo-tabique",
+   "cronoshare-tabique"
+  ]
+ },
+ "factores": {
+  "titulo": "¿Qué influye en el precio del pladur?",
+  "lista": [
+   {
+    "titulo": "Los metros",
+    "texto": "Los tabiques y los techos se calculan por metro cuadrado."
+   },
+   {
+    "titulo": "La placa",
+    "texto": "Normal, antihumedad, contra el fuego, contra el ruido o reforzada."
+   },
+   {
+    "titulo": "El aislamiento",
+    "texto": "Lana de roca, fibra de vidrio o poliestireno."
+   },
+   {
+    "titulo": "La estructura",
+    "texto": "El tipo de perfiles metálicos que sujetan las placas."
+   },
+   {
+    "titulo": "Las luces y las puertas",
+    "texto": "Los focos, la luz indirecta y las puertas llevan más trabajo."
+   }
+  ],
+  "fuentes": [
+   "cronoshare-tabique",
+   "habitissimo-tabique",
+   "habitissimo-techo"
+  ]
+ },
+ "plazos": {
+  "titulo": "¿Cuánto se tarda en poner pladur?",
+  "filas": [
+   {
+    "que": "Hacer un tabique",
+    "plazo": "1 o 2 días"
+   },
+   {
+    "que": "Poner un falso techo",
+    "plazo": "1 día"
+   },
+   {
+    "que": "Montar la estructura de un tabique",
+    "plazo": "30 – 40 minutos por m²"
+   },
+   {
+    "que": "Secado de la pasta de las juntas",
+    "plazo": "12 – 48 horas"
+   }
+  ],
+  "nota": "Son plazos de mercado para un trabajo normal. Te decimos los tuyos en el presupuesto, después de verlo.",
+  "fuentes": [
+   "habitissimo-tabique",
+   "habitissimo-techo",
+   "cronoshare-tabique"
+  ]
+ },
+ "consejo": {
+  "titulo": "¿Hace falta permiso para un tabique de pladur en Valencia?",
+  "texto": "En la ciudad de València, las obras que cambian la distribución se tramitan con una declaración responsable en el Ayuntamiento. Se presenta y se paga antes de empezar.",
+  "lista": [
+   "Lleva una memoria técnica firmada por un técnico competente.",
+   "La tasa es de 140,90 € en obras de hasta 6.010,12 €, y de 253,54 € hasta 30.050,61 €.",
+   "Se paga también el impuesto de obras (ICIO).",
+   "En otros pueblos, pregunta en su ayuntamiento antes de empezar."
+  ],
+  "fuentes": [
+   "ayto-obras"
+  ]
+ },
+ "servicios": {
+  "titulo": "Servicios de pladur en Valencia",
+  "intro": "Realizamos cualquier tipo de trabajo con pladur, en viviendas, oficinas y locales.",
+  "items": [
+   {
+    "id": "tabiques",
+    "etiqueta": "Tabiques",
+    "titulo": "Tabiques y paredes de pladur",
+    "foto": "/img/2021/08/Pladur-1024x1024.jpg",
+    "alt": "Salón en obras con medio tabique y una pared con huecos",
+    "texto": "Para sacar una habitación más, separar la cocina o hacer un vestidor. Desde 25 €/m².",
+    "boton": "Ver los precios",
+    "url": "#precios",
+    "mas": "¿Pladur o ladrillo?",
+    "mas_url": "#pladur-o-ladrillo"
+   },
+   {
+    "id": "techos",
+    "etiqueta": "Techos",
+    "titulo": "Techos de pladur en Valencia",
+    "foto": "/img/2020/07/empresa-de-reformas-en-alboraya.jpg",
+    "alt": "Diseño en 3D de un salón con falso techo y focos",
+    "texto": "Falsos techos continuos para tapar cables y conductos, aislar o poner focos. De 30 a 50 €/m².",
+    "boton": "Ver los precios",
+    "url": "#precios",
+    "mas": "Techos de escayola",
+    "mas_url": "/escayolistas-valencia/"
+   },
+   {
+    "id": "aislamiento",
+    "etiqueta": "Aislamiento",
+    "titulo": "Aislamiento con pladur",
+    "foto": "/img/2020/10/DORMITORIO-768x435.jpg",
+    "alt": "Diseño en 3D de un dormitorio blanco con el techo liso",
+    "texto": "Forramos paredes y techos con aislante por dentro, contra el frío, el calor y el ruido.",
+    "boton": "Ver las placas",
+    "url": "#placas"
+   },
+   {
+    "id": "luz",
+    "etiqueta": "Iluminación",
+    "titulo": "Luz indirecta y focos en el techo",
+    "foto": "/img/2021/09/Instalar-led.jpg",
+    "alt": "Salón con luz LED azul escondida en el borde del falso techo",
+    "texto": "Techos a dos alturas con la luz escondida en el borde, y focos empotrados.",
+    "boton": "Pide presupuesto",
+    "url": "/contacto/",
+    "mas": "Instalar luces LED",
+    "mas_url": "/instalar-led/"
+   },
+   {
+    "id": "desmontables",
+    "etiqueta": "Oficinas",
+    "titulo": "Techos desmontables",
+    "foto": "/img/2020/10/pintor-para-empresas.jpg",
+    "alt": "Despacho con focos en el techo y una librería",
+    "texto": "Las placas se quitan para llegar a los cables y las tuberías sin romper el techo. Muy usados en oficinas y comercios.",
+    "boton": "Ver los precios",
+    "url": "#precios"
+   },
+   {
+    "id": "muebles",
+    "etiqueta": "A medida",
+    "titulo": "Estanterías y muebles de pladur",
+    "foto": "/img/2020/09/Disenos-increibles-valencia.jpg",
+    "alt": "Habitación infantil con tres hornacinas iluminadas en la pared",
+    "texto": "Estanterías, hornacinas, armarios y muebles de televisión a la medida de tu pared.",
+    "boton": "Ver los precios",
+    "url": "#precios"
+   }
+  ]
+ },
+ "clientes": {
+  "titulo": "Empresa de pladur para particulares, empresas y comunidades",
+  "lista": [
+   {
+    "titulo": "Particulares",
+    "texto": "Tabiques, techos y muebles de pladur en tu piso, casa o chalet.",
+    "foto": "/img/2020/10/PINTURA-HABITACION-3D-768x432.jpeg",
+    "alt": "Diseño en 3D de una habitación con armario empotrado"
+   },
+   {
+    "titulo": "Empresas",
+    "texto": "Oficinas, tiendas, locales de todos los sectores y centros comerciales.",
+    "foto": "/img/2020/10/pintor-para-empresas.jpg",
+    "alt": "Despacho con una librería en la pared y focos en el techo"
+   },
+   {
+    "titulo": "Comunidades de vecinos",
+    "texto": "Trabajos en comunidades de vecinos.",
+    "foto": "/img/2020/10/pinotr-comunidades-de-vecinos.jpg",
+    "alt": "Escalera y botes de pintura en una habitación vacía"
+   },
+   {
+    "titulo": "Reformas y obra nueva",
+    "texto": "Proyectos completos o parciales en viviendas, chalets y todo tipo de inmuebles.",
+    "foto": "/img/2020/10/remodelaciones-remoformas-proyectos.jpg",
+    "alt": "Planos y casco de obra de un proyecto de reforma"
+   }
+  ]
+ },
+ "diseno": {
+  "titulo": "Tu obra de pladur en 3D, antes de empezar",
+  "texto": "Diseñamos tu idea en 3D antes de empezar: así ves cómo quedará la habitación, el techo o el mueble y decides con el resultado delante. Trabajamos desde el principio con nuestros profesionales del diseño.",
+  "fotos": [
+   {
+    "src": "/img/2020/10/diseno-cocina-living-768x435.jpg",
+    "alt": "Diseño en 3D de un salón con el techo a dos alturas"
+   },
+   {
+    "src": "/img/2020/10/DORMITORIO-768x435.jpg",
+    "alt": "Diseño en 3D de un dormitorio blanco con el techo liso"
+   },
+   {
+    "src": "/img/2020/10/render-local-comercial-proyecto-768x432.jpeg",
+    "alt": "Diseño en 3D de un local comercial con focos en el techo"
+   }
+  ]
+ },
+ "pasos": {
+  "titulo": "Instaladores de pladur en Valencia: cómo trabajamos",
+  "lista": [
+   {
+    "titulo": "Nos cuentas tu idea",
+    "texto": "Por teléfono o por WhatsApp, de lunes a domingo, las 24 horas."
+   },
+   {
+    "titulo": "Visita gratis",
+    "texto": "Vamos a tu casa o local sin coste para ver el trabajo."
+   },
+   {
+    "titulo": "Presupuesto detallado",
+    "texto": "Gratis y sin compromiso."
+   },
+   {
+    "titulo": "Trabajamos con garantía",
+    "texto": "Servicio limpio, serio y rápido, con garantía en los trabajos de pladur."
+   }
+  ]
+ },
+ "zonas": {
+  "titulo": "Pladur en Valencia y alrededores",
+  "intro": "Trabajamos en Valencia y en toda la Comunidad Valenciana. Dinos dónde está tu casa o tu local y vamos a verlo gratis.",
+  "grupos": []
+ },
+ "otros": {
+  "titulo": "Reformas con pladur en Valencia y otros servicios",
+  "enlaces": [
+   {
+    "texto": "Escayolista",
+    "url": "/escayolistas-valencia/"
+   },
+   {
+    "texto": "Pintor",
+    "url": "/pintor-valencia/"
+   },
+   {
+    "texto": "Reformas integrales",
+    "url": "/reformas/integrales-valencia/"
+   },
+   {
+    "texto": "Reformas de baño",
+    "url": "/reformas/de-bano-valencia/"
+   },
+   {
+    "texto": "Reformas de pisos",
+    "url": "/reformas/de-piso-valencia/"
+   },
+   {
+    "texto": "Quitar gotelé",
+    "url": "/alisar-gotele-valencia/"
+   },
+   {
+    "texto": "Instalar luces LED",
+    "url": "/instalar-led/"
+   }
+  ]
+ },
+ "preguntas_titulo": "Preguntas frecuentes sobre pladur en Valencia",
+ "preguntas": [
+  {
+   "pregunta": "¿Cuánto cuesta el metro cuadrado de pladur en Valencia?",
+   "respuesta": "Un tabique, desde 25 €/m², y más de 40 €/m² con lana de roca o placa antihumedad. Un techo, de 30 a 50 €/m², según la iluminación. Son precios de mercado de Habitissimo para Valencia (19-11-2026); te damos el tuyo gratis después de verlo."
+  },
+  {
+   "pregunta": "¿Cuánto cuesta dividir una habitación con pladur?",
+   "respuesta": "Depende de los metros: un tabique sencillo de 10 m² ronda los 210 €, y uno de 5,5 × 3 m con puerta corredera, unos 700 €. Poner una puerta suma de 120 a 300 €."
+  },
+  {
+   "pregunta": "¿Cuánto se tarda en hacer un tabique de pladur?",
+   "respuesta": "De 1 a 2 días, según Habitissimo. La pasta de las juntas tarda en secar de 12 a 48 horas."
+  },
+  {
+   "pregunta": "¿Qué pladur se pone en un baño?",
+   "respuesta": "La placa antihumedad, que es la verde. Cuesta más que la normal, pero aguanta el agua y la humedad. También se usa en cocinas."
+  },
+  {
+   "pregunta": "¿El pladur aísla del ruido?",
+   "respuesta": "Sí, si se elige bien. Hay una placa pensada para el ruido, la azul. Lo más eficaz es forrar la pared con pladur y lana de roca por dentro, que cuesta de 25 a 40 €/m²."
+  },
+  {
+   "pregunta": "¿Se puede colgar peso en una pared de pladur?",
+   "respuesta": "Sí, si se prepara. Para estanterías y muebles pesados conviene una placa reforzada. Dinos antes de empezar qué vas a colgar y dónde."
+  },
+  {
+   "pregunta": "¿Hace falta permiso para poner un tabique de pladur?",
+   "respuesta": "En la ciudad de València, las obras que cambian la distribución se tramitan con una declaración responsable en el Ayuntamiento, con una memoria firmada por un técnico. La tasa es de 140,90 € en obras de hasta 6.010,12 €, más el impuesto de obras. En otros pueblos, pregunta en su ayuntamiento."
+  },
+  {
+   "pregunta": "¿La visita y el presupuesto son gratis?",
+   "respuesta": "Sí. Vamos a ver tu casa o tu local sin coste y te damos un presupuesto detallado, gratis y sin compromiso. Llámanos o escríbenos por WhatsApp, de lunes a domingo, las 24 horas."
+  }
+ ],
+ "presupuesto": {
+  "titulo": "Presupuesto de pladur gratis en Valencia",
+  "texto": "Cuéntanos qué tabique, techo o mueble necesitas y te damos un presupuesto detallado, gratis y sin compromiso. De lunes a domingo, las 24 horas."
+ }
+}

@@ -42,9 +42,10 @@
   },
   {
    "type": "text",
-   "text": "El confort dentro de la viviendas es importante para disfrutar de tu lugar. Por ello, las reformas en Alcácer suponen una gran decisión, que no solo se dirige a mejorar la estética del piso y del espacio, sino de la calidad, durabilidad del piso y de las propias necesidades de la vivienda. Las fachadas ventiladas que aíslan térmica y acusticamente, suelo antideslizante, un revestimiento que perdure el color son ventajas que se cuentan con una reforma inteligente y eficaz en Alcácer Una reforma en Alcácer con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma Alcácer lo haría entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
-   "html": "<p><strong>El confort dentro de la viviendas es importante</strong> para disfrutar de tu lugar. Por ello, las <strong>reformas en Alcácer </strong>suponen una gran decisión, que no solo se dirige a<strong> mejorar la estética del piso</strong> y del espacio, sino de la<strong> calidad, durabilidad del piso </strong>y de las propias necesidades de la vivienda. Las fachadas ventiladas que aíslan térmica y acusticamente, suelo antideslizante, un revestimiento que perdure el color son <strong>ventajas</strong> que se cuentan con una <strong>reforma inteligente y eficaz en Alcácer</strong></p><p><b>Una reforma en Alcácer </b>con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una <b>reforma Alcácer lo haría entre un 15% y un 30%</b>, tomando en cuenta los diferentes casos.</p>",
-   "s": 2
+   "text": "El confort dentro de la viviendas es importante para disfrutar de tu lugar. Por ello, las reformas en Alcácer suponen una gran decisión, que no solo se dirige a mejorar la estética del piso y del espacio, sino de la calidad, durabilidad del piso y de las propias necesidades de la vivienda. Las fachadas ventiladas que aíslan térmica y acusticamente, suelo antideslizante, un revestimiento que perdure el color son ventajas que se cuentan con una reforma inteligente y eficaz en Alcácer",
+   "html": "<p><strong>El confort dentro de la viviendas es importante</strong> para disfrutar de tu lugar. Por ello, las <strong>reformas en Alcácer </strong>suponen una gran decisión, que no solo se dirige a<strong> mejorar la estética del piso</strong> y del espacio, sino de la<strong> calidad, durabilidad del piso </strong>y de las propias necesidades de la vivienda. Las fachadas ventiladas que aíslan térmica y acusticamente, suelo antideslizante, un revestimiento que perdure el color son <strong>ventajas</strong> que se cuentan con una <strong>reforma inteligente y eficaz en Alcácer</strong></p>",
+   "s": 2,
+   "cambio": "texto_cambiado"
   },
   {
    "type": "heading",

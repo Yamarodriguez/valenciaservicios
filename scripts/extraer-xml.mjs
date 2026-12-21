@@ -76,6 +76,8 @@ const CAMBIOS = fs.existsSync('src/data/cambios-aprobados.json') ? JSON.parse(fs
 // ellos el título que iba justo encima y se quedaría sin nada debajo.
 const CODIGO = /\[(?:pt_view|raptienda|rap|wpas_products|amazon)\b[^\]]*\]\u200b?/g;
 const sinCodigos = (slug, html) => (CAMBIOS?.quitar_codigos?.paginas?.[slug] ? html.replace(CODIGO, '') : html);
+// Los listados de categoría (/reformas/…) llevan también las frases cambiadas (cambiar_textos) en sus resúmenes
+const listadoCambiado = (slug, html) => (CAMBIOS?.cambiar_textos?.cambios ?? []).filter((c) => !c.paginas || c.paginas.includes(slug)).reduce((s, c) => s.split(c.de).join(c.a), sinCodigos(slug, html));
 const quitarCodigos = (slug, lista) => {
   const titulos = CAMBIOS?.quitar_codigos?.paginas?.[slug];
   if (!titulos) return lista;
@@ -394,7 +396,7 @@ for (const it of items) {
   // La URL enseña en vivo el listado de entradas de la categoría del mismo nombre (no la página):
   // se publica ese listado tal cual, y el contenido de Elementor se guarda sin pintar.
   const listado = vivoHtml ? listadoVivo(vivoHtml) : undefined;
-  const archivo_html = listado === undefined ? undefined : sinCodigos(slug, listado);
+  const archivo_html = listado === undefined ? undefined : listadoCambiado(slug, listado);
   if (archivo_html !== undefined) {
     archivos.push(slug);
     const pag = { ...base, ...plantilla, menu: '', archivo: true, h1_es_titulo: true, archivo_html, fondos: [], blocks, elementor: [], elementor_sin_pintar: elementor };
@@ -470,7 +472,7 @@ for (const slug of archivos) {
     const n = f.match(/__page__(\d+)\.html$/)[1];
     const s2 = `${slug}__page__${n}`;
     const url = p1.url + `page/${n}/`;
-    const pag = { slug: s2, id: p1.id, tipo: 'archivo', title: p1.title, url, menu: p1.menu, archivo: true, pagina_de: slug, h1_es_titulo: true, archivo_html: sinCodigos(s2, listadoVivo(fs.readFileSync(path.join('referencia', f), 'utf8'))), fondos: [], blocks: [], elementor: [] };
+    const pag = { slug: s2, id: p1.id, tipo: 'archivo', title: p1.title, url, menu: p1.menu, archivo: true, pagina_de: slug, h1_es_titulo: true, archivo_html: listadoCambiado(s2, listadoVivo(fs.readFileSync(path.join('referencia', f), 'utf8'))), fondos: [], blocks: [], elementor: [] };
     fs.writeFileSync(path.join(outDir, s2 + '.json'), JSON.stringify(pag, null, 1) + '\n');
     estructura[s2] = { title: p1.title, url, headings: [] };
     contenido[s2] = { title: p1.title, url, blocks: [] };

@@ -1,0 +1,648 @@
+{
+ "_nota": "Página /escayolistas-valencia/ rehecha (Yama, 17-12-2026: «Sí, empieza», informes/pladur-escayola.md, 6 A). La pinta src/components/Oficio.astro, con el interruptor diseno.json → escayola_nueva. Lo que se dice de la empresa sale de la página de siempre (servicios, visita y presupuesto gratis, garantía, diseño 3D, clientes, zona) y de site.json; los precios y plazos son de mercado, con su fuente, consultados el 17-12-2026. Quitado «Ahorre hasta un 40 %»: nada lo respalda. Fotos: de la propia web; el texto de cada una dice lo que se ve, no que sea un trabajo nuestro.",
+ "oficio": {
+  "nombre": "escayola",
+  "interruptores": {
+   "principal": "escayola_nueva"
+  },
+  "fecha": "escayola",
+  "servicio": "Instalación y reparación de escayola",
+  "zona_enlace": "Escayolista en"
+ },
+ "slug": "escayolistas-valencia",
+ "fuentes": [
+  {
+   "id": "cronoshare-escayolista",
+   "nombre": "Cronoshare, «¿Cuánto cuesta un escayolista?» (12-01-2026)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/escayolista"
+  },
+  {
+   "id": "cronoshare-techo",
+   "nombre": "Cronoshare, «¿Cuánto cuesta instalar un falso techo?» (12-01-2026, cifras sin IVA)",
+   "url": "https://www.cronoshare.com/cuanto-cuesta/instalar-falso-techo-pladur"
+  },
+  {
+   "id": "habitissimo-escayola",
+   "nombre": "Habitissimo, «¿Cuánto cuesta poner escayola?» (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/poner-escayola"
+  },
+  {
+   "id": "habitissimo-reparar",
+   "nombre": "Habitissimo, «¿Cuánto cuesta reparar la escayola?» (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/reparar-escayola"
+  },
+  {
+   "id": "habitissimo-molduras",
+   "nombre": "Habitissimo, «¿Cuánto cuesta poner molduras de escayola?» (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/poner-molduras-escayola"
+  },
+  {
+   "id": "habitissimo-techo",
+   "nombre": "Habitissimo, «¿Cuánto cuesta poner un falso techo de cartón yeso?» (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/falso-techo-pladur"
+  },
+  {
+   "id": "habitissimo-tabique",
+   "nombre": "Habitissimo, «¿Cuánto cuesta hacer una pared o tabique de yeso laminado?» (16-09-2026)",
+   "url": "https://www.habitissimo.es/presupuestos/pared-pladur"
+  }
+ ],
+ "hero": {
+  "h1": "Escayolista en Valencia: techos, molduras y falsos techos",
+  "entrada": "Somos una empresa de escayolistas en Valencia. Ponemos y reparamos techos de escayola, techos desmontables y molduras, y hacemos luz indirecta, estanterías y muebles de escayola en viviendas y locales. Visita y presupuesto gratis y sin compromiso, con garantía en los trabajos de escayola.",
+  "foto": "/img/2021/08/escayolista.jpg",
+  "alt": "Mano con guante trabajando una pared con una llana dentada"
+ },
+ "sellos": [
+  {
+   "fuerte": "Gratis",
+   "texto": "la visita y el presupuesto"
+  },
+  {
+   "fuerte": "Garantía",
+   "texto": "en los trabajos de escayola"
+  },
+  {
+   "fuerte": "Diseño 3D",
+   "texto": "antes de empezar"
+  },
+  {
+   "fuerte": "24 h",
+   "texto": "de lunes a domingo"
+  }
+ ],
+ "resumen": {
+  "titulo": "Escayolistas en Valencia: lo esencial",
+  "puntos": [
+   "Un techo de escayola cuesta de 15 a 30 €/m².",
+   "Las molduras, de 5 a 15 € por metro, ya puestas.",
+   "Reparar un techo de escayola, de 50 a 450 €, según el daño.",
+   "La escayola suele salir más barata que el pladur; el pladur aguanta más peso.",
+   "Con nosotros, la visita y el presupuesto son gratis y sin compromiso."
+  ],
+  "nota": "Precios de mercado en España consultados el 17-12-2026. Tu precio final depende del trabajo: te lo damos después de verlo.",
+  "fuentes": [
+   "cronoshare-escayolista",
+   "habitissimo-molduras",
+   "habitissimo-escayola"
+  ]
+ },
+ "precios": {
+  "titulo": "Precio de la escayola en Valencia por metro cuadrado",
+  "intro": "Precios medios de mercado: los techos, por metro cuadrado; las molduras, por metro. No son una tarifa cerrada: para darte un precio final vamos a ver el trabajo, gratis y sin compromiso.",
+  "columnas": [
+   "Trabajo",
+   "Detalle",
+   "Precio"
+  ],
+  "filas": [
+   {
+    "t": "Techo de escayola",
+    "d": "Falso techo, por metro cuadrado",
+    "p": "15 – 30 €/m²"
+   },
+   {
+    "t": "Techo desmontable",
+    "d": "Con placas que se quitan",
+    "p": "20 – 45 €/m²"
+   },
+   {
+    "t": "Moldura de escayola",
+    "d": "Por metro, ya puesta",
+    "p": "5 – 15 €/m"
+   },
+   {
+    "t": "Reparar un techo",
+    "d": "Según el daño y los metros",
+    "p": "50 – 450 €"
+   },
+   {
+    "t": "Arco de escayola",
+    "d": "Por unidad",
+    "p": "80 – 400 €"
+   },
+   {
+    "t": "Estantería de escayola",
+    "d": "Por unidad",
+    "p": "200 – 500 €"
+   }
+  ],
+  "nota_filas": "Las guías no coinciden del todo. Para un techo continuo, Habitissimo da unos 17 €/m², y la guía de falsos techos de Cronoshare, de 15 a 40 €/m² sin IVA. Al comparar presupuestos, pregunta siempre si llevan el IVA.",
+  "listas": [
+   {
+    "titulo": "Precio de las molduras de escayola",
+    "filas": [
+     {
+      "concepto": "Baño",
+      "precio": "60 €"
+     },
+     {
+      "concepto": "Habitación de 14 m²",
+      "precio": "100 €"
+     },
+     {
+      "concepto": "Salón, 20 metros",
+      "precio": "100 €"
+     },
+     {
+      "concepto": "Salón, 20 metros con luz LED",
+      "precio": "200 €"
+     },
+     {
+      "concepto": "Toda la vivienda, 120 metros",
+      "precio": "500 €"
+     },
+     {
+      "concepto": "Quitar las viejas y poner nuevas",
+      "precio": "13 – 15 €/m"
+     }
+    ]
+   },
+   {
+    "titulo": "Falso techo según el material (sin IVA)",
+    "filas": [
+     {
+      "concepto": "Escayola",
+      "precio": "15 – 40 €/m²"
+     },
+     {
+      "concepto": "Pladur",
+      "precio": "20 – 45 €/m²"
+     },
+     {
+      "concepto": "Fibra mineral",
+      "precio": "20 – 25 €/m²"
+     },
+     {
+      "concepto": "Bandejas metálicas",
+      "precio": "30 – 45 €/m²"
+     },
+     {
+      "concepto": "PVC",
+      "precio": "35 – 50 €/m²"
+     },
+     {
+      "concepto": "Madera",
+      "precio": "55 – 60 €/m²"
+     }
+    ]
+   },
+   {
+    "titulo": "Otros trabajos de escayola",
+    "filas": [
+     {
+      "concepto": "Molduras en la pared de un salón de 30 m²",
+      "precio": "120 €"
+     },
+     {
+      "concepto": "Molduras de diseño elaborado en un salón",
+      "precio": "350 €"
+     },
+     {
+      "concepto": "Librería pequeña a medida",
+      "precio": "unos 500 €"
+     },
+     {
+      "concepto": "Mano de obra del escayolista",
+      "precio": "18 – 25 €/hora"
+     }
+    ]
+   }
+  ],
+  "enlaces": [
+   {
+    "texto": "Pladur en Valencia: precio por m²",
+    "url": "/pladur-valencia/"
+   },
+   {
+    "texto": "Precio de pintar por m²",
+    "url": "/precio-pintar-metro-cuadrado/"
+   }
+  ],
+  "fuentes": [
+   "cronoshare-escayolista",
+   "cronoshare-techo",
+   "habitissimo-escayola",
+   "habitissimo-molduras",
+   "habitissimo-techo"
+  ]
+ },
+ "tablas": [
+  {
+   "id": "reparar",
+   "titulo": "Reparar un techo de escayola: cuánto cuesta",
+   "intro": "Grietas, agujeros de una lámpara vieja, desconchones o daños por una fuga de agua. Estos son los arreglos más habituales y lo que cuestan de media.",
+   "columnas": [
+    "Arreglo",
+    "Tamaño",
+    "Precio orientativo"
+   ],
+   "filas": [
+    [
+     "Grietas en el techo",
+     "30 m²",
+     "150 €"
+    ],
+    [
+     "Un agujero",
+     "Uno",
+     "100 €"
+    ],
+    [
+     "Techo desconchado, igualado con masilla",
+     "10 m²",
+     "unos 230 €"
+    ],
+    [
+     "Reparar y pintar el techo",
+     "50 m²",
+     "500 €"
+    ],
+    [
+     "Grietas en estanterías de escayola",
+     "Dos pequeñas",
+     "unos 100 €"
+    ]
+   ],
+   "nota": "Si además de reparar hay que pintar, el coste puede duplicarse. Cuando el daño viene de una fuga, primero hay que arreglar la fuga: la escayola no soporta bien la humedad.",
+   "enlace": {
+    "texto": "Pintor en Valencia",
+    "url": "/pintor-valencia/"
+   },
+   "fuentes": [
+    "habitissimo-reparar"
+   ],
+   "claro": true
+  },
+  {
+   "id": "escayola-o-pladur",
+   "titulo": "Techos de escayola en Valencia: ¿escayola o pladur?",
+   "intro": "Los dos sirven para un falso techo. La escayola suele ser más económica; el pladur aguanta más peso y admite aislamiento por dentro.",
+   "columnas": [
+    "",
+    "Escayola",
+    "Pladur"
+   ],
+   "filas": [
+    [
+     "Precio del techo",
+     "Más económica: de 12 a 17 €/m² un techo continuo",
+     "Unos 20 €/m² un techo continuo"
+    ],
+    [
+     "Cómo se sujeta",
+     "Con tirantes de escayola, agua y esparto",
+     "Con placas atornilladas a una estructura metálica"
+    ],
+    [
+     "Peso que aguanta",
+     "Poco: lo pesado se ancla al techo de obra",
+     "Más, gracias a la estructura"
+    ],
+    [
+     "Grietas",
+     "Es menos flexible",
+     "Es más flexible y se agrieta menos"
+    ],
+    [
+     "Altura que se pierde",
+     "Más: necesita separarse del techo de obra",
+     "Menos: apenas necesita separación"
+    ],
+    [
+     "Aislamiento",
+     "Ayuda a aislar el techo",
+     "Puede llevar lana de roca por dentro"
+    ],
+    [
+     "Baños y cocinas",
+     "Con planchas tratadas contra la humedad",
+     "Con placa antihumedad (la verde)"
+    ]
+   ],
+   "nota": "Precios de Habitissimo (16-09-2026). En la visita vemos tu techo y te decimos cuál conviene.",
+   "enlace": {
+    "texto": "Ver precios y tipos de pladur",
+    "url": "/pladur-valencia/"
+   },
+   "fuentes": [
+    "habitissimo-techo",
+    "habitissimo-escayola",
+    "habitissimo-tabique"
+   ]
+  }
+ ],
+ "incluye": {
+  "titulo": "Presupuesto de escayolista: qué mirar",
+  "intro": "Un buen presupuesto de escayola separa los materiales, la mano de obra y los extras. Así se pueden comparar dos precios de verdad.",
+  "si_titulo": "Qué tiene que decir",
+  "si": [
+   "Los metros cuadrados de techo o los metros de moldura.",
+   "Los materiales: el tipo y el grosor de las placas.",
+   "La mano de obra.",
+   "Los extras: luces empotradas o aislamiento."
+  ],
+  "no_titulo": "Lo que sube el precio",
+  "no": [
+   "Pintar después.",
+   "La iluminación integrada.",
+   "Las molduras con mucho dibujo.",
+   "Quitar las molduras viejas.",
+   "Las planchas contra la humedad para baños y cocinas."
+  ],
+  "fuentes": [
+   "cronoshare-techo",
+   "cronoshare-escayolista",
+   "habitissimo-molduras",
+   "habitissimo-reparar"
+  ]
+ },
+ "factores": {
+  "titulo": "¿Qué influye en el precio de un escayolista?",
+  "lista": [
+   {
+    "titulo": "Los metros",
+    "texto": "Los techos se calculan por metro cuadrado y las molduras, por metro."
+   },
+   {
+    "titulo": "La dificultad",
+    "texto": "Una moldura con mucho dibujo cuesta más que una lisa."
+   },
+   {
+    "titulo": "Techo o mueble",
+    "texto": "Un mueble a medida se calcula según su tamaño y su diseño."
+   },
+   {
+    "titulo": "Las placas",
+    "texto": "El grosor de las placas cambia el precio."
+   },
+   {
+    "titulo": "El acceso y las luces",
+    "texto": "Los techos difíciles de alcanzar o con focos llevan más trabajo."
+   }
+  ],
+  "fuentes": [
+   "cronoshare-escayolista",
+   "cronoshare-techo",
+   "habitissimo-escayola"
+  ]
+ },
+ "plazos": {
+  "titulo": "¿Cuánto tarda un escayolista?",
+  "filas": [
+   {
+    "que": "Poner escayola",
+    "plazo": "1 día"
+   },
+   {
+    "que": "Poner molduras",
+    "plazo": "1 día"
+   },
+   {
+    "que": "Reparar un techo de escayola",
+    "plazo": "1 día"
+   },
+   {
+    "que": "Poner un falso techo de pladur",
+    "plazo": "1 día"
+   }
+  ],
+  "nota": "Son los plazos que da Habitissimo para un trabajo normal. Te decimos los tuyos en el presupuesto, después de verlo.",
+  "fuentes": [
+   "habitissimo-escayola",
+   "habitissimo-molduras",
+   "habitissimo-reparar",
+   "habitissimo-techo"
+  ]
+ },
+ "consejo": {
+  "titulo": "Lámparas y ventiladores en un techo de escayola",
+  "texto": "La escayola no soporta mucho peso, pero eso no impide poner un ventilador: se cuelga con anclajes que se sujetan al techo de obra que hay encima, y no a la escayola.",
+  "lista": [
+   "Dinos antes de empezar dónde irán las lámparas y los ventiladores.",
+   "Los focos empotrados y las tiras LED se piensan antes de hacer el techo.",
+   "En baños y cocinas, pide planchas tratadas contra la humedad."
+  ],
+  "enlace": {
+   "texto": "Instalar un ventilador de techo",
+   "url": "/instalar-ventilador-de-techo/"
+  },
+  "fuentes": [
+   "habitissimo-escayola",
+   "cronoshare-techo"
+  ]
+ },
+ "servicios": {
+  "titulo": "Servicios de escayola en Valencia",
+  "intro": "Realizamos cualquier tipo de trabajo con escayola, en viviendas y locales comerciales.",
+  "items": [
+   {
+    "id": "techos",
+    "etiqueta": "Techos",
+    "titulo": "Techos de escayola en Valencia",
+    "foto": "/img/2020/07/empresa-de-reformas-en-alboraya.jpg",
+    "alt": "Diseño en 3D de un salón con falso techo y focos",
+    "texto": "Falsos techos continuos para bajar un techo alto, tapar cables y tuberías o poner focos. De 15 a 30 €/m².",
+    "boton": "Ver los precios",
+    "url": "#precios",
+    "mas": "¿Escayola o pladur?",
+    "mas_url": "#escayola-o-pladur"
+   },
+   {
+    "id": "reparar",
+    "etiqueta": "Reparación",
+    "titulo": "Reparación de techos de escayola",
+    "foto": "/img/2020/09/reforma-valencia-pintura-salon.jpg",
+    "alt": "Pasillo con el techo liso y focos empotrados",
+    "texto": "Arreglamos grietas, agujeros, desconchones y techos dañados por el agua.",
+    "boton": "Cuánto cuesta",
+    "url": "#reparar"
+   },
+   {
+    "id": "molduras",
+    "etiqueta": "Molduras",
+    "titulo": "Molduras de escayola",
+    "foto": "/img/2020/09/pintura-interior-negro-valencia.jpg",
+    "alt": "Salón con moldura en el techo y una hornacina en arco con baldas",
+    "texto": "Molduras en techos y paredes, lisas o con dibujo. De 5 a 15 € por metro.",
+    "boton": "Ver los precios",
+    "url": "#precios"
+   },
+   {
+    "id": "luz",
+    "etiqueta": "Iluminación",
+    "titulo": "Luz indirecta en el techo",
+    "foto": "/img/2021/09/Instalar-led.jpg",
+    "alt": "Salón con luz LED azul escondida en el borde del falso techo",
+    "texto": "Techos a dos alturas con la luz escondida en el borde, y focos empotrados.",
+    "boton": "Pide presupuesto",
+    "url": "/contacto/",
+    "mas": "Instalar luces LED",
+    "mas_url": "/instalar-led/"
+   },
+   {
+    "id": "desmontables",
+    "etiqueta": "Locales",
+    "titulo": "Techos desmontables",
+    "foto": "/img/2020/10/pintor-para-empresas.jpg",
+    "alt": "Despacho con focos en el techo y una librería",
+    "texto": "Las placas se quitan para llegar a los cables y las tuberías sin romper el techo. Muy usados en oficinas y comercios.",
+    "boton": "Ver los precios",
+    "url": "#precios"
+   },
+   {
+    "id": "muebles",
+    "etiqueta": "A medida",
+    "titulo": "Estanterías y muebles de escayola",
+    "foto": "/img/2020/09/Disenos-increibles-valencia.jpg",
+    "alt": "Habitación infantil con tres hornacinas iluminadas en la pared",
+    "texto": "Estanterías, hornacinas y muebles fijos hechos a la medida de tu pared.",
+    "boton": "Ver los precios",
+    "url": "#precios",
+    "mas": "También en pladur",
+    "mas_url": "/pladur-valencia/"
+   }
+  ]
+ },
+ "clientes": {
+  "titulo": "Escayolistas para particulares, empresas y comunidades",
+  "lista": [
+   {
+    "titulo": "Particulares",
+    "texto": "Techos, molduras y muebles de escayola en tu piso, casa o chalet.",
+    "foto": "/img/2020/10/PINTURA-HABITACION-3D-768x432.jpeg",
+    "alt": "Diseño en 3D de una habitación con armario empotrado"
+   },
+   {
+    "titulo": "Empresas",
+    "texto": "Tiendas, locales de todos los sectores y centros comerciales.",
+    "foto": "/img/2020/10/pintor-para-empresas.jpg",
+    "alt": "Despacho con una librería en la pared y focos en el techo"
+   },
+   {
+    "titulo": "Comunidades de vecinos",
+    "texto": "Trabajos en comunidades de vecinos.",
+    "foto": "/img/2020/10/pinotr-comunidades-de-vecinos.jpg",
+    "alt": "Escalera y botes de pintura en una habitación vacía"
+   },
+   {
+    "titulo": "Reformas y obra nueva",
+    "texto": "Proyectos completos o parciales en viviendas, chalets y todo tipo de inmuebles.",
+    "foto": "/img/2020/10/remodelaciones-remoformas-proyectos.jpg",
+    "alt": "Planos y casco de obra de un proyecto de reforma"
+   }
+  ]
+ },
+ "diseno": {
+  "titulo": "Tu techo de escayola en 3D, antes de empezar",
+  "texto": "Diseñamos tu idea en 3D antes de empezar: así ves cómo quedará el techo o el mueble y decides con el resultado delante. Trabajamos desde el principio con nuestros profesionales del diseño.",
+  "fotos": [
+   {
+    "src": "/img/2020/10/diseno-cocina-living-768x435.jpg",
+    "alt": "Diseño en 3D de un salón con el techo a dos alturas"
+   },
+   {
+    "src": "/img/2020/10/DORMITORIO-768x435.jpg",
+    "alt": "Diseño en 3D de un dormitorio blanco con el techo liso"
+   },
+   {
+    "src": "/img/2020/10/render-local-comercial-proyecto-768x432.jpeg",
+    "alt": "Diseño en 3D de un local comercial con focos en el techo"
+   }
+  ]
+ },
+ "pasos": {
+  "titulo": "Empresa de escayola en Valencia: cómo trabajamos",
+  "lista": [
+   {
+    "titulo": "Nos cuentas tu idea",
+    "texto": "Por teléfono o por WhatsApp, de lunes a domingo, las 24 horas."
+   },
+   {
+    "titulo": "Visita gratis",
+    "texto": "Vamos a tu casa o local sin coste para ver el trabajo."
+   },
+   {
+    "titulo": "Presupuesto detallado",
+    "texto": "Gratis y sin compromiso."
+   },
+   {
+    "titulo": "Trabajamos con garantía",
+    "texto": "Servicio limpio, serio y rápido, con garantía en los trabajos de escayola."
+   }
+  ]
+ },
+ "zonas": {
+  "titulo": "Escayolistas en Valencia y alrededores",
+  "intro": "Trabajamos en Valencia y en toda la Comunidad Valenciana. Dinos dónde está tu casa o tu local y vamos a verlo gratis.",
+  "grupos": []
+ },
+ "otros": {
+  "titulo": "Más servicios para tu casa",
+  "enlaces": [
+   {
+    "texto": "Pladur",
+    "url": "/pladur-valencia/"
+   },
+   {
+    "texto": "Pintor",
+    "url": "/pintor-valencia/"
+   },
+   {
+    "texto": "Quitar gotelé",
+    "url": "/alisar-gotele-valencia/"
+   },
+   {
+    "texto": "Estuco veneciano",
+    "url": "/estuco-veneciano-valencia/"
+   },
+   {
+    "texto": "Instalar lámparas",
+    "url": "/instalar-lampara/"
+   },
+   {
+    "texto": "Reformas integrales",
+    "url": "/reformas/integrales-valencia/"
+   }
+  ]
+ },
+ "preguntas_titulo": "Preguntas frecuentes sobre escayola en Valencia",
+ "preguntas": [
+  {
+   "pregunta": "¿Cuánto cuesta poner un techo de escayola en Valencia?",
+   "respuesta": "De 15 a 30 €/m² según Cronoshare; Habitissimo da unos 17 €/m² para un techo continuo. Un techo de 20 m² sale, por tanto, entre 300 y 600 €. Son precios de mercado en España consultados el 17-12-2026; te damos el tuyo gratis después de verlo."
+  },
+  {
+   "pregunta": "¿Qué es más barato, la escayola o el pladur?",
+   "respuesta": "Normalmente, la escayola. Según Habitissimo, en un techo el pladur puede ser hasta un 50 % más caro. A cambio, el pladur aguanta más peso, es más flexible y puede llevar aislamiento por dentro."
+  },
+  {
+   "pregunta": "¿Cuánto cobra un escayolista por hora?",
+   "respuesta": "De 18 a 25 € la hora, según Cronoshare. Aun así, lo normal es calcular los techos por metro cuadrado y las molduras por metro."
+  },
+  {
+   "pregunta": "¿Cuánto cuesta reparar un techo de escayola?",
+   "respuesta": "De 50 a 450 €, según el daño. Tapar un agujero ronda los 100 €; arreglar las grietas de un techo de 30 m², 150 €; y reparar y pintar un techo de 50 m², 500 €."
+  },
+  {
+   "pregunta": "¿Por qué salen grietas en el techo de escayola?",
+   "respuesta": "Por una mala instalación, por pequeños movimientos del edificio o porque el material se dilata y se contrae con la temperatura. Se suelen arreglar con una venda de malla cubierta de masilla. Dejar una junta alrededor del techo ayuda a evitarlas."
+  },
+  {
+   "pregunta": "¿Se puede poner escayola en un baño o en una cocina?",
+   "respuesta": "Sí, con planchas tratadas contra la humedad. La escayola normal es sensible al agua."
+  },
+  {
+   "pregunta": "¿Cuánto se tarda en poner un techo de escayola?",
+   "respuesta": "Un día para un trabajo normal, según Habitissimo. Depende de los metros, de las luces y de si hay que quitar el techo viejo. Te decimos tu plazo en el presupuesto."
+  },
+  {
+   "pregunta": "¿La visita y el presupuesto son gratis?",
+   "respuesta": "Sí. Vamos a ver tu casa o tu local sin coste y te damos un presupuesto detallado, gratis y sin compromiso. Llámanos o escríbenos por WhatsApp, de lunes a domingo, las 24 horas."
+  }
+ ],
+ "presupuesto": {
+  "titulo": "Presupuesto de escayolista gratis en Valencia",
+  "texto": "Cuéntanos qué techo, moldura o arreglo necesitas y te damos un presupuesto detallado, gratis y sin compromiso. De lunes a domingo, las 24 horas."
+ }
+}

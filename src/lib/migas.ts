@@ -4,6 +4,7 @@
 import menus from '../data/menus.json';
 import site from '../data/site.json';
 import { sinFusion } from './paginas';
+import cambios from '../data/cambios-aprobados.json';
 
 export type Miga = { nombre: string; url: string };
 const DOMINIO = `https://${site.dominio}`;
@@ -25,6 +26,10 @@ export function migasDe(url: string, nombre: string, menu?: string): Miga[] {
   const inicio = { nombre: 'Inicio', url: `${DOMINIO}/` };
   const ruta = rel(url);
   if (ruta === '/') return [inicio];
-  const seccion = seccionDe(ruta, menu);
+  // Migas cambiadas a mano (cambios-aprobados.json → migas): ruta → paso intermedio, o null para ninguno
+  const aMano = (cambios as any).migas?.paginas ?? {};
+  const seccion = ruta in aMano
+    ? (aMano[ruta] ? { nombre: aMano[ruta].nombre, url: `${DOMINIO}${aMano[ruta].url}` } : undefined)
+    : seccionDe(ruta, menu);
   return seccion ? [inicio, seccion, { nombre, url }] : [inicio, { nombre, url }];
 }

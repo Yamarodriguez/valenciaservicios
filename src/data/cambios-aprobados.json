@@ -24,7 +24,7 @@
   ]
  },
  "cambiar_textos": {
-  "descripcion": "Frases del original que se cambian por otras (Yama, 08-12-2026: «Sí, empieza por ahí»). Las casas contenedor decían que no necesitan permisos y la ley dice lo contrario: TRLSRU art. 11.4 c, TRLOTUP art. 232 c y Tribunal Supremo 05-12-2024, rec. 7459/2022 (informes/casas-contenedores.md, apartado 4). Se cambia la frase exacta en el texto y en el HTML; «a» vacío la quita. Los aplica scripts/extraer-xml.mjs al contenido y scripts/erratas.mjs al original antes de comparar. Contenedores marítimos (Yama, 10-12-2026: «Sí, empieza»): los precios del WordPress estaban anticuados (informes/contenedores-maritimos.md, apartado 8); van tres veces, por las tres maneras en que está escrita la misma frase.",
+  "descripcion": "Frases del original que se cambian por otras (Yama, 08-12-2026: «Sí, empieza por ahí»). Las casas contenedor decían que no necesitan permisos y la ley dice lo contrario: TRLSRU art. 11.4 c, TRLOTUP art. 232 c y Tribunal Supremo 05-12-2024, rec. 7459/2022 (informes/casas-contenedores.md, apartado 4). Se cambia la frase exacta en el texto y en el HTML; «a» vacío la quita. Los aplica scripts/extraer-xml.mjs al contenido y scripts/erratas.mjs al original antes de comparar. Contenedores marítimos (Yama, 10-12-2026: «Sí, empieza»): los precios del WordPress estaban anticuados (informes/contenedores-maritimos.md, apartado 8); van tres veces, por las tres maneras en que está escrita la misma frase. Boletín eléctrico (Yama, 17-12-2026: «Sí, corrígela»): decían que el boletín caduca a los 20 años; desde el 12-02-2026 el Real Decreto 88/2026 (BOE-A-2026-3212, art. 38.7 y 39.6) dice otra cosa, y la CNMC dice que no caduca (informes/boletin-electrico.md, apartado 1). Reformas (Yama, 18-12-2026: «si» a hacer el apartado A de informes/reformas.md): se quita la frase de que una reforma sube la tasación «un 10 %» y «entre un 15 % y un 30 %», que no tiene fuente; va tantas veces como maneras tiene de estar escrita (en el párrafo, en el texto y en los resúmenes del listado /reformas/).",
   "cambios": [
    {
     "paginas": [
@@ -372,6 +372,278 @@
     "de": "Si no quieres instalar un termo eléctrico, conoce estas novedades de calentadores eléctricos sin tanques",
     "a": "Si no quieres instalar un termo eléctrico, también hay calentadores eléctricos sin tanque. Llámanos o escríbenos por WhatsApp y te asesoramos.",
     "aprobado": "Yama, 16-12-2026: «Sí, empieza» (informes/servicios.md)"
+   },
+   {
+    "paginas": [
+     "boletin-de-electricidad",
+     "boletin-electico-ponferrada",
+     "boletin-electrico-albacete",
+     "boletin-electrico-alcira",
+     "boletin-electrico-alicante",
+     "boletin-electrico-almeria",
+     "boletin-electrico-badalona",
+     "boletin-electrico-benidorm",
+     "boletin-electrico-cadiz",
+     "boletin-electrico-canarias",
+     "boletin-electrico-cartagena",
+     "boletin-electrico-castellon",
+     "boletin-electrico-catellon-de-la-plana",
+     "boletin-electrico-ciudad-real",
+     "boletin-electrico-comunidad-valenciana",
+     "boletin-electrico-cordoba",
+     "boletin-electrico-cullera",
+     "boletin-electrico-denia",
+     "boletin-electrico-elche",
+     "boletin-electrico-ferrol",
+     "boletin-electrico-gandia",
+     "boletin-electrico-gijon",
+     "boletin-electrico-granada",
+     "boletin-electrico-ibiza",
+     "boletin-electrico-islas-baleares",
+     "boletin-electrico-la-coruna",
+     "boletin-electrico-leon",
+     "boletin-electrico-malaga",
+     "boletin-electrico-malagon",
+     "boletin-electrico-murcia",
+     "boletin-electrico-oviedo",
+     "boletin-electrico-pontevedra",
+     "boletin-electrico-puertollano",
+     "boletin-electrico-sagunto-y-puerto-de-sagunto",
+     "boletin-electrico-santander",
+     "boletin-electrico-torrente",
+     "boletin-electrico-valencia",
+     "boletin-electrico-valladolid",
+     "boletin-electrico-vigo",
+     "boletin-electrico-vitoria-gasteiz",
+     "boletin-electrico-vivienda",
+     "boletin-electrico-zaragoza",
+     "precio-boletin-electrico",
+     "quien-puede-firmar-un-boletin-electrico"
+    ],
+    "de": "Si se quieren modificar las condiciones contratadas en un punto de suministro que tiene una antigüedad superior a 20 años, puesto que dicho boletín de instalación eléctrica tiene caducidad.",
+    "a": "Si se quiere aumentar la potencia de un contrato con más de 20 años de antigüedad y la distribuidora, al revisar la instalación, comprueba que no cumple las normas. Para un cambio de titular, si no se modifican las condiciones técnicas ni el peaje de acceso, no pueden pedir un certificado nuevo (Real Decreto 88/2026)."
+   },
+   {
+    "paginas": [
+     "construccion-valencia"
+    ],
+    "de": " Una construccion en una casa con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una construccion valencia completa lo haria entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "construccion-valencia"
+    ],
+    "de": "<p><strong>Una construccion en una casa</strong> con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una construccion <strong>valencia completa lo haria entre un 15% y un 30%</strong>, tomando en cuenta los diferentes casos.</p>",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "empresa__reformas-alcacer"
+    ],
+    "de": " Una reforma en Alcácer con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma Alcácer lo haría entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "empresa__reformas-alcacer"
+    ],
+    "de": "<p><b>Una reforma en Alcácer </b>con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una <b>reforma Alcácer lo haría entre un 15% y un 30%</b>, tomando en cuenta los diferentes casos.</p>",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "empresa__reformas-alcasser"
+    ],
+    "de": " Una reforma en Alcasser con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma Alcasser lo haría entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "empresa__reformas-alcasser"
+    ],
+    "de": "<p><b>Una reforma en Alcasser </b>con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una <b>reforma Alcasser lo haría entre un 15% y un 30%</b>, tomando en cuenta los diferentes casos.</p>",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "empresa__reformas-almassera"
+    ],
+    "de": " Una reforma en almassera con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma almacera lo haría entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "empresa__reformas-almassera"
+    ],
+    "de": "<p><b>Una reforma en almassera </b>con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una <b>reforma almacera lo haría entre un 15% y un 30%</b>, tomando en cuenta los diferentes casos.</p>",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "empresa__reformas-ayora"
+    ],
+    "de": " Una reforma en ayora con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma ayora lo haría entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "empresa__reformas-ayora"
+    ],
+    "de": "<p><b>Una reforma en ayora </b>con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una <b>reforma ayora lo haría entre un 15% y un 30%</b>, tomando en cuenta los diferentes casos.</p>",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "empresa__reformas-en-alboraya"
+    ],
+    "de": " Una reforma en valencia con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma alboraya lo haría entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "empresa__reformas-en-alboraya"
+    ],
+    "de": "<p><b>Una <a href=\"https://www.valenciaservicios.com/empresa/reformas/valencia/\">reforma en valencia</a></b> con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una <b>reforma alboraya lo haría entre un 15% y un 30%</b>, tomando en cuenta los diferentes casos.</p>",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas-valencia"
+    ],
+    "de": " Una reforma en casa con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma en valencia completa lo haria entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas-valencia"
+    ],
+    "de": "<p><strong>Una reforma en casa</strong> con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una <strong>reforma en valencia completa lo haria entre un 15% y un 30%</strong>, tomando en cuenta los diferentes casos.</p>",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas"
+    ],
+    "de": " Una reforma en casa con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma completa lo haria entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas"
+    ],
+    "de": "<p><strong>Una reforma en casa</strong> con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una <strong>reforma completa lo haria entre un 15% y un 30%</strong>, tomando en cuenta los diferentes casos.</p>",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas",
+     "reformas__de-bano-alboraya",
+     "reformas__de-bano-tavernes-blanques",
+     "reformas__de-bano-valencia"
+    ],
+    "de": " Rehabilitar la casa con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma integral lo haria entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas__de-bano-alboraya",
+     "reformas__de-bano-tavernes-blanques",
+     "reformas__de-bano-valencia"
+    ],
+    "de": "<p><strong>Rehabilitar</strong> la casa con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una <strong>reforma integral lo haria entre un 15% y un 30%</strong>, tomando en cuenta los diferentes casos.</p>",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas__de-bano"
+    ],
+    "de": " Rehabilitar la casa con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma de baño lo haria entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas__de-bano"
+    ],
+    "de": "<p><strong>Rehabilitar</strong> la casa con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una <strong>reforma de baño lo haria entre un 15% y un 30%</strong>, tomando en cuenta los diferentes casos.</p>",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas__de-piso-valencia"
+    ],
+    "de": " Rehabilitar el piso con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma de piso lo haria entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas__de-piso-valencia"
+    ],
+    "de": "<p><strong>Rehabilitar el piso</strong>  con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una <strong>reforma de piso lo haria entre un 15% y un 30%</strong>, tomando en cuenta los diferentes casos.</p>",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas__en-tavernes-blanques-2"
+    ],
+    "de": " Una reforma en tavernes blanques con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma tavernes blanques lo haría entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas__en-tavernes-blanques-2"
+    ],
+    "de": "<p><b>Una reforma en tavernes blanques</b>  con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una <b>reforma tavernes blanques lo haría entre un 15% y un 30%</b>, tomando en cuenta los diferentes casos.</p>",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas__integrales-valencia"
+    ],
+    "de": " Una reforma integral en valencia con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma valencia lo haria entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas__integrales-valencia"
+    ],
+    "de": "<p><b>Una reforma integral  en valencia</b>  con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una <strong>reforma valencia lo haria entre un 15% y un 30%</strong>, tomando en cuenta los diferentes casos.</p>",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas"
+    ],
+    "de": "Una reforma en tavernes blanques  con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma tavernes blanques lo haría entre un 15% y un 30%, tomando en cuenta los&hellip;",
+    "a": "&hellip;"
+   },
+   {
+    "paginas": [
+     "reformas"
+    ],
+    "de": "Una reforma integral  en valencia  con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma valencia lo haria entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas"
+    ],
+    "de": "Rehabilitar la casa con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma integral lo haria entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas"
+    ],
+    "de": "Rehabilitar la casa con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma de baño lo haria entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
+   },
+   {
+    "paginas": [
+     "reformas"
+    ],
+    "de": "Rehabilitar el piso  con lo basico aumentaria el valor de tasacion un 10% adicional al coste de la obra, y una reforma de piso lo haria entre un 15% y un 30%, tomando en cuenta los diferentes casos.",
+    "a": ""
    }
   ]
  },
@@ -1939,6 +2211,21 @@
      "texto": "Contacta con nosotros",
      "href": "/contacto/"
     }
+   },
+   {
+    "_nota": "«Presupuestos Pintura» llevaba a una página que ya no existía en WordPress (404): a la de pintor en Valencia (Yama, 17-12-2026: «Sí, arréglalos»). La de Santa Fe (Argentina) no se toca.",
+    "paginas": [
+     "impermeabilizaciones",
+     "pintar-coches",
+     "pintor-san-antonio-abad",
+     "pintores-en-alicante",
+     "pintores-en-benidorm",
+     "pintores-en-elche",
+     "tienda-de-pinturas"
+    ],
+    "enlaces": {
+     "/presupuesto/de-pintura/": "/pintor-valencia/"
+    }
    }
   ]
  },
@@ -2690,6 +2977,16 @@
     "ruta": "precio-contenedor-escombros-valencia",
     "interruptor": "escombros_precio",
     "aprobado": "Yama, 11-12-2026: «Sí, empieza» (arreglar los botones y la página de precios; informes/contenedores-escombros.md, A2)."
+   },
+   {
+    "ruta": "escayolistas-valencia",
+    "interruptor": "escayola_nueva",
+    "aprobado": "Yama, 17-12-2026: «Sí, empieza» (rehacer las dos páginas, empezando por escayola; informes/pladur-escayola.md, 6 A)."
+   },
+   {
+    "ruta": "pladur-valencia",
+    "interruptor": "pladur_nuevo",
+    "aprobado": "Yama, 17-12-2026: «Sí, empieza» (rehacer las dos páginas, empezando por escayola; informes/pladur-escayola.md, 6 A)."
    }
   ]
  },
@@ -2833,6 +3130,38 @@
      "pintura-exteriores"
     ],
     "aprobado": "Yama, 07-12-2026: «ahora para el servicio de pintor o pintores» (después de rehacer /pintor-valencia/, sus pueblos y las de aire con la skill SEO Master). Cada servicio de pintor rehecho como variante de /pintor-valencia/ (src/data/pintor.json → variantes), con lo que dice su página de siempre y precios de mercado con su fuente; las páginas que repetían otra, juntadas con 301 (informes/pintores.md, «Servicios de pintor»). /pintura-exteriores/ repetía la de fachadas."
+   },
+   {
+    "interruptor": "aire_nuevo",
+    "destino": "instalacion/aire-acondicionado-valencia",
+    "paginas": [
+     "instalacion-aire-acondicionado/equipos"
+    ],
+    "aprobado": "Yama, 17-12-2026: «Sí, arréglalos» (informes/servicios.md): la página solo tenía un código de Amazon que no funcionaba y se quedaba vacía."
+   },
+   {
+    "interruptor": "reformas_juntadas",
+    "destino": "reformas/de-bano-valencia",
+    "paginas": [
+     "reformas/de-bano"
+    ],
+    "aprobado": "Yama, 18-12-2026: «si» al apartado A de informes/reformas.md. Repetía la de baño de Valencia (los mismos títulos y fotos)."
+   },
+   {
+    "interruptor": "reformas_juntadas",
+    "destino": "empresa/reformas-alcasser",
+    "paginas": [
+     "empresa/reformas-alcacer"
+    ],
+    "aprobado": "Yama, 18-12-2026: «si» al apartado A de informes/reformas.md. El mismo pueblo, Alcàsser, con dos nombres; se queda la que más sale en Google."
+   },
+   {
+    "interruptor": "reformas_juntadas",
+    "destino": "contacto",
+    "paginas": [
+     "reformas-valencia/presupuesto"
+    ],
+    "aprobado": "Yama, 18-12-2026: «si» al apartado A de informes/reformas.md. Solo tenía un formulario de presupuesto."
    }
   ]
  },
@@ -2846,6 +3175,22 @@
     "destacada": "/img/2021/01/precio-contenedor-escombros-valencia.jpg",
     "alt": "Cuatro contenedores de escombros azules de distinto tamaño",
     "aprobado": "Yama, 15-12-2026: «Sí, cámbiala» (la de siempre llevaba «WEB EN ALQUILER» escrito en rojo encima)."
+   },
+   {
+    "pagina": "escayolistas-valencia",
+    "de": "/img/2021/08/escayolistas-valencia.jpg",
+    "a": "/img/2021/08/escayolista.jpg",
+    "destacada": "/img/2021/08/escayolista.jpg",
+    "alt": "Mano con guante trabajando una pared con una llana dentada",
+    "aprobado": "Yama, 17-12-2026: «Sí, empieza» (informes/pladur-escayola.md, 6 A, punto 4: quitar el rodillo de pintura)."
+   },
+   {
+    "pagina": "pladur-valencia",
+    "de": "/img/2021/08/pladur-valencia.jpg",
+    "a": "/img/2021/08/Pladur.jpg",
+    "destacada": "/img/2021/08/Pladur.jpg",
+    "alt": "Salón en obras con falso techo de focos empotrados, medio tabique y una pared con huecos",
+    "aprobado": "Yama, 17-12-2026: «Sí, empieza» (informes/pladur-escayola.md, 6 A, punto 4: quitar el rodillo de pintura)."
    }
   ]
  },
@@ -2861,7 +3206,6 @@
    "electricista__page__3": [],
    "electricista__page__4": [],
    "electricista__page__5": [],
-   "instalacion-aire-acondicionado__equipos": [],
    "instalacion__aire-acondicionado-barcelona": [
     "Nuestros Servicios"
    ],
@@ -2914,6 +3258,24 @@
     "Nuestros ServicioS",
     "Nuestros Servicios"
    ]
+  }
+ },
+ "migas": {
+  "descripcion": "Migas de pan cambiadas a mano (Yama, 18-12-2026: «si» al apartado A de informes/reformas.md). En el menú de WordPress estas páginas cuelgan de «Nuestros Servicios», que lleva al listado de servicios eléctricos: se cambia por «Reformas» (/reformas-valencia/), y la propia /reformas-valencia/ se queda sin paso intermedio. El menú no se toca. Ruta → paso intermedio (null = ninguno). Lo usa src/lib/migas.ts.",
+  "paginas": {
+   "/reformas/de-bano-valencia/": {
+    "nombre": "Reformas",
+    "url": "/reformas-valencia/"
+   },
+   "/reformas/de-piso-valencia/": {
+    "nombre": "Reformas",
+    "url": "/reformas-valencia/"
+   },
+   "/reformas/integrales-valencia/": {
+    "nombre": "Reformas",
+    "url": "/reformas-valencia/"
+   },
+   "/reformas-valencia/": null
   }
  }
 }

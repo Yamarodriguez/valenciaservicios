@@ -19,7 +19,7 @@
 | Electricista | 63 | 29 | 64.983 | 65 | **Hecho** (35); quedan 28 sueltas |
 | **Boletín eléctrico** | 45 | 33 | 41.545 | 57 | **Sin tocar** |
 | **Reformas** | 17 | 2 | 18.656 | 76 | **Sin tocar** |
-| **Pladur y escayola** | 2 | 7 | 14.638 | 67 | **Sin tocar** |
+| **Pladur y escayola** | 2 | 7 | 14.638 | 67 | Rehechas el 17-12-2026, en local |
 | **Piscinas** | 19 | 3 | 6.269 | 74 | **Sin tocar** |
 | **Limpieza** | 5 | 0 | 334 | 70 | **Sin tocar** |
 | **Fontanero** | 1 | 0 | 153 | 65 | **Sin tocar** |
@@ -101,16 +101,16 @@ Los 7 que quedan son una entrada del menú propio de páginas sueltas (contacto,
 
 **Textos cambiados:** los de «los más vendidos de Amazon» en 6 páginas, que presentaban una lista que no salía, y el de calentadores sin tanque en 5. Con los códigos se van los títulos que quedaban sin nada debajo («Nuestros Servicios»).
 
-**Falta decidir:** el botón que lleva a /presupuesto/de-pintura/ (8 páginas) da error desde WordPress; recomiendo mandarlo a /pintor-valencia/. Y /instalacion-aire-acondicionado/equipos/ solo tenía un código de Amazon y se queda vacía. Recomiendo mandarla a /instalacion/aire-acondicionado-valencia/.
+**Arreglado el 17-12-2026 (Yama: «Sí, arréglalos»), en local y sin commit:** «Presupuestos Pintura», que daba error desde WordPress, lleva a /pintor-valencia/ en 7 páginas (la de Santa Fe, Argentina, no se toca). /instalacion-aire-acondicionado/equipos/, que se quedaba vacía, redirige a /instalacion/aire-acondicionado-valencia/, y los menús de 6 páginas van directos.
 
 Está en cambios-aprobados.json → arreglos_enlaces, quitar_codigos y cambiar_textos. todo, todo:visual y auditar a 0.
 
 ## 4. Orden que recomiendo
 
 1. **Los fallos del apartado 3, de una vez.** Hecho y publicado.
-2. **Pladur y escayola.** Dos páginas, mucha búsqueda y un texto que habla de pintura.
-3. **Boletín eléctrico:** Valencia, precio y pueblos. Las de fuera, según digas.
-4. **Reformas:** baño, integrales, piso y cocina.
+2. **Pladur y escayola** (rehechas en local el 17-12-2026, sin publicar: [pladur-escayola.md](pladur-escayola.md)). Dos páginas, mucha búsqueda y un texto que habla de pintura.
+3. **Boletín eléctrico** (estudio hecho: [boletin-electrico.md](boletin-electrico.md)): Valencia, precio y pueblos. Las de fuera, según digas.
+4. **Reformas** (estudio hecho: [reformas.md](reformas.md)): baño, integrales, piso y cocina.
 5. **Termos por pueblos:** pasar al formato nuevo los que más se buscan (Bétera, Mislata, Burjassot, Torrent, Gandia).
 6. **Piscinas:** juntar y hacer buena la de reforma y reparación.
 7. **Lo que está a medias:** pueblos de escombros (8 de prueba) y casas prefabricadas de Alicante y Valencia.

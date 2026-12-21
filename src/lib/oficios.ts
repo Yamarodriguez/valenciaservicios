@@ -9,6 +9,8 @@
 //   pintado y antihumedad), con su interruptor pintor_servicios.
 // - escombros (11-12-2026): «Sí, empieza», la página de precios de contenedores de escombros,
 //   src/data/escombros.json, con dos bloques propios: tablas y cajas (Oficio.astro).
+// - escayola y pladur (17-12-2026): «Sí, empieza», /escayolistas-valencia/ y /pladur-valencia/,
+//   src/data/escayola.json y pladur.json, cada una con su interruptor (sin páginas de pueblo).
 // Cada fichero de datos dice en «oficio» sus interruptores de diseno.json (principal: la página
 // principal y sus variantes; variantes, si lo trae: además, el de sus variantes; pueblos: las de
 // pueblo) y su grupo de fechas-cambios.json. Aquí se arma
@@ -18,9 +20,11 @@ import pintor from '../data/pintor.json';
 import electricista from '../data/electricista.json';
 import aire from '../data/aire.json';
 import escombros from '../data/escombros.json';
+import escayola from '../data/escayola.json';
+import pladur from '../data/pladur.json';
 import diseno from '../data/diseno.json';
 
-const OFICIOS: any[] = [pintor, electricista, aire, escombros];
+const OFICIOS: any[] = [pintor, electricista, aire, escombros, escayola, pladur];
 
 // alt: texto de la foto si no es la de siempre; dato: un dato del propio pueblo con su fuente.
 type Pueblo = { lugar: string; zona: string; cerca: string[]; foto: string; alt?: string; dato?: { texto: string; fuente: string } };

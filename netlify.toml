@@ -309,3 +309,24 @@
   from = "/instalacion/aire-acondicionado-SAGUNTO/"
   to = "/instalacion/aire-acondicionado-sagunto/"
   status = 301
+# Página vacía (solo un código de Amazon), a la principal de aire (Yama, 17-12-2026; interruptor aire_nuevo):
+[[redirects]]
+  from = "/instalacion-aire-acondicionado/equipos/"
+  to = "/instalacion/aire-acondicionado-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/reformas/de-bano/"
+  to = "/reformas/de-bano-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/empresa/reformas-alcacer/"
+  to = "/empresa/reformas-alcasser/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/reformas-valencia/presupuesto/"
+  to = "/contacto/"
+  status = 301
+  force = true

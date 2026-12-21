@@ -10,7 +10,7 @@
  "palabra_clave": "Pladur Valencia",
  "menu": "menu-435",
  "logo": "/img/2021/08/pintores.png",
- "foto_destacada": "/img/2021/08/pladur-valencia.jpg",
+ "foto_destacada": "/img/2021/08/Pladur.jpg",
  "fecha": "2021-08-25 04:10:04",
  "modificada": "2021-08-25 04:21:41",
  "fecha_gmt": "2021-08-25 02:10:04",
@@ -22,11 +22,12 @@
  "blocks": [
   {
    "type": "image",
-   "src": "/img/2021/08/pladur-valencia.jpg",
-   "alt": "pladur-valencia",
+   "src": "/img/2021/08/Pladur.jpg",
+   "alt": "Salón en obras con falso techo de focos empotrados, medio tabique y una pared con huecos",
    "size": "large",
    "wpid": 18928,
-   "s": 0
+   "s": 0,
+   "cambio": "foto_cambiada"
   },
   {
    "type": "heading",

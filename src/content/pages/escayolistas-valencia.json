@@ -10,7 +10,7 @@
  "palabra_clave": "escayolistas valencia",
  "menu": "menu-435",
  "logo": "/img/2021/08/pintores.png",
- "foto_destacada": "/img/2021/08/escayolistas-valencia.jpg",
+ "foto_destacada": "/img/2021/08/escayolista.jpg",
  "fecha": "2021-08-25 03:07:52",
  "modificada": "2021-10-10 16:04:44",
  "fecha_gmt": "2021-08-25 01:07:52",
@@ -22,11 +22,12 @@
  "blocks": [
   {
    "type": "image",
-   "src": "/img/2021/08/escayolistas-valencia.jpg",
-   "alt": "escayolistas-valencia",
+   "src": "/img/2021/08/escayolista.jpg",
+   "alt": "Mano con guante trabajando una pared con una llana dentada",
    "size": "large",
    "wpid": 18892,
-   "s": 0
+   "s": 0,
+   "cambio": "foto_cambiada"
   },
   {
    "type": "heading",
