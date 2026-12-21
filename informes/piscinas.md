@@ -1,7 +1,7 @@
 # Piscinas: estudio (21-12-2026)
 
 **Encargo de Yama:** «Sí, sigue». Es el punto 6 de [servicios.md](servicios.md): juntar y mejorar la página de reforma y reparación.
-**Estado:** el estudio y el apartado A (hecho el 21-12-2026, ver el apartado 9) están en local, sin commit y sin publicar. Los apartados B y C esperan tus respuestas.
+**Estado:** el estudio y el apartado A (hecho el 21-12-2026, ver el apartado 9) están publicados en valenciaservicios.com (commit 891a2cd, 21-12-2026, Yama: «Sí, súbelos»), comprobados en vivo. Los apartados B y C esperan tus respuestas.
 
 **De dónde salen los datos:**
 - Las 19 páginas de la web.
@@ -153,7 +153,7 @@ Con el formato nuevo de pintor, electricista o pladur:
 
 ## 9. Hecho: el apartado A (Yama, 21-12-2026: «Sí, hazlo»)
 
-**Estado:** en local, sin commit y sin publicar.
+**Estado:** publicado en valenciaservicios.com (commit 891a2cd, 21-12-2026); comprobado en vivo: las 2 redirecciones 301 y los cambios de reforma, tienda, Paterna, fotos y Xàtiva.
 
 1. **Fuera los logos de cocina y baño** (Xey, LG, Porcelanosa, Teka y Roca) y su título «Materiales…», en las 17 páginas que quedan.
 2. **De reforma:**

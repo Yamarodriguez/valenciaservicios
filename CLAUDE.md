@@ -85,5 +85,6 @@ Pladur y escayola rehechas con Oficio.astro (src/data/pladur.json, escayola.json
 reformas: frase de la tasación quitada, miga «Reformas» (cambios-aprobados.json → migas) y 3 juntadas con 301 (informes/reformas.md); botón de pintura en 7 páginas y /instalacion-aire-acondicionado/equipos/ con 301.
 Commit 5bb17bd, publicado en valenciaservicios.com (21-12-2026, Yama: «Sube todo»); páginas y 301 comprobadas en vivo. Boletín y reformas B esperan datos de Yama.
 Termos de Bétera, Mislata, Burjassot, Torrent y Gandia con el formato de las rehechas (termos.json → paginas): commit c63ca66, publicado (21-12-2026, Yama: «Sí, súbelos»), comprobado en vivo.
+Piscinas (Yama, 21-12-2026): estudio en informes/piscinas.md; apartado A (logos de cocina fuera con cambios-aprobados.json → quitar_bloques, textos equivocados, Paterna/Sagunto/Chirivella, /piscinas-valencia/ y /excavaciones-piscinas-valencia/ juntadas con 301): commit 891a2cd, publicado y comprobado en vivo. B y C esperan datos de Yama.
 Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), lista de redirecciones del plugin, captura DNS, logo,
 dirección del titular, mensaje de privacidad UE en AdSense.
