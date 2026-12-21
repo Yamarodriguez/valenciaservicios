@@ -299,7 +299,7 @@ Yama: «Servicios de calentadores de gas en Valencia y servicios de termo eléct
 
 ## Cinco pueblos más, con el formato nuevo (21-12-2026, Yama: «sigamos»)
 
-**Estado:** en local, sin commit y sin publicar.
+**Estado:** commit c63ca66, publicado en valenciaservicios.com el 21-12-2026 (Yama: «Sí, súbelos»). Comprobadas en la web: título, H1 y preguntas para Google en las 5.
 
 - **Pasadas al formato de las rehechas** las de termo de los pueblos que más salen en Google:
   - /termo-electrico-betera/ (2.340 apariciones en 16 meses).
