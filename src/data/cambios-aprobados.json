@@ -2987,6 +2987,31 @@
     "ruta": "pladur-valencia",
     "interruptor": "pladur_nuevo",
     "aprobado": "Yama, 17-12-2026: «Sí, empieza» (rehacer las dos páginas, empezando por escayola; informes/pladur-escayola.md, 6 A)."
+   },
+   {
+    "ruta": "termo-electrico-betera",
+    "interruptor": "termos_nuevos",
+    "aprobado": "Yama, 21-12-2026: «sigamos» (informes/servicios.md, punto 5: pasar al formato nuevo los termos de los pueblos que más se buscan). Mismo formato y textos que las de 03-12-2026 (src/data/termos.json)."
+   },
+   {
+    "ruta": "termo-electrico-mislata",
+    "interruptor": "termos_nuevos",
+    "aprobado": "Yama, 21-12-2026: «sigamos» (informes/servicios.md, punto 5: pasar al formato nuevo los termos de los pueblos que más se buscan). Mismo formato y textos que las de 03-12-2026 (src/data/termos.json)."
+   },
+   {
+    "ruta": "termo-electrico-burjassot",
+    "interruptor": "termos_nuevos",
+    "aprobado": "Yama, 21-12-2026: «sigamos» (informes/servicios.md, punto 5: pasar al formato nuevo los termos de los pueblos que más se buscan). Mismo formato y textos que las de 03-12-2026 (src/data/termos.json)."
+   },
+   {
+    "ruta": "termo-electrico-torrente",
+    "interruptor": "termos_nuevos",
+    "aprobado": "Yama, 21-12-2026: «sigamos» (informes/servicios.md, punto 5: pasar al formato nuevo los termos de los pueblos que más se buscan). Mismo formato y textos que las de 03-12-2026 (src/data/termos.json)."
+   },
+   {
+    "ruta": "termo-electrico-gandia",
+    "interruptor": "termos_nuevos",
+    "aprobado": "Yama, 21-12-2026: «sigamos» (informes/servicios.md, punto 5: pasar al formato nuevo los termos de los pueblos que más se buscan). Mismo formato y textos que las de 03-12-2026 (src/data/termos.json)."
    }
   ]
  },

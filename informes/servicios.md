@@ -111,7 +111,7 @@ Está en cambios-aprobados.json → arreglos_enlaces, quitar_codigos y cambiar_t
 2. **Pladur y escayola** (rehechas y publicadas el 21-12-2026: [pladur-escayola.md](pladur-escayola.md)). Dos páginas, mucha búsqueda y un texto que habla de pintura.
 3. **Boletín eléctrico** (estudio hecho: [boletin-electrico.md](boletin-electrico.md)): Valencia, precio y pueblos. Las de fuera, según digas.
 4. **Reformas** (estudio hecho: [reformas.md](reformas.md)): baño, integrales, piso y cocina.
-5. **Termos por pueblos:** pasar al formato nuevo los que más se buscan (Bétera, Mislata, Burjassot, Torrent, Gandia).
+5. **Termos por pueblos:** Bétera, Mislata, Burjassot, Torrent y Gandia pasados al formato nuevo el 21-12-2026, en local ([termo.md](termo.md), último apartado).
 6. **Piscinas:** juntar y hacer buena la de reforma y reparación.
 7. **Lo que está a medias:** pueblos de escombros (8 de prueba) y casas prefabricadas de Alicante y Valencia.
 

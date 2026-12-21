@@ -296,3 +296,18 @@ Yama confirmó: «Si cambiáis calentadores de gas por termos: sí», «Si insta
 ## Tarjetas de servicios: títulos en H2 (04-12-2026, commit 670aa19, publicado)
 
 Yama: «Servicios de calentadores de gas en Valencia y servicios de termo eléctrico Valencia, las dos tienen 4 H3: esos H3 ponerlos en H2». Hecho en las dos (las 10 páginas de termo rehechas y la de gas). Se ven igual que antes.
+
+## Cinco pueblos más, con el formato nuevo (21-12-2026, Yama: «sigamos»)
+
+**Estado:** en local, sin commit y sin publicar.
+
+- **Pasadas al formato de las rehechas** las de termo de los pueblos que más salen en Google:
+  - /termo-electrico-betera/ (2.340 apariciones en 16 meses).
+  - /termo-electrico-mislata/ (1.455).
+  - /termo-electrico-burjassot/ (746).
+  - /termo-electrico-gandia/ (584).
+  - /termo-electrico-torrente/ (519). Se escribe Torrent, como en electricista, pintor y aire.
+- Llevan lo mismo que las 8 de pueblo: precios por litros, qué incluye, cuántos litros necesitas, reparación, la guía, las 4 tarjetas de servicios, preguntas frecuentes y pueblos cercanos.
+- La misma dirección y la misma foto. Título de Google nuevo, como el de las otras: «Instalación y reparación de termo eléctrico en [pueblo]» (src/data/seo-aprobado.json).
+- Datos en src/data/termos.json → paginas; registradas en cambios-aprobados.json → paginas_rediseñadas.
+- Comprobado: todo, todo:visual y auditar a 0. Vistas Bétera en ordenador y Torrent en el móvil.

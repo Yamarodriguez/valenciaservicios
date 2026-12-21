@@ -28,7 +28,7 @@
    ]
   },
   "termos_rehechos": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-21",
    "vigila": [
     "src/data/termos.json",
     "src/components/Termo.astro"

@@ -80,6 +80,31 @@
    "_aprobado": "Yama, 17-12-2026: «Sí, empieza» (informes/pladur-escayola.md, 6 A, punto 3). Antes: «Pladur Valencia - instalaciones de pladur - servicios de pladur valencia ✅» y «Pladur Valencia.✅ Trabajos de pladur, falsos techos, paredes de pladur, oficinas y muebles de pladur. Alta calidad. pladur valencia».",
    "titulo": "Pladur en Valencia: techos, tabiques y precio por m²",
    "descripcion": "Instaladores de pladur en Valencia: tabiques, techos y paredes con aislamiento. Precio por m², qué placa elegir y visita con presupuesto gratis."
+  },
+  "termo-electrico-betera": {
+   "_aprobado": "Yama, 21-12-2026: «sigamos» (informes/servicios.md, punto 5: pasar al formato nuevo los termos de los pueblos que más se buscan). Mismo formato y textos que las de 03-12-2026 (src/data/termos.json). Antes: «Termo eléctrico Betera - Termos Electricos en Betera» y «Termo electrico Betera. Todo para tu termo electrico en Betera, Venta de aparatos de termos electricos, instalacion y mantenimiento».",
+   "titulo": "Instalación y reparación de termo eléctrico en Bétera",
+   "descripcion": "Venta, instalación y reparación de termos eléctricos en Bétera. Termo de 50 L por 149 € e instalación desde 70 €, en menos de 24 h. Presupuesto gratis."
+  },
+  "termo-electrico-mislata": {
+   "_aprobado": "Yama, 21-12-2026: «sigamos» (informes/servicios.md, punto 5: pasar al formato nuevo los termos de los pueblos que más se buscan). Mismo formato y textos que las de 03-12-2026 (src/data/termos.json). Antes: «Termo eléctrico MISLATA - Termos Electricos en mislata» y «Termo electrico mislata. Todo para tu termo electrico en mislata, Venta de aparatos de termo electrico, instalacion y mantenimiento».",
+   "titulo": "Instalación y reparación de termo eléctrico en Mislata",
+   "descripcion": "Venta, instalación y reparación de termos eléctricos en Mislata. Termo de 50 L por 149 € e instalación desde 70 €, en menos de 24 h. Presupuesto gratis."
+  },
+  "termo-electrico-burjassot": {
+   "_aprobado": "Yama, 21-12-2026: «sigamos» (informes/servicios.md, punto 5: pasar al formato nuevo los termos de los pueblos que más se buscan). Mismo formato y textos que las de 03-12-2026 (src/data/termos.json). Antes: «Termo eléctrico BURJASSOT - Termos Electricos en Burjassot» y «Termo electrico Burjassot. Todo para tu termo electrico en Burjassot, Venta de aparatos de termo electrico, instalacion y mantenimiento».",
+   "titulo": "Instalación y reparación de termo eléctrico en Burjassot",
+   "descripcion": "Venta, instalación y reparación de termos eléctricos en Burjassot. Termo de 50 L por 149 € e instalación desde 70 €, en menos de 24 h. Presupuesto gratis."
+  },
+  "termo-electrico-torrente": {
+   "_aprobado": "Yama, 21-12-2026: «sigamos» (informes/servicios.md, punto 5: pasar al formato nuevo los termos de los pueblos que más se buscan). Mismo formato y textos que las de 03-12-2026 (src/data/termos.json). Antes: «Termo eléctrico Torrente - Termos Electricos en Torrente - Torrent» y «Termo electrico Torrente. Todo para tu termo electrico en Torrente, Venta de aparatos de termo electrico, instalacion y mantenimiento».",
+   "titulo": "Instalación y reparación de termo eléctrico en Torrent",
+   "descripcion": "Venta, instalación y reparación de termos eléctricos en Torrent. Termo de 50 L por 149 € e instalación desde 70 €, en menos de 24 h. Presupuesto gratis."
+  },
+  "termo-electrico-gandia": {
+   "_aprobado": "Yama, 21-12-2026: «sigamos» (informes/servicios.md, punto 5: pasar al formato nuevo los termos de los pueblos que más se buscan). Mismo formato y textos que las de 03-12-2026 (src/data/termos.json). Antes: «Termo eléctrico Gandía - Termos Eléctricos en Gandía» y «Termo eléctrico Gandía. Todo para tu termo eléctrico en Gandía, Venta de aparatos de termos eléctricos, instalación y mantenimiento».",
+   "titulo": "Instalación y reparación de termo eléctrico en Gandia",
+   "descripcion": "Venta, instalación y reparación de termos eléctricos en Gandia. Termo de 50 L por 149 € e instalación desde 70 €, en menos de 24 h. Presupuesto gratis."
   }
  }
 }

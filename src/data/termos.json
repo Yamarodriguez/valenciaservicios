@@ -1,5 +1,5 @@
 {
- "_nota": "Páginas de termo eléctrico rehechas para Google (Yama, 03-12-2026: «Sí, hazlas», grupo A de informes/termo.md). Las pinta src/components/Termo.astro con diseno.json → termos_nuevos. Todo lo que se dice sale de la web viva (cada bloque lleva su _origen) o de fuentes abiertas citadas. Títulos y descripciones de Google: src/data/seo-aprobado.json.",
+ "_nota": "Páginas de termo eléctrico rehechas para Google (Yama, 03-12-2026: «Sí, hazlas», grupo A de informes/termo.md). Las pinta src/components/Termo.astro con diseno.json → termos_nuevos. Todo lo que se dice sale de la web viva (cada bloque lleva su _origen) o de fuentes abiertas citadas. Títulos y descripciones de Google: src/data/seo-aprobado.json. 21-12-2026 (Yama: «sigamos», informes/servicios.md punto 5): añadidos Bétera, Mislata, Burjassot, Torrent y Gandia, los pueblos de termo que más salen en Google, con el mismo formato.",
  "precios": {
   "_origen": "Fichas «Termo eléctrico 30/50/80/100 litros · Garantía de 2 y 5 años · 125/149/175/199 €» de las páginas de termos y bloque «Precio Instalación de termo eléctrico · Desde 70/85/110/120 €» de /instalacion/termo-electrico-en-valencia/. Plazo: la web decía «Tu termo en menos de 24 hs»; Yama, 04-12-2026: instaláis en el mismo día. El precio final cerrado tras la visita, de esa misma página.",
   "garantia": "Garantía de 2 y 5 años",
@@ -92,7 +92,7 @@
     "texto": "Instalaciones certificadas desde {desde}, en {plazo}. Te explicamos todos los tipos de instalación y sus precios.",
     "boton": "Ver la instalación",
     "url": "/instalacion/termo-electrico-en-valencia/"
-  },
+   },
    {
     "id": "reparacion",
     "etiqueta": "Reparación",
@@ -103,7 +103,7 @@
     "url": "/contacto/",
     "mas": "Cuándo llamar al técnico",
     "mas_url": "#reparacion"
-  },
+   },
    {
     "id": "servicio-tecnico",
     "etiqueta": "Servicio técnico",
@@ -112,7 +112,7 @@
     "texto": "Contamos con especialistas en reparación de termos eléctricos de las gamas doméstica, comercial e industrial.",
     "boton": "Pedir servicio técnico",
     "url": "/contacto/"
-  },
+   },
    {
     "id": "mantenimiento",
     "etiqueta": "Mantenimiento",
@@ -123,7 +123,7 @@
     "url": "/contacto/",
     "mas": "Qué mantenimiento necesita un termo",
     "mas_url": "#mantenimiento"
-  }
+   }
   ]
  },
  "paginas": {
@@ -248,6 +248,66 @@
     "termo-electrico-alboraya",
     "termo-electrico-torrente",
     "termo-electrico-manises"
+   ]
+  },
+  "termo-electrico-betera": {
+   "pueblo": "Bétera",
+   "enfoque": "pueblo",
+   "foto": "/img/2020/12/termo-electrico-Betera-1024x379.jpg",
+   "cerca": [
+    "termo-electrico-moncada",
+    "termo-electrico-naquera",
+    "termo-electrico-pobla-de-vallbona",
+    "termo-electrico-paterna",
+    "termo-electrico-burjassot"
+   ]
+  },
+  "termo-electrico-mislata": {
+   "pueblo": "Mislata",
+   "enfoque": "pueblo",
+   "foto": "/img/2020/11/termo-electrico-mislata-1024x379.jpg",
+   "cerca": [
+    "termo-electrico-quart-de-poblet",
+    "termo-electrico-chirivella",
+    "termo-electrico-manises",
+    "termo-electrico-paterna",
+    "termo-electrico-aldaia"
+   ]
+  },
+  "termo-electrico-burjassot": {
+   "pueblo": "Burjassot",
+   "enfoque": "pueblo",
+   "foto": "/img/2020/11/termo-electrico-BURJASSOT-1024x379.jpg",
+   "cerca": [
+    "termo-electrico-paterna",
+    "termo-electrico-tavernes-blanques",
+    "termo-electrico-moncada",
+    "termo-electrico-betera",
+    "termo-electrico-mislata"
+   ]
+  },
+  "termo-electrico-torrente": {
+   "pueblo": "Torrent",
+   "enfoque": "pueblo",
+   "foto": "/img/2020/11/termo-electrico-Torrente-1024x379.jpg",
+   "cerca": [
+    "termo-electrico-alaquas",
+    "termo-electrico-aldaia",
+    "termo-electrico-paiporta",
+    "termo-electrico-chirivella",
+    "termo-electrico-catarroja"
+   ]
+  },
+  "termo-electrico-gandia": {
+   "pueblo": "Gandia",
+   "enfoque": "pueblo",
+   "foto": "/img/2020/11/termo-electrico-Gandia-1024x379.jpg",
+   "cerca": [
+    "termo-electrico-oliva",
+    "termo-electrico-tabernes-de-la-valldigna",
+    "termo-electrico-cullera",
+    "termo-electrico-jativa",
+    "termo-electrico-sueca"
    ]
   }
  },
