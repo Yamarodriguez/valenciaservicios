@@ -1,7 +1,7 @@
 # Pladur y escayola (17-12-2026)
 
 **Encargo de Yama:** seguir con pladur y escayola, lo siguiente de la lista de [servicios.md](servicios.md).
-**Estado:** las dos páginas están rehechas **en local, sin commit y sin publicar** (apartado 8). Los apartados 1 a 4 cuentan cómo estaban antes.
+**Estado:** las dos páginas están rehechas (apartado 8): **commit 5bb17bd, publicado en valenciaservicios.com el 21-12-2026 (Yama: «Sube todo»)**. Los apartados 1 a 4 cuentan cómo estaban antes.
 
 **De dónde salen los datos:** las dos páginas de la web, Search Console (16 meses hasta el 29-11-2026), las sugerencias de Google, cuatro webs de empresas de Valencia y las guías de precios de Cronoshare y Habitissimo, consultadas el 17-12-2026.
 

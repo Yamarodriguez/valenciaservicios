@@ -81,5 +81,8 @@ permiso, envío de prueba real. El 15-12-2026 seguían sin estar los MX, y www m
 Estudio de todos los servicios (Yama, 16-12-2026): informes/servicios.md, con el orden recomendado (sigue: pladur y escayola). Botones sin destino, huecos de presupuesto,
 whatsapp://, teléfonos y códigos de plugins arreglados en 249 páginas de España (cambios-aprobados.json → arreglos_enlaces y quitar_codigos; las de Argentina, igual):
 commit 3d2e965, publicado en valenciaservicios.com (17-12-2026).
+Pladur y escayola rehechas con Oficio.astro (src/data/pladur.json, escayola.json; informes/pladur-escayola.md); boletín: la frase de los 20 años cambiada por el RD 88/2026 en 44 páginas (informes/boletin-electrico.md);
+reformas: frase de la tasación quitada, miga «Reformas» (cambios-aprobados.json → migas) y 3 juntadas con 301 (informes/reformas.md); botón de pintura en 7 páginas y /instalacion-aire-acondicionado/equipos/ con 301.
+Commit 5bb17bd, publicado en valenciaservicios.com (21-12-2026, Yama: «Sube todo»); páginas y 301 comprobadas en vivo. Boletín y reformas B esperan datos de Yama.
 Espera a Yama: GA4 (el tema solo lleva el UA antiguo, muerto desde 2023), lista de redirecciones del plugin, captura DNS, logo,
 dirección del titular, mensaje de privacidad UE en AdSense.

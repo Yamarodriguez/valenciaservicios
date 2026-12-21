@@ -1,7 +1,7 @@
 # Reformas: estudio (18-12-2026)
 
 **Encargo de Yama:** «sigamos». Es lo siguiente de la lista de [servicios.md](servicios.md): baño, integrales, piso y cocina.
-**Estado:** el estudio y el apartado A (hecho el 18-12-2026, ver el apartado 9) están en local, sin commit y sin publicar.
+**Estado:** el estudio y el apartado A (hecho el 18-12-2026, ver el apartado 9) están hechos: **commit 5bb17bd, publicado en valenciaservicios.com el 21-12-2026 (Yama: «Sube todo»)**. Las redirecciones, comprobadas en la web. El apartado B espera tus datos.
 
 **De dónde salen los datos:** las páginas de la web, Search Console (16 meses hasta el 29-11-2026), cinco webs de la competencia de Valencia y fuentes abiertas (BOE, Ayuntamiento de Valencia, Cronoshare y Habitissimo), consultadas el 18-12-2026.
 

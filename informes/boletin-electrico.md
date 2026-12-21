@@ -1,7 +1,7 @@
 # Boletín eléctrico: estudio (17-12-2026)
 
 **Encargo de Yama:** seguir con el boletín eléctrico, lo siguiente de la lista de [servicios.md](servicios.md).
-**Estado:** el estudio y el apartado A (la frase de los 20 años, corregida en 44 páginas) están hechos, en local, sin commit y sin publicar. Ver el apartado 9.
+**Estado:** el estudio y el apartado A (la frase de los 20 años, corregida en 44 páginas) están hechos: **commit 5bb17bd, publicado en valenciaservicios.com el 21-12-2026 (Yama: «Sube todo»)**. Ver el apartado 9. El apartado B espera tus datos.
 
 **De dónde salen los datos:** las 46 páginas de la web, Search Console (16 meses hasta el 29-11-2026), las sugerencias de Google, cinco webs de empresas de Valencia y fuentes oficiales (BOE, Generalitat y CNMC), consultadas el 17-12-2026.
 
