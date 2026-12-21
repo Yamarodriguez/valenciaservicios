@@ -108,7 +108,7 @@ const aplicarCambios = (slug, lista) => {
   // Enlaces y botones arreglados en un grupo de páginas (arreglos_enlaces)
   const arreglos = (CAMBIOS.arreglos_enlaces?.grupos ?? []).filter((g) => g.paginas.includes(slug));
   const nuevas = (CAMBIOS.cambiar_fotos?.cambios ?? []).filter((f) => f.pagina === slug);
-  return quitarCodigos(slug, lista.map((b0) => {
+  return quitarBloques(slug, quitarCodigos(slug, lista.map((b0) => {
     const b = structuredClone(b0);
     // Fotos cambiadas por otra (cambiar_fotos)
     const nueva = b.type === 'image' && nuevas.find((f) => f.de === b.src);
@@ -128,7 +128,22 @@ const aplicarCambios = (slug, lista) => {
     if (b.text && cambiar(b.text) !== b.text) { b.text = cambiar(b.text); b.cambio = 'texto_cambiado'; }
     if (b.type === 'text' && quitar.some((q) => (b.text || '').startsWith(q.empieza))) { b.oculto = true; b.vivo_html = ''; b.cambio = 'texto_quitado'; }
     return b;
-  }));
+  })));
+};
+// Bloques enteros que se quitan (quitar_bloques): títulos y textos por cómo empiezan (un texto, si lleva
+// «despues», solo el que va debajo de ese título) y fotos por su dirección.
+const quitarBloques = (slug, lista) => {
+  const reglas = (CAMBIOS?.quitar_bloques?.grupos ?? []).filter((g) => g.paginas.includes(slug)).flatMap((g) => g.bloques);
+  if (!reglas.length) return lista;
+  let titulo = '';
+  for (const b of lista) {
+    const t = (b.text || '').trim();
+    const quita = reglas.some((q) => (q.tipo === 'image' ? b.type === 'image' && b.src === q.src
+      : b.type === q.tipo && t.startsWith(q.empieza) && (!q.despues || titulo === q.despues)));
+    if (b.type === 'heading') titulo = t;
+    if (quita) { b.oculto = true; b.vivo_html = ''; b.cambio = 'bloque_quitado'; }
+  }
+  return lista;
 };
 
 // Tarjetas sin enlace (pedido por Yama el 20-11-2026: «arreglar en todas las páginas esto»):

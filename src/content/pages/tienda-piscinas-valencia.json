@@ -231,13 +231,19 @@
    "type": "heading",
    "tag": "h2",
    "text": "Mantenimiento piscinas valencia",
-   "s": 12
+   "s": 12,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "text",
    "text": "El precio de contenedores maritimos dependera de su uso y tamaño. Un contendores marítimo usado de 20 pies puede oscilar entre 800 y 1400 euros. Y entre 1800 y 2000 si es de 40 pies. Por otro lado, uno contenedor nuevo ronda entre los 1500 y 2000 euros. Nuevos...",
    "html": "<p>El <strong>precio de contenedores maritimos dependera de su uso y tamaño.</strong></p><p>Un contendores marítimo usado de 20 pies puede oscilar entre 800 y 1400 euros. Y entre 1800 y 2000 si  es de 40 pies.   Por otro lado, uno contenedor nuevo ronda entre los  1500 y 2000 euros. Nuevos...</p><p> </p>",
-   "s": 12
+   "s": 12,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "heading",
@@ -487,7 +493,10 @@
    "type": "heading",
    "tag": "h2",
    "text": "MATERIALES CONSTRUCCIÓN DE PISCINAS",
-   "s": 24
+   "s": 24,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -495,7 +504,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6244,
-   "s": 25
+   "s": 25,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -503,7 +515,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6238,
-   "s": 25
+   "s": 25,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -511,7 +526,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6242,
-   "s": 25
+   "s": 25,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -519,7 +537,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6243,
-   "s": 25
+   "s": 25,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -527,7 +548,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6239,
-   "s": 25
+   "s": 25,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   }
  ],
  "elementor": [

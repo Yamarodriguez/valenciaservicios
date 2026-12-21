@@ -39,5 +39,7 @@
  "pladur_nuevo": true,
  "_pladur_nuevo": "Pedido por Yama el 17-12-2026 («Sí, empieza», informes/pladur-escayola.md, 6 A): /pladur-valencia/ rehecha con src/components/Oficio.astro y los datos de src/data/pladur.json. Misma dirección; título y descripción de Google nuevos (seo-aprobado.json). false = la página de Elementor, como en vivo (quitar también su título de seo-aprobado.json).",
  "reformas_juntadas": true,
- "_reformas_juntadas": "Pedido por Yama el 18-12-2026 («si» al apartado A de informes/reformas.md): /reformas/de-bano/ → /reformas/de-bano-valencia/, /empresa/reformas-alcacer/ → /empresa/reformas-alcasser/ y /reformas-valencia/presupuesto/ → /contacto/, con 301 en netlify.toml (cambios-aprobados.json → paginas_fusionadas). false = vuelven las tres páginas (quitar también sus 301)."
+ "_reformas_juntadas": "Pedido por Yama el 18-12-2026 («si» al apartado A de informes/reformas.md): /reformas/de-bano/ → /reformas/de-bano-valencia/, /empresa/reformas-alcacer/ → /empresa/reformas-alcasser/ y /reformas-valencia/presupuesto/ → /contacto/, con 301 en netlify.toml (cambios-aprobados.json → paginas_fusionadas). false = vuelven las tres páginas (quitar también sus 301).",
+ "piscinas_juntadas": true,
+ "_piscinas_juntadas": "Pedido por Yama el 21-12-2026 («Sí, hazlo» al apartado A de informes/piscinas.md): /piscinas-valencia/ y /excavaciones-piscinas-valencia/ → /construccion-piscinas-valencia/ (cambios-aprobados.json → paginas_fusionadas, 301 en netlify.toml). Apagado: vuelven las dos páginas."
 }

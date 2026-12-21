@@ -428,7 +428,10 @@
    "type": "heading",
    "tag": "h2",
    "text": "MATERIALES CONSTRUCCIÓN DE PISCINAS VALENCIA",
-   "s": 22
+   "s": 22,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -436,7 +439,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6244,
-   "s": 23
+   "s": 23,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -444,7 +450,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6238,
-   "s": 23
+   "s": 23,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -452,7 +461,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6242,
-   "s": 23
+   "s": 23,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -460,7 +472,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6243,
-   "s": 23
+   "s": 23,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -468,7 +483,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6239,
-   "s": 23
+   "s": 23,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "heading",

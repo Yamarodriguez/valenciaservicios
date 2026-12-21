@@ -3,7 +3,7 @@
 // Elementor, el H1 es el título de la página.
 import fs from 'node:fs';
 import path from 'node:path';
-import { rediseñadas, fusionadas, titulosCambiados, titulosDeCodigo } from './erratas.mjs';
+import { rediseñadas, fusionadas, titulosCambiados, titulosDeCodigo, titulosQuitados } from './erratas.mjs';
 let rehechas = 0;
 
 const viva = JSON.parse(fs.readFileSync('estructura-viva.json', 'utf8'));
@@ -25,7 +25,8 @@ for (const p of Object.values(viva)) {
   const tc = Object.fromEntries(Object.entries(titulosCambiados(ruta)).map(([de, a]) => [limpia(de), limpia(a)]));
   // Títulos quitados con el código que tenían debajo (quitar_codigos): uno por código
   const fuera = titulosDeCodigo(ruta);
-  const quedan = p.headings.filter((h) => { const i = fuera.indexOf(h.text); if (i >= 0) fuera.splice(i, 1); return i < 0; });
+  const quitados = titulosQuitados(ruta);
+  const quedan = p.headings.filter((h) => { const i = fuera.indexOf(h.text); if (i >= 0) fuera.splice(i, 1); return i < 0; }).filter((h) => !quitados.some((q) => limpia(h.text).startsWith(q)));
   let originales = quedan.filter((h) => /^h[1-3]$/.test(h.tag)).map((h) => [h.tag, tc[limpia(h.text)] ?? limpia(h.text)]);
   if (!originales.some(([t]) => t === 'h1')) originales = [['h1', limpia(p.title)], ...originales];
   comparadas++;

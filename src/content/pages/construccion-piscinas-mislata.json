@@ -432,7 +432,10 @@
    "type": "heading",
    "tag": "h3",
    "text": "MATERIALES CONSTRUCCIÓN DE PISCINAS Mislata",
-   "s": 21
+   "s": 21,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -440,7 +443,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6244,
-   "s": 22
+   "s": 22,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -448,7 +454,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6238,
-   "s": 22
+   "s": 22,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -456,7 +465,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6242,
-   "s": 22
+   "s": 22,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -464,7 +476,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6243,
-   "s": 22
+   "s": 22,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -472,7 +487,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6239,
-   "s": 22
+   "s": 22,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "heading",

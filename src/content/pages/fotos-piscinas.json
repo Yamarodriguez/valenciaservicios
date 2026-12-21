@@ -388,8 +388,9 @@
   {
    "type": "heading",
    "tag": "h2",
-   "text": "Solicita Presupuesto de piscinas en Sagunto y puerto de Sagunto",
-   "s": 8
+   "text": "Solicita Presupuesto de piscinas en Valencia",
+   "s": 8,
+   "cambio": "titulo_cambiado"
   },
   {
    "type": "text",
@@ -631,7 +632,10 @@
    "type": "heading",
    "tag": "h2",
    "text": "MATERIALES CONSTRUCCIÓN DE PISCINAS",
-   "s": 19
+   "s": 19,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -639,7 +643,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6244,
-   "s": 20
+   "s": 20,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -647,7 +654,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6238,
-   "s": 20
+   "s": 20,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -655,7 +665,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6242,
-   "s": 20
+   "s": 20,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -663,7 +676,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6243,
-   "s": 20
+   "s": 20,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -671,7 +687,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6239,
-   "s": 20
+   "s": 20,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "heading",

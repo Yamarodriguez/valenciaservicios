@@ -112,7 +112,7 @@ Está en cambios-aprobados.json → arreglos_enlaces, quitar_codigos y cambiar_t
 3. **Boletín eléctrico** (estudio hecho: [boletin-electrico.md](boletin-electrico.md)): Valencia, precio y pueblos. Las de fuera, según digas.
 4. **Reformas** (estudio hecho: [reformas.md](reformas.md)): baño, integrales, piso y cocina.
 5. **Termos por pueblos:** Bétera, Mislata, Burjassot, Torrent y Gandia pasados al formato nuevo y publicados el 21-12-2026 ([termo.md](termo.md), último apartado).
-6. **Piscinas:** juntar y hacer buena la de reforma y reparación.
+6. **Piscinas** (estudio hecho: [piscinas.md](piscinas.md); arreglos del apartado A hechos el 21-12-2026, en local): rehacer la de reforma y reparación cuando se sepa si hacéis piscinas.
 7. **Lo que está a medias:** pueblos de escombros (8 de prueba) y casas prefabricadas de Alicante y Valencia.
 
 Entre el 2 y el 3 conviene mirar Search Console, para ver si lo ya rehecho sube.

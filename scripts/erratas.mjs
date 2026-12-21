@@ -33,8 +33,9 @@ export const aplicarCambios = (html, ruta) => {
     const t = dentro.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
     return titulos[t] ? i + titulos[t] + f : m;
   });
+  // (el menú no: arreglos_enlaces solo cambia los enlaces del contenido de la página)
   for (const g of (CAMBIOS.arreglos_enlaces?.grupos ?? []).filter((x) => x.paginas.includes(slug))) for (const [de, a] of Object.entries(g.enlaces ?? {})) {
-    h = h.split(`valenciaservicios.com${de}"`).join(`valenciaservicios.com${a}"`);
+    h = h.split(/(<nav\b[\s\S]*?<\/nav>)/).map((s, i) => (i % 2 ? s : s.split(`valenciaservicios.com${de}"`).join(`valenciaservicios.com${a}"`))).join('');
     // teléfonos y otros enlaces que no son páginas: la dirección entera (WordPress escribe el espacio como %20)
     if (!de.startsWith('/')) h = h.split(`href="${de.replace(/ /g, '%20')}"`).join(`href="${a}"`);
   }
@@ -46,11 +47,29 @@ export const aplicarCambios = (html, ruta) => {
     for (const t of new Set(deCodigo)) h = h.replace(new RegExp(`<(h[1-6]|p)\\b[^>]*>\\s*(?:<span\\b[^>]*>)?\\s*${escapar(t)}\\s*(?:</span>)?\\s*</\\1>(?=(?:\\s*</?(?:div|section)\\b[^>]*>)*\\s*(?:<(?:p|h[1-6])\\b[^>]*>)?\\s*\\[pt_view)`, 'g'), '');
     h = h.replace(/\[(?:pt_view|raptienda|rap|wpas_products|amazon)\b[^\]]*\]\u200b?/g, '');
   }
+  // bloques quitados (quitar_bloques): títulos, fotos y textos (el párrafo y los que le siguen en el mismo bloque)
+  for (const q of (CAMBIOS.quitar_bloques?.grupos ?? []).filter((g) => g.paginas.includes(slug)).flatMap((g) => g.bloques)) h = quitarDelOriginal(h, q);
   // párrafos quitados (quitar_textos con «vivo»): de su principio hasta el final del párrafo
   for (const q of quitados.filter((x) => x.pagina === slug && x.vivo)) h = h.replace(new RegExp(`${escapar(q.vivo)}[\\s\\S]*?</p>`, 'g'), '');
   for (const q of quitados.filter((x) => x.pagina === slug)) h = h.replace(new RegExp(`<h1>\\s*${escapar(q.empieza)}\\s*</h1>`, 'g'), '');
   return h;
 };
+
+const textoDe = (s) => s.replace(/<[^>]+>/g, '').replace(/&nbsp;|&#160;/g, ' ').replace(/\s+/g, ' ').trim();
+const quitarDelOriginal = (h, q) => {
+  if (q.tipo === 'image') return h.replace(/<img\b[^>]*>/gi, (m) => (nombre((m.match(/\ssrc="([^"]+)"/i) || [])[1] || '') === nombre(q.src) ? '' : m));
+  if (q.tipo === 'heading') return h.replace(/<(h[1-6])\b[^>]*>([\s\S]*?)<\/\1>/g, (m, _t, d) => (textoDe(d).startsWith(q.empieza) ? '' : m));
+  let desde = 0;
+  if (q.despues) { const t = [...h.matchAll(/<(h[1-6])\b[^>]*>([\s\S]*?)<\/\1>/g)].find((m) => textoDe(m[2]) === q.despues); if (!t) return h; desde = t.index; }
+  const re = /<p\b[^>]*>([\s\S]*?)<\/p>/g; re.lastIndex = desde; let m;
+  while ((m = re.exec(h)) && !textoDe(m[1]).startsWith(q.empieza));
+  if (!m) return h;
+  let fin = m.index + m[0].length; const sig = /^\s*<(p|ul|ol)\b[^>]*>[\s\S]*?<\/\1>/;
+  for (let s; (s = h.slice(fin).match(sig)); ) fin += s[0].length;
+  return h.slice(0, m.index) + h.slice(fin);
+};
+// Títulos quitados (quitar_bloques): ruta → cómo empiezan.
+export const titulosQuitados = (ruta) => (CAMBIOS.quitar_bloques?.grupos ?? []).filter((g) => g.paginas.includes(fichero(ruta))).flatMap((g) => g.bloques).filter((q) => q.tipo === 'heading').map((q) => q.empieza);
 
 // Páginas que en el original tienen más de un H1 y se dejan así hasta que Yama decida.
 // Títulos cambiados a petición de Yama (cambios-aprobados.json → cambiar_titulos): ruta → {viejo: nuevo}.

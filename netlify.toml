@@ -330,3 +330,14 @@
   to = "/contacto/"
   status = 301
   force = true
+# Piscinas juntadas en la de construcción (Yama, 21-12-2026; interruptor piscinas_juntadas):
+[[redirects]]
+  from = "/piscinas-valencia/"
+  to = "/construccion-piscinas-valencia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/excavaciones-piscinas-valencia/"
+  to = "/construccion-piscinas-valencia/"
+  status = 301
+  force = true

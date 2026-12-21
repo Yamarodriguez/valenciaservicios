@@ -210,7 +210,10 @@
    "type": "text",
    "text": "Construimos tu piscina de material o fibra, envió, excavación, e instalación. Realizamos reparación de piscinas",
    "html": "<p>Construimos tu piscina de material o fibra, envió, excavación, e instalación. Realizamos reparación de piscinas</p><p> </p>",
-   "s": 5
+   "s": 5,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "button",
@@ -265,7 +268,10 @@
    "type": "text",
    "text": "Servicios profesionales de limpieza y desinfección de piscinas en TODA LA PROVINCIA DE VALENCIA.",
    "html": "<p>Servicios profesionales de limpieza y desinfección de piscinas en TODA LA PROVINCIA DE VALENCIA.</p>",
-   "s": 5
+   "s": 5,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "button",
@@ -385,8 +391,10 @@
    "type": "heading",
    "tag": "h3",
    "text": "Construcción de piscinas en valencia",
-   "href": "/reformas/de-piscina-valencia/",
-   "s": 13
+   "href": "/construccion-piscinas-valencia/",
+   "s": 13,
+   "href_original": "/reformas/de-piscina-valencia/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "image",
@@ -394,9 +402,11 @@
    "alt": "precios-construccion-de-piscinas",
    "size": "large",
    "wpid": 7811,
-   "href": "/reformas/de-piscina-valencia/",
+   "href": "/construccion-piscinas-valencia/",
    "s": 13,
-   "src_original": "/img/2020/10/precios-construccion-de-piscinas.jpg"
+   "src_original": "/img/2020/10/precios-construccion-de-piscinas.jpg",
+   "href_original": "/reformas/de-piscina-valencia/",
+   "cambio": "enlace_arreglado"
   },
   {
    "type": "text",
@@ -530,13 +540,19 @@
    "type": "heading",
    "tag": "h2",
    "text": "MATERIALES DE PISCINAS EN VALENCIA",
-   "s": 20
+   "s": 20,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "heading",
    "tag": "h2",
    "text": "GARANTIA Y CALIDAD",
-   "s": 20
+   "s": 20,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -544,7 +560,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6244,
-   "s": 21
+   "s": 21,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -552,7 +571,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6238,
-   "s": 21
+   "s": 21,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -560,7 +582,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6242,
-   "s": 21
+   "s": 21,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -568,7 +593,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6243,
-   "s": 21
+   "s": 21,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "image",
@@ -576,7 +604,10 @@
    "alt": "",
    "size": "large",
    "wpid": 6239,
-   "s": 21
+   "s": 21,
+   "oculto": true,
+   "vivo_html": "",
+   "cambio": "bloque_quitado"
   },
   {
    "type": "heading",
